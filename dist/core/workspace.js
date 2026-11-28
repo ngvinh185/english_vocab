@@ -1,0 +1,243 @@
+export function memoryStorage(seed = {}, onChange = () => {}) {
+  const data = structuredClone(seed);
+  return {
+    async read(table) { return structuredClone(data[table] || []); },
+    async put(table, row) {
+      data[table] ||= [];
+      const index = data[table].findIndex(item => item.id === row.id);
+      if (index < 0) data[table].push(structuredClone(row));
+      else data[table][index] = structuredClone(row);
+      onChange(structuredClone(data));
+      return structuredClone(row);
+    },
+    async remove(table, id) { data[table] = (data[table] || []).filter(row => row.id !== id); onChange(structuredClone(data)); },
+    async recordReview(event, state) {
+      data.review_events ||= []; data.review_states ||= [];
+      if (!data.review_events.some(row => row.id === event.id)) {
+        data.review_events.push(structuredClone(event));
+        data.review_states = data.review_states.filter(row => row.id !== state.id).concat(structuredClone(state));
+        onChange(structuredClone(data));
+      }
+      return structuredClone(data.review_states.find(row => row.id === state.id));
+    }
+  };
+}
+
+export function createWorkspace({ storage, now = () => new Date() }) {
+  const stamp = () => now().toISOString();
+  const workspace = {
+    async createDeck({ name, description = '' }) {
+      if (!String(name || '').trim()) throw new Error('Nhập tên bộ từ.');
+      return storage.put('decks', { id: crypto.randomUUID(), name: name.trim(), description, is_shared: false, created_at: stamp() });
+    },
+    async listDecks() { return storage.read('decks'); },
+    async saveEntry(input) {
+      if(!(await workspace.listDecks()).some(deck=>deck.id===input.deck_id))throw new Error('Chọn một bộ từ của bạn trước khi lưu.');
+      const patterns=input.patterns||[];
+      if(!Array.isArray(patterns)||patterns.length>30||patterns.some(pattern=>!pattern||typeof pattern!=='object'||((pattern.form||pattern.meaning)&&(!String(pattern.form||'').trim()||!String(pattern.meaning||'').trim()))))throw new Error('Mỗi cấu trúc cần có mẫu và nghĩa; tối đa 30 mẫu.');
+      const word = String(input.word || '').normalize('NFC').trim(), meaning = String(input.meaning || '').normalize('NFC').trim();
+      if (!word || !meaning) throw new Error('Nhập đủ từ và nghĩa trước khi lưu.');
+      if (word.length > 160 || meaning.length > 2000) throw new Error('Từ hoặc nghĩa vượt độ dài cho phép.');
+      const entries = await workspace.listEntries(input.deck_id);
+      if (entries.some(entry => entry.id !== input.id && normalize(entry.word) === normalize(word) && normalize(entry.meaning) === normalize(meaning))) throw new Error('Từ và nghĩa này đã có trong bộ.');
+      const old = input.id ? entries.find(entry => entry.id === input.id) : null;
+      return storage.put('entries', {
+        id: input.id || crypto.randomUUID(), deck_id: input.deck_id,
+        word, meaning, pos: input.pos || '', ipa: input.ipa || '', example: input.example || '', translation: input.translation || '',
+        context: input.context || '', note: input.note || '', tags: input.tags || [], collocations: input.collocations || [],
+        patterns: (input.patterns || []).filter(pattern => pattern.form || pattern.meaning).map(pattern => ({ form: String(pattern.form || '').trim(), meaning: String(pattern.meaning || '').trim(), example: String(pattern.example || ''), translation: String(pattern.translation || '') })), created_at: old?.created_at || stamp()
+      });
+    },
+    async listEntries(deckId) {
+      const entries = await storage.read('entries');
+      return deckId ? entries.filter(entry => entry.deck_id === deckId) : entries;
+    },
+    async previewImport({ deckId, text, format = 'text', rows: sourceRows, columns }) {
+      const source = sourceRows || (format === 'csv' ? parseCsv(text) : String(text).split(/\r?\n/).filter(Boolean).map(line => line.split(/\t|\s+[—–]\s+|\s+-\s+|\s*:\s*/)));
+      let wordColumn = 0, meaningColumn = 1, start = 0;
+      const first = source[0]?.map(value => normalize(value)) || [];
+      const header = first.findIndex(value => ['word', 'term', 'tu', 'từ', 'english', 'từ vựng'].includes(value));
+      if (header >= 0) { wordColumn = header; meaningColumn = first.findIndex(value => ['meaning','definition','nghĩa','nghia','vietnamese','translation'].includes(value)); start = 1; }
+      if (meaningColumn < 0) meaningColumn = 1;
+      if (columns) { wordColumn=Number(columns.word); meaningColumn=Number(columns.meaning); }
+      const existing = await workspace.listEntries(deckId);
+      const seen = new Set(existing.map(entry => normalize(entry.word) + '|' + normalize(entry.meaning)));
+      return source.slice(start, start+500).filter(row => row.some(cell => String(cell).trim())).map((row, index) => {
+        const word = String(row[wordColumn] || '').trim(), meaning = String(row[meaningColumn] || '').trim();
+        const key = normalize(word) + '|' + normalize(meaning);
+        const duplicate = seen.has(key); seen.add(key);
+        const metadata={};let error='';
+        if(start)for(const name of ['pos','ipa','example','translation','context','note','tags','collocations','patterns']){
+          const column=first.indexOf(name);if(column<0)continue;const value=String(row[column]||'');
+          if(name==='patterns'){try{const patterns=JSON.parse(value||'[]');if(!Array.isArray(patterns)||patterns.some(p=>!p||typeof p!=='object'||!p.form||!p.meaning))throw new Error();metadata.patterns=patterns;}catch{error='Cột patterns cần là mảng JSON có form và meaning.';}}
+          else if(name==='tags'||name==='collocations')metadata[name]=value.split(',').map(item=>item.trim()).filter(Boolean);
+          else metadata[name]=value;
+        }
+        const valid=Boolean(word&&meaning&&word.length<=160&&meaning.length<=2000&&!error);
+        return { ...metadata,id:'import-'+index,word,meaning,duplicate,valid,selected:valid&&!duplicate,error,wordColumn,meaningColumn };
+      });
+    },
+    async importEntries(deckId, rows) {
+      if(rows.length>500)throw new Error('Mỗi lần nhập tối đa 500 mục.');
+      if(rows.some(row=>!String(row.word||'').trim()||!String(row.meaning||'').trim()||String(row.word).length>160||String(row.meaning).length>2000||row.error))throw new Error('Kiểm tra các dòng đã chọn: cần đủ từ, nghĩa và dữ liệu hợp lệ.');
+      const seen=new Set((await workspace.listEntries(deckId)).map(row=>normalize(row.word)+'|'+normalize(row.meaning)));
+      const result = [];
+      for (const row of rows){const key=normalize(row.word)+'|'+normalize(row.meaning);if(seen.has(key))continue;seen.add(key);result.push(await workspace.saveEntry({ ...row,id:undefined,deck_id:deckId }));}
+      return result;
+    },
+    async copyDeck({ name, entries }) {
+      const deck = await workspace.createDeck({ name: name + ' · của tôi' });
+      for (const source of entries) {
+        const { id, user_id, deck_id, created_at, progress, ...content } = source;
+        await workspace.saveEntry({ ...content, deck_id: deck.id });
+      }
+      return deck;
+    },
+    async dueEntries(deckId) {
+      const states = await storage.read('review_states');
+      const entries = await workspace.listEntries(deckId);
+      return entries.map(entry => ({ ...entry, progress: states.find(state => state.entry_id === entry.id) || null }))
+        .filter(entry => !entry.progress || new Date(entry.progress.due_at) <= now())
+        .sort((a,b) => Number(Boolean(b.progress))-Number(Boolean(a.progress)) || (a.progress?.due_at || a.created_at).localeCompare(b.progress?.due_at || b.created_at));
+    },
+    async review({ id = crypto.randomUUID(), entryId, rating, mode = 'flashcard', answer = '', correct, seconds = 15 }) {
+      if (!['again','hard','good','easy'].includes(rating)) throw new Error('Chọn mức độ nhớ hợp lệ.');
+      const previousEvents = await storage.read('review_events');
+      if (previousEvents.some(event => event.id === id)) return (await storage.read('review_states')).find(state => state.entry_id === entryId);
+      if (!(await workspace.listEntries()).some(entry => entry.id === entryId)) throw new Error('Không tìm thấy từ trong bộ của bạn.');
+      const previous = (await storage.read('review_states')).find(state => state.entry_id === entryId);
+      const oldInterval = previous?.interval_days || 0;
+      const interval = rating === 'again' ? 0 : rating === 'hard' ? Math.max(1, Math.round(oldInterval * 1.2)) : rating === 'easy' ? Math.max(3, Math.round(oldInterval * 2.8)) : Math.max(1, Math.round(oldInterval * 2.3));
+      const state = {
+        id: entryId, entry_id: entryId,
+        mastery: rating === 'again' ? 0 : Math.min(4, Math.max(1, (previous?.mastery || 0) + (rating === 'easy' ? 2 : rating === 'hard' ? 0 : 1))),
+        interval_days: interval, repetitions: (previous?.repetitions || 0) + 1,
+        lapses: (previous?.lapses || 0) + (rating === 'again' ? 1 : 0),
+        due_at: new Date(now().getTime() + (interval ? interval * 86400000 : 300000)).toISOString(), last_review_at: stamp()
+      };
+      const event = { id, entry_id: entryId, rating, mode, answer: String(answer).slice(0,4000), correct: correct ?? rating !== 'again', seconds: Math.max(0, Math.min(600, seconds)), created_at: stamp() };
+      return storage.recordReview(event, state);
+    },
+    async answer({ id,entryId, value, mode = 'typing', seconds = 15 }) {
+      const entry = (await workspace.listEntries()).find(item => item.id === entryId);
+      if (!entry) throw new Error('Không tìm thấy mục từ.');
+      if (!String(value || '').trim()) throw new Error('Nhập câu trả lời trước khi kiểm tra.');
+      const clean = text => normalize(text).replace(/[.!?]+$/,'');
+      const correct = clean(value) === clean(entry.word);
+      await workspace.review({ id,entryId, mode, rating: correct ? 'good' : 'again', answer: value, correct, seconds });
+      return { correct, expected: entry.word, explanation: entry.meaning };
+    },
+    async mistakes() {
+      const entries = await workspace.listEntries();
+      return (await storage.read('review_events')).filter(event => !event.correct).reverse().map(event => ({ ...event, entry: entries.find(entry => entry.id === event.entry_id) }));
+    },
+    async saveSubmission(input) {
+      if (!['writing','speaking','quiz','exam','dictation'].includes(input.kind)) throw new Error('Loại bài làm không hợp lệ.');
+      if (String(input.content || '').length > 25000) throw new Error('Bài làm quá dài.');
+      return storage.put('submissions', { id: input.id || crypto.randomUUID(), kind: input.kind, lesson_id: input.lesson_id,
+        content: input.content || '', data: { checklist: input.checklist || [], audio_path: input.audio_path || '', answers: input.answers || [], feedback: 'self' },
+        seconds: Math.max(0,Math.min(86400,Math.round(input.seconds || 0))), created_at: stamp() });
+    },
+    async listSubmissions() { return (await storage.read('submissions')).sort((a,b)=>b.created_at.localeCompare(a.created_at)); },
+    async saveDraft({lesson_id,content}){
+      if(!lesson_id||String(content||'').length>25000)throw new Error('Bản nháp cần gắn với bài học và không quá 25.000 ký tự.');
+      const old=(await storage.read('drafts')).find(row=>row.lesson_id===lesson_id);
+      return storage.put('drafts',{id:old?.id||crypto.randomUUID(),lesson_id,content:String(content||''),updated_at:stamp()});
+    },
+    async listDrafts(){return storage.read('drafts');},
+    async updateDeck(id, changes) {
+      const deck = (await workspace.listDecks()).find(deck => deck.id === id);
+      if (!deck) throw new Error('Không tìm thấy bộ từ.');
+      return storage.put('decks', { ...deck, name: String(changes.name ?? deck.name).trim(), description: String(changes.description ?? deck.description), is_shared: changes.is_shared ?? deck.is_shared });
+    },
+    async deleteEntry(id) {
+      await storage.remove('entries', id);
+      for (const table of ['review_states','review_events']) for (const row of await storage.read(table)) if (row.entry_id === id) await storage.remove(table,row.id);
+    },
+    async deleteDeck(id) {
+      for (const entry of await workspace.listEntries(id)) await workspace.deleteEntry(entry.id);
+      await storage.remove('decks', id);
+    },
+    async setMastery(entryId, mastery) {
+      const old = (await storage.read('review_states')).find(row=>row.entry_id===entryId);
+      return storage.put('review_states', { id:entryId, entry_id:entryId, mastery:Math.max(0,Math.min(4,Number(mastery))), interval_days:old?.interval_days||0,repetitions:old?.repetitions||0,lapses:old?.lapses||0,due_at:old?.due_at||stamp(),last_review_at:old?.last_review_at||null });
+    },
+    async saveProfile(input) {
+      const old = (await storage.read('profiles'))[0];
+      return storage.put('profiles', { id: old?.id || 'guest', display_name: String(input.display_name || '').slice(0,100), daily_minutes: Math.max(5,Math.min(240,Number(input.daily_minutes)||20)), timezone: input.timezone || Intl.DateTimeFormat().resolvedOptions().timeZone, preferences: input.preferences || {}, created_at:old?.created_at || stamp() });
+    },
+    async getProfile() { return (await storage.read('profiles'))[0] || null; },
+    async report(targetId, reason) {
+      if (String(reason || '').trim().length < 3) throw new Error('Mô tả lỗi cần ít nhất 3 ký tự.');
+      return storage.put('content_reports', { id:crypto.randomUUID(),target_id:targetId,reason:String(reason).trim().slice(0,3000),status:'open',created_at:stamp() });
+    },
+    async progress() {
+      const [events,states,submissions,profile]=await Promise.all([storage.read('review_events'),storage.read('review_states'),storage.read('submissions'),workspace.getProfile()]);
+      const timeZone=profile?.timezone||Intl.DateTimeFormat().resolvedOptions().timeZone;
+      const day=value=>new Intl.DateTimeFormat('en-CA',{timeZone,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(value));
+      const today=day(now()),todayEvents=events.filter(event=>day(event.created_at)===today);
+      const activity=[...events,...submissions],activeDays=new Set(activity.map(row=>day(row.created_at)));
+      const shift=(key,days)=>new Date(new Date(key+'T12:00:00Z').getTime()+days*86400000).toISOString().slice(0,10);
+      let streak=0,cursor=activeDays.has(today)?today:shift(today,-1);
+      while(activeDays.has(cursor)){streak++;cursor=shift(cursor,-1);}
+      const week=Array.from({length:7},(_,i)=>{const key=shift(today,i-6);return {key,label:new Date(key+'T12:00:00Z').toLocaleDateString('vi-VN',{weekday:'short',timeZone:'UTC'}),count:events.filter(row=>day(row.created_at)===key).length};});
+      const seconds=activity.filter(row=>day(row.created_at)===today).reduce((sum,row)=>sum+(Number(row.seconds)||0),0);
+      return { reviews:events.length,todayReviews:todayEvents.length,todayMinutes:Math.round(seconds/60),known:states.filter(state=>state.mastery>=3).length,correct:events.filter(event=>event.correct).length,events,states,week,streak };
+    },
+    async savePlan(input) {
+      const minutes = Number(input.daily_minutes), target = Number(input.target_score), current = Number(input.current_score || 0);
+      if(![minutes,target,current].every(Number.isInteger))throw new Error('Điểm và thời gian học cần là số nguyên hợp lệ.');
+      const exam=new Date(String(input.exam_date)+'T23:59:59Z');
+      if(!Number.isFinite(exam.getTime())||exam.toISOString().slice(0,10)!==input.exam_date)throw new Error('Ngày thi không tồn tại.');
+      if (!['LR','SW'].includes(input.track) || minutes < 5 || minutes > 240) throw new Error('Chọn lộ trình và thời gian 5–240 phút mỗi ngày.');
+      const max = input.track === 'LR' ? 990 : 200;
+      if (target <= current || target > max || current < 0) throw new Error('Điểm mục tiêu phải cao hơn điểm hiện tại và trong thang điểm đã chọn.');
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(input.exam_date) || new Date(input.exam_date + 'T23:59:59Z') <= now()) throw new Error('Chọn ngày thi trong tương lai.');
+      const old = (await storage.read('plans'))[0];
+      return storage.put('plans', { id: old?.id || crypto.randomUUID(), track: input.track, current_score: current, target_score: target, exam_date: input.exam_date, daily_minutes: minutes, created_at: old?.created_at || stamp() });
+    },
+    async getPlan() { return (await storage.read('plans'))[0] || null; },
+    async todayPlan() {
+      const goal = await workspace.getPlan(), profile=await workspace.getProfile(),minutes = goal?.daily_minutes || profile?.daily_minutes || 20;
+      const due = await workspace.dueEntries(), states = await storage.read('review_states');
+      const backlog = due.filter(entry => entry.progress).length;
+      const reviewCount = Math.min(backlog, Math.floor(minutes));
+      const newCount = due.filter(entry => !entry.progress).length;
+      const newWords = Math.max(0, Math.min(newCount, 10, Math.floor((minutes - reviewCount) / 2)));
+      const days = goal ? Math.ceil((new Date(goal.exam_date + 'T00:00:00Z') - now()) / 86400000) : null;
+      const submissions=await workspace.listSubmissions();
+      let focus={kind:'grammar',part:5,title:'Cấu trúc & ngữ pháp',reason:'Bắt đầu từ bài nền tảng; chưa có đủ kết quả để nhận diện phần yếu.'};
+      if(goal?.track==='SW'){
+        const counts=['speaking','writing'].map(kind=>({kind,count:submissions.filter(row=>row.kind===kind).length})).sort((a,b)=>a.count-b.count);
+        focus={kind:counts[0].kind,title:counts[0].kind==='speaking'?'Luyện nói':'Luyện viết',reason:'Ưu tiên kỹ năng có ít bài đã lưu hơn. Tự đối chiếu bằng tiêu chí của bài.'};
+      }else{
+        const parts=new Map();
+        for(const row of submissions.filter(row=>row.kind==='exam'||row.kind==='quiz').slice(0,10))for(const answer of row.data.answers||[]){if(!Number.isInteger(answer.part))continue;const item=parts.get(answer.part)||{part:answer.part,total:0,wrong:0};item.total++;item.wrong+=answer.correct?0:1;parts.set(item.part,item);}
+        const weakest=[...parts.values()].filter(item=>item.wrong).sort((a,b)=>b.wrong/b.total-a.wrong/a.total||b.wrong-a.wrong)[0];
+        if(weakest)focus={kind:weakest.part<=4?'listening':weakest.part>=6?'reading':'grammar',part:weakest.part,title:'Luyện Part '+weakest.part,reason:`Bạn trả lời sai ${weakest.wrong}/${weakest.total} câu ở phần này trong các bài gần đây.`};
+      }
+      return { goal, minutes, backlog, reviewCount, newWords, days,focus, warning: backlog > minutes ? 'Bài ôn đang nhiều. Hôm nay ưu tiên ôn và tạm giảm từ mới.' : goal && days < 30 && goal.target_score - goal.current_score > (goal.track==='SW'?60:250) ? 'Thời gian còn lại khá ngắn so với mục tiêu. Bạn có thể tăng thời gian học hoặc đổi ngày thi.' : '', learned: states.length };
+    }
+  };
+  return workspace;
+}
+
+function normalize(value) { return String(value || '').normalize('NFC').trim().toLocaleLowerCase().replace(/\s+/g, ' '); }
+
+function parseCsv(text) {
+  const source = String(text).replace(/^\uFEFF/, '');
+  const firstLine = source.split(/\r?\n/)[0] || '';
+  const delimiter = firstLine.includes('\t') ? '\t' : firstLine.includes(';') && !firstLine.includes(',') ? ';' : ',';
+  const rows = []; let row = [], cell = '', quoted = false;
+  for (let i = 0; i <= source.length; i++) {
+    const char = source[i];
+    if (char === '"') {
+      if (quoted && source[i + 1] === '"') { cell += '"'; i++; } else quoted = !quoted;
+    } else if ((char === delimiter || char === '\n' || char === undefined) && !quoted) {
+      row.push(cell.replace(/\r$/, '')); cell = '';
+      if (char !== delimiter) { if (row.some(Boolean)) rows.push(row); row = []; }
+    } else cell += char;
+  }
+  if (quoted) throw new Error('CSV có dấu ngoặc kép chưa đóng. Hãy sửa file rồi nhập lại.');
+  return rows;
+}

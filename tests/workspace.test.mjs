@@ -1,0 +1,178 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { createWorkspace, memoryStorage } from '../dist/core/workspace.js';
+
+test('người học lưu và đọc lại từ cùng các cấu trúc có nghĩa riêng', async () => {
+  const workspace = createWorkspace({ storage: memoryStorage(), now: () => new Date('2026-11-28T08:00:00Z') });
+  const deck = await workspace.createDeck({ name: 'Động từ thường gặp' });
+  await workspace.saveEntry({ deck_id: deck.id, word: 'try', meaning: 'cố gắng; thử', patterns: [
+    { form: 'try to + V', meaning: 'cố gắng làm gì', example: 'I tried to open the door.' },
+    { form: 'try + V-ing', meaning: 'thử một cách làm', example: 'Try restarting the browser.' }
+  ] });
+  const [entry] = await workspace.listEntries(deck.id);
+  assert.equal(entry.word, 'try');
+  assert.equal(entry.patterns[1].meaning, 'thử một cách làm');
+});
+
+test('nhập CSV có dấu phẩy trong nghĩa, xem trước trùng và chỉ lưu mục đã chọn', async () => {
+  const workspace = createWorkspace({ storage: memoryStorage() });
+  const deck = await workspace.createDeck({ name: 'Du lịch' });
+  await workspace.saveEntry({ deck_id: deck.id, word: 'reservation', meaning: 'đặt chỗ' });
+  const rows = await workspace.previewImport({ deckId: deck.id, text: 'word,meaning\nreservation,đặt chỗ\ninvoice,"hóa đơn, chứng từ"\n', format: 'csv' });
+  assert.equal(rows[0].duplicate, true);
+  assert.equal(rows[1].meaning, 'hóa đơn, chứng từ');
+  await workspace.importEntries(deck.id, rows.filter(row => !row.duplicate));
+  assert.equal((await workspace.listEntries(deck.id)).length, 2);
+});
+
+test('không thêm trùng cùng từ và nghĩa nhưng vẫn lưu nghĩa khác của cùng từ', async () => {
+  const workspace = createWorkspace({ storage: memoryStorage() });
+  const deck = await workspace.createDeck({ name: 'Đa nghĩa' });
+  await workspace.saveEntry({ deck_id: deck.id, word: 'book', meaning: 'sách' });
+  await assert.rejects(() => workspace.saveEntry({ deck_id: deck.id, word: ' BOOK ', meaning: 'sách' }), /đã có/);
+  await workspace.saveEntry({ deck_id: deck.id, word: 'book', meaning: 'đặt chỗ' });
+  assert.equal((await workspace.listEntries(deck.id)).length, 2);
+});
+
+test('ôn xong một từ không xuất hiện lại ngay và gửi lại kết quả không tăng lượt ôn', async () => {
+  let current = new Date('2026-11-28T08:00:00Z');
+  const workspace = createWorkspace({ storage: memoryStorage(), now: () => current });
+  const deck = await workspace.createDeck({ name: 'Từ cần ôn' });
+  const entry = await workspace.saveEntry({ deck_id: deck.id, word: 'deadline', meaning: 'hạn chót' });
+  const event = { id: 'test-review-01', entryId: entry.id, rating: 'good', mode: 'flashcard' };
+  await workspace.review(event);
+  await workspace.review(event);
+  assert.equal((await workspace.dueEntries()).length, 0);
+  assert.equal((await workspace.progress()).reviews, 1);
+  current = new Date('2026-11-29T08:00:01Z');
+  assert.equal((await workspace.dueEntries())[0].id, entry.id);
+});
+
+test('lộ trình ngày quay lại giảm từ mới khi bài ôn đã đầy thời gian học', async () => {
+  let clock = new Date('2026-11-27T08:00:00Z');
+  const workspace = createWorkspace({ storage: memoryStorage(), now: () => clock });
+  const deck = await workspace.createDeck({ name: 'Bài ôn' });
+  for (let i=0;i<12;i++) {
+    const entry=await workspace.saveEntry({ deck_id: deck.id, word: 'word '+i, meaning: 'nghĩa '+i });
+    await workspace.review({entryId:entry.id,rating:'good'});
+  }
+  clock = new Date('2026-11-28T08:00:01Z');
+  await workspace.savePlan({ track: 'LR', current_score: 400, target_score: 650, exam_date: '2027-02-01', daily_minutes: 5 });
+  const plan = await workspace.todayPlan();
+  assert.equal(plan.newWords, 0);
+  assert.ok(plan.reviewCount <= 5);
+  assert.equal(plan.minutes, 5);
+});
+
+test('người mới được phân bổ từ mới, không bị tính tất cả từ chưa học là nợ ôn', async () => {
+  const workspace=createWorkspace({storage:memoryStorage(),now:()=>new Date('2026-11-28T08:00:00Z')});
+  const deck=await workspace.createDeck({name:'Khởi đầu'});
+  for(let i=0;i<12;i++)await workspace.saveEntry({deck_id:deck.id,word:'new '+i,meaning:'nghĩa '+i});
+  await workspace.savePlan({track:'LR',current_score:300,target_score:650,exam_date:'2027-02-01',daily_minutes:10});
+  const plan=await workspace.todayPlan();
+  assert.equal(plan.reviewCount,0);
+  assert.equal(plan.newWords,5);
+});
+
+test('sao chép bộ được chia sẻ tạo mục từ mới, không mang tiến độ của chủ bộ', async () => {
+  const workspace = createWorkspace({ storage: memoryStorage() });
+  const copied = await workspace.copyDeck({ name: 'TOEIC chung', entries: [{ id: 'source', word: 'invoice', meaning: 'hóa đơn', patterns: [] }] });
+  const [entry] = await workspace.listEntries(copied.id);
+  assert.notEqual(entry.id, 'source');
+  assert.equal((await workspace.dueEntries(copied.id)).length, 1);
+});
+
+test('kết quả gõ từ bỏ qua hoa thường, ghi lỗi thật và cho xem lại lỗi để ôn', async () => {
+  const workspace = createWorkspace({ storage: memoryStorage() });
+  const deck = await workspace.createDeck({ name: 'Từ văn phòng' });
+  const entry = await workspace.saveEntry({ deck_id: deck.id, word: 'invoice', meaning: 'hóa đơn' });
+  const first = await workspace.answer({ entryId: entry.id, value: ' INVOICE ', mode: 'typing' });
+  assert.equal(first.correct, true);
+  const second = await workspace.answer({ entryId: entry.id, value: 'invioce', mode: 'typing' });
+  assert.equal(second.correct, false);
+  assert.equal((await workspace.mistakes())[0].answer, 'invioce');
+});
+
+test('bài viết được lưu và đọc lại với trạng thái tự đối chiếu, không có điểm AI giả', async () => {
+  const workspace = createWorkspace({ storage: memoryStorage() });
+  await workspace.saveSubmission({ kind: 'writing', lesson_id: 'w01', content: 'Dear customer, your reservation is confirmed.', checklist: [true,false] });
+  const [submission] = await workspace.listSubmissions();
+  assert.match(submission.content, /reservation/);
+  assert.equal(submission.data.feedback, 'self');
+  assert.equal(submission.data.ai_score, undefined);
+});
+
+test('nhập lại file xuất giữ nguyên ví dụ, ngữ cảnh và từng nghĩa của cấu trúc', async () => {
+  const workspace=createWorkspace({storage:memoryStorage()});
+  const deck=await workspace.createDeck({name:'Nhập lại'});
+  const values={meaning:'thử',word:'try',pos:'verb',ipa:'/traɪ/',example:'Try restarting the app.',translation:'Thử khởi động lại ứng dụng.',patterns:JSON.stringify([{form:'try + V-ing',meaning:'thử một cách làm',example:'Try restarting.'}]),context:'An example in my file.',note:'Phân biệt với try to',tags:'work, verbs',collocations:'try again'};
+  const headers=Object.keys(values);
+  const text=[headers,Object.values(values)].map(row=>row.map(value=>'"'+String(value).replaceAll('"','""')+'"').join(',')).join('\n');
+  const preview=await workspace.previewImport({deckId:deck.id,text,format:'csv'});
+  await workspace.importEntries(deck.id,preview);
+  const [entry]=await workspace.listEntries(deck.id);
+  assert.equal(entry.word,'try');
+  assert.equal(entry.example,values.example);
+  assert.equal(entry.patterns[0].meaning,'thử một cách làm');
+  assert.deepEqual(entry.tags,['work','verbs']);
+});
+
+test('tiến độ dùng ngày địa phương, tính thời gian bài viết và chuỗi học thật', async () => {
+  let clock=new Date('2026-11-27T18:05:00Z');
+  const workspace=createWorkspace({storage:memoryStorage(),now:()=>clock});
+  await workspace.saveProfile({timezone:'Asia/Ho_Chi_Minh',daily_minutes:15});
+  const deck=await workspace.createDeck({name:'Mỗi ngày'});
+  const entry=await workspace.saveEntry({deck_id:deck.id,word:'invoice',meaning:'hóa đơn'});
+  await workspace.review({entryId:entry.id,rating:'good',seconds:60});
+  clock=new Date('2026-11-28T18:05:00Z');
+  await workspace.saveSubmission({kind:'writing',content:'A new day.',seconds:120});
+  const progress=await workspace.progress();
+  assert.equal(progress.todayReviews,0);
+  assert.equal(progress.todayMinutes,2);
+  assert.equal(progress.streak,2);
+  assert.equal(progress.week.at(-2).count,1);
+  assert.equal(progress.week.at(-1).key,'2026-11-29');
+});
+
+test('sửa dòng nhập bị trùng và thử lưu lại không tạo bản sao hoặc làm mất dòng hợp lệ', async () => {
+  const workspace=createWorkspace({storage:memoryStorage()});
+  const deck=await workspace.createDeck({name:'File sửa tay'});
+  const rows=[{word:'invoice',meaning:'hóa đơn'},{word:' INVOICE ',meaning:'hóa đơn'},{word:'deadline',meaning:'hạn chót'}];
+  const saved=await workspace.importEntries(deck.id,rows);
+  assert.equal(saved.length,2);
+  await workspace.importEntries(deck.id,rows);
+  assert.equal((await workspace.listEntries(deck.id)).length,2);
+  await assert.rejects(()=>workspace.importEntries(deck.id,[{word:'new',meaning:'mới'},{word:'missing',meaning:''}]));
+  assert.equal((await workspace.listEntries(deck.id)).length,2);
+});
+
+test('lộ trình chọn phần sai nhiều nhất từ kết quả thật và tách lộ trình nói viết', async () => {
+  const workspace=createWorkspace({storage:memoryStorage(),now:()=>new Date('2026-11-28T08:00:00Z')});
+  await workspace.savePlan({track:'LR',current_score:400,target_score:650,exam_date:'2027-02-01',daily_minutes:20});
+  await workspace.saveSubmission({kind:'exam',lesson_id:'mini-test',answers:[{part:5,correct:true},{part:7,correct:false},{part:7,correct:false}]});
+  assert.equal((await workspace.todayPlan()).focus.part,7);
+  await workspace.savePlan({track:'SW',current_score:100,target_score:160,exam_date:'2027-02-01',daily_minutes:20});
+  assert.equal((await workspace.todayPlan()).focus.kind,'speaking');
+});
+
+test('mục tiêu và cấu trúc không hợp lệ được báo trước khi lưu', async () => {
+  const workspace=createWorkspace({storage:memoryStorage(),now:()=>new Date('2026-11-28T08:00:00Z')});
+  for(const changes of [{daily_minutes:'abc'},{target_score:'abc'},{exam_date:'2027-02-31'}]){
+    await assert.rejects(()=>workspace.savePlan({track:'LR',current_score:300,target_score:650,exam_date:'2027-02-01',daily_minutes:20,...changes}));
+  }
+  const deck=await workspace.createDeck({name:'Động từ'});
+  await assert.rejects(()=>workspace.saveEntry({deck_id:deck.id,word:'try',meaning:'thử',patterns:[{form:'try to + V'}]}));
+  assert.equal((await workspace.listEntries()).length,0);
+});
+
+test('lưu bản nháp rồi mở lại tiếp tục viết, chưa tính là một bài đã hoàn thành', async () => {
+  const storage=memoryStorage();
+  const first=createWorkspace({storage});
+  await first.saveDraft({lesson_id:'w01',content:'Dear customer,\nThank you for'});
+  const reopened=createWorkspace({storage});
+  assert.equal((await reopened.listDrafts())[0].content,'Dear customer,\nThank you for');
+  assert.equal((await reopened.listSubmissions()).length,0);
+  assert.equal((await reopened.progress()).streak,0);
+  await reopened.saveDraft({lesson_id:'w01',content:'A revised draft.'});
+  assert.equal((await reopened.listDrafts()).length,1);
+});

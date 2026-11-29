@@ -54,27 +54,44 @@ export function createWorkspace({ storage, now = () => new Date() }) {
     },
     async previewImport({ deckId, text, format = 'text', rows: sourceRows, columns }) {
       const source = sourceRows || (format === 'csv' ? parseCsv(text) : String(text).split(/\r?\n/).filter(Boolean).map(line => line.split(/\t|\s+[—–]\s+|\s+-\s+|\s*:\s*/)));
-      let wordColumn = 0, meaningColumn = 1, start = 0;
-      const first = source[0]?.map(value => normalize(value)) || [];
-      const header = first.findIndex(value => ['word', 'term', 'tu', 'từ', 'english', 'từ vựng'].includes(value));
-      if (header >= 0) { wordColumn = header; meaningColumn = first.findIndex(value => ['meaning','definition','nghĩa','nghia','vietnamese','translation'].includes(value)); start = 1; }
-      if (meaningColumn < 0) meaningColumn = 1;
-      if (columns) { wordColumn=Number(columns.word); meaningColumn=Number(columns.meaning); }
+      let wordColumn = 0, meaningColumn = 1, posColumn = -1, ipaColumn = -1, start = 0;
+      const first = source[0]?.map(value => normalize(value).normalize('NFD').replace(/\p{M}/gu,'').replace(/đ/g,'d').replace(/[._:()-]/g,' ').replace(/\s+/g,' ').trim()) || [];
+      const findHeader=names=>first.findIndex(value=>names.includes(value));
+      const header = findHeader(['word','term','tu','english','tu vung','tu moi','vocabulary','vocabulary word']);
+      if (header >= 0) {
+        wordColumn=header;start=1;
+        meaningColumn=findHeader(['meaning','definition','nghia','nghia cua tu','nghia tieng viet','vietnamese','vietnamese meaning','translation']);
+        posColumn=findHeader(['pos','part of speech','word class','tu loai','loai tu']);
+        ipaColumn=findHeader(['ipa','phonetic','phonetics','pronunciation','phien am']);
+      } else {
+        const sample=source.slice(0,20),width=Math.max(0,...sample.map(row=>row.length));
+        const valuesAt=column=>sample.map(row=>String(row[column]||'').trim()).filter(Boolean);
+        const serial=width>1&&valuesAt(0).length>0&&valuesAt(0).every(value=>/^\d+[.)]?$/.test(value));
+        wordColumn=serial?1:0;
+        for(let column=wordColumn+1;column<width;column++){
+          const values=valuesAt(column);if(!values.length)continue;
+          if(values.every(value=>/^\(?\s*(?:n|v|adj|adv|prep|pron|conj|interj|det|aux|noun|verb|adjective|adverb|phrase)(?:\.|\s*\/\s*(?:n|v|adj|adv)\.?)?\s*\)?$/i.test(value)))posColumn=column;
+          else if(values.every(value=>/^(?:\/[^/]+\/|\[[^\]]+\])$/.test(value)))ipaColumn=column;
+        }
+        meaningColumn=Array.from({length:width},(_,i)=>i).find(i=>i>wordColumn&&i!==posColumn&&i!==ipaColumn&&valuesAt(i).length>0)??-1;
+      }
+      if (columns) { wordColumn=Number(columns.word); meaningColumn=Number(columns.meaning);posColumn=Number(columns.pos??posColumn);ipaColumn=Number(columns.ipa??ipaColumn); }
       const existing = await workspace.listEntries(deckId);
       const seen = new Set(existing.map(entry => normalize(entry.word) + '|' + normalize(entry.meaning)));
+      const columnCount=Math.max(0,...source.slice(0,501).map(row=>row.length));
       return source.slice(start, start+500).filter(row => row.some(cell => String(cell).trim())).map((row, index) => {
         const word = String(row[wordColumn] || '').trim(), meaning = String(row[meaningColumn] || '').trim();
         const key = normalize(word) + '|' + normalize(meaning);
         const duplicate = seen.has(key); seen.add(key);
-        const metadata={};let error='';
-        if(start)for(const name of ['pos','ipa','example','translation','context','note','tags','collocations','patterns']){
+        const metadata={pos:String(row[posColumn]||'').trim(),ipa:String(row[ipaColumn]||'').trim()};let error='';
+        if(start)for(const name of ['example','translation','context','note','tags','collocations','patterns']){
           const column=first.indexOf(name);if(column<0)continue;const value=String(row[column]||'');
           if(name==='patterns'){try{const patterns=JSON.parse(value||'[]');if(!Array.isArray(patterns)||patterns.some(p=>!p||typeof p!=='object'||!p.form||!p.meaning))throw new Error();metadata.patterns=patterns;}catch{error='Cột patterns cần là mảng JSON có form và meaning.';}}
           else if(name==='tags'||name==='collocations')metadata[name]=value.split(',').map(item=>item.trim()).filter(Boolean);
           else metadata[name]=value;
         }
         const valid=Boolean(word&&meaning&&word.length<=160&&meaning.length<=2000&&!error);
-        return { ...metadata,id:'import-'+index,word,meaning,duplicate,valid,selected:valid&&!duplicate,error,wordColumn,meaningColumn };
+        return { ...metadata,id:'import-'+index,word,meaning,duplicate,valid,selected:valid&&!duplicate,error,wordColumn,meaningColumn,posColumn,ipaColumn,columnCount };
       });
     },
     async importEntries(deckId, rows) {

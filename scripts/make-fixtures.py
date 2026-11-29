@@ -30,3 +30,37 @@ def pdf_file(name,stream):
 pdf_file('words.pdf','BT /F1 16 Tf 72 720 Td (arrival - su den) Tj 0 -28 Td (receipt - bien nhan) Tj ET')
 pdf_file('no-text.pdf','0.9 g 72 400 200 200 re f')
 print('Created synthetic CSV, TXT, DOCX, XLSX, text/empty/broken PDF fixtures in .local/fixtures.')
+
+# Four-column vocabulary tables, missing cells, and an explicitly merged DOCX cell.
+from xml.sax.saxutils import escape
+import csv
+four_rows=[['STT','Từ mới','Từ loại','Phiên âm','Nghĩa của từ'],
+           ['1','resolve','v','/rɪˈzɑːlv/','giải quyết'],
+           ['2','resolve','n','/rɪˈzɑːlv/','sự quyết tâm'],
+           ['3','consume','','','tiêu thụ']]
+with (root/'four-columns.csv').open('w',encoding='utf-8-sig',newline='') as file:
+    csv.writer(file).writerows(four_rows)
+with (root/'missing-columns.csv').open('w',encoding='utf-8-sig',newline='') as file:
+    csv.writer(file).writerows([['Từ mới','Phiên âm'],['abide by','/əˈbaɪd baɪ/']])
+with ZipFile(root/'words.docx') as original:
+    docx_parts={name:original.read(name) for name in original.namelist()}
+table=[]
+for ri,row in enumerate(four_rows):
+    cells=[]
+    for ci,text in enumerate(row):
+        merge='<w:vMerge w:val="restart"/>' if ri==1 and ci in [1,3] else '<w:vMerge/>' if ri==2 and ci in [1,3] else ''
+        if ri==2 and ci in [1,3]:text=''
+        cells.append(f'<w:tc><w:tcPr>{merge}</w:tcPr><w:p><w:r><w:t>{escape(text)}</w:t></w:r></w:p></w:tc>')
+    table.append('<w:tr>'+''.join(cells)+'</w:tr>')
+docx_parts['word/document.xml']=('<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body><w:tbl>'+''.join(table)+'</w:tbl></w:body></w:document>').encode('utf-8')
+with ZipFile(root/'four-columns-merged.docx','w',ZIP_DEFLATED) as book:
+    for name,content in docx_parts.items():book.writestr(name,content)
+with ZipFile(root/'words.xlsx') as original:
+    xlsx_parts={name:original.read(name) for name in original.namelist()}
+xlsx_parts['xl/worksheets/sheet1.xml']=('<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData>'+''.join('<row r="'+str(ri)+'">'+''.join(f'<c r="{chr(65+ci)}{ri}" t="inlineStr"><is><t>{escape(text)}</t></is></c>' for ci,text in enumerate(row))+'</row>' for ri,row in enumerate(four_rows,1))+'</sheetData></worksheet>').encode('utf-8')
+with ZipFile(root/'four-columns.xlsx','w',ZIP_DEFLATED) as book:
+    for name,content in xlsx_parts.items():book.writestr(name,content)
+pdf_rows=[['NO.','word','pos','ipa','meaning'],['1','resolve','v','/resolve/','giai quyet'],['2','consume','','','tieu thu']]
+stream='BT /F1 12 Tf '+ ' '.join(f'1 0 0 1 {x} {730-ri*35} Tm ({text}) Tj' for ri,row in enumerate(pdf_rows) for x,text in zip([35,90,230,300,425],row) if text)+' ET'
+pdf_file('four-columns.pdf',stream)
+print('Created four-column, missing-column and merged-table import fixtures.')

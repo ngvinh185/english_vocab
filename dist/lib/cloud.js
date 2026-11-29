@@ -49,9 +49,31 @@ export async function extractFile(file,onProgress=()=>{}) {
   const buffer=await file.arrayBuffer();
   if(ext==='docx') {
     const mammoth=await loadScript(`https://cdn.jsdelivr.net/npm/mammoth@${CONFIG.versions.mammoth}/mammoth.browser.min.js`,'mammoth');
-    const result=await mammoth.extractRawText({arrayBuffer:buffer});
-    if(!result.value.trim())throw new Error('File không có văn bản có thể trích xuất.');
-    return {text:result.value,format:'text',name:file.name};
+    const result=await mammoth.convertToHtml({arrayBuffer:buffer},{externalFileAccess:false,includeEmbeddedStyleMap:false});
+    // Read text from an inert document; never insert file-provided HTML into the app.
+    const parsed=new DOMParser().parseFromString(result.value,'text/html');
+    const tables=[...parsed.querySelectorAll('table')].filter(table=>!table.parentElement.closest('table'));
+    if(tables.length){
+      const sheets=tables.map((table,index)=>{
+        const rows=[],spans=[];
+        for(const tr of [...table.querySelectorAll('tr')].filter(tr=>tr.closest('table')===table).slice(0,5001)){
+          const row=[];let column=0;
+          const carry=()=>{while(spans[column]?.remaining>0){row[column]=spans[column].text;spans[column].remaining--;column++;}};
+          for(const cell of tr.children){
+            if(!['TD','TH'].includes(cell.tagName))continue;carry();
+            const text=cell.textContent.trim(),width=Math.max(1,Math.min(100,Number(cell.getAttribute('colspan'))||1)),height=Math.max(1,Math.min(5001,Number(cell.getAttribute('rowspan'))||1));
+            for(let n=0;n<width;n++){row[column]=n===0?text:'';if(height>1)spans[column]={text:row[column],remaining:height-1};column++;}
+          }
+          while(column<spans.length){if(spans[column]?.remaining>0){row[column]=spans[column].text;spans[column].remaining--;}else row[column]??='';column++;}
+          if(row.some(text=>String(text||'').trim()))rows.push(row);
+        }
+        return {name:'Bảng '+(index+1),rows};
+      }).filter(sheet=>sheet.rows.length);
+      if(sheets.length)return {rows:sheets[0].rows,sheets,name:file.name};
+    }
+    const text=[...parsed.querySelectorAll('p')].map(node=>node.textContent).join('\n');
+    if(!text.trim())throw new Error('File không có văn bản có thể trích xuất.');
+    return {text,format:'text',name:file.name};
   }
   if(['xlsx','xls'].includes(ext)) {
     const XLSX=await loadScript('https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js','XLSX');
@@ -67,21 +89,45 @@ export async function extractFile(file,onProgress=()=>{}) {
   catch(error) { await loadingTask.destroy().catch(()=>{});throw new Error(error.name==='PasswordException'?'PDF có mật khẩu. Hãy dùng bản đã mở khóa.':'Không mở được PDF. Hãy kiểm tra file hoặc dán văn bản bên dưới.'); }
   try {
     if(document.numPages>100)throw new Error('Mỗi lần nhập tối đa 100 trang. Hãy chia nhỏ PDF.');
-    const lines=[];
+    const lines=[],tableRows=[];let tableLayout=null;
     for(let page=1;page<=document.numPages;page++) {
       onProgress(`Đang đọc trang ${page}/${document.numPages}…`);
       const content=await (await document.getPage(page)).getTextContent();
-      let line='',lastY=null;
-      for(const item of content.items) if('str' in item) {
-        if(lastY!==null&&Math.abs(item.transform[5]-lastY)>4&&line.trim()){lines.push(line);line='';}
-        line+=(line?'\t':'')+item.str;lastY=item.transform[5];
-        if(item.hasEOL){lines.push(line);line='';lastY=null;}
+      const pageLines=[];
+      for(const item of content.items.filter(item=>'str' in item&&item.str.trim())){
+        const y=item.transform[5];let line=pageLines.find(line=>Math.abs(line.y-y)<=3);
+        if(!line){line={y,items:[]};pageLines.push(line);}line.items.push(item);
       }
-      if(line.trim())lines.push(line);
+      for(const line of pageLines.sort((a,b)=>b.y-a.y)){
+        const items=line.items.sort((a,b)=>a.transform[4]-b.transform[4]),groups=[];
+        for(const item of items){
+          const x=item.transform[4],previous=groups.at(-1);
+          if(previous&&x-previous.right<14){previous.text+=' '+item.str;previous.right=x+item.width;}
+          else groups.push({text:item.str,left:x,right:x+item.width});
+        }
+        const normalized=text=>text.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[._:]/g,'').trim();
+        const labels=groups.map(group=>normalized(group.text));
+        const isHeader=labels.some(text=>['word','term','tu moi','tu vung','vocabulary','english'].includes(text))&&labels.some(text=>['meaning','nghia','nghia cua tu','pos','tu loai','ipa','phien am','pronunciation','part of speech'].includes(text));
+        if(isHeader){
+          tableLayout=groups.map(group=>({name:group.text,center:(group.left+group.right)/2}));
+          if(!tableRows.length)tableRows.push(tableLayout.map(group=>group.name));
+          continue;
+        }
+        if(tableLayout){
+          const row=tableLayout.map(()=>''),ends=tableLayout.map(()=>null);
+          for(const item of items){
+            let column=0;while(column<tableLayout.length-1&&item.transform[4]>(tableLayout[column].center+tableLayout[column+1].center)/2)column++;
+            row[column]+=(row[column]&&item.transform[4]-(ends[column]??item.transform[4])>2?' ':'')+item.str;
+            ends[column]=item.transform[4]+item.width;
+          }
+          tableRows.push(row);
+        }
+        lines.push(groups.map(group=>group.text).join('\t'));
+      }
     }
     const text=lines.join('\n');
-    if(!text.trim())throw new Error('PDF dạng scan không có lớp chữ. Web không dùng OCR; hãy dán hoặc nhập từ thủ công.');
-    return {text,format:'text',name:file.name};
+    if(!text.trim()&&!tableRows.length)throw new Error('PDF dạng scan không có lớp chữ. Web không dùng OCR; hãy dán hoặc nhập từ thủ công.');
+    return tableRows.length?{rows:tableRows,name:file.name}:{text,format:'text',name:file.name};
   } finally { await loadingTask.destroy(); }
 }
 

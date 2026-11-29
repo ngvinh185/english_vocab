@@ -14,7 +14,7 @@ Học theo mục tiêu ưu tiên mục đã lưu đến hạn, sau đó chọn m
 
 ## Biên soạn dữ liệu
 
-Firecrawl thu thập 51 trang PREP và lưu provenance; dữ liệu đầu vào có 1.409 cặp từ–nghĩa và 68 mẫu diễn đạt email. Claude Agent SDK dùng phiên Claude Code có sẵn để sửa lỗi nguồn, viết ví dụ/bản dịch mới và đề xuất bậc biên soạn. Không dùng API key, không có công cụ/MCP trong lượt biên soạn, không gửi thông tin tài khoản/bài làm của người dùng.
+Firecrawl thu thập 51 trang PREP và lưu provenance; dữ liệu đầu vào có 1.409 cặp từ–nghĩa và 68 mẫu diễn đạt email. Đợt đầu có 540 bản biên soạn từ Claude Agent SDK. Phần còn lại được Codex biên soạn trực tiếp trong ledger để sửa lỗi nguồn, viết ví dụ/bản dịch mới và sắp xếp bậc học, không phụ thuộc tài khoản hoặc hạn mức Claude. Mỗi mục giữ dấu vết người/công cụ biên soạn. Không gửi thông tin tài khoản hoặc bài làm của người học để soạn kho.
 
 Đầu vào không rõ hoặc ghép sai được giữ trong báo cáo chờ xử lý thay vì tự đưa vào bài học. Nội dung biên soạn với AI được ghi rõ; không tuyên bố đây là dữ liệu được ETS hoặc giáo viên chứng nhận. Giữ dữ liệu thô để đối chiếu, không sao chép ví dụ/ảnh/audio/sách từ nguồn vào kho học.
 

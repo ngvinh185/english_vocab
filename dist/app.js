@@ -115,11 +115,11 @@ async function importPreview(useText=false){
  if(!s.decks.length){openDeck();return;}
  const job=++importEpoch,currentWorkspace=workspace;
  const deckId=document.querySelector('[name=import-deck]')?.value||s.deckId||s.decks[0].id;s.deckId=deckId;
- if(useText||!s.importRaw){const text=document.querySelector('#import-text')?.value||'';s.importRaw={text,format:s.importRaw?.format==='csv'||/^\s*(?:word|term|meaning)[,;\t]/i.test(text)?'csv':'text'};s.importColumnsTouched=false;}
+ if(useText||!s.importRaw){const text=document.querySelector('#import-text')?.value||'';s.importRaw={text,format:s.importRaw?.format==='csv'||/^\s*(?:word|term|meaning|no\.?|stt|từ mới|từ vựng|từ loại|phiên âm|nghĩa(?: của từ)?|pos|ipa|english|vietnamese)[,;\t]/i.test(text)?'csv':'text'};s.importColumnsTouched=false;}
  try{
   const rows=await currentWorkspace.previewImport({deckId,...s.importRaw,columns:s.importColumnsTouched?s.importColumns:undefined});
   if(job!==importEpoch||workspace!==currentWorkspace)return;
-  s.importRows=rows;if(rows[0])s.importColumns={word:rows[0].wordColumn,meaning:rows[0].meaningColumn};
+  s.importRows=rows;if(rows[0])s.importColumns={word:rows[0].wordColumn,meaning:rows[0].meaningColumn,pos:rows[0].posColumn,ipa:rows[0].ipaColumn};
   s.importStatus=rows.length+' mục trong bản xem trước. Chưa có từ nào được lưu.';render();
  }catch(error){if(job!==importEpoch)return;s.importStatus=error.message;render();throw error;}
 }
@@ -132,6 +132,30 @@ async function readUpload(file){
  if(job!==importEpoch)return;s.importRaw=extracted;return importPreview();
 }
 function exportRows(){return s.entries.filter(entry=>!s.deckId||entry.deck_id===s.deckId).map(entry=>({word:entry.word,meaning:entry.meaning,pos:entry.pos,ipa:entry.ipa,example:entry.example,translation:entry.translation,patterns:JSON.stringify(entry.patterns||[]),context:entry.context,note:entry.note,tags:(entry.tags||[]).join(', '),collocations:(entry.collocations||[]).join(', ')}));}
+
+function updateImportStatus(editedIndex=null){
+ const normalized=value=>String(value||'').normalize('NFC').trim().toLocaleLowerCase().replace(/\s+/g,' ');
+ const keyOf=row=>normalized(row.word)+'|'+normalized(row.meaning);
+ const seen=new Set(s.entries.filter(entry=>entry.deck_id===s.deckId).map(keyOf));
+ s.importRows.forEach((row,index)=>{
+  const wasDuplicate=row.duplicate;
+  row.valid=Boolean(row.word.trim()&&row.meaning.trim()&&row.word.length<=160&&row.meaning.length<=2000&&!row.error);
+  row.duplicate=seen.has(keyOf(row));seen.add(keyOf(row));
+  if(!row.valid||row.duplicate)row.selected=false;
+  else if(index===editedIndex||wasDuplicate)row.selected=true;
+  const checkbox=document.querySelector(`[data-import-select='${index}']`);if(checkbox){checkbox.checked=row.selected;checkbox.disabled=!row.valid||row.duplicate;}
+  const status=document.querySelector(`[data-import-status='${index}']`);if(status){status.textContent=row.error||(row.duplicate?'Đã có':row.valid?'Sẵn sàng':'Cần bổ sung từ / nghĩa');status.className='pill '+(row.duplicate?'peach':row.valid?'mint':'');}
+ });
+ const count=s.importRows.filter(row=>row.selected).length;
+ const label=document.querySelector('#import-selected-count');if(label)label.textContent=count+'/'+s.importRows.length+' mục được chọn · Nhấn vào ô để sửa';
+ const save=document.querySelector('[data-action=save-import]');if(save)save.disabled=count===0;
+}
+document.addEventListener('input',event=>{
+ const node=event.target;if(node.dataset.importField===undefined)return;
+ const index=Number(node.dataset.importRow),field=node.dataset.importField;
+ if(!['word','pos','ipa','meaning'].includes(field)||!s.importRows[index])return;
+ s.importRows[index][field]=node.value;updateImportStatus(index);
+});
 
 async function record(){if(s.recording){recorder.stop();return;}if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder)throw new Error('Trình duyệt này chưa hỗ trợ ghi âm. Hãy dùng Chrome/Edge qua HTTPS hoặc localhost.');recordingStream=await navigator.mediaDevices.getUserMedia({audio:true});recordingChunks=[];const epoch=identityEpoch,stream=recordingStream;const mime=MediaRecorder.isTypeSupported('audio/webm')?'audio/webm':MediaRecorder.isTypeSupported('audio/mp4')?'audio/mp4':'';recorder=new MediaRecorder(recordingStream,mime?{mimeType:mime}:{});recorder.ondataavailable=event=>{if(event.data.size)recordingChunks.push(event.data);};recorder.onstop=()=>{if(epoch!==identityEpoch){stream?.getTracks().forEach(track=>track.stop());return;}s.recordingBlob=new Blob(recordingChunks,{type:recorder.mimeType||'audio/webm'});if(s.recordingUrl)URL.revokeObjectURL(s.recordingUrl);s.recordingUrl=URL.createObjectURL(s.recordingBlob);stream.getTracks().forEach(track=>track.stop());s.recording=false;render();};recorder.start();s.recording=true;render();}
 async function savePractice(){const currentWorkspace=workspace,epoch=identityEpoch;const practice=PRODUCTION.find(item=>item.id===s.practiceId);let audioPath='';if(practice.skill==='speaking'){if(!s.recordingBlob)throw new Error('Ghi âm bài nói trước khi lưu.');if(!s.user)throw new Error('Bản ghi hiện nghe được trên thiết bị này. Hãy đăng nhập để lưu riêng tư và nghe lại ở thiết bị khác.');if(s.recordingBlob.size>10*1024*1024)throw new Error('Bản ghi quá lớn, tối đa 10 MB.');const ext=s.recordingBlob.type.includes('mp4')?'mp4':'webm';audioPath=s.user.id+'/'+crypto.randomUUID()+'.'+ext;const {error}=await client.storage.from('lexilane-audio').upload(audioPath,s.recordingBlob,{contentType:s.recordingBlob.type,upsert:false});if(error)throw error;}const checklist=[...document.querySelectorAll('[data-checklist]')].map(node=>node.checked);const content=document.querySelector('#writing-content')?.value||'';if(practice.skill==='writing'&&!content.trim())throw new Error('Viết nội dung trước khi lưu.');if(epoch!==identityEpoch)throw new Error('Tài khoản đã thay đổi. Mở lại bài trước khi lưu.');await currentWorkspace.saveSubmission({kind:practice.skill,lesson_id:practice.id,content,checklist,audio_path:audioPath,seconds:Math.round((Date.now()-practiceStarted)/1000)});await refresh();toast('Đã lưu bài làm riêng tư.');}
@@ -221,7 +245,7 @@ document.addEventListener('click',event=>{const node=event.target.closest('[data
  if(action==='refresh-community')return refreshCommunity();
  if(action==='preview-import'){const text=document.querySelector('#import-text')?.value||'';return importPreview(!s.importRaw||(s.importRaw.text!==undefined?text!==s.importRaw.text:Boolean(text.trim())));}
  if(action==='save-import'){const rows=s.importRows.filter(row=>row.selected&&row.word.trim()&&row.meaning.trim());if(!rows.length)throw new Error('Chọn ít nhất một mục có đủ từ và nghĩa.');node.disabled=true;const result=await workspace.importEntries(s.deckId,rows);s.importRows=[];s.importStatus=`Đã lưu ${result.length} mục mới. Các mục trùng được bỏ qua.`;await refresh();toast(s.importStatus);return;}
- if(action==='sample-csv'){download('\uFEFFword,meaning\nreservation,việc đặt chỗ\ndeadline,hạn chót\n','LexiLane-mau.csv');return;}
+ if(action==='sample-csv'){download('\uFEFFTừ mới,Từ loại,Phiên âm,Nghĩa của từ\nresolve,v,/rɪˈzɑːlv/,giải quyết\nreservation,n,/ˌrezərˈveɪʃən/,việc đặt chỗ\ndeadline,,,hạn chót\n','LexiLane-mau.csv');return;}
  if(action==='export-csv'){const rows=exportRows();const keys=Object.keys(rows[0]||{word:'',meaning:''});download('\uFEFF'+[keys.map(safeCell).join(','),...rows.map(row=>keys.map(key=>safeCell(row[key])).join(','))].join('\r\n'),'LexiLane-vocabulary.csv');return;}
  if(action==='export-xlsx')return exportExcel(exportRows(),'LexiLane-vocabulary');
  if(action==='start-study')return startStudy(node.dataset.mode);if(action==='study-deck')return startStudy('mixed');if(action==='study-one'){closeModal();return startStudy('flashcard',s.entries.filter(entry=>entry.id===node.dataset.id));}
@@ -281,11 +305,9 @@ document.addEventListener('change',event=>{const node=event.target;const run=asy
  if(node.id==='catalogue-topic'||node.id==='catalogue-part'){s[node.id==='catalogue-topic'?'catalogueTopic':'cataloguePart']=node.value;s.cataloguePage=0;render();return;}
  if(node.id==='import-file')return readUpload(node.files[0]);if(node.name==='import-deck'){s.deckId=node.value;if(s.importRaw)return importPreview();render();return;}if(node.id==='deck-filter'){s.deckId=node.value;render();}
  if(node.id==='mastery-filter'){s.masteryFilter=node.value;render();}if(node.id==='audio-rate')s.audioRate=Number(node.value);
- if(node.dataset.importSelect!==undefined)s.importRows[Number(node.dataset.importSelect)].selected=node.checked;
- if(node.dataset.importWord!==undefined)s.importRows[Number(node.dataset.importWord)].word=node.value;
- if(node.dataset.importMeaning!==undefined)s.importRows[Number(node.dataset.importMeaning)].meaning=node.value;
- if(node.id==='import-word-column'||node.id==='import-meaning-column'){s.importColumnsTouched=true;s.importColumns={word:Number(document.querySelector('#import-word-column').value),meaning:Number(document.querySelector('#import-meaning-column').value)};return importPreview();}
- if(node.id==='import-sheet'){s.sheetIndex=Number(node.value);s.importRaw.rows=s.importRaw.sheets[s.sheetIndex].rows;return importPreview();}
+ if(node.dataset.importSelect!==undefined){s.importRows[Number(node.dataset.importSelect)].selected=node.checked;updateImportStatus();}
+ if(node.dataset.importColumn){s.importColumnsTouched=true;s.importColumns={...s.importColumns,[node.dataset.importColumn]:Number(node.value)};return importPreview();}
+ if(node.id==='import-sheet'){s.sheetIndex=Number(node.value);s.importRaw.rows=s.importRaw.sheets[s.sheetIndex].rows;s.importColumnsTouched=false;return importPreview();}
  if(node.id==='detail-mastery'){await workspace.setMastery(node.dataset.id,node.value);await refresh(false);toast('Đã cập nhật mức nhớ.');}
  if(node.id==='goal-track'){const form=node.form;if(node.value==='SW'){form.target_score.max='200';form.current_score.max='200';form.target_score.value=160;form.current_score.value=0;}else {form.target_score.max='990';form.current_score.max='990';form.target_score.value=650;form.current_score.value=0;}}
  };run().catch(fail);

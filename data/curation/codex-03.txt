@@ -1,0 +1,102 @@
+200|Please use the current price list.|Vui lòng dùng bảng giá hiện tại.|350|0|adj
+201|We mapped the customer journey from search to purchase.|Chúng tôi lập sơ đồ hành trình khách hàng từ tìm kiếm đến mua hàng.|750|2|noun phrase
+202|Our shipment is waiting at customs.|Lô hàng của chúng tôi đang chờ tại hải quan.|550|6|n
+203|The company reported a data breach yesterday.|Công ty báo cáo một vụ lộ dữ liệu hôm qua.|750|7|noun phrase||~vụ xâm phạm hoặc rò rỉ dữ liệu
+204|The deadline for applications is Friday.|Hạn chót nộp đơn là thứ Sáu.|550|1|n|deadline for + N~hạn chót cho việc gì
+205|Our team deals with customer complaints.|Nhóm chúng tôi giải quyết khiếu nại của khách hàng.|550|0|phrasal verb|deal with + N~xử lý, giải quyết việc gì|deal with
+206|Dear Ms. Tran, thank you for your message.|Kính gửi cô Trần, cảm ơn cô đã gửi tin nhắn.|550|10|expression||Dear + tên người nhận~Kính gửi...; mở đầu thư gửi người đã biết tên
+207|Dear Sir or Madam, I am writing about your advertisement.|Kính gửi quý ông hoặc quý bà, tôi viết thư về quảng cáo của quý vị.|750|10|expression||Dear Sir or Madam~Kính gửi quý ông hoặc quý bà; lời mở đầu thư trang trọng
+208|The company repaid its debt to the bank.|Công ty đã trả khoản nợ cho ngân hàng.|550|3|n|debt to + N~khoản nợ đối với ai hoặc tổ chức nào
+209|She has worked here for a decade.|Cô ấy đã làm việc ở đây được một thập kỷ.|550|0|n
+210|He dedicates an hour to training each day.|Anh ấy dành một giờ cho việc tập luyện mỗi ngày.|750|11|v|dedicate + thời gian + to + N/V-ing~dành thời gian cho việc gì
+211|Her dedication to the project impressed everyone.|Sự tận tâm của cô ấy với dự án khiến mọi người ấn tượng.|750|0|n|dedication to + N~sự tận tâm đối với việc gì
+212|We deduct shipping costs from the refund.|Chúng tôi khấu trừ phí vận chuyển vào khoản hoàn tiền.|750|3|v|deduct + N + from + N~trừ khoản gì khỏi khoản nào
+213|The payslip shows a deduction for insurance.|Phiếu lương thể hiện một khoản khấu trừ bảo hiểm.|750|3|n|deduction for + N~khoản khấu trừ cho mục nào
+214|The inspector found a defect in the screen.|Người kiểm tra phát hiện một lỗi trên màn hình.|550|7|n|defect in + N~lỗi trong bộ phận hoặc sản phẩm nào
+215|Heavy snow delayed the delivery.|Tuyết dày đã làm chậm việc giao hàng.|550|6|v|delay + N/V-ing~trì hoãn việc gì
+216|The manager delegated the task to me.|Quản lý giao nhiệm vụ đó cho tôi.|750|0|v|delegate + N + to + người~ủy thác việc gì cho ai
+217|Please delete the old file.|Vui lòng xóa tệp cũ.|350|7|v|delete + N~xóa thứ gì
+218|This delicate fabric needs gentle washing.|Loại vải mỏng manh này cần được giặt nhẹ.|750|9|adj||~mỏng manh, dễ hỏng; tinh tế
+219|We are delighted to welcome our new colleagues.|Chúng tôi rất vui được chào đón các đồng nghiệp mới.|550|0|adj|be delighted to + V~rất vui khi làm gì
+220|Delivery is free for orders over fifty dollars.|Giao hàng miễn phí cho đơn trên năm mươi đô la.|350|4|n||~việc giao hàng
+221|The trainer demonstrated how to use the scanner.|Người hướng dẫn trình bày cách sử dụng máy quét.|550|7|v|demonstrate how to + V~chỉ dẫn cách làm gì
+222|Our train departs from platform two.|Tàu của chúng tôi khởi hành từ sân ga số hai.|350|6|v|depart from + địa điểm~khởi hành từ đâu
+223|She works in the sales department.|Cô ấy làm ở phòng kinh doanh.|350|0|n
+224|Please arrive an hour before departure.|Vui lòng đến trước giờ khởi hành một tiếng.|350|6|n
+225|The accounts include depreciation of office equipment.|Báo cáo kế toán bao gồm khấu hao thiết bị văn phòng.|900|3|n|depreciation of + N~sự khấu hao của tài sản nào
+226|The website provides a description of each room.|Trang web cung cấp mô tả về từng phòng.|550|5|n|description of + N~bản mô tả về thứ gì
+227|Enter the desired delivery date.|Hãy nhập ngày giao hàng mong muốn.|550|4|adj
+228|Each desk has a desktop computer.|Mỗi bàn đều có một máy tính để bàn.|350|7|noun phrase
+229|Tokyo is our final destination.|Tokyo là điểm đến cuối cùng của chúng tôi.|350|5|n
+230|Please check every detail before signing.|Vui lòng kiểm tra từng chi tiết trước khi ký.|350|0|n
+231|The test will determine the cause of the fault.|Bài kiểm tra sẽ xác định nguyên nhân gây lỗi.|550|7|v|determine + N~xác định điều gì
+232|We are developing software for small shops.|Chúng tôi đang phát triển phần mềm cho các cửa hàng nhỏ.|550|7|v|develop + N~phát triển thứ gì
+233|The doctor diagnosed him with asthma.|Bác sĩ chẩn đoán anh ấy mắc bệnh hen suyễn.|750|8|v|diagnose + người + with + bệnh~chẩn đoán ai mắc bệnh gì
+234|Listen to the dialogue between the two speakers.|Hãy nghe cuộc hội thoại giữa hai người nói.|550|11|n|dialogue between + các bên~cuộc hội thoại giữa các bên
+235|Check the dimensions before ordering the cabinet.|Hãy kiểm tra kích thước trước khi đặt mua tủ.|550|4|n
+236|Her number is in the staff directory.|Số điện thoại của cô ấy có trong danh bạ nhân viên.|550|0|n||~danh bạ; thư mục
+237|We were disappointed with the service.|Chúng tôi thất vọng về dịch vụ.|550|4|adj|be disappointed with + N~thất vọng về điều gì
+238|There is a discrepancy between the two invoices.|Có sự chênh lệch giữa hai hóa đơn.|750|3|n|discrepancy between + các đối tượng~sự chênh lệch giữa các đối tượng
+239|The backup is stored on a separate disk.|Bản sao lưu được lưu trên một ổ đĩa riêng.|550|7|n
+240|The report combines data from disparate sources.|Báo cáo kết hợp dữ liệu từ những nguồn rất khác nhau.|900|11|adj
+241|The crowd dispersed after the concert.|Đám đông giải tán sau buổi hòa nhạc.|750|9|v
+242|The screen displays the departure time.|Màn hình hiển thị giờ khởi hành.|350|6|v|display + N~hiển thị hoặc trưng bày thứ gì
+243|The power failure disrupted our work.|Sự cố mất điện làm gián đoạn công việc của chúng tôi.|750|0|v|disrupt + N~làm gián đoạn việc gì
+244|This label distinguishes genuine products from copies.|Nhãn này giúp phân biệt hàng thật với hàng sao chép.|750|4|v|distinguish + A + from + B~phân biệt A với B
+245|Phone notifications are a distraction during meetings.|Thông báo điện thoại gây xao nhãng trong các cuộc họp.|550|0|n||~sự xao nhãng; điều gây mất tập trung
+246|The festival offers a diverse range of music.|Lễ hội có nhiều thể loại âm nhạc đa dạng.|550|9|adj
+247|The company values diversity in its workforce.|Công ty coi trọng sự đa dạng trong đội ngũ nhân viên.|750|1|n|diversity in + N~sự đa dạng trong lĩnh vực hoặc nhóm nào
+248|Divide the class into four groups.|Hãy chia lớp thành bốn nhóm.|350|11|v|divide + N + into + các phần~chia thứ gì thành các phần
+249|Shareholders will receive a dividend in June.|Cổ đông sẽ nhận cổ tức vào tháng Sáu.|750|3|n
+250|Please attach the document to your email.|Vui lòng đính kèm tài liệu vào email.|350|0|n
+251|Don't forget that the office closes at five.|Đừng quên rằng văn phòng đóng cửa lúc năm giờ.|350|10|expression|don't forget that + mệnh đề~đừng quên rằng...|don't forget that~đừng quên rằng...
+252|A ten percent down payment is required.|Khách cần trả trước mười phần trăm.|750|3|noun phrase||down payment~khoản tiền trả trước khi mua hàng trả góp hoặc đặt mua
+253|The designer drew a plan of the room.|Nhà thiết kế vẽ sơ đồ căn phòng.|350|0|v|draw + N~vẽ thứ gì
+254|The buyer completed due diligence before the acquisition.|Bên mua hoàn tất thẩm định trước thương vụ mua lại.|900|2|noun phrase
+255|The flight was canceled due to fog.|Chuyến bay bị hủy do sương mù.|550|6|prepositional phrase|due to + N~do, bởi vì điều gì
+256|Due to road repairs, the bus stop has moved.|Do sửa đường, điểm dừng xe buýt đã được di chuyển.|550|6|prepositional phrase|due to + N~do, bởi vì điều gì|due to~do, bởi vì
+257.0|Please keep a duplicate of the receipt.|Vui lòng giữ một bản sao biên nhận.|750|0|n||~bản sao
+257.0.verb|Do not duplicate confidential files.|Không sao chép các tệp mật.|750|7|v|duplicate + N~sao chép thứ gì|duplicate~sao chép
+258|We need durable chairs for the waiting room.|Chúng tôi cần những chiếc ghế bền cho phòng chờ.|550|4|adj
+259|The duration of the workshop is two hours.|Thời lượng buổi hội thảo là hai tiếng.|550|11|n|duration of + N~thời lượng của việc gì
+260|This car is economical to run.|Chiếc xe này có chi phí sử dụng thấp.|550|6|adj|be economical to + V~tiết kiệm khi làm gì
+261|The new treatment is effective against this infection.|Phương pháp điều trị mới có hiệu quả chống lại bệnh nhiễm trùng này.|550|8|adj|be effective against + N~có hiệu quả chống lại điều gì
+262|Automation improved the efficiency of the factory.|Tự động hóa nâng cao hiệu suất của nhà máy.|750|2|n|efficiency of + N~hiệu suất của thứ gì
+263|The restaurant has an elegant dining room.|Nhà hàng có một phòng ăn trang nhã.|550|9|adj
+264|Trust is a key element of teamwork.|Niềm tin là yếu tố quan trọng của làm việc nhóm.|550|0|n|element of + N~yếu tố của việc gì
+265|Part-time workers are eligible for this benefit.|Nhân viên bán thời gian đủ điều kiện hưởng phúc lợi này.|750|1|adj|be eligible for + N~đủ điều kiện nhận hoặc tham gia điều gì
+266|Please confirm your email address.|Vui lòng xác nhận địa chỉ email.|350|7|noun phrase
+267|Passengers will embark at the east pier.|Hành khách sẽ lên tàu tại bến phía đông.|750|6|v|embark at + địa điểm~lên tàu tại đâu
+268|He was embarrassed about being late.|Anh ấy ngượng vì đến muộn.|550|9|adj|be embarrassed about + N/V-ing~ngượng hoặc xấu hổ vì việc gì
+269|Your encouragement helped me finish the course.|Sự động viên của bạn giúp tôi hoàn thành khóa học.|550|11|n
+270|The app uses encryption to protect messages.|Ứng dụng dùng mã hóa để bảo vệ tin nhắn.|750|7|n
+271.0|The speaker engaged the audience with a short story.|Diễn giả thu hút khán giả bằng một câu chuyện ngắn.|750|10|v|engage + người + with + N~thu hút ai bằng điều gì
+271.1|Employees engage in regular safety training.|Nhân viên tham gia tập huấn an toàn thường xuyên.|750|0|v|engage in + N~tham gia vào hoạt động gì|~tham gia vào
+272|Better lighting enhances the appearance of the room.|Ánh sáng tốt hơn làm căn phòng đẹp hơn.|750|9|v|enhance + N~nâng cao hoặc cải thiện điều gì
+273|The bank supports small enterprises.|Ngân hàng hỗ trợ các doanh nghiệp nhỏ.|750|2|n
+274|The hotel provides evening entertainment.|Khách sạn có các hoạt động giải trí buổi tối.|550|5|n
+275|This ticket entitles you to free admission.|Vé này cho bạn quyền vào cửa miễn phí.|750|9|v|entitle + người + to + N~cho ai quyền hưởng điều gì
+276|The policy promotes equity in hiring.|Chính sách thúc đẩy sự công bằng trong tuyển dụng.|900|1|n|equity in + N~sự công bằng trong lĩnh vực nào
+277|This qualification is equivalent to a university degree.|Chứng chỉ này tương đương bằng đại học.|750|11|adj|be equivalent to + N~tương đương với điều gì
+278|Clean water is essential for good health.|Nước sạch rất cần thiết cho sức khỏe tốt.|550|8|adj|be essential for + N~thiết yếu cho điều gì
+279|They established a company in Da Nang.|Họ thành lập một công ty tại Đà Nẵng.|550|2|v|establish + N~thành lập hoặc thiết lập thứ gì
+280|We estimate the cost at two thousand dollars.|Chúng tôi ước tính chi phí ở mức hai nghìn đô la.|550|3|v|estimate + N + at + số tiền~ước tính thứ gì ở mức bao nhiêu
+281|All employees attend a course on business ethics.|Tất cả nhân viên tham gia khóa học về đạo đức kinh doanh.|750|2|n
+282|The panel will evaluate each proposal.|Hội đồng sẽ đánh giá từng đề xuất.|750|0|v|evaluate + N~đánh giá thứ gì
+283|These shoes are suitable for everyday use.|Đôi giày này phù hợp để sử dụng hằng ngày.|350|4|adj
+284|The benefits became evident after a month.|Những lợi ích trở nên rõ ràng sau một tháng.|750|2|adj
+285|We need the exact delivery time.|Chúng tôi cần giờ giao hàng chính xác.|350|4|adj
+286|A technician will examine the damaged engine.|Một kỹ thuật viên sẽ kiểm tra động cơ bị hỏng.|550|6|v|examine + N~kiểm tra hoặc xem xét thứ gì
+287|She excels at solving complex problems.|Cô ấy xuất sắc trong việc giải quyết các vấn đề phức tạp.|750|0|v|excel at + N/V-ing~xuất sắc ở lĩnh vực hoặc việc gì
+288|The new project excited the whole team.|Dự án mới khiến cả nhóm hào hứng.|550|0|v|excite + người~khiến ai hào hứng
+289|The contract grants exclusive distribution rights in Vietnam.|Hợp đồng trao quyền phân phối độc quyền tại Việt Nam.|900|2|noun phrase
+290|We booked an excursion to a nearby island.|Chúng tôi đặt một chuyến tham quan đảo gần đó.|750|5|n|excursion to + địa điểm~chuyến tham quan đến đâu
+291|The team executed the plan on schedule.|Nhóm thực hiện kế hoạch đúng tiến độ.|750|0|v|execute + N~thực hiện kế hoạch hoặc nhiệm vụ
+292|The store plans to expand its delivery area.|Cửa hàng dự định mở rộng khu vực giao hàng.|550|2|v|expand + N~mở rộng thứ gì
+293|The hotel overlooks an expansive garden.|Khách sạn nhìn ra một khu vườn rộng lớn.|750|5|adj
+294|We expect the supplier to arrive at noon.|Chúng tôi dự kiến nhà cung cấp đến vào buổi trưa.|550|0|v|expect + người + to + V~dự kiến hoặc mong đợi ai làm gì|~mong đợi; dự kiến
+295|The budget includes expenditure on equipment.|Ngân sách bao gồm khoản chi cho thiết bị.|750|3|n|expenditure on + N~khoản chi cho việc gì
+296|This laptop is too expensive for me.|Chiếc máy tính xách tay này quá đắt đối với tôi.|350|4|adj
+297|She has five years of teaching experience.|Cô ấy có năm năm kinh nghiệm giảng dạy.|350|1|n
+298|The students carried out an experiment on plant growth.|Học sinh thực hiện một thí nghiệm về sự phát triển của cây.|550|11|n|experiment on + N~thí nghiệm về điều gì
+299|We consulted an expert on workplace safety.|Chúng tôi tham khảo một chuyên gia về an toàn lao động.|550|0|n|expert on + N~chuyên gia về lĩnh vực nào

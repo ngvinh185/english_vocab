@@ -1,5 +1,15 @@
 # Trạng thái LexiLane - 29/11/2026
 
+## Nhập file theo bốn cột — 29/11/2026
+
+Bảng xem trước dùng Từ mới / Từ loại / Phiên âm / Nghĩa của từ, bỏ STT. Nhận tiêu đề Việt/Anh; bảng không tiêu đề nhận được STT, nhãn từ loại và IPA có dấu bao. Cột không tồn tại nhận -1 và để trống. Cho sửa từng ô, đổi cách ghép cả bốn cột; trạng thái hợp lệ/trùng/chọn cập nhật ngay. Từ loại/IPA không bắt buộc; từ và nghĩa cần bổ sung trước khi lưu. CSV mẫu có đủ bốn cột.
+
+DOCX đọc bảng qua HTML tách rời, chỉ lấy text, giữ rowspan/colspan và cho chọn từng bảng. PDF dùng vị trí các mục chữ với hàng tiêu đề để giữ ô trống thay vì dồn cột. Excel giữ dữ liệu ô từ adapter cũ. Không dùng OCR.
+
+Đã thao tác thật với CSV và DOCX có ô gộp: hai nghĩa resolve tách riêng, ô thiếu pos/IPA trống, sửa nghĩa, lưu ba từ và đọc lại đúng pos/IPA. Đổi mapping IPA sang không có để trống cũng qua. 21 kiểm thử nghiệp vụ và kiểm tra nhập đủ 1.409 mục nguồn đã qua. Lần xin tải file thử tiếp theo bị người dùng từ chối ở trình duyệt; không lách cổng đó. Do vậy PDF/Excel bốn cột chưa được nghiệm thu lại bằng binary trong lượt này; không coi kiểm tra cú pháp là QA tương tác cho chúng.
+
+Kho đang soạn có 884 mục công bố sau gộp; chưa hoàn tất toàn bộ 1.477 mục nguồn.
+
 ## Cập nhật flashcard và tài khoản mới — 29/11/2026
 
 Flashcard lật hai chiều khi bấm trực tiếp vào thẻ hoặc Enter/phím cách. Mặt sau có nghĩa, ví dụ và bản dịch, phiên âm/nút nghe, các cấu trúc có nghĩa và ví dụ riêng, cùng collocation nếu có. Nút nghe và chọn từ trong ví dụ hoạt động riêng. Nút Thoát buổi học đưa về màn chọn chế độ ngay; các lượt đã đánh giá vẫn được giữ. Đã thao tác thật: lật hai chiều, nghe, đánh giá, thoát, bắt đầu lại với bài chưa ôn.

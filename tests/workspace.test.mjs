@@ -65,6 +65,42 @@ test('nhập CSV có dấu phẩy trong nghĩa, xem trước trùng và chỉ l�
   assert.equal((await workspace.listEntries(deck.id)).length, 2);
 });
 
+test('nhập bảng tiếng Việt bỏ STT, tách từ loại và phiên âm rồi lưu đúng bốn trường', async () => {
+  const workspace=createWorkspace({storage:memoryStorage()});
+  const deck=await workspace.createDeck({name:'Từ trong file'});
+  const rows=await workspace.previewImport({deckId:deck.id,rows:[
+    ['NO.','Từ mới','Từ loại','Phiên âm','Nghĩa của từ'],
+    ['1','resolve','v','/rɪˈzɑːlv/','giải quyết'],
+    ['2','resolve','n','/rɪˈzɑːlv/','sự quyết tâm']
+  ]});
+  assert.deepEqual(rows.map(({word,pos,ipa,meaning})=>({word,pos,ipa,meaning})),[
+    {word:'resolve',pos:'v',ipa:'/rɪˈzɑːlv/',meaning:'giải quyết'},
+    {word:'resolve',pos:'n',ipa:'/rɪˈzɑːlv/',meaning:'sự quyết tâm'}
+  ]);
+  await workspace.importEntries(deck.id,rows);
+  const saved=await workspace.listEntries(deck.id);
+  assert.equal(saved.length,2);
+  assert.equal(saved[1].pos,'n');
+  assert.equal(saved[1].ipa,'/rɪˈzɑːlv/');
+});
+
+test('bảng không có tiêu đề nhận diện STT, từ loại, IPA và giữ ô thiếu trống', async () => {
+  const workspace=createWorkspace({storage:memoryStorage()});
+  const rows=await workspace.previewImport({rows:[
+    ['1','abide by','v','/əˈbaɪd baɪ/','tuân theo'],
+    ['2','consume','','','tiêu thụ']
+  ]});
+  assert.deepEqual(rows.map(({word,pos,ipa,meaning})=>({word,pos,ipa,meaning})),[
+    {word:'abide by',pos:'v',ipa:'/əˈbaɪd baɪ/',meaning:'tuân theo'},
+    {word:'consume',pos:'',ipa:'',meaning:'tiêu thụ'}
+  ]);
+  const missing=await workspace.previewImport({rows:[['Từ mới','Phiên âm'],['resolve','/rɪˈzɑːlv/']]});
+  assert.equal(missing[0].meaning,'');
+  assert.equal(missing[0].pos,'');
+  assert.equal(missing[0].ipa,'/rɪˈzɑːlv/');
+  assert.equal(missing[0].selected,false);
+});
+
 test('không thêm trùng cùng từ và nghĩa nhưng vẫn lưu nghĩa khác của cùng từ', async () => {
   const workspace = createWorkspace({ storage: memoryStorage() });
   const deck = await workspace.createDeck({ name: 'Đa nghĩa' });

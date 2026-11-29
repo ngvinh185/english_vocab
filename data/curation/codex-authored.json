@@ -1,0 +1,4730 @@
+[
+  {
+    "id": "prep-c4e6829ea6f399a0",
+    "word": "a devoted worker",
+    "meaning": "một công nhân tận tụy",
+    "pos": "noun phrase",
+    "ipa": "",
+    "example": "A devoted worker always takes pride in doing the job well.",
+    "translation": "Một nhân viên tận tụy luôn tự hào về việc làm tốt công việc.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-f9c9266454c62e21",
+    "word": "A variety of",
+    "meaning": "Một loạt, nhiều",
+    "pos": "phrase",
+    "ipa": "",
+    "example": "The hotel offers a variety of activities for families.",
+    "translation": "Khách sạn cung cấp nhiều hoạt động dành cho các gia đình.",
+    "level": 350,
+    "topic": "Du lịch",
+    "patterns": [
+      {
+        "form": "a variety of + plural N",
+        "meaning": "nhiều loại thứ gì",
+        "example": "The hotel offers a variety of activities for families.",
+        "translation": "Khách sạn cung cấp nhiều hoạt động dành cho các gia đình."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-8c0173c5b862b4b4",
+    "word": "Abide by",
+    "meaning": "tôn trọng, giữ (lời), tuân theo",
+    "pos": "v",
+    "ipa": "",
+    "example": "All visitors must abide by the building's safety rules.",
+    "translation": "Mọi khách tham quan phải tuân thủ quy định an toàn của tòa nhà.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "abide by + N",
+        "meaning": "tuân theo quy định hoặc thỏa thuận",
+        "example": "All visitors must abide by the building's safety rules.",
+        "translation": "Mọi khách tham quan phải tuân thủ quy định an toàn của tòa nhà."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-fcfd715a17e1b8b5",
+    "word": "Abide by",
+    "meaning": "Tuân theo, tuân thủ theo",
+    "pos": "v",
+    "ipa": "/əˈbaɪd baɪ/",
+    "example": "All visitors must abide by the building's safety rules.",
+    "translation": "Mọi khách tham quan phải tuân thủ quy định an toàn của tòa nhà.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "abide by + N",
+        "meaning": "tuân theo quy định hoặc thỏa thuận",
+        "example": "All visitors must abide by the building's safety rules.",
+        "translation": "Mọi khách tham quan phải tuân thủ quy định an toàn của tòa nhà."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-7f42d0135cb6de90",
+    "word": "Ability",
+    "meaning": "Khả năng",
+    "pos": "n",
+    "ipa": "/əˈbɪl ɪ ti/",
+    "example": "Her ability to solve problems impressed the interview panel.",
+    "translation": "Khả năng giải quyết vấn đề của cô ấy gây ấn tượng với hội đồng phỏng vấn.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [
+      {
+        "form": "ability to + V",
+        "meaning": "khả năng làm gì",
+        "example": "Her ability to solve problems impressed the interview panel.",
+        "translation": "Khả năng giải quyết vấn đề của cô ấy gây ấn tượng với hội đồng phỏng vấn."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-a8aba09c76e1e99d",
+    "word": "Ability",
+    "meaning": "Năng lực, khả năng, tài năng",
+    "pos": "n",
+    "ipa": "/ə'biliti/",
+    "example": "Her ability to solve problems impressed the interview panel.",
+    "translation": "Khả năng giải quyết vấn đề của cô ấy gây ấn tượng với hội đồng phỏng vấn.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [
+      {
+        "form": "ability to + V",
+        "meaning": "khả năng làm gì",
+        "example": "Her ability to solve problems impressed the interview panel.",
+        "translation": "Khả năng giải quyết vấn đề của cô ấy gây ấn tượng với hội đồng phỏng vấn."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-55a3344586ffdfe6",
+    "word": "Ability",
+    "meaning": "Khả năng, năng lực",
+    "pos": "n",
+    "ipa": "/əˈbɪləti/",
+    "example": "Her ability to solve problems impressed the interview panel.",
+    "translation": "Khả năng giải quyết vấn đề của cô ấy gây ấn tượng với hội đồng phỏng vấn.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [
+      {
+        "form": "ability to + V",
+        "meaning": "khả năng làm gì",
+        "example": "Her ability to solve problems impressed the interview panel.",
+        "translation": "Khả năng giải quyết vấn đề của cô ấy gây ấn tượng với hội đồng phỏng vấn."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-f30cc76793f30fb2",
+    "word": "Abundant",
+    "meaning": "Nhiều, phong phú",
+    "pos": "adj",
+    "ipa": "/əˈbʌndənt/",
+    "example": "The region has an abundant supply of fresh water.",
+    "translation": "Khu vực này có nguồn nước sạch dồi dào.",
+    "level": 750,
+    "topic": "Đời sống",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-f1b9d61da768cc3c",
+    "word": "Accept",
+    "meaning": "Chấp nhận, đồng ý",
+    "pos": "v",
+    "ipa": "/əkˈsept/",
+    "example": "We accept payments by credit card or bank transfer.",
+    "translation": "Chúng tôi chấp nhận thanh toán bằng thẻ tín dụng hoặc chuyển khoản ngân hàng.",
+    "level": 350,
+    "topic": "Tài chính",
+    "patterns": [
+      {
+        "form": "accept + N",
+        "meaning": "chấp nhận điều gì",
+        "example": "We accept payments by credit card or bank transfer.",
+        "translation": "Chúng tôi chấp nhận thanh toán bằng thẻ tín dụng hoặc chuyển khoản ngân hàng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-5b2fc70d07c58900",
+    "word": "Access",
+    "meaning": "truy cập, tiếp cận",
+    "pos": "v",
+    "ipa": "",
+    "example": "Only authorized employees can access these confidential files.",
+    "translation": "Chỉ nhân viên được cấp quyền mới có thể truy cập các tệp bảo mật này.",
+    "level": 550,
+    "topic": "Công nghệ",
+    "patterns": [
+      {
+        "form": "access + N",
+        "meaning": "truy cập hoặc tiếp cận thứ gì",
+        "example": "Only authorized employees can access these confidential files.",
+        "translation": "Chỉ nhân viên được cấp quyền mới có thể truy cập các tệp bảo mật này."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-56f508792cdb7913",
+    "word": "Access",
+    "meaning": "quyền truy cập, sự tiếp cận",
+    "pos": "n",
+    "ipa": "/ˈækses/",
+    "example": "New employees need permission to gain access to the database.",
+    "translation": "Nhân viên mới cần được cấp phép để có quyền truy cập cơ sở dữ liệu.",
+    "level": 550,
+    "topic": "Công nghệ",
+    "patterns": [
+      {
+        "form": "access to + N",
+        "meaning": "quyền hoặc khả năng tiếp cận thứ gì",
+        "example": "New employees need permission to gain access to the database.",
+        "translation": "Nhân viên mới cần được cấp phép để có quyền truy cập cơ sở dữ liệu."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-302023ad0768fdcd",
+    "word": "Access",
+    "meaning": "Truy cập, tiếp cận",
+    "pos": "v",
+    "ipa": "/ˈæk.ses/",
+    "example": "You can access the training materials from your phone.",
+    "translation": "Bạn có thể truy cập tài liệu đào tạo từ điện thoại.",
+    "level": 550,
+    "topic": "Công nghệ",
+    "patterns": [
+      {
+        "form": "access + N",
+        "meaning": "truy cập thứ gì",
+        "example": "You can access the training materials from your phone.",
+        "translation": "Bạn có thể truy cập tài liệu đào tạo từ điện thoại."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-3742362d4905c42e",
+    "word": "Accessibility",
+    "meaning": "Khả năng tiếp cận (Dễ dàng sử dụng cho mọi người)",
+    "pos": "n",
+    "ipa": "/əkˌsɛsəˈbɪləti/",
+    "example": "The designers improved accessibility for visitors using wheelchairs.",
+    "translation": "Các nhà thiết kế đã cải thiện khả năng tiếp cận cho khách sử dụng xe lăn.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-464fe011ace603aa",
+    "word": "Accommodate",
+    "meaning": "Chứa đựng, đáp ứng, cung cấp chỗ ở",
+    "pos": "v",
+    "ipa": "/əˈkɒmədeɪt/",
+    "example": "This meeting room can accommodate up to thirty people.",
+    "translation": "Phòng họp này có thể chứa tối đa ba mươi người.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "accommodate + N",
+        "meaning": "có sức chứa hoặc đáp ứng nhu cầu của ai",
+        "example": "This meeting room can accommodate up to thirty people.",
+        "translation": "Phòng họp này có thể chứa tối đa ba mươi người."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-8135c30357f98447",
+    "word": "Accommodation",
+    "meaning": "Chỗ ở",
+    "pos": "n",
+    "ipa": "/əˌkɒməˈdeɪʃən/",
+    "example": "The company will arrange accommodation for employees visiting the branch.",
+    "translation": "Công ty sẽ bố trí chỗ ở cho nhân viên đến chi nhánh.",
+    "level": 550,
+    "topic": "Du lịch",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-233d9a525de26f61",
+    "word": "Accomplish",
+    "meaning": "Hoàn thành, đạt được.",
+    "pos": "v",
+    "ipa": "/əˈkɒmplɪʃ/",
+    "example": "We accomplished all our main goals before the deadline.",
+    "translation": "Chúng tôi đã hoàn thành mọi mục tiêu chính trước hạn chót.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "accomplish + N",
+        "meaning": "hoàn thành hoặc đạt được điều gì",
+        "example": "We accomplished all our main goals before the deadline.",
+        "translation": "Chúng tôi đã hoàn thành mọi mục tiêu chính trước hạn chót."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-68df46bc91c812aa",
+    "word": "Accomplishment",
+    "meaning": "Thành tựu,sự thành tích; sự hoàn thành, sự làm xong",
+    "pos": "n",
+    "ipa": "/ə'kɔmpliʃmənt/",
+    "example": "Finishing the project was a significant accomplishment for our team.",
+    "translation": "Hoàn thành dự án là một thành tựu đáng kể đối với nhóm chúng tôi.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-2d050af1e6de78b3",
+    "word": "Accounting",
+    "meaning": "Kế toán.",
+    "pos": "n",
+    "ipa": "/əˈkaʊntɪŋ/",
+    "example": "She works in accounting and prepares the monthly financial reports.",
+    "translation": "Cô ấy làm kế toán và lập báo cáo tài chính hằng tháng.",
+    "level": 550,
+    "topic": "Tài chính",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-4404f12358f9b2c0",
+    "word": "Accumulate",
+    "meaning": "Tích lũy, tích tụ",
+    "pos": "v",
+    "ipa": "/əˈkjuːmjəˌleɪt/",
+    "example": "Small savings can accumulate into a useful emergency fund.",
+    "translation": "Những khoản tiết kiệm nhỏ có thể tích lũy thành quỹ dự phòng hữu ích.",
+    "level": 750,
+    "topic": "Tài chính",
+    "patterns": [
+      {
+        "form": "accumulate into + N",
+        "meaning": "tích lũy thành thứ gì",
+        "example": "Small savings can accumulate into a useful emergency fund.",
+        "translation": "Những khoản tiết kiệm nhỏ có thể tích lũy thành quỹ dự phòng hữu ích."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-6d4aa04630e8a747",
+    "word": "Accurate",
+    "meaning": "Chính xác, đúng đắn",
+    "pos": "adj",
+    "ipa": "/ˈækjərət/",
+    "example": "Please make sure your contact information is accurate.",
+    "translation": "Vui lòng bảo đảm thông tin liên hệ của bạn chính xác.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9831dc791a8fd05c",
+    "word": "be accustomed to",
+    "meaning": "quen với",
+    "pos": "adj phrase",
+    "ipa": " /bi əˈkʌstəmd tuː/",
+    "example": "She is accustomed to working with international clients.",
+    "translation": "Cô ấy đã quen làm việc với khách hàng quốc tế.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "be accustomed to + N/V-ing",
+        "meaning": "quen với điều gì hoặc việc làm gì",
+        "example": "She is accustomed to working with international clients.",
+        "translation": "Cô ấy đã quen làm việc với khách hàng quốc tế."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-61804970e7de80ec",
+    "word": "Achieve",
+    "meaning": "Đạt được",
+    "pos": "v",
+    "ipa": "/əˈtʃiːv/",
+    "example": "The team achieved its sales target in just three months.",
+    "translation": "Nhóm đã đạt mục tiêu doanh số chỉ trong ba tháng.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "achieve + N",
+        "meaning": "đạt được mục tiêu hoặc kết quả",
+        "example": "The team achieved its sales target in just three months.",
+        "translation": "Nhóm đã đạt mục tiêu doanh số chỉ trong ba tháng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-7e02d7d70622bcbd",
+    "word": "Achievement",
+    "meaning": "Thành tích",
+    "pos": "n",
+    "ipa": "/əˈtʃiv mənt/",
+    "example": "The award recognizes her outstanding achievement in customer service.",
+    "translation": "Giải thưởng ghi nhận thành tích xuất sắc của cô ấy trong dịch vụ khách hàng.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-760e6a89e967b77b",
+    "word": "Action",
+    "meaning": "hành động, hoạt động",
+    "pos": "n",
+    "ipa": "/ˈækʃən/",
+    "example": "We need to take action before the problem becomes worse.",
+    "translation": "Chúng ta cần hành động trước khi vấn đề trở nên nghiêm trọng hơn.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "take action",
+        "meaning": "tiến hành hành động",
+        "example": "We need to take action before the problem becomes worse.",
+        "translation": "Chúng ta cần hành động trước khi vấn đề trở nên nghiêm trọng hơn."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-fd14826e7cec1e73",
+    "word": "Adapt",
+    "meaning": "Thích ứng",
+    "pos": "v",
+    "ipa": "/əˈdæpt/",
+    "example": "New staff usually adapt to the schedule within a week.",
+    "translation": "Nhân viên mới thường thích nghi với lịch làm việc trong vòng một tuần.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "adapt to + N/V-ing",
+        "meaning": "thích nghi với điều gì hoặc việc làm gì",
+        "example": "New staff usually adapt to the schedule within a week.",
+        "translation": "Nhân viên mới thường thích nghi với lịch làm việc trong vòng một tuần."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-18b38b8221bdbde3",
+    "word": "Address",
+    "meaning": "giải quyết vấn đề, đáp ứng nhu cầu",
+    "pos": "v",
+    "ipa": "/əˈdres/",
+    "example": "The manager held a meeting to address the staff's concerns.",
+    "translation": "Người quản lý tổ chức cuộc họp để giải quyết những lo ngại của nhân viên.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "address + N",
+        "meaning": "giải quyết vấn đề hoặc đáp ứng nhu cầu",
+        "example": "The manager held a meeting to address the staff's concerns.",
+        "translation": "Người quản lý tổ chức cuộc họp để giải quyết những lo ngại của nhân viên."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-6575ba3a20305c7d",
+    "word": "Address",
+    "meaning": "giải quyết vấn đề, đáp ứng nhu cầu",
+    "pos": "v",
+    "ipa": "/ə'dres/",
+    "example": "The manager held a meeting to address the staff's concerns.",
+    "translation": "Người quản lý tổ chức cuộc họp để giải quyết những lo ngại của nhân viên.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "address + N",
+        "meaning": "giải quyết vấn đề hoặc đáp ứng nhu cầu",
+        "example": "The manager held a meeting to address the staff's concerns.",
+        "translation": "Người quản lý tổ chức cuộc họp để giải quyết những lo ngại của nhân viên."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-4f5e38a8dd318a96",
+    "word": "address",
+    "meaning": "địa chỉ",
+    "pos": "n",
+    "ipa": "/əˈdres/",
+    "example": "Please write your current address on the application form.",
+    "translation": "Vui lòng ghi địa chỉ hiện tại của bạn vào đơn đăng ký.",
+    "level": 350,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-4f5e38a8dd318a96-verb",
+    "word": "address",
+    "meaning": "giải quyết, đề cập đến",
+    "pos": "v",
+    "ipa": "/əˈdres/",
+    "example": "Our next meeting will address the recent delivery delays.",
+    "translation": "Cuộc họp tiếp theo của chúng ta sẽ giải quyết tình trạng giao hàng chậm gần đây.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "address + N",
+        "meaning": "giải quyết hoặc đề cập đến vấn đề gì",
+        "example": "Our next meeting will address the recent delivery delays.",
+        "translation": "Cuộc họp tiếp theo của chúng ta sẽ giải quyết tình trạng giao hàng chậm gần đây."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex",
+    "source_id": "prep-4f5e38a8dd318a96"
+  },
+  {
+    "id": "prep-3bebc8fcdb519c7b",
+    "word": "Adhere to",
+    "meaning": "Tuân theo, giữ vững",
+    "pos": "v",
+    "ipa": "/ədˈhɪə tuː/",
+    "example": "All contractors must adhere to the agreed delivery schedule.",
+    "translation": "Mọi nhà thầu phải tuân thủ lịch giao hàng đã thỏa thuận.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "adhere to + N",
+        "meaning": "tuân thủ hoặc giữ đúng điều gì",
+        "example": "All contractors must adhere to the agreed delivery schedule.",
+        "translation": "Mọi nhà thầu phải tuân thủ lịch giao hàng đã thỏa thuận."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-687bbb9497be2399",
+    "word": "Adjacent",
+    "meaning": "Kế cận, gần kề",
+    "pos": "adj",
+    "ipa": "/əˈdʒeɪsənt/",
+    "example": "The training room is adjacent to the main reception area.",
+    "translation": "Phòng đào tạo nằm ngay cạnh khu vực lễ tân chính.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "adjacent to + N",
+        "meaning": "nằm kế bên thứ gì",
+        "example": "The training room is adjacent to the main reception area.",
+        "translation": "Phòng đào tạo nằm ngay cạnh khu vực lễ tân chính."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-cc092c25bf9a68ca",
+    "word": "Admire",
+    "meaning": "Ngưỡng mộ, hâm mộ",
+    "pos": "v",
+    "ipa": "/ædˈmaɪər/",
+    "example": "I admire her patience when dealing with difficult customers.",
+    "translation": "Tôi ngưỡng mộ sự kiên nhẫn của cô ấy khi làm việc với khách hàng khó tính.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "admire + N",
+        "meaning": "ngưỡng mộ ai hoặc điều gì",
+        "example": "I admire her patience when dealing with difficult customers.",
+        "translation": "Tôi ngưỡng mộ sự kiên nhẫn của cô ấy khi làm việc với khách hàng khó tính."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9f50abffb566faa4",
+    "word": "Adopt",
+    "meaning": "Nhận nuôi",
+    "pos": "v",
+    "ipa": "/əˈdɑːpt/",
+    "example": "They decided to adopt a child after several years of marriage.",
+    "translation": "Họ quyết định nhận nuôi một đứa trẻ sau vài năm kết hôn.",
+    "level": 550,
+    "topic": "Đời sống",
+    "patterns": [
+      {
+        "form": "adopt + N",
+        "meaning": "nhận nuôi ai",
+        "example": "They decided to adopt a child after several years of marriage.",
+        "translation": "Họ quyết định nhận nuôi một đứa trẻ sau vài năm kết hôn."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9d7ffb6f3ef203c7",
+    "word": "Advanced",
+    "meaning": "Nâng cao",
+    "pos": "adj",
+    "ipa": "/ədˈvæns/",
+    "example": "This advanced course is designed for experienced computer users.",
+    "translation": "Khóa học nâng cao này dành cho người dùng máy tính có kinh nghiệm.",
+    "level": 550,
+    "topic": "Học tập",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-ebea28c00ad2ca8f",
+    "word": "Advertisement",
+    "meaning": "quảng cáo",
+    "pos": "n",
+    "ipa": "",
+    "example": "I saw an advertisement for the position on the company website.",
+    "translation": "Tôi thấy quảng cáo tuyển vị trí này trên trang web công ty.",
+    "level": 350,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-88339b1b808fc226",
+    "word": "advertisement",
+    "meaning": "quảng cáo",
+    "pos": "n",
+    "ipa": "/ədˈvɜːtɪsmənt/",
+    "example": "The advertisement highlights the hotel's convenient location and friendly service.",
+    "translation": "Quảng cáo nhấn mạnh vị trí thuận tiện và dịch vụ thân thiện của khách sạn.",
+    "level": 350,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-f56174e32bfec38f",
+    "word": "Affiliate",
+    "meaning": "Công ty liên kết",
+    "pos": "n",
+    "ipa": "",
+    "example": "The local firm is an affiliate of a larger international group.",
+    "translation": "Doanh nghiệp địa phương là công ty liên kết của một tập đoàn quốc tế lớn hơn.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "affiliate of + N",
+        "meaning": "công ty liên kết của tổ chức nào",
+        "example": "The local firm is an affiliate of a larger international group.",
+        "translation": "Doanh nghiệp địa phương là công ty liên kết của một tập đoàn quốc tế lớn hơn."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-7518237f0207606a",
+    "word": "Affinity Group",
+    "meaning": "Nhóm liên kết (Nhóm người có chung đặc điểm trong công ty)",
+    "pos": "noun phrase",
+    "ipa": "/əˈfɪnəti ɡruːp/",
+    "example": "The employee affinity group organizes events that celebrate cultural diversity.",
+    "translation": "Nhóm nhân viên có chung mối quan tâm tổ chức sự kiện tôn vinh đa dạng văn hóa.",
+    "level": 900,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-cf0e5bf0fdfa4fa8",
+    "word": "Agency",
+    "meaning": "cơ quan, đại lý, tổ chức cung cấp dịch vụ",
+    "pos": "n",
+    "ipa": "/ˈeɪdʒənsi/",
+    "example": "A local travel agency helped us book the entire trip.",
+    "translation": "Một đại lý du lịch địa phương giúp chúng tôi đặt toàn bộ chuyến đi.",
+    "level": 550,
+    "topic": "Du lịch",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-19ef93fa0018fc0f",
+    "word": "Agenda",
+    "meaning": "Chương trình nghị sự, lịch trình",
+    "pos": "n",
+    "ipa": "/əˈdʒendə/",
+    "example": "Please review the agenda before attending tomorrow's meeting.",
+    "translation": "Vui lòng xem chương trình nghị sự trước khi tham dự cuộc họp ngày mai.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-703db240ba86abf3",
+    "word": "Agenda",
+    "meaning": "Chương trình nghị sự",
+    "pos": "n",
+    "ipa": "/əˈdʒendə/",
+    "example": "Please review the agenda before attending tomorrow's meeting.",
+    "translation": "Vui lòng xem chương trình nghị sự trước khi tham dự cuộc họp ngày mai.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-62741aea2425506e",
+    "word": "Aggressive",
+    "meaning": "quyết liệt; hung hăng",
+    "pos": "adj",
+    "ipa": "/əˈɡresɪv/",
+    "example": "An aggressive sales strategy can make potential customers uncomfortable.",
+    "translation": "Chiến lược bán hàng quá quyết liệt có thể khiến khách hàng tiềm năng khó chịu.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9617b920f16e3361",
+    "word": "Agreement",
+    "meaning": "Sự đồng ý, thỏa thuận với nhau",
+    "pos": "n",
+    "ipa": "/ə'gri:mənt/",
+    "example": "Both companies reached an agreement after several weeks of negotiation.",
+    "translation": "Hai công ty đạt được thỏa thuận sau nhiều tuần đàm phán.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-ba22a207fec25f0a",
+    "word": "Agreement",
+    "meaning": "Thỏa thuận, hợp đồng",
+    "pos": "n",
+    "ipa": "/əˈɡriːmənt/",
+    "example": "Both companies reached an agreement after several weeks of negotiation.",
+    "translation": "Hai công ty đạt được thỏa thuận sau nhiều tuần đàm phán.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-2d2e438672b9ed0a",
+    "word": "Allocate",
+    "meaning": "Phân phối",
+    "pos": "v",
+    "ipa": "",
+    "example": "We allocated extra funds to the customer support department.",
+    "translation": "Chúng tôi phân bổ thêm kinh phí cho bộ phận hỗ trợ khách hàng.",
+    "level": 750,
+    "topic": "Tài chính",
+    "patterns": [
+      {
+        "form": "allocate + N + to + N",
+        "meaning": "phân bổ nguồn lực cho ai hoặc việc gì",
+        "example": "We allocated extra funds to the customer support department.",
+        "translation": "Chúng tôi phân bổ thêm kinh phí cho bộ phận hỗ trợ khách hàng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-48cc365e81276505",
+    "word": "Allocate",
+    "meaning": "Phân bố, phân bổ, phân công",
+    "pos": "v",
+    "ipa": "/ˈæləkeɪt/",
+    "example": "We allocated extra funds to the customer support department.",
+    "translation": "Chúng tôi phân bổ thêm kinh phí cho bộ phận hỗ trợ khách hàng.",
+    "level": 750,
+    "topic": "Tài chính",
+    "patterns": [
+      {
+        "form": "allocate + N + to + N",
+        "meaning": "phân bổ nguồn lực cho ai hoặc việc gì",
+        "example": "We allocated extra funds to the customer support department.",
+        "translation": "Chúng tôi phân bổ thêm kinh phí cho bộ phận hỗ trợ khách hàng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-cc824439f04bca3d",
+    "word": "Allocate",
+    "meaning": "Cấp cho, phân phối, phân bổ",
+    "pos": "v",
+    "ipa": "/ˈæləkeɪt/",
+    "example": "We allocated extra funds to the customer support department.",
+    "translation": "Chúng tôi phân bổ thêm kinh phí cho bộ phận hỗ trợ khách hàng.",
+    "level": 750,
+    "topic": "Tài chính",
+    "patterns": [
+      {
+        "form": "allocate + N + to + N",
+        "meaning": "phân bổ nguồn lực cho ai hoặc việc gì",
+        "example": "We allocated extra funds to the customer support department.",
+        "translation": "Chúng tôi phân bổ thêm kinh phí cho bộ phận hỗ trợ khách hàng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-dc2d3de2fe633f31",
+    "word": "Allocate",
+    "meaning": "Phân phối, cấp phát",
+    "pos": "v",
+    "ipa": "/ˈæl.ə.keɪt/",
+    "example": "We allocated extra funds to the customer support department.",
+    "translation": "Chúng tôi phân bổ thêm kinh phí cho bộ phận hỗ trợ khách hàng.",
+    "level": 750,
+    "topic": "Tài chính",
+    "patterns": [
+      {
+        "form": "allocate + N + to + N",
+        "meaning": "phân bổ nguồn lực cho ai hoặc việc gì",
+        "example": "We allocated extra funds to the customer support department.",
+        "translation": "Chúng tôi phân bổ thêm kinh phí cho bộ phận hỗ trợ khách hàng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e136cab789b2ed05",
+    "word": "Allow",
+    "meaning": "Cho phép",
+    "pos": "v",
+    "ipa": "/əˈlaʊ/",
+    "example": "The new policy allows employees to work from home twice weekly.",
+    "translation": "Chính sách mới cho phép nhân viên làm việc tại nhà hai lần mỗi tuần.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "allow + sb + to + V",
+        "meaning": "cho phép ai làm gì",
+        "example": "The new policy allows employees to work from home twice weekly.",
+        "translation": "Chính sách mới cho phép nhân viên làm việc tại nhà hai lần mỗi tuần."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-3dca8354c0ff966f",
+    "word": "Ally",
+    "meaning": "Người ủng hộ (Ủng hộ nhóm thiểu số)",
+    "pos": "n",
+    "ipa": "/'ælaɪ/",
+    "example": "An ally can speak up when a colleague faces unfair treatment.",
+    "translation": "Người ủng hộ có thể lên tiếng khi đồng nghiệp bị đối xử bất công.",
+    "level": 900,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e6fb433e5583c210",
+    "word": "Analyze",
+    "meaning": "Phân tích",
+    "pos": "v",
+    "ipa": "",
+    "example": "We need to analyze the survey results before changing our service.",
+    "translation": "Chúng ta cần phân tích kết quả khảo sát trước khi thay đổi dịch vụ.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "analyze + N",
+        "meaning": "phân tích điều gì",
+        "example": "We need to analyze the survey results before changing our service.",
+        "translation": "Chúng ta cần phân tích kết quả khảo sát trước khi thay đổi dịch vụ."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e70be51292c2471e",
+    "word": "Announcement",
+    "meaning": "Thông báo",
+    "pos": "n",
+    "ipa": "/əˈnaʊnsmənt/",
+    "example": "The announcement explained when the new store would open.",
+    "translation": "Thông báo giải thích khi nào cửa hàng mới sẽ mở cửa.",
+    "level": 350,
+    "topic": "Giao tiếp",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e23deadd0698fcda",
+    "word": "Annual",
+    "meaning": "Hàng năm, liên quan đến một năm.",
+    "pos": "adj",
+    "ipa": "/ˈæn.ju.əl/",
+    "example": "Our annual staff meeting takes place every December.",
+    "translation": "Cuộc họp nhân viên thường niên diễn ra vào tháng Mười Hai hằng năm.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-97813d3c4c68fe5a",
+    "word": "Anxious",
+    "meaning": "Lo lắng, bồn chồn",
+    "pos": "adj",
+    "ipa": "/ˈæŋkʃəs/",
+    "example": "Several employees were anxious about the upcoming office relocation.",
+    "translation": "Một số nhân viên lo lắng về việc chuyển văn phòng sắp tới.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "anxious about + N",
+        "meaning": "lo lắng về điều gì",
+        "example": "Several employees were anxious about the upcoming office relocation.",
+        "translation": "Một số nhân viên lo lắng về việc chuyển văn phòng sắp tới."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-24ad543455617b48",
+    "word": "Anxious",
+    "meaning": "Lo lắng",
+    "pos": "adj",
+    "ipa": "/ˈæŋkʃəs/",
+    "example": "Several employees were anxious about the upcoming office relocation.",
+    "translation": "Một số nhân viên lo lắng về việc chuyển văn phòng sắp tới.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "anxious about + N",
+        "meaning": "lo lắng về điều gì",
+        "example": "Several employees were anxious about the upcoming office relocation.",
+        "translation": "Một số nhân viên lo lắng về việc chuyển văn phòng sắp tới."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-4f0239f63c45acb4",
+    "word": "Appeal",
+    "meaning": "Hấp dẫn, thu hút",
+    "pos": "v",
+    "ipa": "/əˈpiːl/",
+    "example": "The flexible schedule appeals to employees with young children.",
+    "translation": "Lịch làm việc linh hoạt thu hút những nhân viên có con nhỏ.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "appeal to + sb",
+        "meaning": "hấp dẫn hoặc thu hút ai",
+        "example": "The flexible schedule appeals to employees with young children.",
+        "translation": "Lịch làm việc linh hoạt thu hút những nhân viên có con nhỏ."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-d642f897ff3c4bf6",
+    "word": "Applicant",
+    "meaning": "Người nộp đơn xin việc",
+    "pos": "n",
+    "ipa": "/ˈæp lɪ kənt/",
+    "example": "Each applicant must submit a resume and two references.",
+    "translation": "Mỗi ứng viên phải nộp sơ yếu lý lịch và thông tin hai người tham chiếu.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-d91e091f8effc4bd",
+    "word": "Applicant",
+    "meaning": "Ứng viên",
+    "pos": "n",
+    "ipa": "/ˈæplɪkənt/",
+    "example": "Each applicant must submit a resume and two references.",
+    "translation": "Mỗi ứng viên phải nộp sơ yếu lý lịch và thông tin hai người tham chiếu.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-ca0aa69f8851203c",
+    "word": "Apply",
+    "meaning": "nộp đơn, ứng tuyển",
+    "pos": "v",
+    "ipa": "/ə'plai/",
+    "example": "You can apply for the position through our recruitment website.",
+    "translation": "Bạn có thể ứng tuyển vị trí này qua trang tuyển dụng của chúng tôi.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [
+      {
+        "form": "apply for + N",
+        "meaning": "nộp đơn xin việc hoặc xin thứ gì",
+        "example": "You can apply for the position through our recruitment website.",
+        "translation": "Bạn có thể ứng tuyển vị trí này qua trang tuyển dụng của chúng tôi."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9ba7c5ca8f3a80a2",
+    "word": "Apply",
+    "meaning": "nộp đơn, ứng tuyển",
+    "pos": "v",
+    "ipa": "/əˈplaɪ/",
+    "example": "You can apply for the position through our recruitment website.",
+    "translation": "Bạn có thể ứng tuyển vị trí này qua trang tuyển dụng của chúng tôi.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [
+      {
+        "form": "apply for + N",
+        "meaning": "nộp đơn xin việc hoặc xin thứ gì",
+        "example": "You can apply for the position through our recruitment website.",
+        "translation": "Bạn có thể ứng tuyển vị trí này qua trang tuyển dụng của chúng tôi."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-cfd11aa981c4142d",
+    "word": "Appointment",
+    "meaning": "Cuộc hẹn",
+    "pos": "n",
+    "ipa": "/əˈpɔɪnt.mənt/",
+    "example": "I have an appointment with the bank manager tomorrow morning.",
+    "translation": "Tôi có cuộc hẹn với quản lý ngân hàng vào sáng mai.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-4e9e777b0a9f3c9d",
+    "word": "Appreciate",
+    "meaning": "Đánh giá cao, trân trọng",
+    "pos": "v",
+    "ipa": "/əˈpriːʃɪeɪt/",
+    "example": "We appreciate your patience while we process your request.",
+    "translation": "Chúng tôi trân trọng sự kiên nhẫn của bạn trong lúc xử lý yêu cầu.",
+    "level": 550,
+    "topic": "Giao tiếp",
+    "patterns": [
+      {
+        "form": "appreciate + N/V-ing",
+        "meaning": "trân trọng điều gì hoặc việc làm gì",
+        "example": "We appreciate your patience while we process your request.",
+        "translation": "Chúng tôi trân trọng sự kiên nhẫn của bạn trong lúc xử lý yêu cầu."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-c8848e20aa494c6a",
+    "word": "Apprehensive",
+    "meaning": "Lo sợ",
+    "pos": "adj",
+    "ipa": "/ˌæprɪˈhensɪv/",
+    "example": "She felt apprehensive about presenting her proposal to the directors.",
+    "translation": "Cô ấy lo ngại về việc trình bày đề xuất trước các giám đốc.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "apprehensive about + N/V-ing",
+        "meaning": "lo ngại về điều gì hoặc việc làm gì",
+        "example": "She felt apprehensive about presenting her proposal to the directors.",
+        "translation": "Cô ấy lo ngại về việc trình bày đề xuất trước các giám đốc."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-ca1eab38f6dc55f7",
+    "word": "Apprentice",
+    "meaning": "Người mới học nghề",
+    "pos": "n",
+    "ipa": "/əˈprentɪs/",
+    "example": "The apprentice works alongside an experienced technician during the training period.",
+    "translation": "Người học việc làm cùng một kỹ thuật viên giàu kinh nghiệm trong thời gian đào tạo.",
+    "level": 750,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-c3c2815cbfeed6f5",
+    "word": "Approach",
+    "meaning": "Tiếp cận",
+    "pos": "v",
+    "ipa": "/əˈproʊtʃ/",
+    "example": "Please approach the reception desk if you need further assistance.",
+    "translation": "Vui lòng đến quầy lễ tân nếu bạn cần được hỗ trợ thêm.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "approach + N",
+        "meaning": "đến gần hoặc tiếp cận ai, nơi nào",
+        "example": "Please approach the reception desk if you need further assistance.",
+        "translation": "Vui lòng đến quầy lễ tân nếu bạn cần được hỗ trợ thêm."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-fdd89369dd48f212",
+    "word": "Approval",
+    "meaning": "Sự phê duyệt",
+    "pos": "n",
+    "ipa": "/əˈpruːvəl/",
+    "example": "We cannot begin construction without written approval from the council.",
+    "translation": "Chúng tôi không thể khởi công nếu chưa có sự phê duyệt bằng văn bản của hội đồng.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-836237932093f7cb",
+    "word": "be shaking hands",
+    "meaning": "đang bắt tay",
+    "pos": "verb phrase",
+    "ipa": "",
+    "example": "The two managers are shaking hands after signing the agreement.",
+    "translation": "Hai quản lý đang bắt tay sau khi ký thỏa thuận.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-3703e807c09b791e",
+    "word": "be sitting on a bench",
+    "meaning": "đang ngồi trên ghế dài",
+    "pos": "verb phrase",
+    "ipa": "",
+    "example": "Several passengers are sitting on a bench near the entrance.",
+    "translation": "Một số hành khách đang ngồi trên ghế dài gần lối vào.",
+    "level": 350,
+    "topic": "Giao thông",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-cc487474a1ef6b1d",
+    "word": "Arrival",
+    "meaning": "Sự đến nơi",
+    "pos": "n",
+    "ipa": "/əˈraɪvəl/",
+    "example": "Please notify reception of your expected arrival time.",
+    "translation": "Vui lòng báo cho lễ tân thời gian đến dự kiến của bạn.",
+    "level": 350,
+    "topic": "Du lịch",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-b406dd81d3779dca",
+    "word": "Arrive",
+    "meaning": "Đến",
+    "pos": "v",
+    "ipa": "/əˈraɪv/",
+    "example": "The delivery truck usually arrives at the warehouse before noon.",
+    "translation": "Xe giao hàng thường đến kho trước buổi trưa.",
+    "level": 350,
+    "topic": "Giao thông",
+    "patterns": [
+      {
+        "form": "arrive at + place",
+        "meaning": "đến một địa điểm cụ thể",
+        "example": "The delivery truck usually arrives at the warehouse before noon.",
+        "translation": "Xe giao hàng thường đến kho trước buổi trưa."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-95063e2c1a25f9e0",
+    "word": "as needed",
+    "meaning": "khi cần thiết",
+    "pos": "phrase",
+    "ipa": "/æz ˈniːdɪd/",
+    "example": "You may contact our support team as needed during the installation.",
+    "translation": "Bạn có thể liên hệ nhóm hỗ trợ khi cần trong quá trình cài đặt.",
+    "level": 550,
+    "topic": "Giao tiếp",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-cd030d11bcf14e7b",
+    "word": "Ascertain",
+    "meaning": "Xác định chắc chắn, làm rõ",
+    "pos": "v",
+    "ipa": "/ˌæsərˈteɪn/",
+    "example": "Please ascertain whether the customer has received the replacement item.",
+    "translation": "Vui lòng xác minh xem khách hàng đã nhận được sản phẩm thay thế chưa.",
+    "level": 900,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "ascertain whether + clause",
+        "meaning": "xác minh xem liệu điều gì có đúng không",
+        "example": "Please ascertain whether the customer has received the replacement item.",
+        "translation": "Vui lòng xác minh xem khách hàng đã nhận được sản phẩm thay thế chưa."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-db119c9a41bc11d3",
+    "word": "Aspect",
+    "meaning": "khía cạnh, phương diện",
+    "pos": "n",
+    "ipa": "/ˈæspekt/",
+    "example": "Cost is only one aspect of the proposed office expansion.",
+    "translation": "Chi phí chỉ là một khía cạnh của đề xuất mở rộng văn phòng.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-aafb84751889a2ec",
+    "word": "Assemble",
+    "meaning": "Lắp ráp, tập hợp",
+    "pos": "v",
+    "ipa": "/əˈsembəl/",
+    "example": "The technicians assembled the new equipment before testing it.",
+    "translation": "Các kỹ thuật viên đã lắp ráp thiết bị mới trước khi kiểm tra.",
+    "level": 550,
+    "topic": "Công nghệ",
+    "patterns": [
+      {
+        "form": "assemble + N",
+        "meaning": "lắp ráp hoặc tập hợp thứ gì",
+        "example": "The technicians assembled the new equipment before testing it.",
+        "translation": "Các kỹ thuật viên đã lắp ráp thiết bị mới trước khi kiểm tra."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-f2171d3397b9f136",
+    "word": "Asset",
+    "meaning": "Tài sản (Tài sản có giá trị)",
+    "pos": "n",
+    "ipa": "/'æsɛt/",
+    "example": "Experienced employees are a valuable asset to any company.",
+    "translation": "Nhân viên giàu kinh nghiệm là tài sản quý đối với mọi công ty.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-8f7188a40559f675",
+    "word": "Asset",
+    "meaning": "Tài sản, nguồn lực",
+    "pos": "n",
+    "ipa": "/ˈæset/",
+    "example": "Experienced employees are a valuable asset to any company.",
+    "translation": "Nhân viên giàu kinh nghiệm là tài sản quý đối với mọi công ty.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-370df7dcdcdde65a",
+    "word": "Assist",
+    "meaning": "Hỗ trợ",
+    "pos": "v",
+    "ipa": "/əˈsɪst/",
+    "example": "Our team will assist you with the software installation.",
+    "translation": "Nhóm chúng tôi sẽ hỗ trợ bạn trong việc cài đặt phần mềm.",
+    "level": 550,
+    "topic": "Công nghệ",
+    "patterns": [
+      {
+        "form": "assist + sb + with + N",
+        "meaning": "hỗ trợ ai về việc gì",
+        "example": "Our team will assist you with the software installation.",
+        "translation": "Nhóm chúng tôi sẽ hỗ trợ bạn trong việc cài đặt phần mềm."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-a97dc66e4d1d2e11",
+    "word": "associate",
+    "meaning": "đồng nghiệp, cộng sự",
+    "pos": "n",
+    "ipa": "",
+    "example": "My associates helped me prepare the presentation for our client.",
+    "translation": "Các đồng nghiệp giúp tôi chuẩn bị bài thuyết trình cho khách hàng.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-3c1b75532c0240d1",
+    "word": "Association",
+    "meaning": "Liên hiệp, sự liên kết",
+    "pos": "n",
+    "ipa": "/əˌsoʊsiˈeɪʃən/",
+    "example": "The trade association provides useful advice to small business owners.",
+    "translation": "Hiệp hội thương mại cung cấp lời khuyên hữu ích cho chủ doanh nghiệp nhỏ.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-47015b41ee02fbf2",
+    "word": "Assume",
+    "meaning": "Giả định, đảm nhận",
+    "pos": "v",
+    "ipa": "/əˈsuːm/",
+    "example": "She will assume responsibility for the department next month.",
+    "translation": "Cô ấy sẽ đảm nhận trách nhiệm điều hành bộ phận vào tháng tới.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "assume responsibility for + N",
+        "meaning": "đảm nhận trách nhiệm về điều gì",
+        "example": "She will assume responsibility for the department next month.",
+        "translation": "Cô ấy sẽ đảm nhận trách nhiệm điều hành bộ phận vào tháng tới."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-b0701eb39708a021",
+    "word": "Assurance",
+    "meaning": "sự cam đoan, bảo đảm",
+    "pos": "n",
+    "ipa": "",
+    "example": "We received assurance that the repairs would be completed on time.",
+    "translation": "Chúng tôi nhận được cam kết rằng việc sửa chữa sẽ hoàn thành đúng hạn.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9274717a7ba3add9",
+    "word": "Assurance",
+    "meaning": "Sự bảo đảm, sự cam kết",
+    "pos": "n",
+    "ipa": "/əˈʃʊərəns/",
+    "example": "We received assurance that the repairs would be completed on time.",
+    "translation": "Chúng tôi nhận được cam kết rằng việc sửa chữa sẽ hoàn thành đúng hạn.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-ba52bbe5881ba3ab",
+    "word": "Attachment",
+    "meaning": "Tài liệu đính kèm",
+    "pos": "n",
+    "ipa": "/əˈtætʃ mənt/",
+    "example": "Please open the attachment before responding to this email.",
+    "translation": "Vui lòng mở tệp đính kèm trước khi trả lời email này.",
+    "level": 350,
+    "topic": "Công nghệ",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-effd1b77f098c75b",
+    "word": "Attain",
+    "meaning": "Đạt được",
+    "pos": "v",
+    "ipa": "/əˈteɪn/",
+    "example": "The company hopes to attain its long-term environmental goals.",
+    "translation": "Công ty hy vọng đạt được các mục tiêu môi trường dài hạn.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "attain + N",
+        "meaning": "đạt được mục tiêu hoặc trình độ",
+        "example": "The company hopes to attain its long-term environmental goals.",
+        "translation": "Công ty hy vọng đạt được các mục tiêu môi trường dài hạn."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-b5837cd0c5cfc89d",
+    "word": "Attend",
+    "meaning": "Tham dự, tham gia",
+    "pos": "v",
+    "ipa": "/əˈtend/",
+    "example": "All new employees must attend the safety training session.",
+    "translation": "Mọi nhân viên mới phải tham dự buổi đào tạo an toàn.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "attend + N",
+        "meaning": "tham dự sự kiện hoặc buổi học",
+        "example": "All new employees must attend the safety training session.",
+        "translation": "Mọi nhân viên mới phải tham dự buổi đào tạo an toàn."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-d5b5e5d8b9b13519",
+    "word": "Attendee",
+    "meaning": "Người tham dự",
+    "pos": "n",
+    "ipa": "/ˌætenˈdiː/",
+    "example": "Every attendee will receive a name badge at the entrance.",
+    "translation": "Mỗi người tham dự sẽ nhận thẻ tên tại lối vào.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-3eddd2cc9a0c926a",
+    "word": "Attitude",
+    "meaning": "Thái độ, tư thế",
+    "pos": "n",
+    "ipa": "/ˈætɪˌtud/",
+    "example": "Her positive attitude helped the team overcome a difficult week.",
+    "translation": "Thái độ tích cực của cô ấy giúp nhóm vượt qua một tuần khó khăn.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e80a3fe7bb60a09b",
+    "word": "Attract",
+    "meaning": "Hấp dẫn, lôi cuốn, thu hút",
+    "pos": "v",
+    "ipa": "/ə'trækt/",
+    "example": "The new exhibition attracted visitors from many nearby towns.",
+    "translation": "Triển lãm mới thu hút khách tham quan từ nhiều thị trấn lân cận.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "attract + N",
+        "meaning": "thu hút ai hoặc điều gì",
+        "example": "The new exhibition attracted visitors from many nearby towns.",
+        "translation": "Triển lãm mới thu hút khách tham quan từ nhiều thị trấn lân cận."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-4c1bbc9298adadb6",
+    "word": "Attract",
+    "meaning": "Thu hút",
+    "pos": "v",
+    "ipa": "/əˈtrækt/",
+    "example": "The new exhibition attracted visitors from many nearby towns.",
+    "translation": "Triển lãm mới thu hút khách tham quan từ nhiều thị trấn lân cận.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "attract + N",
+        "meaning": "thu hút ai hoặc điều gì",
+        "example": "The new exhibition attracted visitors from many nearby towns.",
+        "translation": "Triển lãm mới thu hút khách tham quan từ nhiều thị trấn lân cận."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-b5f7ec507e587231",
+    "word": "Audience",
+    "meaning": "Khán giả",
+    "pos": "n",
+    "ipa": "/ˈɔːdiəns/",
+    "example": "The speaker invited questions from the audience after the presentation.",
+    "translation": "Diễn giả mời khán giả đặt câu hỏi sau bài thuyết trình.",
+    "level": 350,
+    "topic": "Giao tiếp",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-a3a423813c8036e8",
+    "word": "Audit",
+    "meaning": "Kiểm toán (Kiểm tra hồ sơ tài chính)",
+    "pos": "n",
+    "ipa": "/'ɔːdɪt/",
+    "example": "An independent firm will conduct the annual financial audit.",
+    "translation": "Một đơn vị độc lập sẽ tiến hành kiểm toán tài chính hằng năm.",
+    "level": 750,
+    "topic": "Tài chính",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-d5c9bda48d0f0f86",
+    "word": "Audit",
+    "meaning": "Kiểm toán",
+    "pos": "n",
+    "ipa": "/ˈɔːdɪt/",
+    "example": "An independent firm will conduct the annual financial audit.",
+    "translation": "Một đơn vị độc lập sẽ tiến hành kiểm toán tài chính hằng năm.",
+    "level": 750,
+    "topic": "Tài chính",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-4cfcaf4c10364e03",
+    "word": "Automatic",
+    "meaning": "Tự động",
+    "pos": "adj",
+    "ipa": "/ˌɔːtəˈmætɪk/",
+    "example": "The automatic doors open when someone approaches the entrance.",
+    "translation": "Cửa tự động mở ra khi có người đến gần lối vào.",
+    "level": 350,
+    "topic": "Công nghệ",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-b0c241eeb3efa690",
+    "word": "Avoid",
+    "meaning": "Tránh",
+    "pos": "v",
+    "ipa": "/əˈvɔɪd/",
+    "example": "Please avoid sharing your password with other employees.",
+    "translation": "Vui lòng tránh chia sẻ mật khẩu của bạn với nhân viên khác.",
+    "level": 350,
+    "topic": "Công nghệ",
+    "patterns": [
+      {
+        "form": "avoid + V-ing",
+        "meaning": "tránh làm gì",
+        "example": "Please avoid sharing your password with other employees.",
+        "translation": "Vui lòng tránh chia sẻ mật khẩu của bạn với nhân viên khác."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-c502712f5ab909bc",
+    "word": "Avoid",
+    "meaning": "Tránh, né tránh",
+    "pos": "v",
+    "ipa": "/əˈvɔɪd/",
+    "example": "Please avoid sharing your password with other employees.",
+    "translation": "Vui lòng tránh chia sẻ mật khẩu của bạn với nhân viên khác.",
+    "level": 350,
+    "topic": "Công nghệ",
+    "patterns": [
+      {
+        "form": "avoid + V-ing",
+        "meaning": "tránh làm gì",
+        "example": "Please avoid sharing your password with other employees.",
+        "translation": "Vui lòng tránh chia sẻ mật khẩu của bạn với nhân viên khác."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-6e6547a237cbb505",
+    "word": "Award",
+    "meaning": "Giải thưởng, phần thưởng",
+    "pos": "n",
+    "ipa": "/əˈwɔːd/",
+    "example": "She received an award for outstanding customer service.",
+    "translation": "Cô ấy nhận được giải thưởng về dịch vụ khách hàng xuất sắc.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9a00956992d0c991",
+    "word": "Awe-inspiring",
+    "meaning": "Gây ấn tượng sâu sắc",
+    "pos": "adj",
+    "ipa": "/ˈɔːɪnˌspaɪərɪŋ/",
+    "example": "The mountain scenery was truly awe-inspiring at sunrise.",
+    "translation": "Khung cảnh núi non thực sự gây choáng ngợp vào lúc bình minh.",
+    "level": 900,
+    "topic": "Du lịch",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-ed838c1d7e780979",
+    "word": "Background",
+    "meaning": "Kinh nghiệm",
+    "pos": "n",
+    "ipa": "/ˈbækˌgraʊnd/",
+    "example": "His background in accounting is useful for this management role.",
+    "translation": "Kinh nghiệm kế toán của anh ấy hữu ích cho vai trò quản lý này.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-badd9ce5bdc6fe8f",
+    "word": "Background",
+    "meaning": "Quá trình làm việc, kinh nghiệm",
+    "pos": "n",
+    "ipa": "/'bækgraund/",
+    "example": "His background in accounting is useful for this management role.",
+    "translation": "Kinh nghiệm kế toán của anh ấy hữu ích cho vai trò quản lý này.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-c76c36661a852bd5",
+    "word": "Background",
+    "meaning": "Lịch sử, bối cảnh",
+    "pos": "n",
+    "ipa": "/ˈbækɡraʊnd/",
+    "example": "His background in accounting is useful for this management role.",
+    "translation": "Kinh nghiệm kế toán của anh ấy hữu ích cho vai trò quản lý này.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-c447c85a84c0f0db",
+    "word": "Balance",
+    "meaning": "Sự cân bằng",
+    "pos": "n",
+    "ipa": "/ˈbæləns/",
+    "example": "A healthy balance between work and rest improves productivity.",
+    "translation": "Sự cân bằng lành mạnh giữa công việc và nghỉ ngơi giúp tăng năng suất.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-ce65b2a719e5fa64",
+    "word": "Bargain",
+    "meaning": "Mặc cả, thương lượng",
+    "pos": "v",
+    "ipa": "/ˈbɑːrɡɪn/",
+    "example": "We bargained with the supplier over the price of the equipment.",
+    "translation": "Chúng tôi thương lượng với nhà cung cấp về giá thiết bị.",
+    "level": 750,
+    "topic": "Mua sắm",
+    "patterns": [
+      {
+        "form": "bargain with + sb + over + N",
+        "meaning": "thương lượng với ai về điều gì",
+        "example": "We bargained with the supplier over the price of the equipment.",
+        "translation": "Chúng tôi thương lượng với nhà cung cấp về giá thiết bị."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-cf2c4fdecdfc1d98",
+    "word": "Barren",
+    "meaning": "Cằn cỗi, không màu mỡ",
+    "pos": "adj",
+    "ipa": "/ˈbærən/",
+    "example": "Very few plants can survive in this barren soil.",
+    "translation": "Rất ít loài cây có thể sống trong loại đất cằn cỗi này.",
+    "level": 750,
+    "topic": "Đời sống",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-4d448a0cd20c7d9a",
+    "word": "basic",
+    "meaning": "cơ bản",
+    "pos": "adj",
+    "ipa": "/ˈbeɪsɪk/",
+    "example": "The course covers basic computer skills for office work.",
+    "translation": "Khóa học bao gồm kỹ năng máy tính cơ bản dành cho công việc văn phòng.",
+    "level": 350,
+    "topic": "Học tập",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-c1a1123e55bacc2a",
+    "word": "Basis",
+    "meaning": "Cơ sở, nền tảng",
+    "pos": "n",
+    "ipa": "/ˈbeɪsɪs/",
+    "example": "The figures provide a useful basis for next year's budget.",
+    "translation": "Các số liệu tạo cơ sở hữu ích cho ngân sách năm sau.",
+    "level": 550,
+    "topic": "Tài chính",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-8b2ff2aa353905ca",
+    "word": "be arranged in rows",
+    "meaning": "được sắp xếp thành hàng",
+    "pos": "verb phrase",
+    "ipa": "",
+    "example": "The chairs are arranged in rows facing the stage.",
+    "translation": "Các ghế được xếp thành hàng hướng về sân khấu.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-8a500e7108e3b3f9",
+    "word": "Be aware of",
+    "meaning": "Nhận thức về, ý thức về",
+    "pos": "adj phrase",
+    "ipa": "/bi əˈweər ʌv/",
+    "example": "Please be aware of the changes to our opening hours.",
+    "translation": "Vui lòng lưu ý những thay đổi về giờ mở cửa của chúng tôi.",
+    "level": 550,
+    "topic": "Giao tiếp",
+    "patterns": [
+      {
+        "form": "be aware of + N",
+        "meaning": "nhận thức hoặc biết về điều gì",
+        "example": "Please be aware of the changes to our opening hours.",
+        "translation": "Vui lòng lưu ý những thay đổi về giờ mở cửa của chúng tôi."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-ed04a5acecf67892",
+    "word": "Be exposed to",
+    "meaning": "Được tiếp xúc với",
+    "pos": "verb phrase",
+    "ipa": "/bi ɪkˈspoʊzd tuː/",
+    "example": "Workers may be exposed to loud noise in the factory.",
+    "translation": "Công nhân có thể tiếp xúc với tiếng ồn lớn trong nhà máy.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "be exposed to + N",
+        "meaning": "bị hoặc được tiếp xúc với điều gì",
+        "example": "Workers may be exposed to loud noise in the factory.",
+        "translation": "Công nhân có thể tiếp xúc với tiếng ồn lớn trong nhà máy."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e2ac6aaefbfd01ac",
+    "word": "be filled with people",
+    "meaning": "được lấp đầy bởi người",
+    "pos": "verb phrase",
+    "ipa": "",
+    "example": "The conference hall is filled with people waiting for the presentation.",
+    "translation": "Hội trường chật kín người đang chờ bài thuyết trình.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-5ff885957a00bd35",
+    "word": "be good for",
+    "meaning": "tốt cho …",
+    "pos": "adj phrase",
+    "ipa": "",
+    "example": "A short walk can be good for your concentration.",
+    "translation": "Một cuộc đi bộ ngắn có thể tốt cho khả năng tập trung của bạn.",
+    "level": 350,
+    "topic": "Sức khỏe",
+    "patterns": [
+      {
+        "form": "be good for + N",
+        "meaning": "có lợi cho điều gì",
+        "example": "A short walk can be good for your concentration.",
+        "translation": "Một cuộc đi bộ ngắn có thể tốt cho khả năng tập trung của bạn."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-8df54d9594f5ac4e",
+    "word": "Be in charge of",
+    "meaning": "Chịu trách nhiệm, quản lý",
+    "pos": "phrase",
+    "ipa": "/bi ɪn tʃɑːrdʒ əv/",
+    "example": "She is in charge of organizing the annual conference.",
+    "translation": "Cô ấy chịu trách nhiệm tổ chức hội nghị thường niên.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "be in charge of + N/V-ing",
+        "meaning": "chịu trách nhiệm về việc gì",
+        "example": "She is in charge of organizing the annual conference.",
+        "translation": "Cô ấy chịu trách nhiệm tổ chức hội nghị thường niên."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-a16d26bdcb2f4125",
+    "word": "Be ready for",
+    "meaning": "Chuẩn bị sẵn sàng cho",
+    "pos": "adj phrase",
+    "ipa": "/ˈrɛd i/",
+    "example": "We are ready for the inspection scheduled for tomorrow morning.",
+    "translation": "Chúng tôi đã sẵn sàng cho cuộc kiểm tra được lên lịch vào sáng mai.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "be ready for + N",
+        "meaning": "sẵn sàng cho điều gì",
+        "example": "We are ready for the inspection scheduled for tomorrow morning.",
+        "translation": "Chúng tôi đã sẵn sàng cho cuộc kiểm tra được lên lịch vào sáng mai."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-1855b17e5bc65f22",
+    "word": "Be ready for",
+    "meaning": "Sẵn sàng cho",
+    "pos": "adj phrase",
+    "ipa": "/bi ˈredi fɔr/",
+    "example": "We are ready for the inspection scheduled for tomorrow morning.",
+    "translation": "Chúng tôi đã sẵn sàng cho cuộc kiểm tra được lên lịch vào sáng mai.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "be ready for + N",
+        "meaning": "sẵn sàng cho điều gì",
+        "example": "We are ready for the inspection scheduled for tomorrow morning.",
+        "translation": "Chúng tôi đã sẵn sàng cho cuộc kiểm tra được lên lịch vào sáng mai."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e46ca6388d3cb12b",
+    "word": "Be ready for",
+    "meaning": "Sẵn sàng cho, chuẩn bị cho",
+    "pos": "adj phrase",
+    "ipa": "/bi ˈredi fɔr/",
+    "example": "We are ready for the inspection scheduled for tomorrow morning.",
+    "translation": "Chúng tôi đã sẵn sàng cho cuộc kiểm tra được lên lịch vào sáng mai.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "be ready for + N",
+        "meaning": "sẵn sàng cho điều gì",
+        "example": "We are ready for the inspection scheduled for tomorrow morning.",
+        "translation": "Chúng tôi đã sẵn sàng cho cuộc kiểm tra được lên lịch vào sáng mai."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-618d17ac82debc7a",
+    "word": "be stacked on the table",
+    "meaning": "được xếp chồng lên bàn",
+    "pos": "verb phrase",
+    "ipa": "",
+    "example": "Several folders are stacked on the table beside the printer.",
+    "translation": "Một số tập hồ sơ được xếp chồng trên bàn cạnh máy in.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-3a43a45f167bd0d3",
+    "word": "Bear",
+    "meaning": "Chịu đựng, mang theo",
+    "pos": "v",
+    "ipa": "/beər/",
+    "example": "She could not bear the noise during the meeting.",
+    "translation": "Cô ấy không chịu được tiếng ồn trong cuộc họp.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "bear + N",
+        "meaning": "chịu đựng hoặc gánh chịu điều gì",
+        "example": "She could not bear the noise during the meeting.",
+        "translation": "Cô ấy không chịu được tiếng ồn trong cuộc họp."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-email-f5afa15392062db9",
+    "word": "because I'm …",
+    "meaning": "bởi vì tôi đang hoặc là…",
+    "pos": "expression",
+    "ipa": "",
+    "example": "I need a short break because I'm feeling tired.",
+    "translation": "Tôi cần nghỉ ngắn vì đang cảm thấy mệt.",
+    "level": 350,
+    "topic": "Giao tiếp",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-email-27557ac03750b727",
+    "word": "because of this",
+    "meaning": "vì điều này",
+    "pos": "expression",
+    "ipa": "",
+    "example": "The roads are flooded, and because of this, deliveries are delayed.",
+    "translation": "Đường bị ngập và vì điều này, việc giao hàng bị chậm.",
+    "level": 550,
+    "topic": "Giao tiếp",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9aa39e623c4d2ce7",
+    "word": "Beforehand",
+    "meaning": "Trước, trước khi",
+    "pos": "adv",
+    "ipa": "/bɪˈfɔːrhænd/",
+    "example": "Please read the instructions beforehand to save time during training.",
+    "translation": "Vui lòng đọc hướng dẫn trước để tiết kiệm thời gian trong buổi đào tạo.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e4c51f788bd68bbb",
+    "word": "Behavior",
+    "meaning": "Hành vi, cư xử",
+    "pos": "n",
+    "ipa": "/bɪˈheɪvjər/",
+    "example": "Professional behavior is expected from everyone attending the conference.",
+    "translation": "Mọi người tham dự hội nghị được kỳ vọng có cách cư xử chuyên nghiệp.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-527914cbbc4d9b77",
+    "word": "Belonging",
+    "meaning": "Cảm giác thuộc về",
+    "pos": "n",
+    "ipa": "/bɪˈlɔːŋɪŋ/",
+    "example": "Team activities help new employees develop a sense of belonging.",
+    "translation": "Hoạt động nhóm giúp nhân viên mới hình thành cảm giác thuộc về tập thể.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-3aea0d1f07975ab1",
+    "word": "Benefit",
+    "meaning": "lợi ích, phúc lợi",
+    "pos": "n",
+    "ipa": "/’benifit/",
+    "example": "The company offers benefits that include medical insurance and paid leave.",
+    "translation": "Công ty cung cấp phúc lợi gồm bảo hiểm y tế và nghỉ phép có lương.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9f4ec2a1d10dcbc4",
+    "word": "Benefit",
+    "meaning": "lợi ích, phúc lợi",
+    "pos": "n",
+    "ipa": "/ˈbenɪfɪt/",
+    "example": "The company offers benefits that include medical insurance and paid leave.",
+    "translation": "Công ty cung cấp phúc lợi gồm bảo hiểm y tế và nghỉ phép có lương.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-d7f5a7434d5faadf",
+    "word": "benefit",
+    "meaning": "lợi ích, phúc lợi",
+    "pos": "n",
+    "ipa": "/ˈbenɪfɪts/",
+    "example": "Our employee benefits include health insurance and flexible working hours.",
+    "translation": "Phúc lợi dành cho nhân viên gồm bảo hiểm sức khỏe và giờ làm linh hoạt.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-7c370c2f685d8cfe",
+    "word": "Beta Testing",
+    "meaning": "Thử nghiệm Beta (Thử nghiệm diện rộng trước khi ra mắt)",
+    "pos": "noun phrase",
+    "ipa": "/'beɪtə 'tɛstɪŋ/",
+    "example": "Beta testing helps us find problems before releasing the software.",
+    "translation": "Thử nghiệm beta giúp chúng tôi phát hiện vấn đề trước khi phát hành phần mềm.",
+    "level": 750,
+    "topic": "Công nghệ",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-b7cd8939d991ab6c",
+    "word": "Beverage",
+    "meaning": "Đồ uống",
+    "pos": "n",
+    "ipa": "/ˈbevərɪdʒ/",
+    "example": "Complimentary beverages are available in the hotel lobby.",
+    "translation": "Đồ uống miễn phí được phục vụ tại sảnh khách sạn.",
+    "level": 550,
+    "topic": "Du lịch",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-18a8574e28d251ad",
+    "word": "Binding",
+    "meaning": "Ràng buộc (pháp lý)",
+    "pos": "adj",
+    "ipa": "/ˈbaɪndɪŋ/",
+    "example": "The signed agreement is legally binding on both parties.",
+    "translation": "Thỏa thuận đã ký có giá trị ràng buộc pháp lý với cả hai bên.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "binding on + N",
+        "meaning": "có hiệu lực ràng buộc đối với ai",
+        "example": "The signed agreement is legally binding on both parties.",
+        "translation": "Thỏa thuận đã ký có giá trị ràng buộc pháp lý với cả hai bên."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-915cfe6cb469956c",
+    "word": "Blanket",
+    "meaning": "Cái chăn mỏng",
+    "pos": "n",
+    "ipa": "/ˈblæŋkɪt/",
+    "example": "An extra blanket is stored in the bedroom closet.",
+    "translation": "Một chiếc chăn dự phòng được cất trong tủ phòng ngủ.",
+    "level": 350,
+    "topic": "Đời sống",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-48307c12f4e0dde8",
+    "word": "Board",
+    "meaning": "Bảng",
+    "pos": "n",
+    "ipa": "/bɔːrd/",
+    "example": "Please check the notice board for changes to the schedule.",
+    "translation": "Vui lòng xem bảng thông báo để biết thay đổi trong lịch trình.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-ef1d44a9a222b02b",
+    "word": "Boarding pass",
+    "meaning": "Thẻ lên máy bay",
+    "pos": "noun phrase",
+    "ipa": "/ˈbɔːrdɪŋ pæs/",
+    "example": "Have your boarding pass ready before you reach the gate.",
+    "translation": "Hãy chuẩn bị sẵn thẻ lên máy bay trước khi đến cửa ra máy bay.",
+    "level": 350,
+    "topic": "Du lịch",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-135908f9f0aa3ad5",
+    "word": "Borrow",
+    "meaning": "Mượn, vay mượn",
+    "pos": "v",
+    "ipa": "/ˈbɒroʊ/",
+    "example": "May I borrow your calculator until the meeting ends?",
+    "translation": "Tôi có thể mượn máy tính của bạn đến khi cuộc họp kết thúc không?",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "borrow + N + from + sb",
+        "meaning": "mượn thứ gì từ ai",
+        "example": "May I borrow your calculator until the meeting ends?",
+        "translation": "Tôi có thể mượn máy tính của bạn đến khi cuộc họp kết thúc không?"
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-1a041b9b53cba619",
+    "word": "Bottleneck",
+    "meaning": "Nút thắt cổ chai (Điểm cản trở luồng công việc)",
+    "pos": "n",
+    "ipa": "/'bɒtəlˌnɛk/",
+    "example": "The slow approval process created a bottleneck in production.",
+    "translation": "Quy trình phê duyệt chậm tạo ra điểm nghẽn trong sản xuất.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-8eff485b550303ca",
+    "word": "Brand",
+    "meaning": "Thương hiệu, nhãn hiệu",
+    "pos": "n",
+    "ipa": "/brænd/",
+    "example": "Customers trust a brand that consistently delivers good service.",
+    "translation": "Khách hàng tin tưởng thương hiệu luôn cung cấp dịch vụ tốt.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-bae0a6533689e56a",
+    "word": "Brand",
+    "meaning": "Thương hiệu",
+    "pos": "n",
+    "ipa": "/brænd/",
+    "example": "Customers trust a brand that consistently delivers good service.",
+    "translation": "Khách hàng tin tưởng thương hiệu luôn cung cấp dịch vụ tốt.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-bca0488f14851c2e",
+    "word": "Brand acceptability",
+    "meaning": "mức độ chấp nhận thương hiệu",
+    "pos": "noun phrase",
+    "ipa": "",
+    "example": "The survey measures brand acceptability among potential customers.",
+    "translation": "Khảo sát đo mức độ chấp nhận thương hiệu ở khách hàng tiềm năng.",
+    "level": 900,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-24a889c1a171ebbe",
+    "word": "Brand awareness",
+    "meaning": "mức độ nhận biết thương hiệu",
+    "pos": "noun phrase",
+    "ipa": "",
+    "example": "The campaign aims to increase brand awareness among younger customers.",
+    "translation": "Chiến dịch nhằm tăng mức độ nhận biết thương hiệu ở khách hàng trẻ.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-fb404297ed7aac05",
+    "word": "Breach",
+    "meaning": "sự vi phạm",
+    "pos": "n",
+    "ipa": "/briːtʃ/",
+    "example": "Sharing confidential files may constitute a breach of contract.",
+    "translation": "Chia sẻ tệp bảo mật có thể cấu thành hành vi vi phạm hợp đồng.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9548b01f245c2f4e",
+    "word": "Break",
+    "meaning": "Giải lao",
+    "pos": "n",
+    "ipa": "/breɪk/",
+    "example": "Let's take a short break before the next presentation.",
+    "translation": "Chúng ta nghỉ giải lao ngắn trước bài thuyết trình tiếp theo nhé.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-764d50fd0ad5189e",
+    "word": "Breathtaking",
+    "meaning": "ngoạn mục, đẹp đến choáng ngợp",
+    "pos": "adj",
+    "ipa": "/ˈbreθˌteɪkɪŋ/",
+    "example": "The rooftop restaurant offers a breathtaking view of the city.",
+    "translation": "Nhà hàng trên sân thượng có tầm nhìn ngoạn mục ra thành phố.",
+    "level": 750,
+    "topic": "Du lịch",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-33b74df6efb363d6",
+    "word": "Bring in",
+    "meaning": "Mang vào, giới thiệu",
+    "pos": "phrasal verb",
+    "ipa": "/brɪŋ ɪn/",
+    "example": "The new manager brought in two experienced sales consultants.",
+    "translation": "Quản lý mới đưa vào hai chuyên gia tư vấn bán hàng giàu kinh nghiệm.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [
+      {
+        "form": "bring in + N",
+        "meaning": "đưa vào hoặc mời ai tham gia",
+        "example": "The new manager brought in two experienced sales consultants.",
+        "translation": "Quản lý mới đưa vào hai chuyên gia tư vấn bán hàng giàu kinh nghiệm."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-d8052bbd72b3f6e2",
+    "word": "Bring together",
+    "meaning": "Nhóm lại, họp lại",
+    "pos": "phrasal verb",
+    "ipa": "/brɪŋ təˈɡɛðə/",
+    "example": "The workshop brings together designers from several different companies.",
+    "translation": "Hội thảo tập hợp các nhà thiết kế từ nhiều công ty khác nhau.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "bring together + N",
+        "meaning": "tập hợp ai hoặc thứ gì lại",
+        "example": "The workshop brings together designers from several different companies.",
+        "translation": "Hội thảo tập hợp các nhà thiết kế từ nhiều công ty khác nhau."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-cc948d2b0c6e9ecb",
+    "word": "bring together",
+    "meaning": "Gom lại, nhóm lại, họp lại",
+    "pos": "phrasal verb",
+    "ipa": "/brɪŋ təˈɡɛðə/",
+    "example": "The workshop brings together designers from several different companies.",
+    "translation": "Hội thảo tập hợp các nhà thiết kế từ nhiều công ty khác nhau.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "bring together + N",
+        "meaning": "tập hợp ai hoặc thứ gì lại",
+        "example": "The workshop brings together designers from several different companies.",
+        "translation": "Hội thảo tập hợp các nhà thiết kế từ nhiều công ty khác nhau."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-84a253ec48467532",
+    "word": "Bring up",
+    "meaning": "Đề cập, nâng lên",
+    "pos": "phrasal verb",
+    "ipa": "/brɪŋ ʌp/",
+    "example": "She brought up the delivery problem during our weekly meeting.",
+    "translation": "Cô ấy đề cập vấn đề giao hàng trong cuộc họp hằng tuần.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "bring up + N",
+        "meaning": "đề cập đến vấn đề gì",
+        "example": "She brought up the delivery problem during our weekly meeting.",
+        "translation": "Cô ấy đề cập vấn đề giao hàng trong cuộc họp hằng tuần."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-56e6e7aa309490fc",
+    "word": "Broad",
+    "meaning": "Rộng lớn",
+    "pos": "adj",
+    "ipa": "/brɔːd/",
+    "example": "The course provides a broad overview of business communication.",
+    "translation": "Khóa học cung cấp cái nhìn tổng quát rộng về giao tiếp kinh doanh.",
+    "level": 550,
+    "topic": "Học tập",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-851ff791c15ff595",
+    "word": "broadband",
+    "meaning": "Băng thông rộng",
+    "pos": "n",
+    "ipa": "/ˈbrɔdˌbænd/",
+    "example": "A reliable broadband connection is essential for remote meetings.",
+    "translation": "Kết nối băng thông rộng đáng tin cậy rất cần thiết cho họp từ xa.",
+    "level": 750,
+    "topic": "Công nghệ",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-c058cb1498d042f7",
+    "word": "Budget",
+    "meaning": "Ngân sách (Kế hoạch tài chính)",
+    "pos": "n",
+    "ipa": "/'bʌdʒɪt/",
+    "example": "The project must stay within the budget approved last month.",
+    "translation": "Dự án phải nằm trong phạm vi ngân sách được phê duyệt tháng trước.",
+    "level": 550,
+    "topic": "Tài chính",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-d2e1ae2c37419fb3",
+    "word": "Build up",
+    "meaning": "Xây dựng, phát triển",
+    "pos": "phrasal verb",
+    "ipa": "/bɪld ʌp/",
+    "example": "The company built up a loyal customer base over several years.",
+    "translation": "Công ty gây dựng một nhóm khách hàng trung thành qua nhiều năm.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "build up + N",
+        "meaning": "gây dựng hoặc phát triển thứ gì",
+        "example": "The company built up a loyal customer base over several years.",
+        "translation": "Công ty gây dựng một nhóm khách hàng trung thành qua nhiều năm."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-8d0735c81f6dcb72",
+    "word": "Busy",
+    "meaning": "Bận rộn",
+    "pos": "adj",
+    "ipa": "/ˈbɪzi/",
+    "example": "The restaurant is especially busy during the lunch hour.",
+    "translation": "Nhà hàng đặc biệt đông khách vào giờ ăn trưa.",
+    "level": 350,
+    "topic": "Mua sắm",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-8390825f99800e08",
+    "word": "cable",
+    "meaning": "Dây cáp",
+    "pos": "n",
+    "ipa": "/ˈkeɪ bəl/",
+    "example": "Connect the cable to the monitor before turning on the computer.",
+    "translation": "Hãy nối dây cáp vào màn hình trước khi bật máy tính.",
+    "level": 350,
+    "topic": "Công nghệ",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-578f9c8ad3d0bd7c",
+    "word": "Calculate",
+    "meaning": "Tính toán, định giá",
+    "pos": "v",
+    "ipa": "/ˈkælkjəˌleɪt/",
+    "example": "Please calculate the total cost before submitting the purchase request.",
+    "translation": "Vui lòng tính tổng chi phí trước khi gửi đề nghị mua hàng.",
+    "level": 550,
+    "topic": "Tài chính",
+    "patterns": [
+      {
+        "form": "calculate + N",
+        "meaning": "tính toán điều gì",
+        "example": "Please calculate the total cost before submitting the purchase request.",
+        "translation": "Vui lòng tính tổng chi phí trước khi gửi đề nghị mua hàng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-4c3024557d1325a7",
+    "word": "Call in",
+    "meaning": "Yêu cầu, mời tới",
+    "pos": "phrasal verb",
+    "ipa": "/ˈkɔlˌɪn/",
+    "example": "We called in a technician to repair the faulty printer.",
+    "translation": "Chúng tôi gọi kỹ thuật viên đến sửa máy in bị lỗi.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "call in + sb",
+        "meaning": "gọi hoặc mời ai đến hỗ trợ",
+        "example": "We called in a technician to repair the faulty printer.",
+        "translation": "Chúng tôi gọi kỹ thuật viên đến sửa máy in bị lỗi."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-853a05c1ce0ab159",
+    "word": "Call in",
+    "meaning": "Gọi đến, mời đến",
+    "pos": "phrasal verb",
+    "ipa": "/kɔːl ɪn/",
+    "example": "We called in a technician to repair the faulty printer.",
+    "translation": "Chúng tôi gọi kỹ thuật viên đến sửa máy in bị lỗi.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "call in + sb",
+        "meaning": "gọi hoặc mời ai đến hỗ trợ",
+        "example": "We called in a technician to repair the faulty printer.",
+        "translation": "Chúng tôi gọi kỹ thuật viên đến sửa máy in bị lỗi."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-3cbbed4c9921131c",
+    "word": "Campaign",
+    "meaning": "Chiến dịch",
+    "pos": "n",
+    "ipa": "/kæmˈpeɪn/",
+    "example": "The advertising campaign helped attract customers to the new branch.",
+    "translation": "Chiến dịch quảng cáo giúp thu hút khách hàng đến chi nhánh mới.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-ab5679463a5fb3cc",
+    "word": "Cancel",
+    "meaning": "hủy bỏ",
+    "pos": "v",
+    "ipa": "",
+    "example": "We had to cancel the outdoor event because of heavy rain.",
+    "translation": "Chúng tôi phải hủy sự kiện ngoài trời vì mưa lớn.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "cancel + N",
+        "meaning": "hủy sự kiện hoặc việc gì",
+        "example": "We had to cancel the outdoor event because of heavy rain.",
+        "translation": "Chúng tôi phải hủy sự kiện ngoài trời vì mưa lớn."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-470ea6374f3710a7",
+    "word": "Cancellation",
+    "meaning": "Sự bãi bỏ, hủy bỏ",
+    "pos": "n",
+    "ipa": "/,kænse'leiʃn/",
+    "example": "Please notify us immediately if you need to make a cancellation.",
+    "translation": "Vui lòng báo ngay cho chúng tôi nếu bạn cần hủy đặt chỗ.",
+    "level": 550,
+    "topic": "Du lịch",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-36df408a11fe0536",
+    "word": "Candidate",
+    "meaning": "ứng viên, thí sinh, người tham gia tuyển dụng",
+    "pos": "n",
+    "ipa": "/'kændidit/",
+    "example": "The strongest candidate has several years of customer service experience.",
+    "translation": "Ứng viên nổi bật nhất có nhiều năm kinh nghiệm phục vụ khách hàng.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-efced9464b9a504d",
+    "word": "Candidate",
+    "meaning": "Ứng cử viên tiềm năng, thí sinh, người dự tuyển",
+    "pos": "n",
+    "ipa": "/'kændidit/",
+    "example": "The strongest candidate has several years of customer service experience.",
+    "translation": "Ứng viên nổi bật nhất có nhiều năm kinh nghiệm phục vụ khách hàng.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9b7bcc0ccd683e54",
+    "word": "Candidate",
+    "meaning": "Ứng cử viên, người dự tuyển",
+    "pos": "n",
+    "ipa": "/ˈkændɪdət/",
+    "example": "The strongest candidate has several years of customer service experience.",
+    "translation": "Ứng viên nổi bật nhất có nhiều năm kinh nghiệm phục vụ khách hàng.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-d46e4d9a1749dde2",
+    "word": "Capacity",
+    "meaning": "Sức chứa, khả năng",
+    "pos": "n",
+    "ipa": "/kəˈpæsɪti/",
+    "example": "The new storage facility has twice the capacity of the old one.",
+    "translation": "Cơ sở lưu kho mới có sức chứa gấp đôi cơ sở cũ.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-c94df0bb8048c5c4",
+    "word": "Carrier",
+    "meaning": "Người chuyển phát, người vận chuyển, công ty vận chuyển",
+    "pos": "n",
+    "ipa": "/ˈkæriər/",
+    "example": "The carrier will notify you when the parcel is delivered.",
+    "translation": "Đơn vị vận chuyển sẽ thông báo khi bưu kiện được giao.",
+    "level": 550,
+    "topic": "Giao thông",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-d497cdc738987c17",
+    "word": "Cash Flow",
+    "meaning": "Dòng tiền (Tiền ra vào doanh nghiệp)",
+    "pos": "noun phrase",
+    "ipa": "/'kæʃ floʊ/",
+    "example": "Late payments can create serious cash flow problems for small businesses.",
+    "translation": "Thanh toán chậm có thể gây vấn đề dòng tiền nghiêm trọng cho doanh nghiệp nhỏ.",
+    "level": 750,
+    "topic": "Tài chính",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-ab48d9dac7d344da",
+    "word": "Cash rebate",
+    "meaning": "khoản hoàn tiền",
+    "pos": "noun phrase",
+    "ipa": "",
+    "example": "Customers receive a cash rebate after submitting their purchase receipt.",
+    "translation": "Khách hàng nhận khoản hoàn tiền sau khi gửi biên nhận mua hàng.",
+    "level": 750,
+    "topic": "Mua sắm",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-5527f40ed772352e",
+    "word": "Casual",
+    "meaning": "Ngẫu nhiên, bình thường",
+    "pos": "adj",
+    "ipa": "/ˈkæʒuəl/",
+    "example": "Employees may wear casual clothes on Fridays.",
+    "translation": "Nhân viên có thể mặc trang phục thường ngày vào thứ Sáu.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-5ed4908f4b12c214",
+    "word": "Catalog",
+    "meaning": "Danh mục, thư mục",
+    "pos": "n",
+    "ipa": "/ˈkætəlɔːɡ/",
+    "example": "You can download our latest catalog from the company website.",
+    "translation": "Bạn có thể tải danh mục sản phẩm mới nhất từ trang web công ty.",
+    "level": 550,
+    "topic": "Mua sắm",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e1734768c22025f2",
+    "word": "Catch up",
+    "meaning": "Bắt kịp",
+    "pos": "phrasal verb",
+    "ipa": "/kætʃ ʌp/",
+    "example": "We need to catch up with the latest changes in the industry.",
+    "translation": "Chúng ta cần bắt kịp những thay đổi mới nhất trong ngành.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "catch up with + N",
+        "meaning": "bắt kịp ai hoặc điều gì",
+        "example": "We need to catch up with the latest changes in the industry.",
+        "translation": "Chúng ta cần bắt kịp những thay đổi mới nhất trong ngành."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-3044b08f7c52c98e",
+    "word": "Category",
+    "meaning": "Loại, hạng",
+    "pos": "n",
+    "ipa": "/ˈkætəɡəri/",
+    "example": "Please place each expense under the appropriate category.",
+    "translation": "Vui lòng xếp mỗi khoản chi vào nhóm phù hợp.",
+    "level": 550,
+    "topic": "Tài chính",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-f0be343602832160",
+    "word": "Cautious",
+    "meaning": "Thận trọng, cẩn thận",
+    "pos": "adj",
+    "ipa": "/ˈkɔːʃəs/",
+    "example": "Be cautious when opening attachments from unfamiliar email addresses.",
+    "translation": "Hãy thận trọng khi mở tệp đính kèm từ địa chỉ email lạ.",
+    "level": 550,
+    "topic": "Công nghệ",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-b4548bfe131193a8",
+    "word": "Chain",
+    "meaning": "Chuỗi",
+    "pos": "n",
+    "ipa": "/tʃeɪn/",
+    "example": "The company operates a chain of convenience stores across the region.",
+    "translation": "Công ty điều hành một chuỗi cửa hàng tiện lợi khắp khu vực.",
+    "level": 550,
+    "topic": "Mua sắm",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-7d4802526f9313c9",
+    "word": "Characteristic",
+    "meaning": "Đặc trưng, đặc điểm, những điểm đặc thù, cá biệt",
+    "pos": "n",
+    "ipa": "/,kæriktə'ristik/",
+    "example": "Durability is an important characteristic of this product.",
+    "translation": "Độ bền là một đặc tính quan trọng của sản phẩm này.",
+    "level": 750,
+    "topic": "Mua sắm",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-36ef41d3b0da35af",
+    "word": "Characteristic",
+    "meaning": "Đặc điểm, đặc tính",
+    "pos": "n",
+    "ipa": "/ˌkærɪktəˈrɪstɪk/",
+    "example": "Durability is an important characteristic of this product.",
+    "translation": "Độ bền là một đặc tính quan trọng của sản phẩm này.",
+    "level": 750,
+    "topic": "Mua sắm",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-6c39403d01d4e615",
+    "word": "charge",
+    "meaning": "khoản phí",
+    "pos": "n",
+    "ipa": "/tʃɑːrdʒ/",
+    "example": "There is an additional charge for weekend delivery.",
+    "translation": "Có khoản phí bổ sung cho việc giao hàng cuối tuần.",
+    "level": 350,
+    "topic": "Tài chính",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-6c39403d01d4e615-verb",
+    "word": "charge",
+    "meaning": "tính phí",
+    "pos": "v",
+    "ipa": "/tʃɑːrdʒ/",
+    "example": "The hotel charges guests extra for late checkout.",
+    "translation": "Khách sạn tính thêm phí với khách trả phòng muộn.",
+    "level": 550,
+    "topic": "Du lịch",
+    "patterns": [
+      {
+        "form": "charge + sb + for + N",
+        "meaning": "tính phí ai cho điều gì",
+        "example": "The hotel charges guests extra for late checkout.",
+        "translation": "Khách sạn tính thêm phí với khách trả phòng muộn."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex",
+    "source_id": "prep-6c39403d01d4e615"
+  },
+  {
+    "id": "prep-a0d848232217d497",
+    "word": "Check in",
+    "meaning": "Đăng ký vào",
+    "pos": "phrasal verb",
+    "ipa": "/ˈtʃek ɪn/",
+    "example": "We should check in at the airport two hours before departure.",
+    "translation": "Chúng ta nên làm thủ tục tại sân bay hai giờ trước khi khởi hành.",
+    "level": 350,
+    "topic": "Du lịch",
+    "patterns": [
+      {
+        "form": "check in at + place",
+        "meaning": "làm thủ tục tại nơi nào",
+        "example": "We should check in at the airport two hours before departure.",
+        "translation": "Chúng ta nên làm thủ tục tại sân bay hai giờ trước khi khởi hành."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-4bcbd28e2d06794a",
+    "word": "Check-in",
+    "meaning": "Làm thủ tục nhận phòng / lên máy bay",
+    "pos": "n",
+    "ipa": "/ˈtʃek ɪn/",
+    "example": "Online check-in opens twenty-four hours before the flight.",
+    "translation": "Làm thủ tục trực tuyến bắt đầu trước chuyến bay hai mươi tư giờ.",
+    "level": 350,
+    "topic": "Du lịch",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-d58528abc256cf25",
+    "word": "checkout",
+    "meaning": "quầy thanh toán",
+    "pos": "n",
+    "ipa": "/ˈtʃekaʊt/",
+    "example": "Please pay at the checkout near the main entrance.",
+    "translation": "Vui lòng thanh toán tại quầy gần lối vào chính.",
+    "level": 350,
+    "topic": "Mua sắm",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-d58528abc256cf25-verb",
+    "word": "check out",
+    "meaning": "hoàn tất thanh toán",
+    "pos": "phrasal verb",
+    "ipa": "/ˈtʃekaʊt/",
+    "example": "You can check out online after reviewing your shopping cart.",
+    "translation": "Bạn có thể hoàn tất thanh toán trực tuyến sau khi xem lại giỏ hàng.",
+    "level": 550,
+    "topic": "Mua sắm",
+    "patterns": [
+      {
+        "form": "check out",
+        "meaning": "hoàn tất việc thanh toán",
+        "example": "You can check out online after reviewing your shopping cart.",
+        "translation": "Bạn có thể hoàn tất thanh toán trực tuyến sau khi xem lại giỏ hàng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex",
+    "source_id": "prep-d58528abc256cf25"
+  },
+  {
+    "id": "prep-d951ebd7e0d94ee3",
+    "word": "Churn Rate",
+    "meaning": "Tỷ lệ khách hàng rời bỏ",
+    "pos": "noun phrase",
+    "ipa": "/'tʃɜːrn reɪt/",
+    "example": "Better customer support helped reduce our monthly churn rate.",
+    "translation": "Hỗ trợ khách hàng tốt hơn giúp giảm tỷ lệ khách hàng rời bỏ hằng tháng.",
+    "level": 900,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-7dbde0e5719b31c2",
+    "word": "Circumstance",
+    "meaning": "Hoàn cảnh, tình huống",
+    "pos": "n",
+    "ipa": "/ˈsɜːrkəmstəns/",
+    "example": "We may adjust the schedule if the circumstances change.",
+    "translation": "Chúng tôi có thể điều chỉnh lịch nếu hoàn cảnh thay đổi.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e0862eac59dfb30f",
+    "word": "Claim",
+    "meaning": "Khẳng định",
+    "pos": "v",
+    "ipa": "/kleɪm/",
+    "example": "The manufacturer claims that the battery lasts twelve hours.",
+    "translation": "Nhà sản xuất khẳng định pin sử dụng được mười hai giờ.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "claim that + clause",
+        "meaning": "khẳng định rằng điều gì đúng",
+        "example": "The manufacturer claims that the battery lasts twelve hours.",
+        "translation": "Nhà sản xuất khẳng định pin sử dụng được mười hai giờ."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-5fe55c498355ce72",
+    "word": "Clause",
+    "meaning": "Điều khoản",
+    "pos": "n",
+    "ipa": "/klɔːz/",
+    "example": "Please read the cancellation clause before signing the contract.",
+    "translation": "Vui lòng đọc điều khoản hủy bỏ trước khi ký hợp đồng.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e88a43b823dacf96",
+    "word": "Clerk",
+    "meaning": "Nhân viên văn phòng",
+    "pos": "n",
+    "ipa": "/klɑːrk/",
+    "example": "The clerk helped me complete the application at the counter.",
+    "translation": "Nhân viên giúp tôi hoàn thành đơn tại quầy.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-4136d059c9834452",
+    "word": "Client",
+    "meaning": "Khách hàng, đối tác",
+    "pos": "n",
+    "ipa": "/klaɪənt/",
+    "example": "Our client requested a detailed explanation of the proposed changes.",
+    "translation": "Khách hàng yêu cầu giải thích chi tiết những thay đổi được đề xuất.",
+    "level": 350,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-818d07811eaf0f5f",
+    "word": "Code",
+    "meaning": "Mã, bộ luật",
+    "pos": "n",
+    "ipa": "/koʊd/",
+    "example": "Enter the security code sent to your mobile phone.",
+    "translation": "Hãy nhập mã bảo mật được gửi đến điện thoại của bạn.",
+    "level": 350,
+    "topic": "Công nghệ",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-bf80260ed405a586",
+    "word": "Coincide",
+    "meaning": "Trùng khớp với nhau",
+    "pos": "v",
+    "ipa": "/koʊˈɪnsaɪd/",
+    "example": "The training dates coincide with our busiest sales period.",
+    "translation": "Các ngày đào tạo trùng với giai đoạn bán hàng bận rộn nhất.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "coincide with + N",
+        "meaning": "trùng thời điểm hoặc phù hợp với điều gì",
+        "example": "The training dates coincide with our busiest sales period.",
+        "translation": "Các ngày đào tạo trùng với giai đoạn bán hàng bận rộn nhất."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9fa9e7e24785a8aa",
+    "word": "Collaborate",
+    "meaning": "Hợp tác",
+    "pos": "v",
+    "ipa": "/kəˈlæbəreɪt/",
+    "example": "We collaborate with local businesses to organize community events.",
+    "translation": "Chúng tôi hợp tác với doanh nghiệp địa phương để tổ chức sự kiện cộng đồng.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "collaborate with + sb",
+        "meaning": "hợp tác với ai",
+        "example": "We collaborate with local businesses to organize community events.",
+        "translation": "Chúng tôi hợp tác với doanh nghiệp địa phương để tổ chức sự kiện cộng đồng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-cd471a255464a201",
+    "word": "Collaboration",
+    "meaning": "Sự cộng tác, hợp tác",
+    "pos": "n",
+    "ipa": "/kəˌlæbəˈreɪʃən/",
+    "example": "The project requires close collaboration between the two departments.",
+    "translation": "Dự án đòi hỏi sự hợp tác chặt chẽ giữa hai bộ phận.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-5855c559669ad360",
+    "word": "Combine",
+    "meaning": "Kết hợp",
+    "pos": "v",
+    "ipa": "/kəmˈbaɪn/",
+    "example": "The course combines classroom instruction with practical exercises.",
+    "translation": "Khóa học kết hợp hướng dẫn trên lớp với bài tập thực hành.",
+    "level": 550,
+    "topic": "Học tập",
+    "patterns": [
+      {
+        "form": "combine + N + with + N",
+        "meaning": "kết hợp thứ gì với thứ gì",
+        "example": "The course combines classroom instruction with practical exercises.",
+        "translation": "Khóa học kết hợp hướng dẫn trên lớp với bài tập thực hành."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-16fe39c6ba8595fa",
+    "word": "Come up with",
+    "meaning": "Đưa ra, phát hiện ra một ý tưởng mới",
+    "pos": "phrasal verb",
+    "ipa": "/kʌm ʌp wɪð/",
+    "example": "Our team came up with a simpler solution to the problem.",
+    "translation": "Nhóm chúng tôi nghĩ ra giải pháp đơn giản hơn cho vấn đề.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "come up with + N",
+        "meaning": "nghĩ ra ý tưởng hoặc giải pháp",
+        "example": "Our team came up with a simpler solution to the problem.",
+        "translation": "Nhóm chúng tôi nghĩ ra giải pháp đơn giản hơn cho vấn đề."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-4370d938a6676bd0",
+    "word": "come up with",
+    "meaning": "Đưa ra, phát hiện, khám phá ra, ý định",
+    "pos": "phrasal verb",
+    "ipa": "/kʌm ʌp wɪð/",
+    "example": "Our team came up with a simpler solution to the problem.",
+    "translation": "Nhóm chúng tôi nghĩ ra giải pháp đơn giản hơn cho vấn đề.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "come up with + N",
+        "meaning": "nghĩ ra ý tưởng hoặc giải pháp",
+        "example": "Our team came up with a simpler solution to the problem.",
+        "translation": "Nhóm chúng tôi nghĩ ra giải pháp đơn giản hơn cho vấn đề."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-af7f2d44aa8e071d",
+    "word": "Come up with",
+    "meaning": "Nảy ra ý tưởng, đề xuất",
+    "pos": "phrasal verb",
+    "ipa": "/kʌm ʌp wɪð/",
+    "example": "Our team came up with a simpler solution to the problem.",
+    "translation": "Nhóm chúng tôi nghĩ ra giải pháp đơn giản hơn cho vấn đề.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "come up with + N",
+        "meaning": "nghĩ ra ý tưởng hoặc giải pháp",
+        "example": "Our team came up with a simpler solution to the problem.",
+        "translation": "Nhóm chúng tôi nghĩ ra giải pháp đơn giản hơn cho vấn đề."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-70dff241e9bc66d9",
+    "word": "Comfort",
+    "meaning": "Sự thoải mái, sự an ủi",
+    "pos": "n",
+    "ipa": "/ˈkʌmfərt/",
+    "example": "The hotel provides every comfort for guests on extended stays.",
+    "translation": "Khách sạn cung cấp mọi tiện nghi cho khách lưu trú dài ngày.",
+    "level": 550,
+    "topic": "Du lịch",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9ecf851d9bd4b050",
+    "word": "Commensurate",
+    "meaning": "(+with) xứng với, tương xứng với gì đó",
+    "pos": "adj",
+    "ipa": "/kə'menʃərit/",
+    "example": "The salary will be commensurate with your qualifications and experience.",
+    "translation": "Mức lương sẽ tương xứng với trình độ và kinh nghiệm của bạn.",
+    "level": 900,
+    "topic": "Tuyển dụng",
+    "patterns": [
+      {
+        "form": "commensurate with + N",
+        "meaning": "tương xứng với điều gì",
+        "example": "The salary will be commensurate with your qualifications and experience.",
+        "translation": "Mức lương sẽ tương xứng với trình độ và kinh nghiệm của bạn."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-fb948b7ee0742b32",
+    "word": "Commitment",
+    "meaning": "Sự cam kết, sự tận tâm",
+    "pos": "n",
+    "ipa": "/kəˈmɪtmənt/",
+    "example": "Her commitment to quality earned the respect of the entire team.",
+    "translation": "Sự tận tâm với chất lượng giúp cô ấy được cả nhóm kính trọng.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-599729d0b760296f",
+    "word": "Communicate",
+    "meaning": "Giao tiếp",
+    "pos": "v",
+    "ipa": "/kəˈmjuːnɪkeɪt/",
+    "example": "We communicate with overseas clients mainly by email.",
+    "translation": "Chúng tôi giao tiếp với khách hàng nước ngoài chủ yếu qua email.",
+    "level": 350,
+    "topic": "Giao tiếp",
+    "patterns": [
+      {
+        "form": "communicate with + sb",
+        "meaning": "giao tiếp với ai",
+        "example": "We communicate with overseas clients mainly by email.",
+        "translation": "Chúng tôi giao tiếp với khách hàng nước ngoài chủ yếu qua email."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-896dd4fefb40cc1c",
+    "word": "Communication channel",
+    "meaning": "Kênh truyền thông",
+    "pos": "noun phrase",
+    "ipa": "",
+    "example": "Email remains our main communication channel for routine updates.",
+    "translation": "Email vẫn là kênh liên lạc chính cho các cập nhật thường lệ.",
+    "level": 750,
+    "topic": "Giao tiếp",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-338050641923b587",
+    "word": "Compatible",
+    "meaning": "Tương thích, hợp nhau",
+    "pos": "adj",
+    "ipa": "/kəm'pætəbl/",
+    "example": "This software is compatible with most modern operating systems.",
+    "translation": "Phần mềm này tương thích với hầu hết hệ điều hành hiện đại.",
+    "level": 750,
+    "topic": "Công nghệ",
+    "patterns": [
+      {
+        "form": "compatible with + N",
+        "meaning": "tương thích với thứ gì",
+        "example": "This software is compatible with most modern operating systems.",
+        "translation": "Phần mềm này tương thích với hầu hết hệ điều hành hiện đại."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e436a620de9913e5",
+    "word": "Compatible",
+    "meaning": "Tương thích",
+    "pos": "adj",
+    "ipa": "/kəmˈpæt.ə.bəl/",
+    "example": "This software is compatible with most modern operating systems.",
+    "translation": "Phần mềm này tương thích với hầu hết hệ điều hành hiện đại.",
+    "level": 750,
+    "topic": "Công nghệ",
+    "patterns": [
+      {
+        "form": "compatible with + N",
+        "meaning": "tương thích với thứ gì",
+        "example": "This software is compatible with most modern operating systems.",
+        "translation": "Phần mềm này tương thích với hầu hết hệ điều hành hiện đại."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-a6425b3ece4f3b02",
+    "word": "Compensate",
+    "meaning": "bù, đền bù, bồi thường",
+    "pos": "v",
+    "ipa": "/'kɔmpenseit/",
+    "example": "The airline compensated passengers for the cancelled flight.",
+    "translation": "Hãng hàng không bồi thường cho hành khách vì chuyến bay bị hủy.",
+    "level": 750,
+    "topic": "Du lịch",
+    "patterns": [
+      {
+        "form": "compensate + sb + for + N",
+        "meaning": "bồi thường cho ai vì điều gì",
+        "example": "The airline compensated passengers for the cancelled flight.",
+        "translation": "Hãng hàng không bồi thường cho hành khách vì chuyến bay bị hủy."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-6bb12d14def52a3c",
+    "word": "Compensate",
+    "meaning": "Bồi thường, đền bù",
+    "pos": "v",
+    "ipa": "/ˈkɒmpənseɪt/",
+    "example": "The airline compensated passengers for the cancelled flight.",
+    "translation": "Hãng hàng không bồi thường cho hành khách vì chuyến bay bị hủy.",
+    "level": 750,
+    "topic": "Du lịch",
+    "patterns": [
+      {
+        "form": "compensate + sb + for + N",
+        "meaning": "bồi thường cho ai vì điều gì",
+        "example": "The airline compensated passengers for the cancelled flight.",
+        "translation": "Hãng hàng không bồi thường cho hành khách vì chuyến bay bị hủy."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-5404258120ef35c2",
+    "word": "Compensation",
+    "meaning": "Tiền lương, thù lao, sự bồi thường",
+    "pos": "n",
+    "ipa": "/ˌkɒmpenˈseɪʃən/",
+    "example": "Employees can claim compensation for injuries suffered at work.",
+    "translation": "Nhân viên có thể yêu cầu bồi thường cho thương tích xảy ra tại nơi làm việc.",
+    "level": 750,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-7c9995fe51b82ca5",
+    "word": "Compete",
+    "meaning": "Cạnh tranh, thi đấu",
+    "pos": "v",
+    "ipa": "/kəmˈpiːt/",
+    "example": "Several local companies compete for the same construction contracts.",
+    "translation": "Một số công ty địa phương cạnh tranh giành cùng những hợp đồng xây dựng.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "compete for + N",
+        "meaning": "cạnh tranh để giành điều gì",
+        "example": "Several local companies compete for the same construction contracts.",
+        "translation": "Một số công ty địa phương cạnh tranh giành cùng những hợp đồng xây dựng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-eaf034fdbce4c0a4",
+    "word": "Competitive advantage",
+    "meaning": "Lợi thế cạnh tranh",
+    "pos": "noun phrase",
+    "ipa": "/kəmˈpetətɪv ədˈvɑːntɪdʒ/",
+    "example": "Fast delivery gives our store a competitive advantage.",
+    "translation": "Giao hàng nhanh mang lại lợi thế cạnh tranh cho cửa hàng chúng tôi.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-7bfc9c96913ec180",
+    "word": "Compile",
+    "meaning": "Tổng hợp, biên soạn",
+    "pos": "v",
+    "ipa": "/kəmˈpaɪl/",
+    "example": "Please compile the survey responses into a single report.",
+    "translation": "Vui lòng tổng hợp các câu trả lời khảo sát thành một báo cáo.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "compile + N + into + N",
+        "meaning": "tổng hợp thông tin thành thứ gì",
+        "example": "Please compile the survey responses into a single report.",
+        "translation": "Vui lòng tổng hợp các câu trả lời khảo sát thành một báo cáo."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-5fd9491eca06a027",
+    "word": "Complete",
+    "meaning": "Hoàn thành",
+    "pos": "v",
+    "ipa": "/kəmˈpliːt/",
+    "example": "All staff must complete the training before using the equipment.",
+    "translation": "Mọi nhân viên phải hoàn thành đào tạo trước khi sử dụng thiết bị.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "complete + N",
+        "meaning": "hoàn thành việc gì",
+        "example": "All staff must complete the training before using the equipment.",
+        "translation": "Mọi nhân viên phải hoàn thành đào tạo trước khi sử dụng thiết bị."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-1a9aaf5b4f18e75c",
+    "word": "Compliance",
+    "meaning": "Sự tuân thủ (Tuân theo luật, quy tắc)",
+    "pos": "n",
+    "ipa": "/kəmˈplaɪəns/",
+    "example": "The company conducts regular checks to ensure compliance with safety rules.",
+    "translation": "Công ty kiểm tra thường xuyên để bảo đảm tuân thủ quy định an toàn.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "compliance with + N",
+        "meaning": "sự tuân thủ quy định hoặc yêu cầu",
+        "example": "The company conducts regular checks to ensure compliance with safety rules.",
+        "translation": "Công ty kiểm tra thường xuyên để bảo đảm tuân thủ quy định an toàn."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-5b6808918fd4b2ee",
+    "word": "Compliance",
+    "meaning": "Tuân thủ (Các quy định bảo mật)",
+    "pos": "n",
+    "ipa": "/kəmˈplaɪəns/",
+    "example": "The company conducts regular checks to ensure compliance with safety rules.",
+    "translation": "Công ty kiểm tra thường xuyên để bảo đảm tuân thủ quy định an toàn.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "compliance with + N",
+        "meaning": "sự tuân thủ quy định hoặc yêu cầu",
+        "example": "The company conducts regular checks to ensure compliance with safety rules.",
+        "translation": "Công ty kiểm tra thường xuyên để bảo đảm tuân thủ quy định an toàn."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e35b10ec7e74a57f",
+    "word": "Comprehensive",
+    "meaning": "Toàn diện",
+    "pos": "adj",
+    "ipa": "/ˌkɒmprɪˈhensɪv/",
+    "example": "The report provides a comprehensive review of our customer service.",
+    "translation": "Báo cáo cung cấp đánh giá toàn diện về dịch vụ khách hàng của chúng tôi.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-bd720c760a96f9db",
+    "word": "Compromise",
+    "meaning": "Thỏa hiệp, thương lượng",
+    "pos": "v",
+    "ipa": "/ˈkɒmprəmaɪz/",
+    "example": "Both teams compromised on the schedule to avoid further delays.",
+    "translation": "Hai nhóm thỏa hiệp về lịch trình để tránh chậm trễ thêm.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "compromise on + N",
+        "meaning": "thỏa hiệp về điều gì",
+        "example": "Both teams compromised on the schedule to avoid further delays.",
+        "translation": "Hai nhóm thỏa hiệp về lịch trình để tránh chậm trễ thêm."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9fbdad89273f2aff",
+    "word": "Concentrate",
+    "meaning": "Tập trung",
+    "pos": "v",
+    "ipa": "/ˈkɒnsəntreɪt/",
+    "example": "Please concentrate on the instructions before starting the exercise.",
+    "translation": "Vui lòng tập trung vào hướng dẫn trước khi bắt đầu bài tập.",
+    "level": 550,
+    "topic": "Học tập",
+    "patterns": [
+      {
+        "form": "concentrate on + N/V-ing",
+        "meaning": "tập trung vào điều gì hoặc làm gì",
+        "example": "Please concentrate on the instructions before starting the exercise.",
+        "translation": "Vui lòng tập trung vào hướng dẫn trước khi bắt đầu bài tập."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-1e2181bfa5fd03f0",
+    "word": "Concern",
+    "meaning": "liên quan đến; làm lo lắng",
+    "pos": "v",
+    "ipa": "/kənˈsɜːrn/",
+    "example": "The new policy concerns everyone working at this branch.",
+    "translation": "Chính sách mới liên quan đến mọi người làm việc tại chi nhánh này.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "concern + sb",
+        "meaning": "liên quan đến ai",
+        "example": "The new policy concerns everyone working at this branch.",
+        "translation": "Chính sách mới liên quan đến mọi người làm việc tại chi nhánh này."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-edcf36893190324b",
+    "word": "Conclude",
+    "meaning": "Kết luận, hoàn tất",
+    "pos": "v",
+    "ipa": "/kənˈkluːd/",
+    "example": "The committee concluded that further research was necessary.",
+    "translation": "Ủy ban kết luận rằng cần nghiên cứu thêm.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "conclude that + clause",
+        "meaning": "kết luận rằng điều gì đúng",
+        "example": "The committee concluded that further research was necessary.",
+        "translation": "Ủy ban kết luận rằng cần nghiên cứu thêm."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-eb299c7649ab09f6",
+    "word": "Condition",
+    "meaning": "Điều kiện",
+    "pos": "n",
+    "ipa": "/kənˈdɪʃən/",
+    "example": "Please read the terms and conditions before placing an order.",
+    "translation": "Vui lòng đọc các điều khoản và điều kiện trước khi đặt hàng.",
+    "level": 350,
+    "topic": "Mua sắm",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-a913226dfda7402a",
+    "word": "Conduct",
+    "meaning": "Tiến hành",
+    "pos": "v",
+    "ipa": "/kənˈdʌkt/",
+    "example": "The company conducts a customer satisfaction survey every year.",
+    "translation": "Công ty thực hiện khảo sát mức độ hài lòng của khách hàng hằng năm.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "conduct + N",
+        "meaning": "tiến hành hoặc tổ chức việc gì",
+        "example": "The company conducts a customer satisfaction survey every year.",
+        "translation": "Công ty thực hiện khảo sát mức độ hài lòng của khách hàng hằng năm."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9ffbcbfdd2cf509a",
+    "word": "Conduct",
+    "meaning": "Tiến hành, tổ chức",
+    "pos": "v",
+    "ipa": "/'kɔndəkt/",
+    "example": "The company conducts a customer satisfaction survey every year.",
+    "translation": "Công ty thực hiện khảo sát mức độ hài lòng của khách hàng hằng năm.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "conduct + N",
+        "meaning": "tiến hành hoặc tổ chức việc gì",
+        "example": "The company conducts a customer satisfaction survey every year.",
+        "translation": "Công ty thực hiện khảo sát mức độ hài lòng của khách hàng hằng năm."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-61cc51ac7c00b807",
+    "word": "Conduct",
+    "meaning": "Tiến hành, thực hiện",
+    "pos": "v",
+    "ipa": "/kənˈdʌkt/",
+    "example": "The company conducts a customer satisfaction survey every year.",
+    "translation": "Công ty thực hiện khảo sát mức độ hài lòng của khách hàng hằng năm.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "conduct + N",
+        "meaning": "tiến hành hoặc tổ chức việc gì",
+        "example": "The company conducts a customer satisfaction survey every year.",
+        "translation": "Công ty thực hiện khảo sát mức độ hài lòng của khách hàng hằng năm."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-ab3bd1d13269fd06",
+    "word": "Conductive",
+    "meaning": "Có tính dẫn điện",
+    "pos": "adj",
+    "ipa": "/kənˈdʌktɪv/",
+    "example": "Copper is highly conductive and is widely used in electrical wiring.",
+    "translation": "Đồng dẫn điện tốt và được dùng rộng rãi trong hệ thống dây điện.",
+    "level": 900,
+    "topic": "Công nghệ",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e9b710e29e3eff8c",
+    "word": "Conference",
+    "meaning": "Hội nghị",
+    "pos": "n",
+    "ipa": "/ˈkɒnfərəns/",
+    "example": "The international conference will take place at the convention center.",
+    "translation": "Hội nghị quốc tế sẽ diễn ra tại trung tâm hội nghị.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-12d2fc0621740ad3",
+    "word": "Confidence",
+    "meaning": "Sự tự tin, lòng tin",
+    "pos": "n",
+    "ipa": "/ˈkɒnfɪdəns/",
+    "example": "The training helped her gain confidence when speaking to customers.",
+    "translation": "Khóa đào tạo giúp cô ấy tự tin hơn khi nói chuyện với khách hàng.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-e3651a6d31fe9b69",
+    "word": "Confident",
+    "meaning": "Tự tin",
+    "pos": "adj",
+    "ipa": "/ˈkɒn fɪ dəns/",
+    "example": "We are confident that the new service will attract more customers.",
+    "translation": "Chúng tôi tự tin rằng dịch vụ mới sẽ thu hút thêm khách hàng.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "confident that + clause",
+        "meaning": "tự tin rằng điều gì đúng",
+        "example": "We are confident that the new service will attract more customers.",
+        "translation": "Chúng tôi tự tin rằng dịch vụ mới sẽ thu hút thêm khách hàng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-7a2005c90b38cac8",
+    "word": "Conform",
+    "meaning": "tuân theo, phù hợp với",
+    "pos": "v",
+    "ipa": "/kənˈfɔːrm/",
+    "example": "All products must conform to the latest safety standards.",
+    "translation": "Mọi sản phẩm phải phù hợp với các tiêu chuẩn an toàn mới nhất.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "conform to + N",
+        "meaning": "tuân theo hoặc phù hợp với tiêu chuẩn",
+        "example": "All products must conform to the latest safety standards.",
+        "translation": "Mọi sản phẩm phải phù hợp với các tiêu chuẩn an toàn mới nhất."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-a112c9f01648e715",
+    "word": "Confusion",
+    "meaning": "Sự nhầm lẫn",
+    "pos": "n",
+    "ipa": "/kənˈfjuːʒən/",
+    "example": "The unclear instructions caused confusion among the new employees.",
+    "translation": "Hướng dẫn không rõ ràng gây nhầm lẫn cho nhân viên mới.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9db4919cba58cbfb",
+    "word": "Consequence",
+    "meaning": "hậu quả, kết quả",
+    "pos": "n",
+    "ipa": "/'kɔnsikwəns/",
+    "example": "The manager explained the consequences of missing the delivery deadline.",
+    "translation": "Người quản lý giải thích hậu quả của việc lỡ hạn giao hàng.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-a6fa17d117ad8edf",
+    "word": "Consequence",
+    "meaning": "hậu quả, kết quả",
+    "pos": "n",
+    "ipa": "/ˈkɒnsɪkwəns/",
+    "example": "The manager explained the consequences of missing the delivery deadline.",
+    "translation": "Người quản lý giải thích hậu quả của việc lỡ hạn giao hàng.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-4dcc63b945f5dafc",
+    "word": "Conservative",
+    "meaning": "Bảo thủ, thận trọng",
+    "pos": "adj",
+    "ipa": "/kənˈsɜːrvətɪv/",
+    "example": "The company made a conservative estimate of next year's sales.",
+    "translation": "Công ty đưa ra ước tính thận trọng về doanh số năm sau.",
+    "level": 750,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-fa6058e94dc4588b",
+    "word": "Consider",
+    "meaning": "xem xét, cân nhắc",
+    "pos": "v",
+    "ipa": "/kən'sidə/",
+    "example": "We are considering expanding the business into another region.",
+    "translation": "Chúng tôi đang cân nhắc mở rộng kinh doanh sang khu vực khác.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "consider + V-ing",
+        "meaning": "cân nhắc làm gì",
+        "example": "We are considering expanding the business into another region.",
+        "translation": "Chúng tôi đang cân nhắc mở rộng kinh doanh sang khu vực khác."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-3e73128712d8107b",
+    "word": "Consider",
+    "meaning": "xem xét, cân nhắc",
+    "pos": "v",
+    "ipa": "/kənˈsɪdər/",
+    "example": "We are considering expanding the business into another region.",
+    "translation": "Chúng tôi đang cân nhắc mở rộng kinh doanh sang khu vực khác.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "consider + V-ing",
+        "meaning": "cân nhắc làm gì",
+        "example": "We are considering expanding the business into another region.",
+        "translation": "Chúng tôi đang cân nhắc mở rộng kinh doanh sang khu vực khác."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-4d0998cf3979af73",
+    "word": "Constantly",
+    "meaning": "Liên tục, không ngừng",
+    "pos": "adv",
+    "ipa": "/ˈkɒnstəntli/",
+    "example": "Our support team constantly looks for ways to improve service.",
+    "translation": "Nhóm hỗ trợ không ngừng tìm cách cải thiện dịch vụ.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-d1028d514f738a70",
+    "word": "Consume",
+    "meaning": "Tiêu thụ, tiêu dùng",
+    "pos": "v",
+    "ipa": "/kən'sju:m/",
+    "example": "The new machines consume less electricity than the old models.",
+    "translation": "Máy mới tiêu thụ ít điện hơn những mẫu cũ.",
+    "level": 750,
+    "topic": "Công nghệ",
+    "patterns": [
+      {
+        "form": "consume + N",
+        "meaning": "tiêu thụ thứ gì",
+        "example": "The new machines consume less electricity than the old models.",
+        "translation": "Máy mới tiêu thụ ít điện hơn những mẫu cũ."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-26089e184152803f",
+    "word": "Consume",
+    "meaning": "Tiêu thụ",
+    "pos": "v",
+    "ipa": "/kənˈsjuːm/",
+    "example": "The new machines consume less electricity than the old models.",
+    "translation": "Máy mới tiêu thụ ít điện hơn những mẫu cũ.",
+    "level": 750,
+    "topic": "Công nghệ",
+    "patterns": [
+      {
+        "form": "consume + N",
+        "meaning": "tiêu thụ thứ gì",
+        "example": "The new machines consume less electricity than the old models.",
+        "translation": "Máy mới tiêu thụ ít điện hơn những mẫu cũ."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-f90d0dd70b8479b4",
+    "word": "Continue",
+    "meaning": "Tiếp tục",
+    "pos": "v",
+    "ipa": "/kənˈtɪnjuː/",
+    "example": "We will continue working on the proposal tomorrow morning.",
+    "translation": "Chúng tôi sẽ tiếp tục làm việc với đề xuất vào sáng mai.",
+    "level": 350,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "continue + V-ing / to + V",
+        "meaning": "tiếp tục làm gì",
+        "example": "We will continue working on the proposal tomorrow morning.",
+        "translation": "Chúng tôi sẽ tiếp tục làm việc với đề xuất vào sáng mai."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-5dfdce2b34493d4e",
+    "word": "Contribute",
+    "meaning": "Đóng góp",
+    "pos": "v",
+    "ipa": "/kənˈtrɪbjut/",
+    "example": "Every department contributed to the success of the event.",
+    "translation": "Mỗi bộ phận đều đóng góp vào thành công của sự kiện.",
+    "level": 550,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "contribute to + N",
+        "meaning": "đóng góp vào điều gì",
+        "example": "Every department contributed to the success of the event.",
+        "translation": "Mỗi bộ phận đều đóng góp vào thành công của sự kiện."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-42b8135515dd8289",
+    "word": "Contribution",
+    "meaning": "Sự cống hiến",
+    "pos": "n",
+    "ipa": "/ˌkɒn trəˈbyu ʃən/",
+    "example": "The award recognizes her contribution to the local community.",
+    "translation": "Giải thưởng ghi nhận đóng góp của cô ấy cho cộng đồng địa phương.",
+    "level": 750,
+    "topic": "Đời sống",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-9d1ea9f180ee41f9",
+    "word": "Conversion rate",
+    "meaning": "Tỷ lệ chuyển đổi",
+    "pos": "noun phrase",
+    "ipa": "/kənˈvɜːʃən reɪt/",
+    "example": "The redesigned website achieved a higher conversion rate.",
+    "translation": "Trang web được thiết kế lại đạt tỷ lệ chuyển đổi cao hơn.",
+    "level": 900,
+    "topic": "Kinh doanh",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-b20356a7f0e6c4fd",
+    "word": "Convince",
+    "meaning": "Thuyết phục",
+    "pos": "v",
+    "ipa": "/kən'vins/",
+    "example": "The demonstration convinced the client to try our new software.",
+    "translation": "Buổi trình diễn thuyết phục khách hàng dùng thử phần mềm mới của chúng tôi.",
+    "level": 550,
+    "topic": "Kinh doanh",
+    "patterns": [
+      {
+        "form": "convince + sb + to + V",
+        "meaning": "thuyết phục ai làm gì",
+        "example": "The demonstration convinced the client to try our new software.",
+        "translation": "Buổi trình diễn thuyết phục khách hàng dùng thử phần mềm mới của chúng tôi."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-49270a01ba233c01",
+    "word": "Coordinate",
+    "meaning": "Phối hợp",
+    "pos": "v",
+    "ipa": "/koʊˈɔːrdɪneɪt/",
+    "example": "She coordinates with the sales team to arrange customer visits.",
+    "translation": "Cô ấy phối hợp với nhóm bán hàng để bố trí các chuyến thăm khách hàng.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "coordinate with + sb",
+        "meaning": "phối hợp với ai",
+        "example": "She coordinates with the sales team to arrange customer visits.",
+        "translation": "Cô ấy phối hợp với nhóm bán hàng để bố trí các chuyến thăm khách hàng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-568c33c42376b271",
+    "word": "Coordinate",
+    "meaning": "Điều phối, sắp xếp",
+    "pos": "v",
+    "ipa": "/koʊˈɔːrdɪˌneɪt/",
+    "example": "She coordinates with the sales team to arrange customer visits.",
+    "translation": "Cô ấy phối hợp với nhóm bán hàng để bố trí các chuyến thăm khách hàng.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "coordinate with + sb",
+        "meaning": "phối hợp với ai",
+        "example": "She coordinates with the sales team to arrange customer visits.",
+        "translation": "Cô ấy phối hợp với nhóm bán hàng để bố trí các chuyến thăm khách hàng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-email-fcc8661c0aa997ed",
+    "word": "could you please + V?",
+    "meaning": "bạn vui lòng làm gì được không",
+    "pos": "expression",
+    "ipa": "",
+    "example": "Could you please confirm your availability for Thursday's meeting?",
+    "translation": "Bạn vui lòng xác nhận có thể tham dự cuộc họp thứ Năm không?",
+    "level": 350,
+    "topic": "Giao tiếp",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-c5b0da5abae255f1",
+    "word": "Courier",
+    "meaning": "Người đưa thư, người chuyển phát nhanh",
+    "pos": "n",
+    "ipa": "/ˈkʊriər/",
+    "example": "A courier will collect the documents from our office this afternoon.",
+    "translation": "Nhân viên chuyển phát sẽ đến văn phòng lấy tài liệu vào chiều nay.",
+    "level": 550,
+    "topic": "Giao thông",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-153d8e83001949b9",
+    "word": "Cover",
+    "meaning": "Che, phủ, trùm, bọc; bao gồm",
+    "pos": "v",
+    "ipa": "/'kʌvə/",
+    "example": "The warranty covers repairs for the first twelve months.",
+    "translation": "Chế độ bảo hành bao gồm việc sửa chữa trong mười hai tháng đầu.",
+    "level": 550,
+    "topic": "Mua sắm",
+    "patterns": [
+      {
+        "form": "cover + N",
+        "meaning": "bao gồm, chi trả hoặc bảo vệ điều gì",
+        "example": "The warranty covers repairs for the first twelve months.",
+        "translation": "Chế độ bảo hành bao gồm việc sửa chữa trong mười hai tháng đầu."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-d63359fba5510642",
+    "word": "Cover",
+    "meaning": "Bảo vệ, che đậy",
+    "pos": "v",
+    "ipa": "/ˈkʌvər/",
+    "example": "The warranty covers repairs for the first twelve months.",
+    "translation": "Chế độ bảo hành bao gồm việc sửa chữa trong mười hai tháng đầu.",
+    "level": 550,
+    "topic": "Mua sắm",
+    "patterns": [
+      {
+        "form": "cover + N",
+        "meaning": "bao gồm, chi trả hoặc bảo vệ điều gì",
+        "example": "The warranty covers repairs for the first twelve months.",
+        "translation": "Chế độ bảo hành bao gồm việc sửa chữa trong mười hai tháng đầu."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-f6dd805881053034",
+    "word": "Cover letter",
+    "meaning": "Thư xin việc",
+    "pos": "noun phrase",
+    "ipa": "/ˈkʌvər ˈletər/",
+    "example": "Please attach a cover letter when submitting your resume.",
+    "translation": "Vui lòng đính kèm thư xin việc khi nộp sơ yếu lý lịch.",
+    "level": 550,
+    "topic": "Tuyển dụng",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-3ad7fbf3a83f3981",
+    "word": "Create",
+    "meaning": "Tạo nên, tạo ra",
+    "pos": "v",
+    "ipa": "/kriˈeɪt/",
+    "example": "The new system creates a separate record for each customer.",
+    "translation": "Hệ thống mới tạo một hồ sơ riêng cho mỗi khách hàng.",
+    "level": 350,
+    "topic": "Công nghệ",
+    "patterns": [
+      {
+        "form": "create + N",
+        "meaning": "tạo ra thứ gì",
+        "example": "The new system creates a separate record for each customer.",
+        "translation": "Hệ thống mới tạo một hồ sơ riêng cho mỗi khách hàng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-27dfff7b8c2a7ea2",
+    "word": "Crucial",
+    "meaning": "Chủ yếu, quan trọng",
+    "pos": "adj",
+    "ipa": "/ˈkruːʃəl/",
+    "example": "Accurate information is crucial to making the right decision.",
+    "translation": "Thông tin chính xác rất quan trọng để đưa ra quyết định đúng.",
+    "level": 750,
+    "topic": "Công việc",
+    "patterns": [
+      {
+        "form": "crucial to + N/V-ing",
+        "meaning": "rất quan trọng đối với điều gì",
+        "example": "Accurate information is crucial to making the right decision.",
+        "translation": "Thông tin chính xác rất quan trọng để đưa ra quyết định đúng."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-542322e95f990440",
+    "word": "Culinary",
+    "meaning": "Ẩm thực",
+    "pos": "adj",
+    "ipa": "/ˈkjuːlɪnəri/",
+    "example": "The festival celebrates the region's rich culinary traditions.",
+    "translation": "Lễ hội tôn vinh truyền thống ẩm thực phong phú của khu vực.",
+    "level": 900,
+    "topic": "Du lịch",
+    "patterns": [],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  },
+  {
+    "id": "prep-a0caa9749e4d9313",
+    "word": "Curious",
+    "meaning": "Tò mò",
+    "pos": "adj",
+    "ipa": "/ˈkjʊəriəs/",
+    "example": "I am curious about how the new ordering system works.",
+    "translation": "Tôi tò mò về cách hệ thống đặt hàng mới hoạt động.",
+    "level": 550,
+    "topic": "Công nghệ",
+    "patterns": [
+      {
+        "form": "curious about + N",
+        "meaning": "tò mò về điều gì",
+        "example": "I am curious about how the new ordering system works.",
+        "translation": "Tôi tò mò về cách hệ thống đặt hàng mới hoạt động."
+      }
+    ],
+    "collocations": [],
+    "publish": true,
+    "correction": "Biên soạn ví dụ và bản dịch bằng Codex; chuẩn hóa khi cần.",
+    "authorship": "LexiLane · biên soạn với Codex"
+  }
+]

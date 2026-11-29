@@ -25,7 +25,7 @@ function navigate(route){if(['skills','exam'].includes(route))route='catalogue';
 
 async function refresh(renderAfter=true){
  const currentWorkspace=workspace;
- const [decks,entries,due,progress,plan,today,mistakes,submissions,profile,drafts]=await Promise.all([workspace.listDecks(),workspace.listEntries(),workspace.dueEntries(),workspace.progress(),workspace.getPlan(),workspace.todayPlan(),workspace.mistakes(),workspace.listSubmissions(),workspace.getProfile(),workspace.listDrafts()]);
+ const [decks,entries,due,progress,plan,today,mistakes,submissions,profile,drafts]=await Promise.all([workspace.listDecks(),workspace.listEntries(),workspace.dueEntries(),workspace.progress(),workspace.getPlan(),workspace.todayPlan(courseEntries(s.catalogue?.entries||[],s.catalogueLevel)),workspace.mistakes(),workspace.listSubmissions(),workspace.getProfile(),workspace.listDrafts()]);
  if(workspace!==currentWorkspace)return;if(s.catalogue){const catalogueProgress=await currentWorkspace.catalogueProgress(s.catalogue.entries);if(workspace!==currentWorkspace)return;s.catalogueProgress=catalogueProgress;}
  Object.assign(s,{decks,entries,due,progress,plan,today,mistakes,submissions,profile,drafts,error:''});
  if(s.deckId&&!decks.some(deck=>deck.id===s.deckId))s.deckId='';
@@ -94,6 +94,17 @@ function openSelection(word,context=''){
  modal(`${modalHead('Lưu từ trong ngữ cảnh')}<h3 class='selection-word'>${e(word)}</h3>${context?`<blockquote>${e(context)}</blockquote>`:''}<p>${known?e(known.meaning):'Chưa có nghĩa trong kho mẫu. Bạn có thể tra từ điển hoặc tự bổ sung nghĩa theo câu.'}</p><div id='lookup-result'></div><div class='actions'>${button('Tra từ điển Anh–Anh','lookup-word','outline',`data-word='${e(word)}'`)}${button('Thêm vào bộ từ','selection-add','primary',`data-word='${e(word)}' data-context='${e(context)}'`)}</div><p class='muted small'>Tra từ điển chỉ gửi từ/cụm được chọn; không gửi cả bài hay tài liệu của bạn.</p>`);
 }
 
+function flipCard(){
+ const card=document.querySelector('.flip-card');if(!s.study||!card)return;
+ if(window.getSelection()?.toString().trim())return;
+ s.study.flipped=!s.study.flipped;const flipped=s.study.flipped;
+ card.classList.toggle('is-flipped',flipped);
+ card.setAttribute('aria-label',flipped?'Mặt sau. Lật về từ vựng':'Mặt trước. Lật để xem nghĩa');
+ for(const face of card.querySelectorAll('.flashcard-face')){const hidden=face.classList.contains('flashcard-front')?flipped:!flipped;face.inert=hidden;face.setAttribute('aria-hidden',String(hidden));}
+ document.querySelector('.flashcard-ratings').hidden=!flipped;
+ document.querySelector('.flashcard-status').textContent=flipped?'Mặt sau: nghĩa và cách dùng':'Mặt trước: từ vựng';
+ card.focus({preventScroll:true});
+}
 function setupQuestion(){if(!s.study||s.study.index>=s.study.entries.length)return;const entry=s.study.entries[s.study.index];s.study.eventId=crypto.randomUUID();s.study.flipped=false;s.study.result=null;s.study.sentence='';s.study.choices=shuffle([...new Set([entry.word,...shuffle(s.entries.filter(item=>item.word!==entry.word)).slice(0,3).map(item=>item.word)])]);questionStarted=Date.now();}
 async function startStudy(mode='mixed',entries=null){const deckId=document.querySelector('[name=study-deck]')?.value||s.deckId;const limit=Number(document.querySelector('#study-limit')?.value||10);const due=entries||await workspace.dueEntries(deckId);if(!due.length){toast('Chưa có mục đến hạn. Bạn có thể chọn một từ cụ thể để luyện lại.');return;}s.study={mode,index:0,entries:due.slice(0,limit),choices:[],flipped:false,result:null};s.route='study';location.hash='study';setupQuestion();render();}
 async function rated(rating){const entry=s.study.entries[s.study.index];await workspace.review({id:s.study.eventId,entryId:entry.id,rating,mode:s.study.mode,answer:s.study.sentence||'',seconds:Math.min(600,Math.round((Date.now()-questionStarted)/1000))});s.study.index++;setupQuestion();await refresh();}
@@ -215,10 +226,10 @@ document.addEventListener('click',event=>{const node=event.target.closest('[data
  if(action==='export-xlsx')return exportExcel(exportRows(),'LexiLane-vocabulary');
  if(action==='start-study')return startStudy(node.dataset.mode);if(action==='study-deck')return startStudy('mixed');if(action==='study-one'){closeModal();return startStudy('flashcard',s.entries.filter(entry=>entry.id===node.dataset.id));}
  if(action==='study-mistakes'){const ids=new Set(s.mistakes.map(item=>item.entry_id));return startStudy('flashcard',s.entries.filter(entry=>ids.has(entry.id)));}
- if(action==='flip'){s.study.flipped=true;render();return;}if(action==='rate')return rated(node.dataset.rating);if(action==='quiz-word')return answerWord(node.dataset.value);
+ if(action==='flip-card'||action==='flip'){flipCard();return;}if(action==='rate')return rated(node.dataset.rating);if(action==='quiz-word')return answerWord(node.dataset.value);
  if(action==='next-study'){s.study.index++;setupQuestion();render();return;}
  if(action==='sentence-check'){s.study.sentence=document.querySelector('#sentence-answer').value;if(!s.study.sentence.trim())throw new Error('Viết câu của bạn trước khi đối chiếu.');s.study.flipped=true;render();return;}
- if(action==='reset-study'){s.study=null;render();return;}if(action==='end-study'){if(confirm('Kết thúc buổi này? Các lượt đã ôn vẫn được giữ.')){s.study=null;await refresh();}return;}
+ if(action==='reset-study'){s.study=null;render();return;}if(action==='end-study'){s.study=null;window.speechSynthesis?.cancel();await refresh();toast('Đã thoát buổi học. Các lượt đã ôn vẫn được giữ.');return;}
  if(action==='lesson-filter'){s.lessonFilter=node.dataset.value;render();return;}if(action==='open-lesson'){s.lessonId=node.dataset.id;s.transcript=s.lessons.find(item=>item.id===s.lessonId)?.skill!=='listening';s.translation=false;s.dictation=null;lessonStarted=Date.now();return navigate('lessons');}
  if(action==='back-lessons'){s.lessonId=null;window.speechSynthesis?.cancel();render();return;}
  if(action==='play-lesson')return speak(s.lessons.find(item=>item.id===s.lessonId).text,s.audioRate);if(action==='stop-audio'){window.speechSynthesis?.cancel();return;}
@@ -283,14 +294,14 @@ document.addEventListener('input',event=>{if(event.target.id==='catalogue-search
 document.addEventListener('dragover',event=>{if(event.target.closest('#drop-zone'))event.preventDefault();});
 document.addEventListener('drop',event=>{if(event.target.closest('#drop-zone')){event.preventDefault();readUpload(event.dataTransfer.files[0]).catch(fail);}});
 document.addEventListener('mouseup',event=>{if(event.target.closest('#selection-tools'))return;const selection=window.getSelection();const text=selection?.toString().trim();const tools=document.querySelector('#selection-tools');if(!tools)return;if(!text||text.length>120||!selection.anchorNode?.parentElement?.closest('.readable')){tools.hidden=true;return;}const rect=selection.getRangeAt(0).getBoundingClientRect();s.selection={word:text,context:selection.anchorNode.parentElement.closest('.readable').textContent.trim().slice(0,1500)};tools.hidden=false;tools.style.left=Math.min(window.innerWidth-210,Math.max(8,rect.left))+'px';tools.style.top=Math.max(8,rect.top-45)+'px';});
-document.addEventListener('keydown',event=>{if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k'){event.preventDefault();s.route='vocabulary';render();document.querySelector('#word-search')?.focus();}});
+document.addEventListener('keydown',event=>{if(event.target.matches('.flip-card')&&['Enter',' '].includes(event.key)){event.preventDefault();flipCard();return;}if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k'){event.preventDefault();s.route='vocabulary';render();document.querySelector('#word-search')?.focus();}});
 window.addEventListener('hashchange',()=>{let route=location.hash.slice(1)||'home';if(['skills','exam'].includes(route))route='catalogue';if(route!==s.route){if(route!=='skills')stopRecording();s.route=route;render();}});
 setInterval(()=>{if(s.exam&&!s.exam.finished){const left=Math.ceil((s.exam.endsAt-Date.now())/1000);const timer=document.querySelector('#exam-timer');if(timer)timer.textContent=formatTime(Math.max(0,left));if(left<=0)finishExam(true).catch(fail);}const pref=s.profile?.preferences;if(pref?.reminder){const time=new Intl.DateTimeFormat('en-GB',{timeZone:s.profile.timezone,hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date());const date=new Intl.DateTimeFormat('en-CA',{timeZone:s.profile.timezone}).format(new Date());const key='lexilane-reminded-'+(s.user?.id||'guest');if(time===pref.reminder_time&&localStorage.getItem(key)!==date){localStorage.setItem(key,date);toast('Đến giờ học một chút cùng LexiLane!');if('Notification'in window&&Notification.permission==='granted')new Notification('Một chút tiếng Anh mỗi ngày',{body:'Bộ từ và bài học đang chờ bạn.'});}}},1000);
 window.addEventListener('beforeunload',()=>{recordingStream?.getTracks().forEach(track=>track.stop());window.speechSynthesis?.cancel();});
 
 async function refreshCatalogue(){
  s.catalogueError='';
- try{s.catalogue=await loadCatalogue();const current=workspace;const progress=await current.catalogueProgress(s.catalogue.entries);if(current!==workspace)return;s.catalogueProgress=progress;s.catalogueLevel=targetLevel(s.plan?.target_score||550);render();}
+ try{s.catalogue=await loadCatalogue();s.catalogueLevel=targetLevel(s.plan?.target_score||550);await refresh();}
  catch(error){s.catalogueError=error.message;render();}
 }
 function viewCatalogueWord(id){
@@ -313,6 +324,7 @@ async function studyCatalogue(){
  if(!s.catalogue){navigate('catalogue');await refreshCatalogue();if(!s.catalogue)return;}
  const current=workspace,entries=courseEntries(s.catalogue.entries,s.catalogueLevel),status=await current.catalogueProgress(entries);
  if(current!==workspace)return;
+ s.today=await current.todayPlan(entries);if(current!==workspace)return;
  const savedIds=new Set(status.rows.map(row=>row.entryId).filter(Boolean));
  const due=(await current.dueEntries()).filter(entry=>savedIds.has(entry.id)&&entry.progress);
  if(current!==workspace)return;

@@ -59,6 +59,10 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(split_word('Abide by /əˈbaɪd baɪ/ ( Phrasal verb )'), ('Abide by', '/əˈbaɪd baɪ/', 'phrasal verb'))
         self.assertEqual(split_word('feature (n/a)'), ('feature', '', 'n/a'))
 
+    def test_slash_alternatives_are_not_mistaken_for_ipa(self):
+        self.assertEqual(split_word('usually/regularly/often'), ('usually/regularly/often', '', ''))
+        self.assertEqual(split_word('cable/ ˈkeɪ bəl /'), ('cable', '/ˈkeɪ bəl/', ''))
+
     def test_email_templates_are_retained_without_inventing_translations(self):
         page = {'url': 'https://prepedu.com/vi/blog/test', 'html': '''
         <table><tr><td></td><td colspan="2">Từ vựng TOEIC Writing</td></tr>

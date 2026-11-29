@@ -1,5 +1,13 @@
 # Trạng thái LexiLane - 29/11/2026
 
+## Cập nhật flashcard và tài khoản mới — 29/11/2026
+
+Flashcard lật hai chiều khi bấm trực tiếp vào thẻ hoặc Enter/phím cách. Mặt sau có nghĩa, ví dụ và bản dịch, phiên âm/nút nghe, các cấu trúc có nghĩa và ví dụ riêng, cùng collocation nếu có. Nút nghe và chọn từ trong ví dụ hoạt động riêng. Nút Thoát buổi học đưa về màn chọn chế độ ngay; các lượt đã đánh giá vẫn được giữ. Đã thao tác thật: lật hai chiều, nghe, đánh giá, thoát, bắt đầu lại với bài chưa ôn.
+
+Đã sửa ngân sách từ mới cho người chưa có bộ riêng: lộ trình lấy được tối đa 10 mục từ kho thay vì trả về 0. Đã kiểm tra bằng trình duyệt trên không gian trống: tạo mục tiêu 350 rồi bắt đầu 10 từ.
+
+Kho hiện có 769 mục đã biên soạn và gộp; phần còn lại đang hoàn thiện trực tiếp bằng Codex, không phụ thuộc hạn mức Claude. Dữ liệu đầu vào vẫn đủ 1.477 mục nguồn. Đã sửa bộ tách IPA nhận nhầm usually/regularly/often. Kiểm tra: 19 ca nghiệp vụ, 9 ca parser, renderer và 769 mục lưu/đọc/nhập lại qua interface ứng dụng. Các giới hạn nghiệm thu tài khoản/OAuth/Storage bên dưới vẫn áp dụng.
+
 ## Bản chuyên học từ đang hoàn thiện
 
 Đã triển khai Kho từ TOEIC với mục tiêu 350/550/750/900+, lọc chủ đề/Part, tìm kiếm, phân trang, xem ví dụ/cấu trúc và lưu/học bằng bộ riêng. Lộ trình tập trung học từ; các mục nói/viết/luyện đề được ẩn khỏi bản đầu. Không tự xóa bộ từ hoặc tiến độ cũ.

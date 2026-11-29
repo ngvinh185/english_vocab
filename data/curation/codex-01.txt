@@ -1,0 +1,104 @@
+# group|original example|Vietnamese translation|level|topic|pos|usage form~usage meaning|word~meaning~IPA
+0|A devoted worker always takes pride in doing the job well.|Một nhân viên tận tụy luôn tự hào về việc làm tốt công việc.|550|0|noun phrase
+1|The hotel offers a variety of activities for families.|Khách sạn cung cấp nhiều hoạt động dành cho các gia đình.|350|5|phrase|a variety of + plural N~nhiều loại thứ gì
+2|All visitors must abide by the building's safety rules.|Mọi khách tham quan phải tuân thủ quy định an toàn của tòa nhà.|750|0|v|abide by + N~tuân theo quy định hoặc thỏa thuận
+3|Her ability to solve problems impressed the interview panel.|Khả năng giải quyết vấn đề của cô ấy gây ấn tượng với hội đồng phỏng vấn.|550|1|n|ability to + V~khả năng làm gì
+4|The region has an abundant supply of fresh water.|Khu vực này có nguồn nước sạch dồi dào.|750|9|adj
+5|We accept payments by credit card or bank transfer.|Chúng tôi chấp nhận thanh toán bằng thẻ tín dụng hoặc chuyển khoản ngân hàng.|350|3|v|accept + N~chấp nhận điều gì
+6.0|Only authorized employees can access these confidential files.|Chỉ nhân viên được cấp quyền mới có thể truy cập các tệp bảo mật này.|550|7|v|access + N~truy cập hoặc tiếp cận thứ gì|~truy cập, tiếp cận
+6.1|New employees need permission to gain access to the database.|Nhân viên mới cần được cấp phép để có quyền truy cập cơ sở dữ liệu.|550|7|n|access to + N~quyền hoặc khả năng tiếp cận thứ gì|~quyền truy cập, sự tiếp cận
+6.2|You can access the training materials from your phone.|Bạn có thể truy cập tài liệu đào tạo từ điện thoại.|550|7|v|access + N~truy cập thứ gì
+7|The designers improved accessibility for visitors using wheelchairs.|Các nhà thiết kế đã cải thiện khả năng tiếp cận cho khách sử dụng xe lăn.|750|0|n
+8|This meeting room can accommodate up to thirty people.|Phòng họp này có thể chứa tối đa ba mươi người.|750|0|v|accommodate + N~có sức chứa hoặc đáp ứng nhu cầu của ai
+9|The company will arrange accommodation for employees visiting the branch.|Công ty sẽ bố trí chỗ ở cho nhân viên đến chi nhánh.|550|5|n
+10|We accomplished all our main goals before the deadline.|Chúng tôi đã hoàn thành mọi mục tiêu chính trước hạn chót.|550|0|v|accomplish + N~hoàn thành hoặc đạt được điều gì
+11|Finishing the project was a significant accomplishment for our team.|Hoàn thành dự án là một thành tựu đáng kể đối với nhóm chúng tôi.|750|0|n
+12|She works in accounting and prepares the monthly financial reports.|Cô ấy làm kế toán và lập báo cáo tài chính hằng tháng.|550|3|n
+13|Small savings can accumulate into a useful emergency fund.|Những khoản tiết kiệm nhỏ có thể tích lũy thành quỹ dự phòng hữu ích.|750|3|v|accumulate into + N~tích lũy thành thứ gì
+14|Please make sure your contact information is accurate.|Vui lòng bảo đảm thông tin liên hệ của bạn chính xác.|550|0|adj
+15|She is accustomed to working with international clients.|Cô ấy đã quen làm việc với khách hàng quốc tế.|750|0|adj phrase|be accustomed to + N/V-ing~quen với điều gì hoặc việc làm gì|be accustomed to~quen với~ /bi əˈkʌstəmd tuː/
+16|The team achieved its sales target in just three months.|Nhóm đã đạt mục tiêu doanh số chỉ trong ba tháng.|550|2|v|achieve + N~đạt được mục tiêu hoặc kết quả
+17|The award recognizes her outstanding achievement in customer service.|Giải thưởng ghi nhận thành tích xuất sắc của cô ấy trong dịch vụ khách hàng.|550|0|n
+18|We need to take action before the problem becomes worse.|Chúng ta cần hành động trước khi vấn đề trở nên nghiêm trọng hơn.|350|0|n|take action~tiến hành hành động|~hành động, hoạt động
+19|New staff usually adapt to the schedule within a week.|Nhân viên mới thường thích nghi với lịch làm việc trong vòng một tuần.|550|0|v|adapt to + N/V-ing~thích nghi với điều gì hoặc việc làm gì
+20|The manager held a meeting to address the staff's concerns.|Người quản lý tổ chức cuộc họp để giải quyết những lo ngại của nhân viên.|750|0|v|address + N~giải quyết vấn đề hoặc đáp ứng nhu cầu|~giải quyết vấn đề, đáp ứng nhu cầu
+21.0|Please write your current address on the application form.|Vui lòng ghi địa chỉ hiện tại của bạn vào đơn đăng ký.|350|1|n||address~địa chỉ~/əˈdres/
+21.0.verb|Our next meeting will address the recent delivery delays.|Cuộc họp tiếp theo của chúng ta sẽ giải quyết tình trạng giao hàng chậm gần đây.|750|2|v|address + N~giải quyết hoặc đề cập đến vấn đề gì|address~giải quyết, đề cập đến~/əˈdres/
+22|All contractors must adhere to the agreed delivery schedule.|Mọi nhà thầu phải tuân thủ lịch giao hàng đã thỏa thuận.|750|2|v|adhere to + N~tuân thủ hoặc giữ đúng điều gì
+23|The training room is adjacent to the main reception area.|Phòng đào tạo nằm ngay cạnh khu vực lễ tân chính.|750|0|adj|adjacent to + N~nằm kế bên thứ gì
+24|I admire her patience when dealing with difficult customers.|Tôi ngưỡng mộ sự kiên nhẫn của cô ấy khi làm việc với khách hàng khó tính.|550|0|v|admire + N~ngưỡng mộ ai hoặc điều gì
+25|They decided to adopt a child after several years of marriage.|Họ quyết định nhận nuôi một đứa trẻ sau vài năm kết hôn.|550|9|v|adopt + N~nhận nuôi ai
+26|This advanced course is designed for experienced computer users.|Khóa học nâng cao này dành cho người dùng máy tính có kinh nghiệm.|550|11|adj
+27|I saw an advertisement for the position on the company website.|Tôi thấy quảng cáo tuyển vị trí này trên trang web công ty.|350|1|n
+28|The advertisement highlights the hotel's convenient location and friendly service.|Quảng cáo nhấn mạnh vị trí thuận tiện và dịch vụ thân thiện của khách sạn.|350|2|n||advertisement~quảng cáo
+29|The local firm is an affiliate of a larger international group.|Doanh nghiệp địa phương là công ty liên kết của một tập đoàn quốc tế lớn hơn.|750|2|n|affiliate of + N~công ty liên kết của tổ chức nào
+30|The employee affinity group organizes events that celebrate cultural diversity.|Nhóm nhân viên có chung mối quan tâm tổ chức sự kiện tôn vinh đa dạng văn hóa.|900|0|noun phrase
+31|A local travel agency helped us book the entire trip.|Một đại lý du lịch địa phương giúp chúng tôi đặt toàn bộ chuyến đi.|550|5|n||~cơ quan, đại lý, tổ chức cung cấp dịch vụ
+32|Please review the agenda before attending tomorrow's meeting.|Vui lòng xem chương trình nghị sự trước khi tham dự cuộc họp ngày mai.|550|0|n
+33|An aggressive sales strategy can make potential customers uncomfortable.|Chiến lược bán hàng quá quyết liệt có thể khiến khách hàng tiềm năng khó chịu.|750|2|adj||~quyết liệt; hung hăng
+34|Both companies reached an agreement after several weeks of negotiation.|Hai công ty đạt được thỏa thuận sau nhiều tuần đàm phán.|550|2|n
+35|We allocated extra funds to the customer support department.|Chúng tôi phân bổ thêm kinh phí cho bộ phận hỗ trợ khách hàng.|750|3|v|allocate + N + to + N~phân bổ nguồn lực cho ai hoặc việc gì
+36|The new policy allows employees to work from home twice weekly.|Chính sách mới cho phép nhân viên làm việc tại nhà hai lần mỗi tuần.|350|0|v|allow + sb + to + V~cho phép ai làm gì
+37|An ally can speak up when a colleague faces unfair treatment.|Người ủng hộ có thể lên tiếng khi đồng nghiệp bị đối xử bất công.|900|0|n
+38|We need to analyze the survey results before changing our service.|Chúng ta cần phân tích kết quả khảo sát trước khi thay đổi dịch vụ.|750|2|v|analyze + N~phân tích điều gì
+39|The announcement explained when the new store would open.|Thông báo giải thích khi nào cửa hàng mới sẽ mở cửa.|350|10|n
+40|Our annual staff meeting takes place every December.|Cuộc họp nhân viên thường niên diễn ra vào tháng Mười Hai hằng năm.|550|0|adj
+41|Several employees were anxious about the upcoming office relocation.|Một số nhân viên lo lắng về việc chuyển văn phòng sắp tới.|550|0|adj|anxious about + N~lo lắng về điều gì
+42|The flexible schedule appeals to employees with young children.|Lịch làm việc linh hoạt thu hút những nhân viên có con nhỏ.|750|0|v|appeal to + sb~hấp dẫn hoặc thu hút ai
+43|Each applicant must submit a resume and two references.|Mỗi ứng viên phải nộp sơ yếu lý lịch và thông tin hai người tham chiếu.|550|1|n
+44|You can apply for the position through our recruitment website.|Bạn có thể ứng tuyển vị trí này qua trang tuyển dụng của chúng tôi.|550|1|v|apply for + N~nộp đơn xin việc hoặc xin thứ gì|~nộp đơn, ứng tuyển
+45|I have an appointment with the bank manager tomorrow morning.|Tôi có cuộc hẹn với quản lý ngân hàng vào sáng mai.|350|0|n
+46|We appreciate your patience while we process your request.|Chúng tôi trân trọng sự kiên nhẫn của bạn trong lúc xử lý yêu cầu.|550|10|v|appreciate + N/V-ing~trân trọng điều gì hoặc việc làm gì
+47|She felt apprehensive about presenting her proposal to the directors.|Cô ấy lo ngại về việc trình bày đề xuất trước các giám đốc.|750|0|adj|apprehensive about + N/V-ing~lo ngại về điều gì hoặc việc làm gì
+48|The apprentice works alongside an experienced technician during the training period.|Người học việc làm cùng một kỹ thuật viên giàu kinh nghiệm trong thời gian đào tạo.|750|1|n
+49|Please approach the reception desk if you need further assistance.|Vui lòng đến quầy lễ tân nếu bạn cần được hỗ trợ thêm.|550|0|v|approach + N~đến gần hoặc tiếp cận ai, nơi nào
+50|We cannot begin construction without written approval from the council.|Chúng tôi không thể khởi công nếu chưa có sự phê duyệt bằng văn bản của hội đồng.|550|0|n
+51|The two managers are shaking hands after signing the agreement.|Hai quản lý đang bắt tay sau khi ký thỏa thuận.|350|0|verb phrase||be shaking hands~đang bắt tay
+52|Several passengers are sitting on a bench near the entrance.|Một số hành khách đang ngồi trên ghế dài gần lối vào.|350|6|verb phrase||be sitting on a bench~đang ngồi trên ghế dài
+53|Please notify reception of your expected arrival time.|Vui lòng báo cho lễ tân thời gian đến dự kiến của bạn.|350|5|n
+54|The delivery truck usually arrives at the warehouse before noon.|Xe giao hàng thường đến kho trước buổi trưa.|350|6|v|arrive at + place~đến một địa điểm cụ thể
+55|You may contact our support team as needed during the installation.|Bạn có thể liên hệ nhóm hỗ trợ khi cần trong quá trình cài đặt.|550|10|phrase||as needed~khi cần thiết~/æz ˈniːdɪd/
+56|Please ascertain whether the customer has received the replacement item.|Vui lòng xác minh xem khách hàng đã nhận được sản phẩm thay thế chưa.|900|2|v|ascertain whether + clause~xác minh xem liệu điều gì có đúng không
+57|Cost is only one aspect of the proposed office expansion.|Chi phí chỉ là một khía cạnh của đề xuất mở rộng văn phòng.|750|2|n||~khía cạnh, phương diện
+58|The technicians assembled the new equipment before testing it.|Các kỹ thuật viên đã lắp ráp thiết bị mới trước khi kiểm tra.|550|7|v|assemble + N~lắp ráp hoặc tập hợp thứ gì
+59|Experienced employees are a valuable asset to any company.|Nhân viên giàu kinh nghiệm là tài sản quý đối với mọi công ty.|750|2|n
+60|Our team will assist you with the software installation.|Nhóm chúng tôi sẽ hỗ trợ bạn trong việc cài đặt phần mềm.|550|7|v|assist + sb + with + N~hỗ trợ ai về việc gì
+61|My associates helped me prepare the presentation for our client.|Các đồng nghiệp giúp tôi chuẩn bị bài thuyết trình cho khách hàng.|550|0|n||associate~đồng nghiệp, cộng sự
+62|The trade association provides useful advice to small business owners.|Hiệp hội thương mại cung cấp lời khuyên hữu ích cho chủ doanh nghiệp nhỏ.|750|2|n
+63|She will assume responsibility for the department next month.|Cô ấy sẽ đảm nhận trách nhiệm điều hành bộ phận vào tháng tới.|750|0|v|assume responsibility for + N~đảm nhận trách nhiệm về điều gì
+64|We received assurance that the repairs would be completed on time.|Chúng tôi nhận được cam kết rằng việc sửa chữa sẽ hoàn thành đúng hạn.|750|2|n
+65|Please open the attachment before responding to this email.|Vui lòng mở tệp đính kèm trước khi trả lời email này.|350|7|n
+66|The company hopes to attain its long-term environmental goals.|Công ty hy vọng đạt được các mục tiêu môi trường dài hạn.|750|2|v|attain + N~đạt được mục tiêu hoặc trình độ
+67|All new employees must attend the safety training session.|Mọi nhân viên mới phải tham dự buổi đào tạo an toàn.|350|0|v|attend + N~tham dự sự kiện hoặc buổi học
+68|Every attendee will receive a name badge at the entrance.|Mỗi người tham dự sẽ nhận thẻ tên tại lối vào.|550|0|n
+69|Her positive attitude helped the team overcome a difficult week.|Thái độ tích cực của cô ấy giúp nhóm vượt qua một tuần khó khăn.|350|0|n
+70|The new exhibition attracted visitors from many nearby towns.|Triển lãm mới thu hút khách tham quan từ nhiều thị trấn lân cận.|550|2|v|attract + N~thu hút ai hoặc điều gì
+71|The speaker invited questions from the audience after the presentation.|Diễn giả mời khán giả đặt câu hỏi sau bài thuyết trình.|350|10|n
+72|An independent firm will conduct the annual financial audit.|Một đơn vị độc lập sẽ tiến hành kiểm toán tài chính hằng năm.|750|3|n
+73|The automatic doors open when someone approaches the entrance.|Cửa tự động mở ra khi có người đến gần lối vào.|350|7|adj
+74|Please avoid sharing your password with other employees.|Vui lòng tránh chia sẻ mật khẩu của bạn với nhân viên khác.|350|7|v|avoid + V-ing~tránh làm gì
+75|She received an award for outstanding customer service.|Cô ấy nhận được giải thưởng về dịch vụ khách hàng xuất sắc.|350|0|n
+76|The mountain scenery was truly awe-inspiring at sunrise.|Khung cảnh núi non thực sự gây choáng ngợp vào lúc bình minh.|900|5|adj
+77|His background in accounting is useful for this management role.|Kinh nghiệm kế toán của anh ấy hữu ích cho vai trò quản lý này.|550|1|n
+78|A healthy balance between work and rest improves productivity.|Sự cân bằng lành mạnh giữa công việc và nghỉ ngơi giúp tăng năng suất.|550|0|n
+79|We bargained with the supplier over the price of the equipment.|Chúng tôi thương lượng với nhà cung cấp về giá thiết bị.|750|4|v|bargain with + sb + over + N~thương lượng với ai về điều gì
+80|Very few plants can survive in this barren soil.|Rất ít loài cây có thể sống trong loại đất cằn cỗi này.|750|9|adj
+81|The course covers basic computer skills for office work.|Khóa học bao gồm kỹ năng máy tính cơ bản dành cho công việc văn phòng.|350|11|adj||basic~cơ bản~/ˈbeɪsɪk/
+82|The figures provide a useful basis for next year's budget.|Các số liệu tạo cơ sở hữu ích cho ngân sách năm sau.|550|3|n
+83|The chairs are arranged in rows facing the stage.|Các ghế được xếp thành hàng hướng về sân khấu.|350|0|verb phrase
+84|Please be aware of the changes to our opening hours.|Vui lòng lưu ý những thay đổi về giờ mở cửa của chúng tôi.|550|10|adj phrase|be aware of + N~nhận thức hoặc biết về điều gì
+85|Workers may be exposed to loud noise in the factory.|Công nhân có thể tiếp xúc với tiếng ồn lớn trong nhà máy.|750|0|verb phrase|be exposed to + N~bị hoặc được tiếp xúc với điều gì
+86|The conference hall is filled with people waiting for the presentation.|Hội trường chật kín người đang chờ bài thuyết trình.|350|0|verb phrase
+87|A short walk can be good for your concentration.|Một cuộc đi bộ ngắn có thể tốt cho khả năng tập trung của bạn.|350|8|adj phrase|be good for + N~có lợi cho điều gì
+88|She is in charge of organizing the annual conference.|Cô ấy chịu trách nhiệm tổ chức hội nghị thường niên.|550|0|phrase|be in charge of + N/V-ing~chịu trách nhiệm về việc gì
+89|We are ready for the inspection scheduled for tomorrow morning.|Chúng tôi đã sẵn sàng cho cuộc kiểm tra được lên lịch vào sáng mai.|350|0|adj phrase|be ready for + N~sẵn sàng cho điều gì
+90|Several folders are stacked on the table beside the printer.|Một số tập hồ sơ được xếp chồng trên bàn cạnh máy in.|350|0|verb phrase
+91|She could not bear the noise during the meeting.|Cô ấy không chịu được tiếng ồn trong cuộc họp.|550|0|v|bear + N~chịu đựng hoặc gánh chịu điều gì
+92|I need a short break because I'm feeling tired.|Tôi cần nghỉ ngắn vì đang cảm thấy mệt.|350|10|expression||because I'm …~bởi vì tôi đang hoặc là…
+93|The roads are flooded, and because of this, deliveries are delayed.|Đường bị ngập và vì điều này, việc giao hàng bị chậm.|550|10|expression||because of this~vì điều này
+94|Please read the instructions beforehand to save time during training.|Vui lòng đọc hướng dẫn trước để tiết kiệm thời gian trong buổi đào tạo.|550|0|adv
+95|Professional behavior is expected from everyone attending the conference.|Mọi người tham dự hội nghị được kỳ vọng có cách cư xử chuyên nghiệp.|550|0|n
+96|Team activities help new employees develop a sense of belonging.|Hoạt động nhóm giúp nhân viên mới hình thành cảm giác thuộc về tập thể.|750|0|n
+97|The company offers benefits that include medical insurance and paid leave.|Công ty cung cấp phúc lợi gồm bảo hiểm y tế và nghỉ phép có lương.|550|1|n||~lợi ích, phúc lợi
+98|Our employee benefits include health insurance and flexible working hours.|Phúc lợi dành cho nhân viên gồm bảo hiểm sức khỏe và giờ làm linh hoạt.|550|1|n||benefit~lợi ích, phúc lợi
+99|Beta testing helps us find problems before releasing the software.|Thử nghiệm beta giúp chúng tôi phát hiện vấn đề trước khi phát hành phần mềm.|750|7|noun phrase

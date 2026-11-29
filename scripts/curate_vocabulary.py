@@ -1,6 +1,6 @@
 """Author original study material using the owner's existing Claude Code session.
 
-Resumable, sequential requests; no app user data, external tools or API billing.
+Resumable, bounded requests; no app user data, external tools or API billing.
 Outputs remain drafts until the catalogue build validates them.
 """
 import argparse
@@ -8,9 +8,9 @@ import asyncio
 import json
 import hashlib
 import os
+import sys
 import tempfile
 from pathlib import Path
-from claude_agent_sdk import query, ClaudeAgentOptions, ResultMessage, AssistantMessage, TextBlock
 
 ROOT = Path(__file__).resolve().parent.parent
 TOPICS = ['Công việc', 'Tuyển dụng', 'Kinh doanh', 'Tài chính', 'Mua sắm', 'Du lịch', 'Giao thông', 'Công nghệ', 'Sức khỏe', 'Đời sống', 'Giao tiếp', 'Học tập']
@@ -65,7 +65,8 @@ Không tạo lời giải thích ngoài JSON. Không công cụ, không đọc f
 
 
 async def author(batch, cli):
-    with tempfile.TemporaryDirectory(prefix='lexilane-author-') as directory:
+    from claude_agent_sdk import query, ClaudeAgentOptions, ResultMessage, AssistantMessage, TextBlock
+    with tempfile.TemporaryDirectory(prefix='lexilane-author-',ignore_cleanup_errors=True) as directory:
         options = ClaudeAgentOptions(tools=[], allowed_tools=[], mcp_servers={}, strict_mcp_config=True,
             permission_mode='dontAsk', setting_sources=[], skills=[], plugins=[], system_prompt=INSTRUCTIONS,
             max_turns=3, cwd=directory, cli_path=cli, verbatim_prompts=True, model='sonnet', effort='medium',
@@ -78,7 +79,10 @@ async def author(batch, cli):
                     fragments.extend(b.text for b in message.content if isinstance(b, TextBlock))
                 if isinstance(message, ResultMessage):
                     if message.is_error:
-                        raise RuntimeError('Claude returned ' + message.subtype + ': ' + str(message.api_error_status))
+                        detail=(message.result or '').strip()[:500]
+                        if message.api_error_status==429:
+                            raise RuntimeError('CLAUDE_RATE_LIMIT: '+(detail or 'Claude returned HTTP 429. Retry after the account limit resets.'))
+                        raise RuntimeError('Claude returned ' + message.subtype + ': ' + str(message.api_error_status)+' '+detail)
                     structured = message.structured_output
         if structured is None:
             raw = '\n'.join(fragments).strip()
@@ -134,8 +138,20 @@ async def main():
             print(json.dumps({'completed':len(done),'total':len(source),'batch':len(rows),
                               'held':sum(not r['publish'] for r in rows),'corrected':sum(bool(r['correction']) for r in rows)}),flush=True)
             queue.task_done()
-    await asyncio.gather(*(worker() for _ in range(args.workers)))
+    tasks=[asyncio.create_task(worker()) for _ in range(args.workers)]
+    try:
+        await asyncio.gather(*tasks)
+    except Exception as error:
+        for task in tasks:
+            task.cancel()
+        await asyncio.gather(*tasks,return_exceptions=True)
+        state={'phase':'rate_limited' if 'CLAUDE_RATE_LIMIT' in str(error) else 'stopped',
+               'completed':len(done),'remaining':len(source)-len(done),'message':str(error)}
+        (ROOT/'.local/curation-status.json').write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        print(json.dumps(state,ensure_ascii=False),flush=True)
+        return 2
+    return 0
 
 
 if __name__ == '__main__':
-    asyncio.run(main())
+    sys.exit(asyncio.run(main()))

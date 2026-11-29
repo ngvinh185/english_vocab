@@ -33,6 +33,15 @@ test('tiến độ kho học phản ánh ôn thật và việc đánh dấu quê
   assert.equal(status.started,1);
 });
 
+test('tài khoản chưa có từ riêng vẫn được cấp từ mới từ kho theo lộ trình', async () => {
+  const workspace=createWorkspace({storage:memoryStorage(),now:()=>new Date('2026-11-29T02:00:00Z')});
+  await workspace.savePlan({track:'LR',current_score:0,target_score:550,daily_minutes:20,exam_date:'2027-03-01'});
+  const catalogue=Array.from({length:20},(_,i)=>({id:'source-'+i,word:'word '+i,meaning:'nghĩa '+i,level:350}));
+  const plan=await workspace.todayPlan(catalogue);
+  assert.equal((await workspace.listEntries()).length,0);
+  assert.equal(plan.newWords,10);
+});
+
 test('người học lưu và đọc lại từ cùng các cấu trúc có nghĩa riêng', async () => {
   const workspace = createWorkspace({ storage: memoryStorage(), now: () => new Date('2026-11-28T08:00:00Z') });
   const deck = await workspace.createDeck({ name: 'Động từ thường gặp' });

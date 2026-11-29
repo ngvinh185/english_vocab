@@ -1,0 +1,102 @@
+100|Complimentary beverages are available in the hotel lobby.|Đồ uống miễn phí được phục vụ tại sảnh khách sạn.|550|5|n
+101|The signed agreement is legally binding on both parties.|Thỏa thuận đã ký có giá trị ràng buộc pháp lý với cả hai bên.|750|2|adj|binding on + N~có hiệu lực ràng buộc đối với ai
+102|An extra blanket is stored in the bedroom closet.|Một chiếc chăn dự phòng được cất trong tủ phòng ngủ.|350|9|n
+103|Please check the notice board for changes to the schedule.|Vui lòng xem bảng thông báo để biết thay đổi trong lịch trình.|350|0|n
+104|Have your boarding pass ready before you reach the gate.|Hãy chuẩn bị sẵn thẻ lên máy bay trước khi đến cửa ra máy bay.|350|5|noun phrase
+105|May I borrow your calculator until the meeting ends?|Tôi có thể mượn máy tính của bạn đến khi cuộc họp kết thúc không?|350|0|v|borrow + N + from + sb~mượn thứ gì từ ai
+106|The slow approval process created a bottleneck in production.|Quy trình phê duyệt chậm tạo ra điểm nghẽn trong sản xuất.|750|2|n
+107|Customers trust a brand that consistently delivers good service.|Khách hàng tin tưởng thương hiệu luôn cung cấp dịch vụ tốt.|550|2|n
+108|The survey measures brand acceptability among potential customers.|Khảo sát đo mức độ chấp nhận thương hiệu ở khách hàng tiềm năng.|900|2|noun phrase||~mức độ chấp nhận thương hiệu
+109|The campaign aims to increase brand awareness among younger customers.|Chiến dịch nhằm tăng mức độ nhận biết thương hiệu ở khách hàng trẻ.|750|2|noun phrase||~mức độ nhận biết thương hiệu
+110|Sharing confidential files may constitute a breach of contract.|Chia sẻ tệp bảo mật có thể cấu thành hành vi vi phạm hợp đồng.|750|2|n||~sự vi phạm
+111|Let's take a short break before the next presentation.|Chúng ta nghỉ giải lao ngắn trước bài thuyết trình tiếp theo nhé.|350|0|n
+112|The rooftop restaurant offers a breathtaking view of the city.|Nhà hàng trên sân thượng có tầm nhìn ngoạn mục ra thành phố.|750|5|adj||~ngoạn mục, đẹp đến choáng ngợp
+113|The new manager brought in two experienced sales consultants.|Quản lý mới đưa vào hai chuyên gia tư vấn bán hàng giàu kinh nghiệm.|550|1|phrasal verb|bring in + N~đưa vào hoặc mời ai tham gia
+114|The workshop brings together designers from several different companies.|Hội thảo tập hợp các nhà thiết kế từ nhiều công ty khác nhau.|550|0|phrasal verb|bring together + N~tập hợp ai hoặc thứ gì lại
+115|She brought up the delivery problem during our weekly meeting.|Cô ấy đề cập vấn đề giao hàng trong cuộc họp hằng tuần.|550|0|phrasal verb|bring up + N~đề cập đến vấn đề gì
+116|The course provides a broad overview of business communication.|Khóa học cung cấp cái nhìn tổng quát rộng về giao tiếp kinh doanh.|550|11|adj
+117|A reliable broadband connection is essential for remote meetings.|Kết nối băng thông rộng đáng tin cậy rất cần thiết cho họp từ xa.|750|7|n
+118|The project must stay within the budget approved last month.|Dự án phải nằm trong phạm vi ngân sách được phê duyệt tháng trước.|550|3|n
+119|The company built up a loyal customer base over several years.|Công ty gây dựng một nhóm khách hàng trung thành qua nhiều năm.|550|2|phrasal verb|build up + N~gây dựng hoặc phát triển thứ gì
+120|The restaurant is especially busy during the lunch hour.|Nhà hàng đặc biệt đông khách vào giờ ăn trưa.|350|4|adj
+121|Connect the cable to the monitor before turning on the computer.|Hãy nối dây cáp vào màn hình trước khi bật máy tính.|350|7|n
+122|Please calculate the total cost before submitting the purchase request.|Vui lòng tính tổng chi phí trước khi gửi đề nghị mua hàng.|550|3|v|calculate + N~tính toán điều gì
+123|We called in a technician to repair the faulty printer.|Chúng tôi gọi kỹ thuật viên đến sửa máy in bị lỗi.|550|0|phrasal verb|call in + sb~gọi hoặc mời ai đến hỗ trợ
+124|The advertising campaign helped attract customers to the new branch.|Chiến dịch quảng cáo giúp thu hút khách hàng đến chi nhánh mới.|550|2|n
+125|We had to cancel the outdoor event because of heavy rain.|Chúng tôi phải hủy sự kiện ngoài trời vì mưa lớn.|350|0|v|cancel + N~hủy sự kiện hoặc việc gì|~hủy bỏ
+126|Please notify us immediately if you need to make a cancellation.|Vui lòng báo ngay cho chúng tôi nếu bạn cần hủy đặt chỗ.|550|5|n
+127|The strongest candidate has several years of customer service experience.|Ứng viên nổi bật nhất có nhiều năm kinh nghiệm phục vụ khách hàng.|550|1|n
+128|The new storage facility has twice the capacity of the old one.|Cơ sở lưu kho mới có sức chứa gấp đôi cơ sở cũ.|750|2|n
+129|The carrier will notify you when the parcel is delivered.|Đơn vị vận chuyển sẽ thông báo khi bưu kiện được giao.|550|6|n
+130|Late payments can create serious cash flow problems for small businesses.|Thanh toán chậm có thể gây vấn đề dòng tiền nghiêm trọng cho doanh nghiệp nhỏ.|750|3|noun phrase
+131|Customers receive a cash rebate after submitting their purchase receipt.|Khách hàng nhận khoản hoàn tiền sau khi gửi biên nhận mua hàng.|750|4|noun phrase||~khoản hoàn tiền
+132|Employees may wear casual clothes on Fridays.|Nhân viên có thể mặc trang phục thường ngày vào thứ Sáu.|350|0|adj
+133|You can download our latest catalog from the company website.|Bạn có thể tải danh mục sản phẩm mới nhất từ trang web công ty.|550|4|n
+134|We need to catch up with the latest changes in the industry.|Chúng ta cần bắt kịp những thay đổi mới nhất trong ngành.|550|2|phrasal verb|catch up with + N~bắt kịp ai hoặc điều gì
+135|Please place each expense under the appropriate category.|Vui lòng xếp mỗi khoản chi vào nhóm phù hợp.|550|3|n
+136|Be cautious when opening attachments from unfamiliar email addresses.|Hãy thận trọng khi mở tệp đính kèm từ địa chỉ email lạ.|550|7|adj
+137|The company operates a chain of convenience stores across the region.|Công ty điều hành một chuỗi cửa hàng tiện lợi khắp khu vực.|550|4|n
+138|Durability is an important characteristic of this product.|Độ bền là một đặc tính quan trọng của sản phẩm này.|750|4|n
+139.0|There is an additional charge for weekend delivery.|Có khoản phí bổ sung cho việc giao hàng cuối tuần.|350|3|n||charge~khoản phí
+139.0.verb|The hotel charges guests extra for late checkout.|Khách sạn tính thêm phí với khách trả phòng muộn.|550|5|v|charge + sb + for + N~tính phí ai cho điều gì|charge~tính phí
+140|We should check in at the airport two hours before departure.|Chúng ta nên làm thủ tục tại sân bay hai giờ trước khi khởi hành.|350|5|phrasal verb|check in at + place~làm thủ tục tại nơi nào
+141|Online check-in opens twenty-four hours before the flight.|Làm thủ tục trực tuyến bắt đầu trước chuyến bay hai mươi tư giờ.|350|5|n
+142.0|Please pay at the checkout near the main entrance.|Vui lòng thanh toán tại quầy gần lối vào chính.|350|4|n||checkout~quầy thanh toán
+142.0.verb|You can check out online after reviewing your shopping cart.|Bạn có thể hoàn tất thanh toán trực tuyến sau khi xem lại giỏ hàng.|550|4|phrasal verb|check out~hoàn tất việc thanh toán|check out~hoàn tất thanh toán
+143|Better customer support helped reduce our monthly churn rate.|Hỗ trợ khách hàng tốt hơn giúp giảm tỷ lệ khách hàng rời bỏ hằng tháng.|900|2|noun phrase
+144|We may adjust the schedule if the circumstances change.|Chúng tôi có thể điều chỉnh lịch nếu hoàn cảnh thay đổi.|750|0|n
+145|The manufacturer claims that the battery lasts twelve hours.|Nhà sản xuất khẳng định pin sử dụng được mười hai giờ.|550|2|v|claim that + clause~khẳng định rằng điều gì đúng
+146|Please read the cancellation clause before signing the contract.|Vui lòng đọc điều khoản hủy bỏ trước khi ký hợp đồng.|750|2|n
+147|The clerk helped me complete the application at the counter.|Nhân viên giúp tôi hoàn thành đơn tại quầy.|350|0|n
+148|Our client requested a detailed explanation of the proposed changes.|Khách hàng yêu cầu giải thích chi tiết những thay đổi được đề xuất.|350|2|n
+149|Enter the security code sent to your mobile phone.|Hãy nhập mã bảo mật được gửi đến điện thoại của bạn.|350|7|n
+150|The training dates coincide with our busiest sales period.|Các ngày đào tạo trùng với giai đoạn bán hàng bận rộn nhất.|750|0|v|coincide with + N~trùng thời điểm hoặc phù hợp với điều gì
+151|We collaborate with local businesses to organize community events.|Chúng tôi hợp tác với doanh nghiệp địa phương để tổ chức sự kiện cộng đồng.|750|2|v|collaborate with + sb~hợp tác với ai
+152|The project requires close collaboration between the two departments.|Dự án đòi hỏi sự hợp tác chặt chẽ giữa hai bộ phận.|750|0|n
+153|The course combines classroom instruction with practical exercises.|Khóa học kết hợp hướng dẫn trên lớp với bài tập thực hành.|550|11|v|combine + N + with + N~kết hợp thứ gì với thứ gì
+154|Our team came up with a simpler solution to the problem.|Nhóm chúng tôi nghĩ ra giải pháp đơn giản hơn cho vấn đề.|550|0|phrasal verb|come up with + N~nghĩ ra ý tưởng hoặc giải pháp
+155|The hotel provides every comfort for guests on extended stays.|Khách sạn cung cấp mọi tiện nghi cho khách lưu trú dài ngày.|550|5|n
+156|The salary will be commensurate with your qualifications and experience.|Mức lương sẽ tương xứng với trình độ và kinh nghiệm của bạn.|900|1|adj|commensurate with + N~tương xứng với điều gì
+157|Her commitment to quality earned the respect of the entire team.|Sự tận tâm với chất lượng giúp cô ấy được cả nhóm kính trọng.|750|0|n
+158|We communicate with overseas clients mainly by email.|Chúng tôi giao tiếp với khách hàng nước ngoài chủ yếu qua email.|350|10|v|communicate with + sb~giao tiếp với ai
+159|Email remains our main communication channel for routine updates.|Email vẫn là kênh liên lạc chính cho các cập nhật thường lệ.|750|10|noun phrase
+160|This software is compatible with most modern operating systems.|Phần mềm này tương thích với hầu hết hệ điều hành hiện đại.|750|7|adj|compatible with + N~tương thích với thứ gì
+161|The airline compensated passengers for the cancelled flight.|Hãng hàng không bồi thường cho hành khách vì chuyến bay bị hủy.|750|5|v|compensate + sb + for + N~bồi thường cho ai vì điều gì
+162|Employees can claim compensation for injuries suffered at work.|Nhân viên có thể yêu cầu bồi thường cho thương tích xảy ra tại nơi làm việc.|750|1|n
+163|Several local companies compete for the same construction contracts.|Một số công ty địa phương cạnh tranh giành cùng những hợp đồng xây dựng.|550|2|v|compete for + N~cạnh tranh để giành điều gì
+164|Fast delivery gives our store a competitive advantage.|Giao hàng nhanh mang lại lợi thế cạnh tranh cho cửa hàng chúng tôi.|750|2|noun phrase
+165|Please compile the survey responses into a single report.|Vui lòng tổng hợp các câu trả lời khảo sát thành một báo cáo.|750|0|v|compile + N + into + N~tổng hợp thông tin thành thứ gì
+166|All staff must complete the training before using the equipment.|Mọi nhân viên phải hoàn thành đào tạo trước khi sử dụng thiết bị.|350|0|v|complete + N~hoàn thành việc gì
+167|The company conducts regular checks to ensure compliance with safety rules.|Công ty kiểm tra thường xuyên để bảo đảm tuân thủ quy định an toàn.|750|2|n|compliance with + N~sự tuân thủ quy định hoặc yêu cầu
+168|The report provides a comprehensive review of our customer service.|Báo cáo cung cấp đánh giá toàn diện về dịch vụ khách hàng của chúng tôi.|750|0|adj
+169|Both teams compromised on the schedule to avoid further delays.|Hai nhóm thỏa hiệp về lịch trình để tránh chậm trễ thêm.|750|0|v|compromise on + N~thỏa hiệp về điều gì
+170|Please concentrate on the instructions before starting the exercise.|Vui lòng tập trung vào hướng dẫn trước khi bắt đầu bài tập.|550|11|v|concentrate on + N/V-ing~tập trung vào điều gì hoặc làm gì
+171|The new policy concerns everyone working at this branch.|Chính sách mới liên quan đến mọi người làm việc tại chi nhánh này.|550|0|v|concern + sb~liên quan đến ai|~liên quan đến; làm lo lắng
+172|The committee concluded that further research was necessary.|Ủy ban kết luận rằng cần nghiên cứu thêm.|750|0|v|conclude that + clause~kết luận rằng điều gì đúng
+173|Please read the terms and conditions before placing an order.|Vui lòng đọc các điều khoản và điều kiện trước khi đặt hàng.|350|4|n
+174|The company conducts a customer satisfaction survey every year.|Công ty thực hiện khảo sát mức độ hài lòng của khách hàng hằng năm.|550|2|v|conduct + N~tiến hành hoặc tổ chức việc gì
+175|Copper is highly conductive and is widely used in electrical wiring.|Đồng dẫn điện tốt và được dùng rộng rãi trong hệ thống dây điện.|900|7|adj
+176|The international conference will take place at the convention center.|Hội nghị quốc tế sẽ diễn ra tại trung tâm hội nghị.|550|0|n
+177|The training helped her gain confidence when speaking to customers.|Khóa đào tạo giúp cô ấy tự tin hơn khi nói chuyện với khách hàng.|550|0|n
+178|We are confident that the new service will attract more customers.|Chúng tôi tự tin rằng dịch vụ mới sẽ thu hút thêm khách hàng.|550|2|adj|confident that + clause~tự tin rằng điều gì đúng
+179|All products must conform to the latest safety standards.|Mọi sản phẩm phải phù hợp với các tiêu chuẩn an toàn mới nhất.|750|2|v|conform to + N~tuân theo hoặc phù hợp với tiêu chuẩn|~tuân theo, phù hợp với
+180|The unclear instructions caused confusion among the new employees.|Hướng dẫn không rõ ràng gây nhầm lẫn cho nhân viên mới.|550|0|n
+181|The manager explained the consequences of missing the delivery deadline.|Người quản lý giải thích hậu quả của việc lỡ hạn giao hàng.|750|0|n||~hậu quả, kết quả
+182|The company made a conservative estimate of next year's sales.|Công ty đưa ra ước tính thận trọng về doanh số năm sau.|750|2|adj
+183|We are considering expanding the business into another region.|Chúng tôi đang cân nhắc mở rộng kinh doanh sang khu vực khác.|550|2|v|consider + V-ing~cân nhắc làm gì|~xem xét, cân nhắc
+184|Our support team constantly looks for ways to improve service.|Nhóm hỗ trợ không ngừng tìm cách cải thiện dịch vụ.|550|0|adv
+185|The new machines consume less electricity than the old models.|Máy mới tiêu thụ ít điện hơn những mẫu cũ.|750|7|v|consume + N~tiêu thụ thứ gì
+186|We will continue working on the proposal tomorrow morning.|Chúng tôi sẽ tiếp tục làm việc với đề xuất vào sáng mai.|350|0|v|continue + V-ing / to + V~tiếp tục làm gì
+187|Every department contributed to the success of the event.|Mỗi bộ phận đều đóng góp vào thành công của sự kiện.|550|0|v|contribute to + N~đóng góp vào điều gì
+188|The award recognizes her contribution to the local community.|Giải thưởng ghi nhận đóng góp của cô ấy cho cộng đồng địa phương.|750|9|n
+189|The redesigned website achieved a higher conversion rate.|Trang web được thiết kế lại đạt tỷ lệ chuyển đổi cao hơn.|900|2|noun phrase
+190|The demonstration convinced the client to try our new software.|Buổi trình diễn thuyết phục khách hàng dùng thử phần mềm mới của chúng tôi.|550|2|v|convince + sb + to + V~thuyết phục ai làm gì
+191|She coordinates with the sales team to arrange customer visits.|Cô ấy phối hợp với nhóm bán hàng để bố trí các chuyến thăm khách hàng.|750|0|v|coordinate with + sb~phối hợp với ai
+192|Could you please confirm your availability for Thursday's meeting?|Bạn vui lòng xác nhận có thể tham dự cuộc họp thứ Năm không?|350|10|expression||could you please + V?~bạn vui lòng làm gì được không
+193|A courier will collect the documents from our office this afternoon.|Nhân viên chuyển phát sẽ đến văn phòng lấy tài liệu vào chiều nay.|550|6|n
+194|The warranty covers repairs for the first twelve months.|Chế độ bảo hành bao gồm việc sửa chữa trong mười hai tháng đầu.|550|4|v|cover + N~bao gồm, chi trả hoặc bảo vệ điều gì
+195|Please attach a cover letter when submitting your resume.|Vui lòng đính kèm thư xin việc khi nộp sơ yếu lý lịch.|550|1|noun phrase
+196|The new system creates a separate record for each customer.|Hệ thống mới tạo một hồ sơ riêng cho mỗi khách hàng.|350|7|v|create + N~tạo ra thứ gì
+197|Accurate information is crucial to making the right decision.|Thông tin chính xác rất quan trọng để đưa ra quyết định đúng.|750|0|adj|crucial to + N/V-ing~rất quan trọng đối với điều gì
+198|The festival celebrates the region's rich culinary traditions.|Lễ hội tôn vinh truyền thống ẩm thực phong phú của khu vực.|900|5|adj
+199|I am curious about how the new ordering system works.|Tôi tò mò về cách hệ thống đặt hàng mới hoạt động.|550|7|adj|curious about + N~tò mò về điều gì

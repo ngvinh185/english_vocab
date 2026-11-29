@@ -224,12 +224,14 @@ export function createWorkspace({ storage, now = () => new Date() }) {
       return storage.put('plans', { id: old?.id || crypto.randomUUID(), track: input.track, current_score: current, target_score: target, exam_date: input.exam_date, daily_minutes: minutes, created_at: old?.created_at || stamp() });
     },
     async getPlan() { return (await storage.read('plans'))[0] || null; },
-    async todayPlan() {
+    async todayPlan(catalogue = []) {
       const goal = await workspace.getPlan(), profile=await workspace.getProfile(),minutes = goal?.daily_minutes || profile?.daily_minutes || 20;
       const due = await workspace.dueEntries(), states = await storage.read('review_states');
       const backlog = due.filter(entry => entry.progress).length;
       const reviewCount = Math.min(backlog, Math.floor(minutes));
-      const newCount = due.filter(entry => !entry.progress).length;
+      const entries=await workspace.listEntries();
+      const availableFromCatalogue=catalogue.filter(item=>!entries.some(entry=>entry.catalogue_id===item.id||(item.aliases||[]).includes(entry.catalogue_id)||normalize(entry.word)===normalize(item.word)&&normalize(entry.meaning)===normalize(item.meaning))).length;
+      const newCount = due.filter(entry => !entry.progress).length+availableFromCatalogue;
       const newWords = Math.max(0, Math.min(newCount, 10, Math.floor((minutes - reviewCount) / 2)));
       const days = goal ? Math.ceil((new Date(goal.exam_date + 'T00:00:00Z') - now()) / 86400000) : null;
       const submissions=await workspace.listSubmissions();

@@ -48,8 +48,17 @@ def grid(table):
 
 
 def split_word(raw):
-    ipa = re.findall(r'/([^/\n]{2,120})/', raw)
-    word = re.sub(r'/[^/\n]{2,120}/', ' ', raw)
+    candidates=list(re.finditer(r'/([^/\n]{2,120})/', raw))
+    matches=[]
+    for match in candidates:
+        before,after=raw[:match.start()].rstrip(),raw[match.end():].lstrip()
+        alternative=bool(before and after and before[-1].isalpha() and after[0].isalpha() and match.group(1).strip().isascii())
+        if not alternative:
+            matches.append(match)
+    ipa=[m.group(1) for m in matches]
+    word=raw
+    for match in reversed(matches):
+        word=word[:match.start()]+' '+word[match.end():]
     label = r'n/a|n|v|adj|adi|adv|a|prep|pron|conj|det|phr\.v|np|vp|phrasal verb|phrase|noun|verb|adjective|adverb'
     positions = re.findall(r'\(\s*(' + label + r')\.?\s*\)', word, re.I)
     word = re.sub(r'\(\s*(?:' + label + r')\.?\s*\)', ' ', word, flags=re.I)

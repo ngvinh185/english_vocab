@@ -1,5 +1,11 @@
 # Trạng thái LexiLane - 29/11/2026
 
+## Trợ lý tra từ, nhập file năm cột, cột câu ví dụ — 29/11/2026
+
+Nút "Tra từ" ở góc phải mở trợ lý tra từ: gõ từ/cụm tiếng Anh (hoặc câu hỏi tiếng Việt có chứa từ đó) để nhận phiên âm, từ loại, nghĩa tiếng Việt + câu ví dụ + bản dịch từ kho LexiLane và định nghĩa/ví dụ Anh–Anh từ dictionaryapi.dev (miễn phí, chỉ gửi từ được tra). Gõ nghĩa tiếng Việt (có hoặc không dấu) để tra ngược trong kho. Không dùng Oxford/Cambridge vì cần key trả phí. Logic nằm ở `dist/lib/dictionary.js`, dùng chung cho nút "Tra từ điển Anh–Anh" cũ.
+
+Nhập file có năm cột Từ mới / Từ loại / Phiên âm / Nghĩa của từ / Câu ví dụ; nhận tiêu đề "Câu ví dụ", "Ví dụ" hoặc "example"; bảng không tiêu đề nhận cột câu tiếng Anh sau cột nghĩa. Thiếu cột nào thì để trống. Bảng "Bộ từ của tôi" có cột Câu ví dụ kèm bản dịch; thẻ trong Kho từ TOEIC hiện thêm bản dịch. 34 test nghiệp vụ, render và thao tác thật (tra deadline / hạn chót / câu hỏi tiếng Việt, nhập CSV năm cột rồi đọc lại) đều qua.
+
 ## Gộp nghĩa trùng, chủ đề theo nguồn, lộ trình theo ngày — 29/11/2026
 
 Mọi quy tắc biên soạn kho (nhận diện nghĩa, lọc liên quan TOEIC, bậc, chủ đề) nằm trong `scripts/curate.py`; `build-full-catalogue.py` chỉ đọc/ghi file. Cùng từ có chung một nghĩa hoặc chung câu ví dụ thì gộp thành một mục, id cũ giữ trong `aliases`. Mục chỉ đến từ trang động từ bất quy tắc / con vật / cơ thể người được giữ, gán chủ đề riêng: Động từ bất quy tắc (351), Động vật (123), Cơ thể người (106); bậc theo tần suất (go → 350, outsleep → 900). Chỉ chặn 1 từ tục. Từ có trong trang TOEIC dùng ngưỡng tần suất thấp hơn (receipt, brochure, postpone → 550). Kho còn 3.314 mục: 350 = 810; 550 = 2.507; 750 = 3.015; 900+ = 3.314 (tích lũy). Bậc vẫn là ước lượng, không phải danh sách ETS.

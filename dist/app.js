@@ -6,6 +6,7 @@ import { shell,wordForm,patternRow,patternList,richText,formatTime } from './vie
 import { VOCABULARY,PATTERNS,LESSONS,QUESTIONS,PRODUCTION } from './content.js';
 import { CONFIG } from './config.js';
 import { loadGuest,saveGuest } from './lib/guest-store.js';
+import { lookupWord } from './lib/dictionary.js';
 
 const root=document.querySelector('#app');
 const guestState=await loadGuest().catch(error=>{root.innerHTML=`<div class='boot'><p>Chưa mở được dữ liệu dùng thử. Dữ liệu đã lưu chưa bị xóa. Hãy đóng các tab LexiLane cũ rồi thử tải lại.</p><a href=''>Tải lại trang</a></div>`;throw error;});
@@ -127,11 +128,11 @@ async function importPreview(useText=false){
  if(!s.decks.length){openDeck();return;}
  const job=++importEpoch,currentWorkspace=workspace;
  const deckId=s.schedule?.deck.id||document.querySelector('[name=import-deck]')?.value||s.deckId||s.decks[0].id;s.deckId=deckId;
- if(useText||!s.importRaw){const text=document.querySelector('#import-text')?.value||'';s.importRaw={text,format:s.importRaw?.format==='csv'||/^\s*(?:word|term|meaning|no\.?|stt|từ mới|từ vựng|từ loại|phiên âm|nghĩa(?: của từ)?|pos|ipa|english|vietnamese)[,;\t]/i.test(text)?'csv':'text'};s.importColumnsTouched=false;}
+ if(useText||!s.importRaw){const text=document.querySelector('#import-text')?.value||'';s.importRaw={text,format:s.importRaw?.format==='csv'||/^\s*(?:word|term|meaning|no\.?|stt|từ mới|từ vựng|từ loại|phiên âm|nghĩa(?: của từ)?|câu ví dụ|ví dụ|pos|ipa|example|english|vietnamese)[,;\t]/i.test(text)?'csv':'text'};s.importColumnsTouched=false;}
  try{
   const rows=await currentWorkspace.previewImport({deckId,...s.importRaw,columns:s.importColumnsTouched?s.importColumns:undefined});
   if(job!==importEpoch||workspace!==currentWorkspace)return;
-  s.importRows=rows;if(rows[0])s.importColumns={word:rows[0].wordColumn,meaning:rows[0].meaningColumn,pos:rows[0].posColumn,ipa:rows[0].ipaColumn};
+  s.importRows=rows;if(rows[0])s.importColumns={word:rows[0].wordColumn,meaning:rows[0].meaningColumn,pos:rows[0].posColumn,ipa:rows[0].ipaColumn,example:rows[0].exampleColumn};
   s.importStatus=rows.length+' mục trong bản xem trước. Chưa có từ nào được lưu.';render();
  }catch(error){if(job!==importEpoch)return;s.importStatus=error.message;render();throw error;}
 }
@@ -165,7 +166,7 @@ function updateImportStatus(editedIndex=null){
 document.addEventListener('input',event=>{
  const node=event.target;if(node.dataset.importField===undefined)return;
  const index=Number(node.dataset.importRow),field=node.dataset.importField;
- if(!['word','pos','ipa','meaning'].includes(field)||!s.importRows[index])return;
+ if(!['word','pos','ipa','meaning','example'].includes(field)||!s.importRows[index])return;
  s.importRows[index][field]=node.value;updateImportStatus(index);
 });
 
@@ -262,7 +263,7 @@ document.addEventListener('click',event=>{if(event.target.closest('a[href]'))ret
  if(action==='refresh-community')return refreshCommunity();
  if(action==='preview-import'){const text=document.querySelector('#import-text')?.value||'';return importPreview(!s.importRaw||(s.importRaw.text!==undefined?text!==s.importRaw.text:Boolean(text.trim())));}
  if(action==='save-import'){const rows=s.importRows.filter(row=>row.selected&&row.word.trim()&&row.meaning.trim());if(!rows.length)throw new Error('Chọn ít nhất một mục có đủ từ và nghĩa.');node.disabled=true;const topic=document.querySelector('#import-topic')?.value.trim()||'Từ bạn thêm';const result=await workspace.importEntries(s.schedule?.deck.id||s.deckId,rows.map(row=>({...row,topic:row.topic||topic})));s.importRows=[];s.importStatus=`Đã lưu ${result.length} mục mới. Các mục trùng được bỏ qua.`;await refresh();toast(s.importStatus);return;}
- if(action==='sample-csv'){download('\uFEFFTừ mới,Từ loại,Phiên âm,Nghĩa của từ\nresolve,v,/rɪˈzɑːlv/,giải quyết\nreservation,n,/ˌrezərˈveɪʃən/,việc đặt chỗ\ndeadline,,,hạn chót\n','LexiLane-mau.csv');return;}
+ if(action==='sample-csv'){download('\uFEFFTừ mới,Từ loại,Phiên âm,Nghĩa của từ,Câu ví dụ\nresolve,v,/rɪˈzɑːlv/,giải quyết,We need to resolve this issue today.\nreservation,n,/ˌrezərˈveɪʃən/,việc đặt chỗ,\ndeadline,,,hạn chót,The deadline is next Friday.\n','LexiLane-mau.csv');return;}
  if(action==='export-csv'){const rows=exportRows();const keys=Object.keys(rows[0]||{word:'',meaning:''});download('\uFEFF'+[keys.map(safeCell).join(','),...rows.map(row=>keys.map(key=>safeCell(row[key])).join(','))].join('\r\n'),'LexiLane-vocabulary.csv');return;}
  if(action==='export-xlsx')return exportExcel(exportRows(),'LexiLane-vocabulary');
  if(action==='start-study')return startStudy(node.dataset.mode);if(action==='study-deck')return startStudy('mixed');if(action==='study-one'){closeModal();return startStudy('flashcard',s.entries.filter(entry=>entry.id===node.dataset.id));}
@@ -281,7 +282,9 @@ document.addEventListener('click',event=>{if(event.target.closest('a[href]'))ret
  if(action==='select-word'){if(window.getSelection()?.toString().trim())return;const context=node.closest('.readable')?.textContent?.trim().slice(0,1500)||'';return openSelection(node.dataset.word,context);}
  if(action==='save-selection'){const selection=s.selection;document.querySelector('#selection-tools').hidden=true;return openSelection(selection.word,selection.context);}
  if(action==='selection-add'){openWord({...seedWord(node.dataset.word),word:node.dataset.word,context:node.dataset.context||''});return;}
- if(action==='lookup-word'){const target=document.querySelector('#lookup-result');target.textContent='Đang tra từ…';try{const response=await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/'+encodeURIComponent(node.dataset.word),{signal:AbortSignal.timeout(10000)});const data=await response.json();target.textContent=(Array.isArray(data)?data[0]?.meanings?.flatMap(item=>item.definitions.map(def=>def.definition)).slice(0,3).join('\n'):null)||'Chưa tìm được định nghĩa. Bạn có thể bổ sung nghĩa thủ công.';}catch{target.textContent='Chưa kết nối được từ điển. Bạn vẫn có thể thêm nghĩa thủ công.';}return;}
+ if(action==='chat-toggle'){s.chat=s.chat?.open?{...s.chat,open:false}:{messages:[],...s.chat,open:true};render();if(s.chat.open)focusChat();return;}
+ if(action==='chat-lookup')return chatAsk(node.dataset.word);
+ if(action==='lookup-word'){const target=document.querySelector('#lookup-result');target.textContent='Đang tra từ…';const r=await lookupWord(node.dataset.word,[]);target.textContent=r.definitions?.slice(0,3).map(d=>d.definition).join('\n')||(r.offline?'Chưa kết nối được từ điển. Bạn vẫn có thể thêm nghĩa thủ công.':'Chưa tìm được định nghĩa. Bạn có thể bổ sung nghĩa thủ công.');return;}
  if(action==='open-practice'){s.practiceId=node.dataset.id;s.writingDraft=s.drafts.find(row=>row.lesson_id===s.practiceId)?.content||'';s.recordingBlob=null;if(s.recordingUrl)URL.revokeObjectURL(s.recordingUrl);s.recordingUrl=null;practiceStarted=Date.now();return navigate('skills');}
  if(action==='save-draft'){await workspace.saveDraft({lesson_id:s.practiceId,content:document.querySelector('#writing-content').value});await refresh(false);toast('Đã lưu bản nháp riêng tư. Chưa tính là bài đã hoàn thành.');return;}
  if(action==='back-skills'){stopRecording();s.practiceId=null;render();return;}if(action==='record')return record();if(action==='save-practice')return savePractice();
@@ -303,6 +306,7 @@ document.addEventListener('click',event=>{if(event.target.closest('a[href]'))ret
 document.addEventListener('submit',async event=>{
  const form=event.target;if(!(form instanceof HTMLFormElement))return;event.preventDefault();const submit=form.querySelector('button[type=submit],button.btn:not([type=button]):not([data-action])');const submitHtml=submit?.innerHTML;if(submit)submit.disabled=true;const formId=form.getAttribute('id');const values=Object.fromEntries(new FormData(form));
  try{
+  if(formId==='chat-form'){const q=form.q.value.trim();if(q)await chatAsk(q);return;}
   if(formId==='auth-form'){if(submit)submit.textContent='Đang xử lý…';form.querySelector('#auth-message').textContent='Đang kết nối dịch vụ tài khoản…';client=await getCloud();const mode=form.dataset.mode;const target=form.querySelector('#auth-message');if(mode==='reset'){const {error}=await client.auth.resetPasswordForEmail(values.email,{redirectTo:location.origin});if(error)throw error;openEmailCheck(values.email,'reset');}
    else if(mode==='signup'){const {data,error}=await client.auth.signUp({email:values.email,password:values.password,options:{data:{display_name:values.display_name},emailRedirectTo:location.origin}});if(error)throw error;if(data.session){closeModal();await useIdentity(data.user);}else {authEmailSentAt.set(values.email.toLowerCase(),Date.now());openEmailCheck(values.email);}}
    else {const {data,error}=await client.auth.signInWithPassword({email:values.email,password:values.password});if(error)throw error;closeModal();await useIdentity(data.user);toast('Đã đăng nhập.');}}
@@ -365,6 +369,9 @@ async function studyCourseSession(id=null){
  if(!entries.length){toast(schedule.reviewEntries.length?'Hôm nay ưu tiên bài ôn.':'Bạn đã học các buổi hiện có. Hãy quay lại khi có từ đến hạn.');return navigate('roadmap');}
  closeModal();return startStudy('flashcard',entries);
 }
+function focusChat(){const log=document.querySelector('#chat-log');if(log)log.scrollTop=log.scrollHeight;document.querySelector('#chat-input')?.focus();}
+async function chatAsk(q){const chat=s.chat;chat.messages=[...chat.messages,{role:'user',text:q},{role:'bot',text:'Đang tra…'}].slice(-20);chat.busy=true;render();focusChat();
+ const result=await lookupWord(q,s.catalogue?.entries||[]);chat.messages[chat.messages.length-1]={role:'bot',result};chat.busy=false;render();focusChat();}
 async function studyCatalogue(){return studyCourseSession();}
 async function bootstrap(){await refresh();connect();await refreshCatalogue();}
 render();bootstrap().catch(fail);

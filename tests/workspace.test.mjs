@@ -430,3 +430,23 @@ test('không đổi mục nguồn thành từ đã tồn tại khi người họ
  assert.equal(entries.filter(row=>row.meaning==='Giáo viên').length,1);
  assert.equal(entries.find(row=>row.meaning==='Giáo viên').example,'My teacher is helpful.');
 });
+
+test('nhập đủ năm trường, nhận cột Câu ví dụ có hoặc không có tiêu đề, thiếu thì để trống', async () => {
+  const workspace=createWorkspace({storage:memoryStorage()});
+  const deck=await workspace.createDeck({name:'Năm cột'});
+  const rows=await workspace.previewImport({deckId:deck.id,rows:[
+    ['STT','Từ mới','Từ loại','Phiên âm','Nghĩa của từ','Câu ví dụ'],
+    ['1','resolve','v','/rɪˈzɑːlv/','giải quyết','We need to resolve this issue.'],
+    ['2','deadline','','','hạn chót','']
+  ]});
+  assert.deepEqual(rows.map(({word,pos,ipa,meaning,example})=>({word,pos,ipa,meaning,example})),[
+    {word:'resolve',pos:'v',ipa:'/rɪˈzɑːlv/',meaning:'giải quyết',example:'We need to resolve this issue.'},
+    {word:'deadline',pos:'',ipa:'',meaning:'hạn chót',example:''}
+  ]);
+  await workspace.importEntries(deck.id,rows);
+  assert.equal((await workspace.listEntries(deck.id)).find(r=>r.word==='resolve').example,'We need to resolve this issue.');
+  const bare=await workspace.previewImport({rows:[['1','consume','v','/kənˈsuːm/','tiêu thụ','We consume less energy now.'],['2','abide by','','','tuân theo','']]});
+  assert.deepEqual(bare.map(({meaning,example})=>({meaning,example})),[{meaning:'tiêu thụ',example:'We consume less energy now.'},{meaning:'tuân theo',example:''}]);
+  const noExample=await workspace.previewImport({rows:[['1','consume','tiêu thụ','sử dụng hết']]});
+  assert.equal(noExample[0].example,'');
+});

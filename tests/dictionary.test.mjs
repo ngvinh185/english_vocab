@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { extractQuery, lookupWord } from '../dist/lib/dictionary.js';
+import { extractQuery, lookupWord, parseViWiktionary } from '../dist/lib/dictionary.js';
 
 const entries=[{word:'Deadline',meaning:'hạn chót',pos:'n',ipa:'/ˈdedlaɪn/',example:'The deadline is Friday.',translation:'Hạn chót là thứ Sáu.'},
   {word:'resolve',meaning:'giải quyết',pos:'v'}];
@@ -35,4 +35,37 @@ test('tra ngược tiếng Việt không gọi API', async () => {
   const r=await lookupWord('hạn chót',entries,()=>{throw new Error('should not fetch');});
   assert.deepEqual((await lookupWord('han chot',entries,async()=>({ok:false}))).matches.map(m=>m.word),['Deadline']);
   assert.deepEqual(r.matches.map(m=>m.word),['Deadline']);
+});
+
+const WIKI=`{{-eng-}}
+{{-pron-}}
+* IPA: {{IPA-old|/.ˌlɑɪn/}}
+{{-noun-}}
+'''deadline'''  /.ˌlɑɪn/
+# [[đường|Đường]] [[giới hạn]] [[không]] [[được]] [[vượt qua]].
+# [[hạn|Hạn]] [[cuối cùng]] (trả tiền, rút quân... ); [[thời hạn]] [[cuối cùng]].
+#: ''to meet a '''deadline''''' — kịp thời hạn
+# {{term|từ Mỹ, nghĩa Mỹ}} [[đường|Đường]] [[giới hạn]] [[trong]] [[sân]] [[nhà tù]].
+{{-ref-}}
+{{R:FVDP}}
+{{-fra-}}
+{{-noun-}}
+# không phải tiếng Anh`;
+
+test('lấy nghĩa tiếng Việt từ Wiktionary, chỉ phần tiếng Anh, bỏ câu ví dụ và phiên âm', () => {
+  assert.deepEqual(parseViWiktionary(WIKI),[
+    {pos:'danh từ',meaning:'Đường giới hạn không được vượt qua'},
+    {pos:'danh từ',meaning:'Hạn cuối cùng (trả tiền, rút quân...); thời hạn cuối cùng'},
+    {pos:'danh từ',meaning:'(từ Mỹ, nghĩa Mỹ) Đường giới hạn trong sân nhà tù'}
+  ]);
+});
+
+test('từ chưa có trong kho: nghĩa từ Wiktionary, phiên âm và ví dụ vẫn từ dictionaryapi', async () => {
+  const fetcher=async url=>({ok:true,json:async()=>url.includes('wiktionary')?{parse:{wikitext:WIKI}}:api});
+  const r=await lookupWord('deadline',[],fetcher);
+  assert.equal(r.ipa,'/ˈdɛdˌlaɪn/');
+  assert.equal(r.wiktionary.length,3);
+  assert.equal(r.definitions[0].example,'We met the deadline.');
+  const known=await lookupWord('deadline',entries,async url=>{assert.ok(!url.includes('wiktionary'));return {ok:true,json:async()=>api};});
+  assert.deepEqual(known.wiktionary,[]);
 });

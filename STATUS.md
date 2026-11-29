@@ -2,7 +2,7 @@
 
 ## Trợ lý tra từ, nhập file năm cột, cột câu ví dụ — 29/11/2026
 
-Nút "Tra từ" ở góc phải mở trợ lý tra từ: gõ từ/cụm tiếng Anh (hoặc câu hỏi tiếng Việt có chứa từ đó) để nhận phiên âm, từ loại, nghĩa tiếng Việt + câu ví dụ + bản dịch từ kho LexiLane và định nghĩa/ví dụ Anh–Anh từ dictionaryapi.dev (miễn phí, chỉ gửi từ được tra). Gõ nghĩa tiếng Việt (có hoặc không dấu) để tra ngược trong kho. Không dùng Oxford/Cambridge vì cần key trả phí. Logic nằm ở `dist/lib/dictionary.js`, dùng chung cho nút "Tra từ điển Anh–Anh" cũ.
+Nút "Tra từ" ở góc phải mở trợ lý tra từ: gõ từ/cụm tiếng Anh (hoặc câu hỏi tiếng Việt có chứa từ đó) để nhận phiên âm, từ loại, nghĩa tiếng Việt + câu ví dụ + bản dịch từ kho LexiLane và định nghĩa/ví dụ Anh–Anh từ dictionaryapi.dev (miễn phí, chỉ gửi từ được tra). Từ chưa có trong kho thì nghĩa tiếng Việt lấy từ Wiktionary tiếng Việt (vi.wiktionary.org, dữ liệu FVDP, CC BY-SA; chỉ lấy nghĩa, phiên âm và ví dụ vẫn từ dictionaryapi.dev); CSP đã cho phép vi.wiktionary.org. Gõ nghĩa tiếng Việt (có hoặc không dấu) để tra ngược trong kho. Không dùng Oxford/Cambridge vì cần key trả phí. Logic nằm ở `dist/lib/dictionary.js`, dùng chung cho nút "Tra từ điển Anh–Anh" cũ.
 
 Nhập file có năm cột Từ mới / Từ loại / Phiên âm / Nghĩa của từ / Câu ví dụ; nhận tiêu đề "Câu ví dụ", "Ví dụ" hoặc "example"; bảng không tiêu đề nhận cột câu tiếng Anh sau cột nghĩa. Thiếu cột nào thì để trống. Bảng "Bộ từ của tôi" có cột Câu ví dụ kèm bản dịch; thẻ trong Kho từ TOEIC hiện thêm bản dịch. 34 test nghiệp vụ, render và thao tác thật (tra deadline / hạn chót / câu hỏi tiếng Việt, nhập CSV năm cột rồi đọc lại) đều qua.
 

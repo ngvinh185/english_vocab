@@ -1,5 +1,17 @@
 # Trạng thái LexiLane - 29/11/2026
 
+## Bản chuyên học từ đang hoàn thiện
+
+Đã triển khai Kho từ TOEIC với mục tiêu 350/550/750/900+, lọc chủ đề/Part, tìm kiếm, phân trang, xem ví dụ/cấu trúc và lưu/học bằng bộ riêng. Lộ trình tập trung học từ; các mục nói/viết/luyện đề được ẩn khỏi bản đầu. Không tự xóa bộ từ hoặc tiến độ cũ.
+
+Đợt đầu đã xử lý 540/1.477 mục đầu vào, xuất bản 537 mục sau kiểm tra/gộp trùng; đang tiếp tục biên soạn phần còn lại. Đầu vào gồm 1.409 cặp từ–nghĩa và 68 mẫu email từ nguồn Firecrawl. Ví dụ/bản dịch được viết mới với Claude SDK; mục nguồn ghép sai được tách riêng. Mốc điểm là bậc biên soạn của app, không phải danh sách ETS hoặc dự báo điểm thi.
+
+Đã sửa lỗi `form.id` bị ô ẩn cùng tên che mất, xác nhận tạo bộ và thêm từ bằng thao tác trình duyệt. Đã QA: tìm từ, mở ví dụ/cấu trúc, lưu từ kho, chọn từ trong ví dụ rồi lưu câu gốc, bắt đầu flashcard, lật thẻ, ghi nhận lượt ôn, lưu mục tiêu 750 và giao diện điện thoại 390px. Không có lỗi console trong luồng này.
+
+18 kiểm thử nghiệp vụ, 8 kiểm thử bộ trích xuất và 4 kiểm thử gateway đã qua. Renderer kiểm tra các màn hình và bốn mục tiêu với dữ liệu thật. RLS cũ và SQL kiểm tra mới cho định danh kho theo tài khoản đều chạy thành công, rollback fixture; Security Advisor không có cảnh báo RLS mới. Auth email redirect, Google OAuth và Storage binary vẫn chưa được coi là đã nghiệm thu bởi đợt này.
+
+Xem `docs/vocabulary-focus.md`, `docs/issues/13-toeic-vocabulary-catalogue.md` và `dist/data/catalogue.json` để biết phạm vi và số liệu hiện tại. Các ghi nhận cũ bên dưới là lịch sử trước đợt chuyển hướng này.
+
 ## Kho từ PREP vừa thu thập
 
 Đã đọc 51 trang bằng Firecrawl, gồm 7 bài Part 1–7 người dùng cung cấp và các bài liên kết liên quan. Có 470 mục ở 7 bài gốc; toàn bộ phạm vi mở rộng có 1.409 cặp từ–nghĩa sau gộp trùng (1.223 từ/cụm từ), cùng 68 mẫu diễn đạt cần dịch. Xem `data/prep/README.md` và `data/prep/summary.json`.

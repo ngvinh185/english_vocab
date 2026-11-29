@@ -2,7 +2,7 @@
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {randomBytes} from 'node:crypto';
 const root=new URL('../',import.meta.url),nonce=randomBytes(18).toString('base64');
-const modules=['core/workspace.js','config.js','content.js','lib/ui.js','lib/cloud.js','views.js','app.js'];
+const modules=['core/workspace.js','config.js','content.js','lib/ui.js','lib/cloud.js','catalogue.js','catalogue-view.js','views.js','app.js'];
 const source=(await Promise.all(modules.map(async file=>(await readFile(new URL('dist/'+file,root),'utf8')).replace(/^import .+?;\r?\n/gm,'').replace(/^export /gm,'')))).join('\n;\n');
 let html=await readFile(new URL('dist/index.html',root),'utf8');
 const css=await readFile(new URL('dist/styles.css',root),'utf8');

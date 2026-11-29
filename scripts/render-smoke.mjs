@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import {createWorkspace,memoryStorage} from '../dist/core/workspace.js';
 import {shell,NAV,MODES} from '../dist/views.js';
 import {VOCABULARY,PATTERNS,LESSONS,QUESTIONS,PRODUCTION} from '../dist/content.js';
+import {readFile} from 'node:fs/promises';
+import {courseEntries,catalogueMatches} from '../dist/catalogue.js';
 const workspace=createWorkspace({storage:memoryStorage()});
 await workspace.copyDeck({name:'Bộ kiểm tra',entries:[...VOCABULARY,...PATTERNS]});
 const s={route:'home',user:null,profile:null,isAdmin:false,theme:'light',menu:false,error:'',query:'',deckId:'',masteryFilter:'all',decks:await workspace.listDecks(),entries:await workspace.listEntries(),due:await workspace.dueEntries(),progress:await workspace.progress(),plan:null,today:await workspace.todayPlan(),submissions:[],drafts:[],lessons:LESSONS,questions:QUESTIONS,customContent:[],sharedDecks:[],importRows:[],importRaw:null,importStatus:'',importColumns:{word:0,meaning:1},sheetIndex:0,lessonId:null,lessonFilter:'all',transcript:false,translation:false,audioRate:.8,dictation:null,study:null,practiceId:null,recording:false,recordingBlob:null,recordingUrl:null,writingDraft:'',exam:null,aiResult:'',aiPrompt:'',googleEnabled:false};
@@ -20,3 +22,15 @@ s.exam.finished=true;s.exam.answers=QUESTIONS.map(q=>({value:q.options[q.answerI
 s.route='import';s.importRows=await workspace.previewImport({deckId:s.decks[0].id,text:'word,meaning\nreceipt,biên nhận',format:'csv'});render('import preview');
 s.route='community';s.isAdmin=true;render('admin');s.route='sdk';render('SDK owner');
 console.log('Rendered '+count+' route and learning states without template errors. Browser interaction still requires manual QA.');
+
+s.catalogue=JSON.parse(await readFile(new URL('../dist/data/catalogue.json',import.meta.url),'utf8'));
+s.catalogueProgress=await workspace.catalogueProgress(s.catalogue.entries);
+s.route='catalogue';
+for(const level of [350,550,750,900]){s.catalogueLevel=level;render('catalogue '+level);}
+assert.ok(!NAV.some(row=>['skills','exam'].includes(row[0])));
+assert.ok(courseEntries(s.catalogue.entries,350).every(entry=>entry.level===350));
+assert.ok(courseEntries(s.catalogue.entries,900).length>=courseEntries(s.catalogue.entries,350).length);
+const first=s.catalogue.entries[0];
+if(first){s.catalogueQuery=first.word;s.cataloguePage=0;render('catalogue search');assert.ok(catalogueMatches(first,{query:first.word}));}
+s.route='roadmap';s.plan={track:'LR',target_score:750,exam_date:'2027-03-01',daily_minutes:20};render('vocabulary roadmap');
+console.log('Catalogue targets, search and vocabulary roadmap rendered successfully.');

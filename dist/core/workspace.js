@@ -43,7 +43,7 @@ export function createWorkspace({ storage, now = () => new Date() }) {
       const old = input.id ? entries.find(entry => entry.id === input.id) : null;
       return storage.put('entries', {
         id: input.id || crypto.randomUUID(), deck_id: input.deck_id,
-        word, meaning, pos: input.pos || '', ipa: input.ipa || '', example: input.example || '', translation: input.translation || '',
+        word, meaning, catalogue_id: old?.catalogue_id || input.catalogue_id || null, pos: input.pos || '', ipa: input.ipa || '', example: input.example || '', translation: input.translation || '',
         context: input.context || '', note: input.note || '', tags: input.tags || [], collocations: input.collocations || [],
         patterns: (input.patterns || []).filter(pattern => pattern.form || pattern.meaning).map(pattern => ({ form: String(pattern.form || '').trim(), meaning: String(pattern.meaning || '').trim(), example: String(pattern.example || ''), translation: String(pattern.translation || '') })), created_at: old?.created_at || stamp()
       });
@@ -85,10 +85,34 @@ export function createWorkspace({ storage, now = () => new Date() }) {
       for (const row of rows){const key=normalize(row.word)+'|'+normalize(row.meaning);if(seen.has(key))continue;seen.add(key);result.push(await workspace.saveEntry({ ...row,id:undefined,deck_id:deckId }));}
       return result;
     },
+    async catalogueProgress(items) {
+      const entries=await workspace.listEntries(),states=await storage.read('review_states');
+      const rows=items.map(item=>{
+        const matching=entries.filter(entry=>entry.catalogue_id===item.id||(item.aliases||[]).includes(entry.catalogue_id)||normalize(entry.word)===normalize(item.word)&&normalize(entry.meaning)===normalize(item.meaning));
+        const progress=matching.map(entry=>states.find(state=>state.entry_id===entry.id)).filter(Boolean);
+        return {id:item.id,entryId:matching[0]?.id||null,saved:matching.length>0,started:progress.some(p=>p.repetitions>0),mastery:Math.max(0,...progress.map(p=>p.mastery||0))};
+      });
+      return {total:rows.length,saved:rows.filter(r=>r.saved).length,started:rows.filter(r=>r.started).length,known:rows.filter(r=>r.mastery>=3).length,rows};
+    },
+    async addCatalogueEntries(deckId, items) {
+      if(!Array.isArray(items)||items.length>500||items.some(item=>!item.id||!item.word||!item.meaning||!item.example||!item.translation))throw new Error('Kho học cần đủ từ, nghĩa, ví dụ và bản dịch; tối đa 500 mục mỗi lần.');
+      if(!(await workspace.listDecks()).some(deck=>deck.id===deckId))throw new Error('Chọn bộ từ trước khi lưu.');
+      const existing=await workspace.listEntries(),added=[],available=[];
+      for(const item of items){
+        const found=existing.find(entry=>entry.catalogue_id===item.id||normalize(entry.word)===normalize(item.word)&&normalize(entry.meaning)===normalize(item.meaning));
+        if(found){available.push(found);continue;}
+        const {id,sources,parts,level,topic,correction,publish,...content}=item;
+        const entry=await workspace.saveEntry({...content,deck_id:deckId,catalogue_id:id,
+          tags:[...new Set([...(content.tags||[]),...(level?['TOEIC '+(level===900?'900+':level)]:[]),...(topic?[topic]:[]),...(parts||[]).map(part=>'Part '+part)])],
+          context:(sources||[]).map(source=>typeof source==='string'?source:source.source).filter(Boolean).filter((url,i,all)=>all.indexOf(url)===i).join('\n')});
+        existing.push(entry);added.push(entry);available.push(entry);
+      }
+      return {added,entries:available};
+    },
     async copyDeck({ name, entries }) {
       const deck = await workspace.createDeck({ name: name + ' · của tôi' });
       for (const source of entries) {
-        const { id, user_id, deck_id, created_at, progress, ...content } = source;
+        const { id, user_id, deck_id, catalogue_id, created_at, progress, ...content } = source;
         await workspace.saveEntry({ ...content, deck_id: deck.id });
       }
       return deck;

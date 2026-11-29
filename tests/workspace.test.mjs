@@ -2,6 +2,37 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createWorkspace, memoryStorage } from '../dist/core/workspace.js';
 
+test('thêm từ kho học giữ nội dung riêng và nhập lại không tạo bản sao', async () => {
+  const workspace=createWorkspace({storage:memoryStorage()});
+  const deck=await workspace.createDeck({name:'TOEIC 550'});
+  const sample={id:'catalogue-receipt',word:'receipt',meaning:'biên nhận',pos:'n',example:'Please keep the receipt for your records.',translation:'Vui lòng giữ biên nhận để lưu hồ sơ.',patterns:[]};
+  const first=await workspace.addCatalogueEntries(deck.id,[sample]);
+  assert.equal(first.added.length,1);
+  assert.equal(first.added[0].catalogue_id,sample.id);
+  await workspace.saveEntry({...first.added[0],note:'Ghi chú riêng của tôi'});
+  const repeat=await workspace.addCatalogueEntries(deck.id,[{...sample,meaning:'nghĩa đã sửa ở kho'}]);
+  assert.equal(repeat.added.length,0);
+  assert.equal((await workspace.listEntries())[0].note,'Ghi chú riêng của tôi');
+});
+
+test('tiến độ kho học phản ánh ôn thật và việc đánh dấu quên', async () => {
+  const workspace=createWorkspace({storage:memoryStorage()});
+  const deck=await workspace.createDeck({name:'Mục tiêu'});
+  const catalogue=[{id:'c1',word:'receipt',meaning:'biên nhận',example:'Please keep your receipt.',translation:'Vui lòng giữ biên nhận.'},
+    {id:'c2',word:'invoice',meaning:'hóa đơn',example:'Please send the invoice.',translation:'Vui lòng gửi hóa đơn.'}];
+  const {added}=await workspace.addCatalogueEntries(deck.id,[catalogue[0]]);
+  let status=await workspace.catalogueProgress(catalogue);
+  assert.deepEqual([status.total,status.saved,status.started,status.known],[2,1,0,0]);
+  await workspace.review({entryId:added[0].id,rating:'easy'});
+  await workspace.review({entryId:added[0].id,rating:'easy'});
+  status=await workspace.catalogueProgress(catalogue);
+  assert.equal(status.known,1);
+  await workspace.setMastery(added[0].id,0);
+  status=await workspace.catalogueProgress(catalogue);
+  assert.equal(status.known,0);
+  assert.equal(status.started,1);
+});
+
 test('người học lưu và đọc lại từ cùng các cấu trúc có nghĩa riêng', async () => {
   const workspace = createWorkspace({ storage: memoryStorage(), now: () => new Date('2026-11-28T08:00:00Z') });
   const deck = await workspace.createDeck({ name: 'Động từ thường gặp' });

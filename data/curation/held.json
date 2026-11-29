@@ -1,0 +1,17 @@
+[
+  {
+    "id": "prep-b390e12e022220a8",
+    "word": "usually often",
+    "meaning": "thường xuyên (nguồn ghép nhiều từ đồng nghĩa)",
+    "pos": "trạng từ",
+    "ipa": "/ˈjuːʒuəli ˈɔːfən/",
+    "example": "I usually take the bus, and I often arrive early.",
+    "translation": "Tôi thường đi xe buýt và tôi hay đến sớm.",
+    "correction": "'usually often' không phải cụm từ chuẩn trong tiếng Anh; nguồn có vẻ đã ghép các từ đồng nghĩa (usually/often/regularly), và trường IPA chứa từ 'regularly' thay vì phiên âm. Cần tách thành các mục riêng; không xuất bản mục này.",
+    "level": 350,
+    "topic": "Đời sống",
+    "publish": false,
+    "patterns": [],
+    "collocations": []
+  }
+]

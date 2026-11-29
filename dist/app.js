@@ -1,3 +1,4 @@
+import {loadCatalogue,courseEntries,targetLevel,levelLabel} from './catalogue.js';
 import { createWorkspace,memoryStorage } from './core/workspace.js';
 import { getCloud,cloudStorage,extractFile,exportExcel } from './lib/cloud.js';
 import { e,icon,button,empty,label,speak,download,safeCell } from './lib/ui.js';
@@ -9,29 +10,29 @@ const root=document.querySelector('#app');
 function readGuest(){try{return JSON.parse(localStorage.getItem('lexilane-guest-v1')||'{}');}catch{return {};}}
 const guestStore=memoryStorage(readGuest(),data=>{try{localStorage.setItem('lexilane-guest-v1',JSON.stringify(data));}catch{toast('Trình duyệt không còn chỗ lưu. Hãy xuất bộ từ hoặc đăng nhập.','error');}});
 let workspace=createWorkspace({storage:guestStore});
-const s={route:location.hash.slice(1)||'home',user:null,profile:null,isAdmin:false,theme:localStorage.getItem('lexilane-theme')||'light',menu:false,error:'',query:'',deckId:'',masteryFilter:'all',decks:[],entries:[],due:[],mistakes:[],progress:{reviews:0,todayReviews:0,todayMinutes:0,known:0,correct:0,events:[],states:[]},plan:null,today:{minutes:20,reviewCount:0,newWords:0,days:null,warning:''},submissions:[],drafts:[],lessons:[...LESSONS],questions:[...QUESTIONS],customContent:[],sharedDecks:[],importRows:[],importRaw:null,importStatus:'',importColumns:{word:0,meaning:1},importColumnsTouched:false,sheetIndex:0,lessonId:null,lessonFilter:'all',transcript:false,translation:false,audioRate:.8,dictation:null,study:null,practiceId:null,recording:false,recordingBlob:null,recordingUrl:null,writingDraft:'',exam:null,aiResult:'',aiPrompt:'',aiAction:'explain',googleEnabled:false};
+const s={catalogue:null,catalogueProgress:null,catalogueError:'',catalogueLevel:550,catalogueQuery:'',catalogueTopic:'',cataloguePart:'',cataloguePage:0,route:location.hash.slice(1)||'home',user:null,profile:null,isAdmin:false,theme:localStorage.getItem('lexilane-theme')||'light',menu:false,error:'',query:'',deckId:'',masteryFilter:'all',decks:[],entries:[],due:[],mistakes:[],progress:{reviews:0,todayReviews:0,todayMinutes:0,known:0,correct:0,events:[],states:[]},plan:null,today:{minutes:20,reviewCount:0,newWords:0,days:null,warning:''},submissions:[],drafts:[],lessons:[...LESSONS],questions:[...QUESTIONS],customContent:[],sharedDecks:[],importRows:[],importRaw:null,importStatus:'',importColumns:{word:0,meaning:1},importColumnsTouched:false,sheetIndex:0,lessonId:null,lessonFilter:'all',transcript:false,translation:false,audioRate:.8,dictation:null,study:null,practiceId:null,recording:false,recordingBlob:null,recordingUrl:null,writingDraft:'',exam:null,aiResult:'',aiPrompt:'',aiAction:'explain',googleEnabled:false};
 let client,toastTimer,searchTimer,recorder,recordingStream,recordingChunks=[],questionStarted=Date.now(),lessonStarted=Date.now(),practiceStarted=Date.now(),identityEpoch=0,activeSdkRequest=null,importEpoch=0;
 const cleanText=value=>String(value||'').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim().replace(/\s+/g,' ');
 const shuffle=items=>{const values=[...items];for(let i=values.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[values[i],values[j]]=[values[j],values[i]];}return values;};
-function render(){document.documentElement.dataset.theme=s.theme;root.innerHTML=shell(s);}
+function render(){if(['skills','exam'].includes(s.route))s.route='catalogue';document.documentElement.dataset.theme=s.theme;root.innerHTML=shell(s);}
 function toast(message,type='success'){const node=document.querySelector('#toast');if(!node)return;node.textContent=message;node.className='toast show '+type;clearTimeout(toastTimer);toastTimer=setTimeout(()=>node.classList.remove('show'),5500);}
 function fail(error){console.warn('LexiLane:',error?.name||'operation failed');toast(error?.message||'Thao tác chưa thành công. Hãy thử lại.','error');}
 function closeModal(){document.querySelector('#modal')?.close();}
 function modal(html,wide=false){const node=document.querySelector('#modal');node.className=wide?'wide':'';node.innerHTML=html;node.showModal();node.addEventListener('click',event=>{if(event.target===node)node.close();},{once:true});node.querySelector('[autofocus]')?.focus();}
 function modalHead(title){return `<div class='modal-heading'><h2 id='modal-title'>${e(title)}</h2><button class='icon-btn' data-action='close-modal' aria-label='Đóng'>${icon('close')}</button></div>`;}
 function stopRecording(){if(recorder?.state==='recording')recorder.stop();recordingStream?.getTracks().forEach(track=>track.stop());s.recording=false;}
-function navigate(route){if(s.exam&&!s.exam.finished&&route!=='exam'&&!confirm('Bài luyện đang chạy. Chuyển trang vẫn giữ đồng hồ và câu trả lời. Tiếp tục?'))return;if(route!=='skills')stopRecording();s.route=route;s.menu=false;location.hash=route;render();window.scrollTo({top:0});if(route==='community')refreshCommunity().catch(fail);}
+function navigate(route){if(['skills','exam'].includes(route))route='catalogue';if(s.exam&&!s.exam.finished&&route!=='exam'&&!confirm('Bài luyện đang chạy. Chuyển trang vẫn giữ đồng hồ và câu trả lời. Tiếp tục?'))return;if(route!=='skills')stopRecording();s.route=route;s.menu=false;location.hash=route;render();window.scrollTo({top:0});if(route==='community')refreshCommunity().catch(fail);}
 
 async function refresh(renderAfter=true){
  const currentWorkspace=workspace;
  const [decks,entries,due,progress,plan,today,mistakes,submissions,profile,drafts]=await Promise.all([workspace.listDecks(),workspace.listEntries(),workspace.dueEntries(),workspace.progress(),workspace.getPlan(),workspace.todayPlan(),workspace.mistakes(),workspace.listSubmissions(),workspace.getProfile(),workspace.listDrafts()]);
- if(workspace!==currentWorkspace)return;
+ if(workspace!==currentWorkspace)return;if(s.catalogue){const catalogueProgress=await currentWorkspace.catalogueProgress(s.catalogue.entries);if(workspace!==currentWorkspace)return;s.catalogueProgress=catalogueProgress;}
  Object.assign(s,{decks,entries,due,progress,plan,today,mistakes,submissions,profile,drafts,error:''});
  if(s.deckId&&!decks.some(deck=>deck.id===s.deckId))s.deckId='';
  if(renderAfter)render();
 }
 async function useIdentity(user){
- const epoch=++identityEpoch;++importEpoch;activeSdkRequest?.abort();s.user=user;s.isAdmin=false;s.error='';stopRecording();if(s.recordingUrl)URL.revokeObjectURL(s.recordingUrl);closeModal();Object.assign(s,{decks:[],entries:[],due:[],mistakes:[],submissions:[],drafts:[],profile:null,plan:null,today:{minutes:20,reviewCount:0,newWords:0,days:null,warning:''},deckId:'',lessonId:null,practiceId:null,study:null,exam:null,sharedDecks:[],customContent:[],lessons:[...LESSONS],questions:[...QUESTIONS],importRows:[],importRaw:null,writingDraft:'',aiPrompt:'',aiAction:'explain',aiResult:'',selection:null,recordingBlob:null,recordingUrl:null,progress:{reviews:0,todayReviews:0,todayMinutes:0,known:0,correct:0,events:[],states:[],week:[],streak:0}});render();
+ const epoch=++identityEpoch;++importEpoch;activeSdkRequest?.abort();s.user=user;s.isAdmin=false;s.error='';stopRecording();if(s.recordingUrl)URL.revokeObjectURL(s.recordingUrl);closeModal();Object.assign(s,{catalogueProgress:null,catalogueLevel:550,decks:[],entries:[],due:[],mistakes:[],submissions:[],drafts:[],profile:null,plan:null,today:{minutes:20,reviewCount:0,newWords:0,days:null,warning:''},deckId:'',lessonId:null,practiceId:null,study:null,exam:null,sharedDecks:[],customContent:[],lessons:[...LESSONS],questions:[...QUESTIONS],importRows:[],importRaw:null,writingDraft:'',aiPrompt:'',aiAction:'explain',aiResult:'',selection:null,recordingBlob:null,recordingUrl:null,progress:{reviews:0,todayReviews:0,todayMinutes:0,known:0,correct:0,events:[],states:[],week:[],streak:0}});render();
  const nextWorkspace=createWorkspace({storage:user?cloudStorage(client,user.id):guestStore});workspace=nextWorkspace;
  if(user){
   const {data,error}=await client.rpc('is_current_admin');
@@ -39,7 +40,7 @@ async function useIdentity(user){
   const profile=await nextWorkspace.getProfile();if(epoch!==identityEpoch)return;
   if(!profile)await nextWorkspace.saveProfile({display_name:user.user_metadata?.display_name||user.user_metadata?.full_name||'',daily_minutes:20,timezone:Intl.DateTimeFormat().resolvedOptions().timeZone,preferences:{}});
  }
- if(epoch!==identityEpoch)return;await refresh();if(epoch===identityEpoch)await refreshContent();
+ if(epoch!==identityEpoch)return;await refresh(false);if(epoch===identityEpoch){s.catalogueLevel=targetLevel(s.plan?.target_score||550);render();await refreshContent();}
 }
 async function connect(){
  try{client=await getCloud();const {data,error}=await client.auth.getUser();if(!error&&data.user)await useIdentity(data.user);
@@ -85,8 +86,8 @@ function openEmailCheck(email,kind='signup'){
 function openPasswordChange(){modal(`${modalHead('Đặt mật khẩu mới')}<form id='password-form'>${label('Mật khẩu mới',`<input name='password' type='password' minlength='10' autocomplete='new-password' required>`)}<button class='btn primary'>Lưu mật khẩu</button></form>`);}
 function openDeck(entry=null){modal(`${modalHead(entry?'Đổi tên bộ từ':'Tạo bộ từ của bạn')}<form id='deck-form'><input type='hidden' name='id' value='${e(entry?.id||'')}'>${label('Tên bộ từ',`<input name='name' maxlength='160' value='${e(entry?.name||'')}' required autofocus placeholder='Ví dụ: Tiếng Anh ở nơi làm việc'>`)}${label('Một dòng mô tả',`<textarea name='description' rows='3' maxlength='3000'>${e(entry?.description||'')}</textarea>`)}<button class='btn primary'>Lưu bộ từ ${icon('check')}</button></form>`);}
 function openWord(entry={}){if(!s.decks.length){openDeck();toast('Tạo một bộ từ trước, rồi thêm từ vào bộ đó.');return;}if(entry.deck_id)s.deckId=entry.deck_id;if(!s.deckId&&s.decks.length)s.deckId=s.decks[0].id;modal(wordForm(s,entry),true);}
-function viewWord(entry){if(!entry)return;modal(`${modalHead(entry.word)}<div class='word-detail'><div class='section-top'><span class='phonetic'>${e(entry.pos)} ${e(entry.ipa)}</span>${button(icon('sound')+'Nghe','speak','text',`data-text='${e(entry.word)}'`)}</div><h3>${e(entry.meaning)}</h3>${entry.example?`<blockquote class='readable'>${richText(s,entry.example)}</blockquote><p class='muted'>${e(entry.translation)}</p>`:''}${patternList(entry.patterns)}${entry.context?`<h4>Câu gốc</h4><p class='readable'>${richText(s,entry.context)}</p>`:''}${entry.collocations?.length?`<h4>Cụm thường đi cùng</h4><p>${entry.collocations.map(e).join(' · ')}</p>`:''}${entry.note?`<p>${e(entry.note)}</p>`:''}<div class='form-row'>${label('Mức độ nhớ',`<select id='detail-mastery' data-id='${entry.id}'>${['Chưa học','Đang làm quen','Nhớ một phần','Đã nhớ','Rất vững'].map((name,i)=>`<option value='${i}' ${(s.progress.states.find(row=>row.entry_id===entry.id)?.mastery||0)===i?'selected':''}>${name}</option>`).join('')}</select>`)}</div><div class='modal-actions'>${button('Sửa mục từ','edit-word','outline',`data-id='${entry.id}'`)}${button('Học từ này','study-one','primary',`data-id='${entry.id}'`)}</div></div>`,true);}
-function seedWord(word){return [...VOCABULARY,...PATTERNS].find(item=>item.word.toLowerCase()===word.toLowerCase());}
+function viewWord(entry){if(!entry)return;modal(`${modalHead(entry.word)}<div class='word-detail'><div class='section-top'><span class='phonetic'>${e(entry.pos)} ${e(entry.ipa)}</span>${button(icon('sound')+'Nghe','speak','text',`data-text='${e(entry.word)}'`)}</div><h3>${e(entry.meaning)}</h3>${entry.example?`<blockquote class='readable'>${richText(s,entry.example)}</blockquote><p class='muted'>${e(entry.translation)}</p>`:''}${patternList(entry.patterns,s)}${entry.context?entry.catalogue_id&&entry.context.split('\n').every(url=>/^https:\/\/prepedu\.com\/vi\/blog\/[a-z0-9-]+$/.test(url))?`<h4>Nguồn từ vựng tham khảo</h4><ul class='source-links'>${entry.context.split('\n').map(url=>`<li><a href='${e(url)}' target='_blank' rel='noopener noreferrer'>${e(url.split('/').pop())}</a></li>`).join('')}</ul>`:`<h4>Câu gốc</h4><p class='readable'>${richText(s,entry.context)}</p>`:''}${entry.collocations?.length?`<h4>Cụm thường đi cùng</h4><p>${entry.collocations.map(e).join(' · ')}</p>`:''}${entry.note?`<p>${e(entry.note)}</p>`:''}<div class='form-row'>${label('Mức độ nhớ',`<select id='detail-mastery' data-id='${entry.id}'>${['Chưa học','Đang làm quen','Nhớ một phần','Đã nhớ','Rất vững'].map((name,i)=>`<option value='${i}' ${(s.progress.states.find(row=>row.entry_id===entry.id)?.mastery||0)===i?'selected':''}>${name}</option>`).join('')}</select>`)}</div><div class='modal-actions'>${button('Sửa mục từ','edit-word','outline',`data-id='${entry.id}'`)}${button('Học từ này','study-one','primary',`data-id='${entry.id}'`)}</div></div>`,true);}
+function seedWord(word){const found=[...(s.catalogue?.entries||[]),...VOCABULARY,...PATTERNS].find(item=>item.word.toLowerCase()===word.toLowerCase());if(!found)return;const {id,...content}=found;return content;}
 function openSelection(word,context=''){
  const existing=s.entries.find(item=>item.word.toLowerCase()===word.toLowerCase());const known=seedWord(word);
  if(existing&&!context){viewWord(existing);return;}
@@ -174,6 +175,7 @@ async function saveContent(form,values){
 }
 
 document.addEventListener('click',event=>{const node=event.target.closest('[data-action]');if(!node)return;event.preventDefault();const action=node.dataset.action;const run=async()=>{
+ if(['lesson-quiz','grammar-quiz','placement','start-exam','learn-focus','open-practice'].includes(action))return navigate('catalogue');
  if(action==='nav')return navigate(node.dataset.route);if(action.startsWith('nav-'))return navigate(action.slice(4));
  if(action==='close-modal')return closeModal();if(action==='menu'){s.menu=!s.menu;render();return;}
  if(action==='theme'){s.theme=s.theme==='dark'?'light':'dark';localStorage.setItem('lexilane-theme',s.theme);render();return;}
@@ -186,6 +188,13 @@ document.addEventListener('click',event=>{const node=event.target.closest('[data
  }
  if(action==='google-login'){client=await getCloud();const {error}=await client.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin}});if(error)throw error;return;}
  if(action==='logout'){if(client){const {error}=await client.auth.signOut();if(error)throw error;}await useIdentity(null);return;}
+ if(action==='reload-catalogue')return refreshCatalogue();
+ if(action==='catalogue-level'){s.catalogueLevel=Number(node.dataset.level);s.cataloguePage=0;render();return;}
+ if(action==='catalogue-page'){s.cataloguePage=Math.max(0,Number(node.dataset.page));render();document.querySelector('.catalogue-filters')?.scrollIntoView({block:'start'});return;}
+ if(action==='catalogue-clear'){s.catalogueQuery='';s.catalogueTopic='';s.cataloguePart='';s.cataloguePage=0;render();return;}
+ if(action==='catalogue-word')return viewCatalogueWord(node.dataset.id);
+ if(action==='catalogue-save'){node.disabled=true;try{return await saveCatalogueWord(node.dataset.id);}finally{if(node.isConnected)node.disabled=false;}}
+ if(action==='catalogue-study'){node.disabled=true;try{return await studyCatalogue();}finally{if(node.isConnected)node.disabled=false;}}
  if(action==='refresh')return refresh();if(action==='search'){s.route='vocabulary';location.hash=s.route;render();document.querySelector('#word-search')?.focus();return;}
  if(action==='speak')return speak(node.dataset.text,s.audioRate);
  if(action==='add-deck')return openDeck();if(action==='rename-deck')return openDeck(s.decks.find(deck=>deck.id===s.deckId));
@@ -238,26 +247,27 @@ document.addEventListener('click',event=>{const node=event.target.closest('[data
 });
 
 document.addEventListener('submit',async event=>{
- const form=event.target;if(!(form instanceof HTMLFormElement))return;event.preventDefault();const submit=form.querySelector('button[type=submit],button.btn:not([type=button]):not([data-action])');const submitHtml=submit?.innerHTML;if(submit)submit.disabled=true;const values=Object.fromEntries(new FormData(form));
+ const form=event.target;if(!(form instanceof HTMLFormElement))return;event.preventDefault();const submit=form.querySelector('button[type=submit],button.btn:not([type=button]):not([data-action])');const submitHtml=submit?.innerHTML;if(submit)submit.disabled=true;const formId=form.getAttribute('id');const values=Object.fromEntries(new FormData(form));
  try{
-  if(form.id==='auth-form'){if(submit)submit.textContent='Đang xử lý…';form.querySelector('#auth-message').textContent='Đang kết nối dịch vụ tài khoản…';client=await getCloud();const mode=form.dataset.mode;const target=form.querySelector('#auth-message');if(mode==='reset'){const {error}=await client.auth.resetPasswordForEmail(values.email,{redirectTo:location.origin});if(error)throw error;openEmailCheck(values.email,'reset');}
+  if(formId==='auth-form'){if(submit)submit.textContent='Đang xử lý…';form.querySelector('#auth-message').textContent='Đang kết nối dịch vụ tài khoản…';client=await getCloud();const mode=form.dataset.mode;const target=form.querySelector('#auth-message');if(mode==='reset'){const {error}=await client.auth.resetPasswordForEmail(values.email,{redirectTo:location.origin});if(error)throw error;openEmailCheck(values.email,'reset');}
    else if(mode==='signup'){const {data,error}=await client.auth.signUp({email:values.email,password:values.password,options:{data:{display_name:values.display_name},emailRedirectTo:location.origin}});if(error)throw error;if(data.session){closeModal();await useIdentity(data.user);}else {authEmailSentAt.set(values.email.toLowerCase(),Date.now());openEmailCheck(values.email);}}
    else {const {data,error}=await client.auth.signInWithPassword({email:values.email,password:values.password});if(error)throw error;closeModal();await useIdentity(data.user);toast('Đã đăng nhập.');}}
-  if(form.id==='password-form'){const {error}=await client.auth.updateUser({password:values.password});if(error)throw error;closeModal();toast('Đã cập nhật mật khẩu.');}
-  if(form.id==='deck-form'){if(values.id)await workspace.updateDeck(values.id,values);else {const deck=await workspace.createDeck(values);s.deckId=deck.id;}closeModal();s.route='vocabulary';await refresh();toast('Đã lưu bộ từ.');}
-  if(form.id==='word-form'){const patterns=[...form.querySelectorAll('.pattern-row')].map(row=>Object.fromEntries(['form','meaning','example','translation'].map(key=>[key,row.querySelector(`[name=pattern_${key}]`).value])));if(patterns.some(pattern=>(pattern.form||pattern.meaning)&&(!pattern.form.trim()||!pattern.meaning.trim())))throw new Error('Mỗi cấu trúc cần có cả mẫu và nghĩa.');await workspace.saveEntry({...values,id:values.id||undefined,patterns,tags:values.tags.split(',').map(item=>item.trim()).filter(Boolean),collocations:values.collocations.split(',').map(item=>item.trim()).filter(Boolean)});closeModal();await refresh();toast('Đã lưu từ và cách dùng.');}
-  if(form.id==='answer-form')await answerWord(values.answer);
-  if(form.id==='goal-form'){await workspace.savePlan(values);await refresh();toast('Đã cập nhật lộ trình.');}
-  if(form.id==='dictation-form'){const expected=s.dictation;const correct=cleanText(values.answer)===cleanText(expected);await workspace.saveSubmission({kind:'dictation',lesson_id:s.lessonId,content:values.answer,answers:[{prompt:'Chép lại câu đã nghe',value:values.answer,expected:s.dictation,correct,explanation:'Đối chiếu từng từ và nghe lại câu.'}],seconds:Math.round((Date.now()-lessonStarted)/1000)});s.dictation=null;await refresh();modal(`${modalHead(correct?'Bạn đã chép đúng câu!':'Cùng đối chiếu câu vừa nghe')}<p><strong>Bạn viết:</strong> ${e(values.answer)}</p><p><strong>Câu gốc:</strong> ${e(expected)}</p>${button('Nghe lại','speak','outline',`data-text='${e(expected)}'`)}`);}
-  if(form.id==='settings-form'){try{new Intl.DateTimeFormat('vi',{timeZone:values.timezone}).format();}catch{throw new Error('Múi giờ chưa đúng. Ví dụ: Asia/Ho_Chi_Minh.');}await workspace.saveProfile({...values,preferences:{...s.profile?.preferences,gamification:form.gamification.checked,reminder:form.reminder.checked,reminder_time:values.reminder_time}});if(form.reminder.checked&&'Notification'in window&&Notification.permission==='default')await Notification.requestPermission();await refresh();toast('Đã lưu cài đặt.');}
-  if(form.id==='task-form'){await workspace.saveProfile({...s.profile,preferences:{...s.profile?.preferences,customTasks:[...(s.profile?.preferences?.customTasks||[]),{date:values.date,title:values.title}]}});closeModal();await refresh();toast('Đã thêm nhiệm vụ.');}
-  if(form.id==='report-form'){if(!s.user)throw new Error('Đăng nhập để gửi báo lỗi tới quản trị viên.');await workspace.report(values.target,values.reason);closeModal();toast('Đã gửi báo lỗi.');}
-  if(form.id==='sdk-form'){const epoch=identityEpoch;s.aiAction=values.action;s.aiPrompt=values.prompt;if(submit)submit.textContent='Đang chờ Claude…';try{const result=await callSdk(values.action,values.prompt);if(epoch!==identityEpoch)return;s.aiResult=result;render();}finally{if(submit?.isConnected)submit.textContent='Gửi tới trợ lý riêng';}}
-  if(form.id==='content-form')await saveContent(form,values);
- }catch(error){if(form.id==='auth-form'){const target=form.querySelector('#auth-message');target.textContent=authMessage(error);target.className='text-bad';}else fail(error);}finally{if(submit?.isConnected){submit.disabled=false;if(form.id==='auth-form')submit.innerHTML=submitHtml;}}
+  if(formId==='password-form'){const {error}=await client.auth.updateUser({password:values.password});if(error)throw error;closeModal();toast('Đã cập nhật mật khẩu.');}
+  if(formId==='deck-form'){if(values.id)await workspace.updateDeck(values.id,values);else {const deck=await workspace.createDeck(values);s.deckId=deck.id;}closeModal();s.route='vocabulary';await refresh();toast('Đã lưu bộ từ.');}
+  if(formId==='word-form'){const patterns=[...form.querySelectorAll('.pattern-row')].map(row=>Object.fromEntries(['form','meaning','example','translation'].map(key=>[key,row.querySelector(`[name=pattern_${key}]`).value])));if(patterns.some(pattern=>(pattern.form||pattern.meaning)&&(!pattern.form.trim()||!pattern.meaning.trim())))throw new Error('Mỗi cấu trúc cần có cả mẫu và nghĩa.');await workspace.saveEntry({...values,id:values.id||undefined,patterns,tags:values.tags.split(',').map(item=>item.trim()).filter(Boolean),collocations:values.collocations.split(',').map(item=>item.trim()).filter(Boolean)});closeModal();await refresh();toast('Đã lưu từ và cách dùng.');}
+  if(formId==='answer-form')await answerWord(values.answer);
+  if(formId==='goal-form'){await workspace.savePlan(values);s.catalogueLevel=targetLevel(values.target_score);await refresh();toast('Đã cập nhật lộ trình.');}
+  if(formId==='dictation-form'){const expected=s.dictation;const correct=cleanText(values.answer)===cleanText(expected);await workspace.saveSubmission({kind:'dictation',lesson_id:s.lessonId,content:values.answer,answers:[{prompt:'Chép lại câu đã nghe',value:values.answer,expected:s.dictation,correct,explanation:'Đối chiếu từng từ và nghe lại câu.'}],seconds:Math.round((Date.now()-lessonStarted)/1000)});s.dictation=null;await refresh();modal(`${modalHead(correct?'Bạn đã chép đúng câu!':'Cùng đối chiếu câu vừa nghe')}<p><strong>Bạn viết:</strong> ${e(values.answer)}</p><p><strong>Câu gốc:</strong> ${e(expected)}</p>${button('Nghe lại','speak','outline',`data-text='${e(expected)}'`)}`);}
+  if(formId==='settings-form'){try{new Intl.DateTimeFormat('vi',{timeZone:values.timezone}).format();}catch{throw new Error('Múi giờ chưa đúng. Ví dụ: Asia/Ho_Chi_Minh.');}await workspace.saveProfile({...values,preferences:{...s.profile?.preferences,gamification:form.gamification.checked,reminder:form.reminder.checked,reminder_time:values.reminder_time}});if(form.reminder.checked&&'Notification'in window&&Notification.permission==='default')await Notification.requestPermission();await refresh();toast('Đã lưu cài đặt.');}
+  if(formId==='task-form'){await workspace.saveProfile({...s.profile,preferences:{...s.profile?.preferences,customTasks:[...(s.profile?.preferences?.customTasks||[]),{date:values.date,title:values.title}]}});closeModal();await refresh();toast('Đã thêm nhiệm vụ.');}
+  if(formId==='report-form'){if(!s.user)throw new Error('Đăng nhập để gửi báo lỗi tới quản trị viên.');await workspace.report(values.target,values.reason);closeModal();toast('Đã gửi báo lỗi.');}
+  if(formId==='sdk-form'){const epoch=identityEpoch;s.aiAction=values.action;s.aiPrompt=values.prompt;if(submit)submit.textContent='Đang chờ Claude…';try{const result=await callSdk(values.action,values.prompt);if(epoch!==identityEpoch)return;s.aiResult=result;render();}finally{if(submit?.isConnected)submit.textContent='Gửi tới trợ lý riêng';}}
+  if(formId==='content-form')await saveContent(form,values);
+ }catch(error){if(formId==='auth-form'){const target=form.querySelector('#auth-message');target.textContent=authMessage(error);target.className='text-bad';}else {const dialog=form.closest('dialog');if(dialog){let errorNode=form.querySelector('.form-error');if(!errorNode){errorNode=document.createElement('p');errorNode.className='notice error form-error';errorNode.setAttribute('role','alert');form.prepend(errorNode);}errorNode.textContent=error.message||'Chưa lưu được. Thử lại.';}else fail(error);}}finally{if(submit?.isConnected){submit.disabled=false;if(formId==='auth-form')submit.innerHTML=submitHtml;}}
 });
 
 document.addEventListener('change',event=>{const node=event.target;const run=async()=>{
+ if(node.id==='catalogue-topic'||node.id==='catalogue-part'){s[node.id==='catalogue-topic'?'catalogueTopic':'cataloguePart']=node.value;s.cataloguePage=0;render();return;}
  if(node.id==='import-file')return readUpload(node.files[0]);if(node.name==='import-deck'){s.deckId=node.value;if(s.importRaw)return importPreview();render();return;}if(node.id==='deck-filter'){s.deckId=node.value;render();}
  if(node.id==='mastery-filter'){s.masteryFilter=node.value;render();}if(node.id==='audio-rate')s.audioRate=Number(node.value);
  if(node.dataset.importSelect!==undefined)s.importRows[Number(node.dataset.importSelect)].selected=node.checked;
@@ -269,14 +279,50 @@ document.addEventListener('change',event=>{const node=event.target;const run=asy
  if(node.id==='goal-track'){const form=node.form;if(node.value==='SW'){form.target_score.max='200';form.current_score.max='200';form.target_score.value=160;form.current_score.value=0;}else {form.target_score.max='990';form.current_score.max='990';form.target_score.value=650;form.current_score.value=0;}}
  };run().catch(fail);
 });
-document.addEventListener('input',event=>{const node=event.target;if(node.id==='word-search'){s.query=node.value;clearTimeout(searchTimer);searchTimer=setTimeout(()=>{const start=node.selectionStart;render();const input=document.querySelector('#word-search');input?.focus();input?.setSelectionRange(start,start);},160);}if(node.id==='writing-content'){s.writingDraft=node.value;document.querySelector('#word-count').textContent=node.value.trim().split(/\s+/).filter(Boolean).length+' từ';}});
+document.addEventListener('input',event=>{if(event.target.id==='catalogue-search'){s.catalogueQuery=event.target.value;s.cataloguePage=0;clearTimeout(searchTimer);searchTimer=setTimeout(()=>{render();const input=document.querySelector('#catalogue-search');input?.focus();input?.setSelectionRange(s.catalogueQuery.length,s.catalogueQuery.length);},250);return;}const node=event.target;if(node.id==='word-search'){s.query=node.value;clearTimeout(searchTimer);searchTimer=setTimeout(()=>{const start=node.selectionStart;render();const input=document.querySelector('#word-search');input?.focus();input?.setSelectionRange(start,start);},160);}if(node.id==='writing-content'){s.writingDraft=node.value;document.querySelector('#word-count').textContent=node.value.trim().split(/\s+/).filter(Boolean).length+' từ';}});
 document.addEventListener('dragover',event=>{if(event.target.closest('#drop-zone'))event.preventDefault();});
 document.addEventListener('drop',event=>{if(event.target.closest('#drop-zone')){event.preventDefault();readUpload(event.dataTransfer.files[0]).catch(fail);}});
 document.addEventListener('mouseup',event=>{if(event.target.closest('#selection-tools'))return;const selection=window.getSelection();const text=selection?.toString().trim();const tools=document.querySelector('#selection-tools');if(!tools)return;if(!text||text.length>120||!selection.anchorNode?.parentElement?.closest('.readable')){tools.hidden=true;return;}const rect=selection.getRangeAt(0).getBoundingClientRect();s.selection={word:text,context:selection.anchorNode.parentElement.closest('.readable').textContent.trim().slice(0,1500)};tools.hidden=false;tools.style.left=Math.min(window.innerWidth-210,Math.max(8,rect.left))+'px';tools.style.top=Math.max(8,rect.top-45)+'px';});
 document.addEventListener('keydown',event=>{if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k'){event.preventDefault();s.route='vocabulary';render();document.querySelector('#word-search')?.focus();}});
-window.addEventListener('hashchange',()=>{const route=location.hash.slice(1)||'home';if(route!==s.route){if(route!=='skills')stopRecording();s.route=route;render();}});
+window.addEventListener('hashchange',()=>{let route=location.hash.slice(1)||'home';if(['skills','exam'].includes(route))route='catalogue';if(route!==s.route){if(route!=='skills')stopRecording();s.route=route;render();}});
 setInterval(()=>{if(s.exam&&!s.exam.finished){const left=Math.ceil((s.exam.endsAt-Date.now())/1000);const timer=document.querySelector('#exam-timer');if(timer)timer.textContent=formatTime(Math.max(0,left));if(left<=0)finishExam(true).catch(fail);}const pref=s.profile?.preferences;if(pref?.reminder){const time=new Intl.DateTimeFormat('en-GB',{timeZone:s.profile.timezone,hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date());const date=new Intl.DateTimeFormat('en-CA',{timeZone:s.profile.timezone}).format(new Date());const key='lexilane-reminded-'+(s.user?.id||'guest');if(time===pref.reminder_time&&localStorage.getItem(key)!==date){localStorage.setItem(key,date);toast('Đến giờ học một chút cùng LexiLane!');if('Notification'in window&&Notification.permission==='granted')new Notification('Một chút tiếng Anh mỗi ngày',{body:'Bộ từ và bài học đang chờ bạn.'});}}},1000);
 window.addEventListener('beforeunload',()=>{recordingStream?.getTracks().forEach(track=>track.stop());window.speechSynthesis?.cancel();});
 
-async function bootstrap(){if(!(await workspace.listDecks()).length)await workspace.copyDeck({name:'TOEIC · Công việc & đời sống',entries:[...VOCABULARY,...PATTERNS]});await refresh();connect();}
+async function refreshCatalogue(){
+ s.catalogueError='';
+ try{s.catalogue=await loadCatalogue();const current=workspace;const progress=await current.catalogueProgress(s.catalogue.entries);if(current!==workspace)return;s.catalogueProgress=progress;s.catalogueLevel=targetLevel(s.plan?.target_score||550);render();}
+ catch(error){s.catalogueError=error.message;render();}
+}
+function viewCatalogueWord(id){
+ const entry=s.catalogue?.entries.find(item=>item.id===id);if(!entry)return;
+ const status=s.catalogueProgress?.rows.find(row=>row.id===id);
+ modal(`${modalHead(entry.word)}<div class='word-detail'><div class='section-top'><span class='phonetic'>${e(entry.pos)} · ${e(entry.ipa)}</span>${button(icon('sound')+'Nghe','speak','text',`data-text='${e(entry.word)}'`)}</div><h3>${e(entry.meaning)}</h3><blockquote class='readable'>${richText(s,entry.example)}</blockquote><p class='muted'>${e(entry.translation)}</p>${patternList(entry.patterns,s)}${entry.collocations?.length?`<h4>Cụm thường đi cùng</h4><p>${entry.collocations.map(e).join(' · ')}</p>`:''}<h4>Nguồn từ vựng tham khảo</h4><ul class='source-links'>${entry.sources.map(url=>`<li><a href='${e(url)}' target='_blank' rel='noopener noreferrer'>${e(url.split('/').pop())}</a></li>`).join('')}</ul><p class='muted small'>Ví dụ và cách dùng được biên soạn cho LexiLane. Khi lưu, bạn có thể chỉnh sửa bản riêng.</p>${button(status?.saved?'Mở từ đã lưu':'Lưu vào bộ TOEIC '+levelLabel(targetLevel(s.catalogueLevel)),'catalogue-save','primary full',`data-id='${e(id)}'`)}</div>`,true);
+}
+async function catalogueDeck(current,level){
+ const name='TOEIC · Mục tiêu '+levelLabel(level);const existing=(await current.listDecks()).find(deck=>deck.name===name);
+ return existing||current.createDeck({name,description:'Từ và cụm từ theo mục tiêu '+levelLabel(level)+'. Nội dung, ghi chú và tiến độ của riêng bạn.'});
+}
+async function saveCatalogueWord(id){
+ const entry=s.catalogue?.entries.find(item=>item.id===id);if(!entry)throw new Error('Chưa tìm được từ trong kho. Tải lại trang rồi thử lại.');
+ const current=workspace,level=targetLevel(s.catalogueLevel),deck=await catalogueDeck(current,level);
+ if(current!==workspace)return;
+ const result=await current.addCatalogueEntries(deck.id,[entry]);if(current!==workspace)return;
+ closeModal();await refresh();viewWord(result.entries[0]);toast(result.added.length?'Đã lưu vào '+deck.name+'.':'Từ này đã ở trong bộ của bạn.');
+}
+async function studyCatalogue(){
+ if(!s.catalogue){navigate('catalogue');await refreshCatalogue();if(!s.catalogue)return;}
+ const current=workspace,entries=courseEntries(s.catalogue.entries,s.catalogueLevel),status=await current.catalogueProgress(entries);
+ if(current!==workspace)return;
+ const savedIds=new Set(status.rows.map(row=>row.entryId).filter(Boolean));
+ const due=(await current.dueEntries()).filter(entry=>savedIds.has(entry.id)&&entry.progress);
+ if(current!==workspace)return;
+ if(due.length){closeModal();return startStudy('flashcard',due.slice(0,Math.max(1,Math.min(10,s.today.reviewCount))));}
+ const progress=new Map(status.rows.map(row=>[row.id,row]));
+ const fresh=entries.filter(entry=>!progress.get(entry.id)?.started).slice(0,Math.min(10,s.today.newWords));
+ if(!fresh.length){toast(s.today.newWords===0?'Hôm nay ưu tiên bài ôn đang chờ. Mở Học & ôn tập để tiếp tục.':'Bạn đã học lượt hiện tại. Quay lại khi từ đến hạn hoặc chọn mục tiêu khác.');navigate('study');return;}
+ const deck=await catalogueDeck(current,targetLevel(s.catalogueLevel));if(current!==workspace)return;
+ const result=await current.addCatalogueEntries(deck.id,fresh);if(current!==workspace)return;
+ await refresh();s.deckId=deck.id;closeModal();return startStudy('flashcard',result.entries);
+}
+async function bootstrap(){await refresh();connect();await refreshCatalogue();}
 render();bootstrap().catch(fail);

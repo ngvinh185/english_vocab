@@ -88,7 +88,7 @@ Quyền truy cập website do dịch vụ trả về tại lần kiểm tra hi�
 3. Kiểm tra ghi âm/upload/phát lại qua Storage API và đồng bộ hai thiết bị.
 4. Kiểm tra lời gọi từ web tới cổng SDK với phiên đăng nhập chủ website và quyền mạng cục bộ. Lần gọi trực tiếp SDK đã thành công.
 5. Google OAuth cần cấu hình kết nối của chủ website; chưa được bật. Nhắc nền/email chưa được bật.
-6. Kho khởi động có 16 mục từ/cấu trúc, 14 bài đọc/nghe (10 bài Part 3/4/6/7 viết mới, dựng bằng `scripts/build-context-lessons.py` từ `data/context-sources/lessons/`; dạng bài tham khảo hướng dẫn PREP/STUDY4, không chép nội dung, có mục "Đọc thêm" dẫn về trang gốc), 14 câu hỏi và 4 nhiệm vụ nói/viết. Chưa có đề đầy đủ mọi Part; UI báo rõ phạm vi và không quy đổi bài ngắn thành điểm TOEIC chính thức.
+6. Kho khởi động có 16 mục từ/cấu trúc, 34 bài đọc/nghe (30 bài Part 3/4/6/7 viết mới, dựng bằng `scripts/build-context-lessons.py` từ `data/context-sources/lessons/`; dạng bài tham khảo hướng dẫn PREP/STUDY4, không chép nội dung, có mục "Đọc thêm" dẫn về trang gốc), 14 câu hỏi và 4 nhiệm vụ nói/viết. Chưa có đề đầy đủ mọi Part; UI báo rõ phạm vi và không quy đổi bài ngắn thành điểm TOEIC chính thức.
 
 Bản riêng tư yêu cầu đăng nhập ChatGPT ở cổng truy cập trước khi dùng app. Tài khoản học bên trong app do Supabase quản lý riêng. Không tự mở quyền truy cập công khai trong đợt kiểm tra này.
 

@@ -19,3 +19,4 @@
 @media(max-width:600px){.flashcard-controls{flex-wrap:wrap}.flashcard-controls>span{order:3;max-width:none;flex-basis:100%;text-align:left}.course-sessions{grid-template-columns:1fr}.flashcard-controls .btn{padding:11px 14px}.word-toolbar #word-topic-filter{max-width:none}}
 
 .video-examples{margin:1.25rem 0;text-align:left}.video-examples .btn{display:inline-flex;text-decoration:none;gap:.5rem;align-items:center}.video-examples p{max-width:40rem;margin:.65rem 0 0;line-height:1.7}
+.course-session.today{border-color:var(--accent,#7c5cff)}.session-words summary{cursor:pointer;font-size:12px;font-weight:600}.session-words ul{list-style:none;padding:0;margin:8px 0 0;max-height:260px;overflow:auto;font-size:12px;line-height:1.7}.session-words li.done b{text-decoration:line-through;opacity:.6}

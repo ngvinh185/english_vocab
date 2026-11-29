@@ -1,5 +1,11 @@
 # Trạng thái LexiLane - 29/11/2026
 
+## Gộp nghĩa trùng, lọc từ lạc đề, lộ trình theo ngày — 29/11/2026
+
+Mọi quy tắc biên soạn kho (nhận diện nghĩa, lọc liên quan TOEIC, bậc, chủ đề) nằm trong `scripts/curate.py`; `build-full-catalogue.py` chỉ đọc/ghi file. Cùng từ có chung một nghĩa hoặc chung câu ví dụ thì gộp thành một mục, id cũ giữ trong `aliases`. Mục chỉ đến từ trang động từ bất quy tắc/con vật/cơ thể và ít gặp (zipf < 4,3) được giữ lại trong `publication-summary.json` (410 mục), không xóa. Từ có trong trang TOEIC dùng ngưỡng tần suất thấp hơn (receipt, brochure, postpone → 550). Kho còn 2.908 mục: 350 = 810; 550 = 2.443; 750 = 2.809; 900+ = 2.908 (tích lũy). Bậc vẫn là ước lượng, không phải danh sách ETS.
+
+Lộ trình hiện đủ từ + nghĩa của từng ngày, mở sẵn ngày hôm nay. Bảng từ không lặp tag chủ đề. Bộ đã nạp trên tài khoản vẫn giữ các dòng trùng cũ; app không tự xóa. 19 test Python, 29 test nghiệp vụ, render và kiểm tra 2.908 mục qua interface đều qua.
+
 ## Kho 4.108 mục, bộ riêng theo mục tiêu và nút chuyển thẻ — 29/11/2026
 
 Đã nạp toàn bộ mục có đủ từ/nghĩa từ kho nguồn trước và đợt Firecrawl mới: 4.108 mục từ-nghĩa, 3.104 từ/cụm theo chính tả. Giữ 884 mục có ví dụ biên soạn; 3.224 mục nguồn chưa có ví dụ để trống và báo rõ. Phần PDF ELSA lỗi font được tách khỏi kho học. Không sao chép ví dụ, bài tập, hình hoặc audio từ bài nguồn.

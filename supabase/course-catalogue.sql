@@ -31,12 +31,22 @@ begin
  from jsonb_to_recordset(p_items) as x(catalogue_id text,word text,meaning text,pos text,ipa text,example text,translation text,topic text,context text,tags jsonb,patterns jsonb,collocations jsonb)
  where x.catalogue_id is not null
  on conflict do nothing;
- -- Only fill a complete missing pair for an unchanged source sense. Never replace personal content.
- update public.entries e set example=x.example,translation=x.translation
- from jsonb_to_recordset(p_items) as x(catalogue_id text,word text,meaning text,example text,translation text)
+ -- Fill missing pairs or correct an exact, unchanged published pair. User edits stay private.
+ update public.entries e set
+ word=case when lower(btrim(e.word))=lower(btrim(x.source_correction->>'word')) and lower(btrim(e.meaning))=lower(btrim(x.source_correction->>'meaning')) then x.word else e.word end,
+ meaning=case when lower(btrim(e.word))=lower(btrim(x.source_correction->>'word')) and lower(btrim(e.meaning))=lower(btrim(x.source_correction->>'meaning')) then x.meaning else e.meaning end,
+ pos=case when lower(btrim(e.word))=lower(btrim(x.source_correction->>'word')) and lower(btrim(e.meaning))=lower(btrim(x.source_correction->>'meaning')) and lower(btrim(coalesce(e.pos,'')))=lower(btrim(x.source_correction->>'pos')) then coalesce(x.pos,'') else e.pos end,
+ ipa=case when lower(btrim(e.word))=lower(btrim(x.source_correction->>'word')) and lower(btrim(e.meaning))=lower(btrim(x.source_correction->>'meaning')) and btrim(coalesce(e.ipa,''))=btrim(x.source_correction->>'ipa') then coalesce(x.ipa,'') else e.ipa end,
+ patterns=case when lower(btrim(e.word))=lower(btrim(x.source_correction->>'word')) and lower(btrim(e.meaning))=lower(btrim(x.source_correction->>'meaning')) and e.patterns=x.source_correction->'patterns' then coalesce(x.patterns,'[]'::jsonb) else e.patterns end,
+ example=x.example,translation=x.translation
+ from jsonb_to_recordset(p_items) as x(catalogue_id text,word text,meaning text,pos text,ipa text,patterns jsonb,example text,translation text,source_correction jsonb,example_correction jsonb)
  where e.user_id=owner_id and e.deck_id=course_deck.id and e.catalogue_id=x.catalogue_id
- and lower(btrim(e.word))=lower(btrim(x.word)) and lower(btrim(e.meaning))=lower(btrim(x.meaning))
- and btrim(coalesce(e.example,''))='' and btrim(coalesce(e.translation,''))=''
+ and ((lower(btrim(e.word))=lower(btrim(x.word)) and lower(btrim(e.meaning))=lower(btrim(x.meaning)))
+ or (lower(btrim(e.word))=lower(btrim(x.source_correction->>'word')) and lower(btrim(e.meaning))=lower(btrim(x.source_correction->>'meaning'))))
+ and ((btrim(coalesce(e.example,''))='' and btrim(coalesce(e.translation,''))='')
+ or (btrim(coalesce(x.example_correction->>'example',''))<>'' and btrim(coalesce(x.example_correction->>'translation',''))<>''
+ and e.example=x.example_correction->>'example' and e.translation=x.example_correction->>'translation'))
+ and not exists(select 1 from public.entries other where other.user_id=owner_id and other.deck_id=e.deck_id and other.id<>e.id and lower(btrim(other.word))=lower(btrim(x.word)) and lower(btrim(other.meaning))=lower(btrim(x.meaning)))
  and btrim(coalesce(x.example,''))<>'' and btrim(coalesce(x.translation,''))<>'';
  return to_jsonb(course_deck);
 end $$;

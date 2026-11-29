@@ -1,0 +1,3285 @@
+[
+  {
+    "id": "topic-2bf76f2b70a08724",
+    "word": "Address",
+    "meaning": "Địa chỉ (n); ghi địa chỉ, gửi đến (v)",
+    "example": "Please write your current address at the top of the application.",
+    "translation": "Vui lòng viết địa chỉ hiện tại của bạn ở đầu đơn ứng tuyển.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-e0da7f1586c5b3dd",
+    "word": "Administration",
+    "meaning": "Sự quản lý; công tác hành chính",
+    "example": "She has five years of experience in school administration.",
+    "translation": "Cô ấy có năm năm kinh nghiệm làm công tác quản lý trường học.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-c615e39044654f0d",
+    "word": "Advertisement",
+    "meaning": "Quảng cáo việc làm",
+    "example": "The advertisement describes the vacancy and explains how to apply.",
+    "translation": "Mẩu quảng cáo mô tả vị trí tuyển dụng và giải thích cách ứng tuyển.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-b560e70e24db83f6",
+    "word": "Advertisement",
+    "meaning": "Quảng cáo, mẩu quảng cáo",
+    "example": "The advertisement describes the vacancy and explains how to apply.",
+    "translation": "Mẩu quảng cáo mô tả vị trí tuyển dụng và giải thích cách ứng tuyển.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-513e9161b08435d7",
+    "word": "Application",
+    "meaning": "Đơn xin việc",
+    "example": "Each applicant must complete an application form and sign the application.",
+    "translation": "Mỗi ứng viên phải điền mẫu đơn ứng tuyển và ký vào đơn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-b6832bf77e575f46",
+    "word": "Application",
+    "meaning": "Đơn ứng tuyển, hồ sơ đăng ký",
+    "example": "Each applicant must complete an application form and sign the application.",
+    "translation": "Mỗi ứng viên phải điền mẫu đơn ứng tuyển và ký vào đơn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4caa78d23ef38690",
+    "word": "Application",
+    "meaning": "Đơn ứng tuyển; sự ứng dụng",
+    "example": "Each applicant must complete an application form and sign the application.",
+    "translation": "Mỗi ứng viên phải điền mẫu đơn ứng tuyển và ký vào đơn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-9d530cce5d7d1f6b",
+    "word": "Artist",
+    "meaning": "Họa sĩ",
+    "example": "The artist hired an illustrator to create drawings for her book.",
+    "translation": "Nữ họa sĩ thuê một họa sĩ minh họa để vẽ tranh cho cuốn sách của mình.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-b9d1393cf9458f56",
+    "word": "Author",
+    "meaning": "Nhà văn",
+    "example": "The author invited another writer to review her first manuscript.",
+    "translation": "Tác giả mời một nhà văn khác đọc và nhận xét bản thảo đầu tiên của cô ấy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-2fbead8350303b34",
+    "word": "Bank",
+    "meaning": "Ngân hàng; bờ sông",
+    "example": "The banker explained the loan options available at the bank.",
+    "translation": "Nhân viên ngân hàng giải thích các lựa chọn vay có tại ngân hàng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ed03bdfa47105baa",
+    "word": "Career",
+    "meaning": "Sự nghiệp, con đường nghề nghiệp",
+    "example": "She hopes to build a long career in hotel management.",
+    "translation": "Cô ấy hy vọng xây dựng sự nghiệp lâu dài trong ngành quản lý khách sạn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-097c4d75e1857aed",
+    "word": "Course",
+    "meaning": "Khóa học",
+    "example": "The curriculum includes a course on communication in the workplace.",
+    "translation": "Chương trình đào tạo có một khóa học về giao tiếp tại nơi làm việc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-bac5db6922eeb48f",
+    "word": "Development",
+    "meaning": "Sự phát triển; quá trình phát triển năng lực",
+    "example": "Professional development helps employees improve their communication and leadership skills.",
+    "translation": "Phát triển chuyên môn giúp nhân viên nâng cao kỹ năng giao tiếp và lãnh đạo.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-79596ed3000d4c00",
+    "word": "Director",
+    "meaning": "Giám đốc",
+    "example": "The board will appoint a new director next month.",
+    "translation": "Ban quản trị sẽ bổ nhiệm một giám đốc mới vào tháng sau.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-f4649c47cebc8a2a",
+    "word": "Director",
+    "meaning": "Giám đốc; người chỉ đạo",
+    "example": "The board will appoint a new director next month.",
+    "translation": "Ban quản trị sẽ bổ nhiệm một giám đốc mới vào tháng sau.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ac9e4f0b0b5fbc38",
+    "word": "Doctor",
+    "meaning": "Bác sĩ",
+    "example": "The doctor introduced a physician who would supervise the clinic.",
+    "translation": "Bác sĩ giới thiệu một bác sĩ sẽ phụ trách giám sát phòng khám.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-bc50627a4857c50a",
+    "word": "Driver",
+    "meaning": "Tài xế",
+    "example": "The dispatcher asked a lorry driver to replace the absent driver.",
+    "translation": "Điều phối viên nhờ một tài xế xe tải thay cho người lái xe vắng mặt.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-e25e9c7596ce0397",
+    "word": "Executive",
+    "meaning": "Nhà quản lý cấp cao; người điều hành",
+    "example": "A senior executive asked the marketing director to present the strategy.",
+    "translation": "Một nhà quản lý cấp cao yêu cầu giám đốc marketing trình bày chiến lược.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-dda61d76a53e9b83",
+    "word": "Experience",
+    "meaning": "Kinh nghiệm (n); trải nghiệm (v)",
+    "example": "Previous experience in customer service will help you succeed here.",
+    "translation": "Kinh nghiệm trước đây về dịch vụ khách hàng sẽ giúp bạn thành công ở đây.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-35066f6b4083b99a",
+    "word": "Experience",
+    "meaning": "Kinh nghiệm; trải nghiệm",
+    "example": "Previous experience in customer service will help you succeed here.",
+    "translation": "Kinh nghiệm trước đây về dịch vụ khách hàng sẽ giúp bạn thành công ở đây.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-36cb39d9279febdf",
+    "word": "Full-time",
+    "meaning": "Toàn thời gian",
+    "example": "She left her part-time position after accepting a full-time job.",
+    "translation": "Cô ấy nghỉ vị trí bán thời gian sau khi nhận một công việc toàn thời gian.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-a875e51d931dea34",
+    "word": "Improve",
+    "meaning": "Cải thiện, nâng cao",
+    "example": "Professional development helps employees improve their communication and leadership skills.",
+    "translation": "Phát triển chuyên môn giúp nhân viên nâng cao kỹ năng giao tiếp và lãnh đạo.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4d2e251888f6a697",
+    "word": "Income",
+    "meaning": "Thu nhập",
+    "example": "Her hourly wage increased, giving her a more stable income.",
+    "translation": "Tiền công theo giờ của cô ấy tăng, giúp cô có thu nhập ổn định hơn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-a96ed25747547a2f",
+    "word": "Individual",
+    "meaning": "Cá nhân (n); riêng lẻ, thuộc về cá nhân (adj)",
+    "example": "Each individual receives a personal development plan after orientation.",
+    "translation": "Mỗi cá nhân nhận một kế hoạch phát triển riêng sau chương trình định hướng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-021e2c0fec07b035",
+    "word": "International",
+    "meaning": "Quốc tế",
+    "example": "An internal announcement invited staff to apply for international assignments.",
+    "translation": "Một thông báo nội bộ mời nhân viên đăng ký các nhiệm vụ quốc tế.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-829526665ee7d24d",
+    "word": "Interview",
+    "meaning": "(n) Buổi phỏng vấn; (v) Phỏng vấn",
+    "example": "The interviewer explained the next steps at the end of the interview.",
+    "translation": "Người phỏng vấn giải thích các bước tiếp theo vào cuối buổi phỏng vấn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-8a01e871a97f7ad6",
+    "word": "Interview",
+    "meaning": "Buổi phỏng vấn (n); phỏng vấn (v)",
+    "example": "The interviewer explained the next steps at the end of the interview.",
+    "translation": "Người phỏng vấn giải thích các bước tiếp theo vào cuối buổi phỏng vấn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-8bcdc102e6743e67",
+    "word": "Interview",
+    "meaning": "Buổi phỏng vấn / Phỏng vấn",
+    "example": "The interviewer explained the next steps at the end of the interview.",
+    "translation": "Người phỏng vấn giải thích các bước tiếp theo vào cuối buổi phỏng vấn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-95adceb46bb85371",
+    "word": "Interview",
+    "meaning": "Cuộc phỏng vấn",
+    "example": "The interviewer explained the next steps at the end of the interview.",
+    "translation": "Người phỏng vấn giải thích các bước tiếp theo vào cuối buổi phỏng vấn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-cf12b6da0226a0ef",
+    "word": "interview",
+    "meaning": "buổi phỏng vấn",
+    "example": "The interviewer explained the next steps at the end of the interview.",
+    "translation": "Người phỏng vấn giải thích các bước tiếp theo vào cuối buổi phỏng vấn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-784013a16be90beb",
+    "word": "Join",
+    "meaning": "Tham gia, gia nhập; nối, ghép",
+    "example": "We will invite successful applicants to join the team in June.",
+    "translation": "Chúng tôi sẽ mời những ứng viên trúng tuyển gia nhập nhóm vào tháng Sáu.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-39d21645aec00401",
+    "word": "Judge",
+    "meaning": "Thẩm phán/Quan tòa",
+    "example": "The judge asked the prosecutor to explain the evidence.",
+    "translation": "Thẩm phán yêu cầu công tố viên giải thích bằng chứng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-c32766a1f0d4a711",
+    "word": "Knowledge",
+    "meaning": "Kiến thức, sự hiểu biết",
+    "example": "Employees update their knowledge to keep up with changes in the industry.",
+    "translation": "Nhân viên cập nhật kiến thức để theo kịp những thay đổi trong ngành.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-28d90910cdd852c7",
+    "word": "Labor",
+    "meaning": "Lao động, lực lượng lao động",
+    "example": "The company needs more skilled labor to expand its workforce.",
+    "translation": "Công ty cần thêm lao động có tay nghề để mở rộng lực lượng lao động.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-18c66908acbc35ec",
+    "word": "Labor",
+    "meaning": "Lao động; công việc lao động",
+    "example": "The company needs more skilled labor to expand its workforce.",
+    "translation": "Công ty cần thêm lao động có tay nghề để mở rộng lực lượng lao động.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-908601a9e6deae44",
+    "word": "Lack",
+    "meaning": "Sự thiếu hụt (n); thiếu (v)",
+    "example": "A lack of experience should not prevent you from applying.",
+    "translation": "Việc thiếu kinh nghiệm không nên ngăn bạn ứng tuyển.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-22fe231a47d7adda",
+    "word": "Law",
+    "meaning": "Luật pháp, điều luật",
+    "example": "The lawyer explained how the new law affects employment contracts.",
+    "translation": "Luật sư giải thích điều luật mới ảnh hưởng thế nào đến hợp đồng lao động.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-be29d173e9cead6b",
+    "word": "Manager",
+    "meaning": "Người quản lý; trưởng bộ phận",
+    "example": "The manager asked the project manager for an updated schedule.",
+    "translation": "Người quản lý yêu cầu quản lý dự án cung cấp lịch trình đã cập nhật.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-7fc749970e435322",
+    "word": "Manager",
+    "meaning": "Quản lý",
+    "example": "The manager asked the project manager for an updated schedule.",
+    "translation": "Người quản lý yêu cầu quản lý dự án cung cấp lịch trình đã cập nhật.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-8ecd87a39508f8cb",
+    "word": "Manager",
+    "meaning": "Quản lý/Trưởng phòng",
+    "example": "The manager asked the project manager for an updated schedule.",
+    "translation": "Người quản lý yêu cầu quản lý dự án cung cấp lịch trình đã cập nhật.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-046823d83820bc06",
+    "word": "Match",
+    "meaning": "Sự phù hợp (n); phù hợp, tương xứng (v)",
+    "example": "Her experience makes her a good match for this position.",
+    "translation": "Kinh nghiệm của cô ấy khiến cô phù hợp với vị trí này.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-2853194a50c7239c",
+    "word": "Match",
+    "meaning": "người ngang tài ngang sức",
+    "example": "She finally found a match who could challenge her in chess.",
+    "translation": "Cuối cùng cô ấy tìm được một người ngang tài có thể thách thức mình trong môn cờ vua.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-902cbc65c8451c81",
+    "word": "Model",
+    "meaning": "Người mẫu",
+    "example": "The fashion designer asked a model to try on the new jacket.",
+    "translation": "Nhà thiết kế thời trang nhờ một người mẫu mặc thử chiếc áo khoác mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d71937ab56a4c932",
+    "word": "Part-time",
+    "meaning": "Bán thời gian",
+    "example": "She left her part-time position after accepting a full-time job.",
+    "translation": "Cô ấy nghỉ vị trí bán thời gian sau khi nhận một công việc toàn thời gian.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4209f101ac8933ac",
+    "word": "Performance",
+    "meaning": "Hiệu suất, kết quả thực hiện công việc",
+    "example": "The supervisor reviews each employee's performance at the end of the year.",
+    "translation": "Người giám sát đánh giá kết quả công việc của từng nhân viên vào cuối năm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-6e920e8275f1994c",
+    "word": "Position",
+    "meaning": "Vị trí",
+    "example": "The company advertised a position in its accounting department.",
+    "translation": "Công ty đăng tuyển một vị trí tại phòng kế toán.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-143c48bb57c7a0ea",
+    "word": "Position",
+    "meaning": "Vị trí công việc, chức vụ",
+    "example": "The company advertised a position in its accounting department.",
+    "translation": "Công ty đăng tuyển một vị trí tại phòng kế toán.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ebd70cb1c5761963",
+    "word": "Professional",
+    "meaning": "(n) Người làm nghề chuyên nghiệp; (adj) Chuyên nghiệp",
+    "example": "A professional translator reviewed the contract before it was signed.",
+    "translation": "Một biên dịch viên chuyên nghiệp xem xét hợp đồng trước khi ký.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-e05c96f1af01f3c2",
+    "word": "Professional",
+    "meaning": "Chuyên gia (n); chuyên nghiệp, thuộc chuyên môn (adj)",
+    "example": "A professional translator reviewed the contract before it was signed.",
+    "translation": "Một biên dịch viên chuyên nghiệp xem xét hợp đồng trước khi ký.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-014882b0b8e8d045",
+    "word": "Professor",
+    "meaning": "Giáo sư",
+    "example": "The professor invited a lecturer and a teaching assistant to discuss the course.",
+    "translation": "Giáo sư mời một giảng viên và một trợ giảng đến thảo luận về khóa học.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-416c4a97beb5862c",
+    "word": "Profile",
+    "meaning": "Hồ sơ, thông tin cá nhân",
+    "example": "Update your curriculum vitae and your online professional profile before applying.",
+    "translation": "Cập nhật sơ yếu lý lịch và hồ sơ nghề nghiệp trực tuyến trước khi ứng tuyển.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-16e17383ae9ca64d",
+    "word": "Profile",
+    "meaning": "tiểu sử tóm tắt, bản sơ lược các đặc tính",
+    "example": "Update your curriculum vitae and your online professional profile before applying.",
+    "translation": "Cập nhật sơ yếu lý lịch và hồ sơ nghề nghiệp trực tuyến trước khi ứng tuyển.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-1f18088b75883fbb",
+    "word": "Staff",
+    "meaning": "Nhân viên, đội ngũ nhân sự",
+    "example": "The manager thanked the staff for staying late to finish the order.",
+    "translation": "Quản lý cảm ơn đội ngũ nhân viên đã ở lại muộn để hoàn thành đơn hàng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-66224175e590e0c1",
+    "word": "Strength",
+    "meaning": "Điểm mạnh, thế mạnh",
+    "example": "She discussed a professional strength and a weakness during the interview.",
+    "translation": "Cô ấy nói về một điểm mạnh và một điểm yếu trong công việc khi phỏng vấn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-c17c55efb9e8717b",
+    "word": "Teacher",
+    "meaning": "Giáo viên",
+    "example": "The teacher recommended a tutor to help him with mathematics.",
+    "translation": "Giáo viên giới thiệu một gia sư để giúp cậu ấy học toán.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-7fff5b731e49719f",
+    "word": "Train",
+    "meaning": "Đào tạo, huấn luyện",
+    "example": "The trainer will train each trainee to operate the equipment safely.",
+    "translation": "Người đào tạo sẽ hướng dẫn từng nhân viên tập sự vận hành thiết bị an toàn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-486a17d4e3ba83c6",
+    "word": "Training",
+    "meaning": "Sự đào tạo",
+    "example": "The training program includes practical training and a weekly training session.",
+    "translation": "Chương trình đào tạo bao gồm thực hành và một buổi đào tạo hằng tuần.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-c12f1551fc463ec7",
+    "word": "Training",
+    "meaning": "Sự đào tạo, quá trình huấn luyện",
+    "example": "The training program includes practical training and a weekly training session.",
+    "translation": "Chương trình đào tạo bao gồm thực hành và một buổi đào tạo hằng tuần.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-58c42f95750e60ae",
+    "word": "Actor",
+    "meaning": "Diễn viên nam",
+    "example": "The actor and actress rehearsed their dialogue before filming began.",
+    "translation": "Nam diễn viên và nữ diễn viên tập lời thoại trước khi bắt đầu quay phim.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-6cd16636184076b6",
+    "word": "Actress",
+    "meaning": "Diễn viên nữ",
+    "example": "The actor and actress rehearsed their dialogue before filming began.",
+    "translation": "Nam diễn viên và nữ diễn viên tập lời thoại trước khi bắt đầu quay phim.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-f2d47f22e3489aff",
+    "word": "Advertising executive",
+    "meaning": "Chuyên viên quảng cáo",
+    "example": "The advertising executive presented three campaign ideas to the client.",
+    "translation": "Chuyên viên quảng cáo trình bày ba ý tưởng chiến dịch với khách hàng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-5b3026a4a5a06f77",
+    "word": "Agricultural",
+    "meaning": "Thuộc về nông nghiệp",
+    "example": "The agronomist recommended agricultural methods that improve the soil.",
+    "translation": "Nhà khoa học nông nghiệp đề xuất các phương pháp canh tác giúp cải thiện đất.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-16e8bb42755a7dad",
+    "word": "AI Engineer",
+    "meaning": "Kỹ sư trí tuệ nhân tạo",
+    "example": "An AI engineer is testing a system that detects damaged products.",
+    "translation": "Một kỹ sư trí tuệ nhân tạo đang thử nghiệm hệ thống phát hiện sản phẩm bị hỏng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-00c4641ffe0b0dbd",
+    "word": "Airline",
+    "meaning": "Hãng hàng không",
+    "example": "The airline is recruiting cabin crew for its new international routes.",
+    "translation": "Hãng hàng không đang tuyển đội ngũ tiếp viên cho các đường bay quốc tế mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4255b2b5d4510ba1",
+    "word": "Applicant",
+    "meaning": "Người nộp đơn, ứng viên",
+    "example": "Each applicant must complete an application form and sign the application.",
+    "translation": "Mỗi ứng viên phải điền mẫu đơn ứng tuyển và ký vào đơn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-2c0bb785f495b4ab",
+    "word": "Applicant",
+    "meaning": "Người ứng tuyển",
+    "example": "Each applicant must complete an application form and sign the application.",
+    "translation": "Mỗi ứng viên phải điền mẫu đơn ứng tuyển và ký vào đơn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-62f4280cc92adbc2",
+    "word": "Application form",
+    "meaning": "Mẫu đơn ứng tuyển",
+    "example": "Each applicant must complete an application form and sign the application.",
+    "translation": "Mỗi ứng viên phải điền mẫu đơn ứng tuyển và ký vào đơn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4029d71140dbb7ab",
+    "word": "Apply",
+    "meaning": "Ứng tuyển; nộp đơn; áp dụng",
+    "example": "You can apply online if you want to apply for this position.",
+    "translation": "Bạn có thể nộp đơn trực tuyến nếu muốn ứng tuyển vào vị trí này.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-62b3f9fa79214a0f",
+    "word": "Apply for",
+    "meaning": "Ứng tuyển vào, nộp đơn xin",
+    "example": "You can apply online if you want to apply for this position.",
+    "translation": "Bạn có thể nộp đơn trực tuyến nếu muốn ứng tuyển vào vị trí này.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-59e04bfaec6eb7a8",
+    "word": "Architect",
+    "meaning": "Kiến trúc sư",
+    "example": "The architect designed an office with plenty of natural light.",
+    "translation": "Kiến trúc sư thiết kế một văn phòng có nhiều ánh sáng tự nhiên.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-6c5b4d9fed31dac7",
+    "word": "Art dealer",
+    "meaning": "Người buôn tác phẩm nghệ thuật",
+    "example": "The antique dealer bought an old cabinet, while the art dealer examined a painting.",
+    "translation": "Người buôn đồ cổ mua một chiếc tủ cũ, còn người buôn tác phẩm nghệ thuật xem xét một bức tranh.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-8be3cc971f1ef31c",
+    "word": "Back-end Developer",
+    "meaning": "Nhà phát triển Back-end",
+    "example": "The back-end developer manages server logic, while the front-end developer builds the user interface.",
+    "translation": "Nhà phát triển back-end quản lý logic phía máy chủ, còn lập trình viên front-end xây dựng giao diện người dùng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ceb0768ee2532024",
+    "word": "Background",
+    "meaning": "Lý lịch, nền tảng, kinh nghiệm",
+    "example": "Her background in customer service prepared her for the role.",
+    "translation": "Kinh nghiệm nền tảng về dịch vụ khách hàng giúp cô ấy sẵn sàng đảm nhận vai trò này.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-fa6fe47f30c31d05",
+    "word": "Baker",
+    "meaning": "Thợ làm bánh",
+    "example": "The baker arrives before dawn to prepare fresh bread.",
+    "translation": "Thợ làm bánh đến trước bình minh để chuẩn bị bánh mì mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-e473477c3f920b0f",
+    "word": "Benefit",
+    "meaning": "Phúc lợi",
+    "example": "Paid annual leave is an important benefit of this position.",
+    "translation": "Nghỉ phép hằng năm có lương là một phúc lợi quan trọng của vị trí này.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-b0c155ad83abf617",
+    "word": "Benefit",
+    "meaning": "Phúc lợi, lợi ích (n); mang lại lợi ích (v)",
+    "example": "Paid annual leave is an important benefit of this position.",
+    "translation": "Nghỉ phép hằng năm có lương là một phúc lợi quan trọng của vị trí này.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ba4a5e292c951799",
+    "word": "Benefits",
+    "meaning": "Phúc lợi",
+    "example": "The company offers benefits such as health insurance and paid leave.",
+    "translation": "Công ty cung cấp các phúc lợi như bảo hiểm y tế và nghỉ phép có lương.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-6aec2c1fc8f411a2",
+    "word": "Broadcast",
+    "meaning": "(n) Chương trình phát sóng; (v) Phát sóng; truyền đi",
+    "example": "The evening broadcast included an interview with the factory's new manager.",
+    "translation": "Chương trình phát sóng buổi tối có một cuộc phỏng vấn với quản lý mới của nhà máy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-10eaf9b8ebd52b64",
+    "word": "Cabin crew",
+    "meaning": "Đội ngũ tiếp viên hàng không",
+    "example": "The airline is recruiting cabin crew for its new international routes.",
+    "translation": "Hãng hàng không đang tuyển đội ngũ tiếp viên cho các đường bay quốc tế mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-6f4646b00cb49a36",
+    "word": "Candidate",
+    "meaning": "Ứng viên; người dự tuyển; ứng cử viên",
+    "example": "The candidate was pleased to be included on the interview shortlist.",
+    "translation": "Ứng viên vui khi được đưa vào danh sách rút gọn để phỏng vấn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-f3d9faa3c15a180e",
+    "word": "Chef",
+    "meaning": "Đầu bếp chuyên nghiệp",
+    "example": "The chef planned the menu, the sous chef organized preparation, and each cook received a task.",
+    "translation": "Bếp trưởng lên thực đơn, bếp phó tổ chức khâu chuẩn bị, và mỗi đầu bếp được giao một nhiệm vụ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-6d618a5f64af7cf0",
+    "word": "Chef",
+    "meaning": "Đầu bếp trưởng",
+    "example": "The chef planned the menu, the sous chef organized preparation, and each cook received a task.",
+    "translation": "Bếp trưởng lên thực đơn, bếp phó tổ chức khâu chuẩn bị, và mỗi đầu bếp được giao một nhiệm vụ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-dfb4ae51ba41945f",
+    "word": "Cloud Engineer",
+    "meaning": "Kỹ sư điện toán đám mây",
+    "example": "The cloud engineer and DevOps engineer planned a safer deployment process.",
+    "translation": "Kỹ sư điện toán đám mây và kỹ sư DevOps lập kế hoạch triển khai an toàn hơn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-20226f5690c0387b",
+    "word": "Computer software engineer",
+    "meaning": "Kỹ sư phần mềm máy tính",
+    "example": "The computer software engineer tested the payment service before launch.",
+    "translation": "Kỹ sư phần mềm máy tính kiểm thử dịch vụ thanh toán trước khi ra mắt.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-6ec2c5fff67c0b9e",
+    "word": "Construction worker",
+    "meaning": "Công nhân xây dựng",
+    "example": "The builder hired a bricklayer and another construction worker to repair the wall.",
+    "translation": "Thợ xây thuê một thợ hồ và một công nhân xây dựng khác để sửa bức tường.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-583bae9fc5515016",
+    "word": "Consultant",
+    "meaning": "Chuyên viên tư vấn; cố vấn",
+    "example": "The consultant introduced a management consultant who specializes in small businesses.",
+    "translation": "Chuyên viên tư vấn giới thiệu một cố vấn quản lý chuyên về doanh nghiệp nhỏ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-2e2de6f4fb4d8ace",
+    "word": "Cook",
+    "meaning": "Đầu bếp",
+    "example": "The chef planned the menu, the sous chef organized preparation, and each cook received a task.",
+    "translation": "Bếp trưởng lên thực đơn, bếp phó tổ chức khâu chuẩn bị, và mỗi đầu bếp được giao một nhiệm vụ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-b0517b2a5b2f8bfa",
+    "word": "Curriculum",
+    "meaning": "Chương trình giảng dạy, chương trình đào tạo",
+    "example": "The curriculum includes a course on communication in the workplace.",
+    "translation": "Chương trình đào tạo có một khóa học về giao tiếp tại nơi làm việc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-80348187da8e4ee9",
+    "word": "Customer service representative",
+    "meaning": "Đại diện bộ phận dịch vụ khách hàng",
+    "example": "The customer service representative helped the caller arrange a replacement.",
+    "translation": "Đại diện bộ phận dịch vụ khách hàng giúp người gọi sắp xếp việc đổi sản phẩm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0f54bb8c9b24187a",
+    "word": "Customs officer",
+    "meaning": "Nhân viên hải quan",
+    "example": "The customs officer checked the shipment documents at the port.",
+    "translation": "Nhân viên hải quan kiểm tra chứng từ lô hàng tại cảng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-df75302b61f8830b",
+    "word": "Data Analyst",
+    "meaning": "Nhà phân tích dữ liệu",
+    "example": "The data analyst summarized the sales trends in a chart.",
+    "translation": "Nhà phân tích dữ liệu tóm tắt xu hướng bán hàng trong một biểu đồ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-92de0f141a9d5a53",
+    "word": "Deadline",
+    "meaning": "Thời hạn cuối",
+    "example": "Submit all required documents before the application deadline.",
+    "translation": "Nộp tất cả giấy tờ cần thiết trước hạn cuối ứng tuyển.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ba05c0f3bd412092",
+    "word": "Designer",
+    "meaning": "Nhà thiết kế",
+    "example": "The designer asked a graphic designer to create a matching logo.",
+    "translation": "Nhà thiết kế nhờ một nhân viên thiết kế đồ họa tạo biểu trưng phù hợp.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-352f0c5c38928d59",
+    "word": "Detective",
+    "meaning": "Thám tử",
+    "example": "The detective asked a police officer to secure the scene.",
+    "translation": "Thám tử yêu cầu một cảnh sát bảo vệ hiện trường.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-a081aa1465e2a67d",
+    "word": "Developer",
+    "meaning": "Người phát triển; nhà phát triển phần mềm",
+    "example": "The developer fixed a bug in the online booking system.",
+    "translation": "Nhà phát triển sửa một lỗi trong hệ thống đặt chỗ trực tuyến.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-2081026f3ab1643a",
+    "word": "Employee",
+    "meaning": "Người lao động; nhân viên",
+    "example": "The employer offered permanent employment to an employee who had completed probation.",
+    "translation": "Người sử dụng lao động đề nghị việc làm lâu dài cho một nhân viên đã hoàn thành thời gian thử việc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-c188fb9b7f4f2cde",
+    "word": "Employee",
+    "meaning": "Nhân viên",
+    "example": "The employer offered permanent employment to an employee who had completed probation.",
+    "translation": "Người sử dụng lao động đề nghị việc làm lâu dài cho một nhân viên đã hoàn thành thời gian thử việc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-2927183902a6f4bd",
+    "word": "Employee",
+    "meaning": "Nhân viên, người lao động",
+    "example": "The employer offered permanent employment to an employee who had completed probation.",
+    "translation": "Người sử dụng lao động đề nghị việc làm lâu dài cho một nhân viên đã hoàn thành thời gian thử việc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-832b666d99df3b2a",
+    "word": "Employer",
+    "meaning": "Người sử dụng lao động, nhà tuyển dụng",
+    "example": "The employer offered permanent employment to an employee who had completed probation.",
+    "translation": "Người sử dụng lao động đề nghị việc làm lâu dài cho một nhân viên đã hoàn thành thời gian thử việc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-b61134662874ed2f",
+    "word": "Employer",
+    "meaning": "Nhà tuyển dụng",
+    "example": "The employer offered permanent employment to an employee who had completed probation.",
+    "translation": "Người sử dụng lao động đề nghị việc làm lâu dài cho một nhân viên đã hoàn thành thời gian thử việc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4812e008be60a0ef",
+    "word": "Employer",
+    "meaning": "Nhà tuyển dụng, người sử dụng lao động",
+    "example": "The employer offered permanent employment to an employee who had completed probation.",
+    "translation": "Người sử dụng lao động đề nghị việc làm lâu dài cho một nhân viên đã hoàn thành thời gian thử việc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-2aa35c0e4c5e7e75",
+    "word": "Employment",
+    "meaning": "Việc làm, sự tuyển dụng",
+    "example": "The employer offered permanent employment to an employee who had completed probation.",
+    "translation": "Người sử dụng lao động đề nghị việc làm lâu dài cho một nhân viên đã hoàn thành thời gian thử việc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-9de83d7b10944229",
+    "word": "Employment",
+    "meaning": "Việc làm, tình trạng có việc làm",
+    "example": "The employer offered permanent employment to an employee who had completed probation.",
+    "translation": "Người sử dụng lao động đề nghị việc làm lâu dài cho một nhân viên đã hoàn thành thời gian thử việc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-9fc45f191a8f177b",
+    "word": "Engineer",
+    "meaning": "Kỹ sư",
+    "example": "The engineer inspected the bridge before it reopened to traffic.",
+    "translation": "Kỹ sư kiểm tra cây cầu trước khi mở lại cho phương tiện lưu thông.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0e33b48ce3638a3c",
+    "word": "Environmental scientist",
+    "meaning": "Nhà khoa học môi trường",
+    "example": "The environmental scientist collected water samples near the factory.",
+    "translation": "Nhà khoa học môi trường thu thập mẫu nước gần nhà máy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-b95d214d8793f28d",
+    "word": "Estate agent",
+    "meaning": "Đại lý bất động sản",
+    "example": "The estate agent showed us three offices available for rent.",
+    "translation": "Đại lý bất động sản dẫn chúng tôi xem ba văn phòng đang cho thuê.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-5b1f28d7600d7dde",
+    "word": "Evaluation",
+    "meaning": "Sự đánh giá",
+    "example": "The supervisor provided written feedback after the annual performance evaluation.",
+    "translation": "Người giám sát đưa nhận xét bằng văn bản sau đợt đánh giá hiệu suất hằng năm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d58f4e2c427f5d4b",
+    "word": "Experienced",
+    "meaning": "Có kinh nghiệm",
+    "example": "An experienced supervisor will guide you through the first week.",
+    "translation": "Một người giám sát giàu kinh nghiệm sẽ hướng dẫn bạn trong tuần đầu tiên.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-5d0c22845b2e2b5a",
+    "word": "Expertise",
+    "meaning": "Chuyên môn, kiến thức chuyên sâu",
+    "example": "The team needs your technical expertise to solve this problem.",
+    "translation": "Nhóm cần chuyên môn kỹ thuật của bạn để giải quyết vấn đề này.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-442268a9996bd7ce",
+    "word": "Farmer",
+    "meaning": "Nông dân",
+    "example": "The farmer grows vegetables, and the gardener maintains the hotel's flower beds.",
+    "translation": "Người nông dân trồng rau, còn thợ làm vườn chăm sóc các luống hoa của khách sạn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-82f62bdab25de90f",
+    "word": "Fashion Designer",
+    "meaning": "Nhà thiết kế thời trang",
+    "example": "The fashion designer asked a model to try on the new jacket.",
+    "translation": "Nhà thiết kế thời trang nhờ một người mẫu mặc thử chiếc áo khoác mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-2df4eb8ce11553d6",
+    "word": "Feedback",
+    "meaning": "Phản hồi, nhận xét",
+    "example": "The supervisor provided written feedback after the annual performance evaluation.",
+    "translation": "Người giám sát đưa nhận xét bằng văn bản sau đợt đánh giá hiệu suất hằng năm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d28ccf5a07d7ddc8",
+    "word": "Film Director",
+    "meaning": "Đạo diễn phim",
+    "example": "The film director discussed the lighting with a photographer.",
+    "translation": "Đạo diễn phim trao đổi về ánh sáng với một nhiếp ảnh gia.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-7dfb53e21470387c",
+    "word": "Follow up",
+    "meaning": "Tiếp tục theo dõi, liên hệ lại",
+    "example": "Please follow up with the recruiter after your interview.",
+    "translation": "Vui lòng liên hệ lại với chuyên viên tuyển dụng sau buổi phỏng vấn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-6c6b32ef76cb4551",
+    "word": "Front-end Developer",
+    "meaning": "Lập trình viên Front-end",
+    "example": "The back-end developer manages server logic, while the front-end developer builds the user interface.",
+    "translation": "Nhà phát triển back-end quản lý logic phía máy chủ, còn lập trình viên front-end xây dựng giao diện người dùng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-fa76b01e63569b42",
+    "word": "Graphic designer",
+    "meaning": "Nhân viên thiết kế đồ họa",
+    "example": "The designer asked a graphic designer to create a matching logo.",
+    "translation": "Nhà thiết kế nhờ một nhân viên thiết kế đồ họa tạo biểu trưng phù hợp.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-a90e33bf053192ba",
+    "word": "Guest Relations Manager",
+    "meaning": "Quản lý quan hệ khách hàng",
+    "example": "The concierge asked the guest relations manager to handle a special request.",
+    "translation": "Nhân viên hỗ trợ khách nhờ quản lý quan hệ khách hàng xử lý một yêu cầu đặc biệt.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-e714944d964bb4c1",
+    "word": "Hire",
+    "meaning": "Thuê, mướn",
+    "example": "The company is hiring and plans to hire ten graduates through its recruitment program.",
+    "translation": "Công ty đang tuyển dụng và dự định tuyển mười sinh viên mới tốt nghiệp qua chương trình tuyển dụng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-549a732c9868a294",
+    "word": "Hire",
+    "meaning": "Thuê, tuyển dụng",
+    "example": "The company is hiring and plans to hire ten graduates through its recruitment program.",
+    "translation": "Công ty đang tuyển dụng và dự định tuyển mười sinh viên mới tốt nghiệp qua chương trình tuyển dụng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-6bc521e2ec32d070",
+    "word": "Hire",
+    "meaning": "Thuê, tuyển dụng (v); người được thuê, nhân viên (n)",
+    "example": "The company is hiring and plans to hire ten graduates through its recruitment program.",
+    "translation": "Công ty đang tuyển dụng và dự định tuyển mười sinh viên mới tốt nghiệp qua chương trình tuyển dụng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-7e524d9b58af8dbb",
+    "word": "Hire",
+    "meaning": "Tuyển dụng, thuê",
+    "example": "The company is hiring and plans to hire ten graduates through its recruitment program.",
+    "translation": "Công ty đang tuyển dụng và dự định tuyển mười sinh viên mới tốt nghiệp qua chương trình tuyển dụng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-d1c5e006615dbc2b",
+    "word": "Hire",
+    "meaning": "thuê",
+    "example": "The company is hiring and plans to hire ten graduates through its recruitment program.",
+    "translation": "Công ty đang tuyển dụng và dự định tuyển mười sinh viên mới tốt nghiệp qua chương trình tuyển dụng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ed472b3055e531b4",
+    "word": "Hiring",
+    "meaning": "Tuyển dụng",
+    "example": "The company is hiring and plans to hire ten graduates through its recruitment program.",
+    "translation": "Công ty đang tuyển dụng và dự định tuyển mười sinh viên mới tốt nghiệp qua chương trình tuyển dụng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-9583c6f583328e5d",
+    "word": "Hiring",
+    "meaning": "Việc tuyển dụng",
+    "example": "The company is hiring and plans to hire ten graduates through its recruitment program.",
+    "translation": "Công ty đang tuyển dụng và dự định tuyển mười sinh viên mới tốt nghiệp qua chương trình tuyển dụng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-1d5cd8da3b3c0900",
+    "word": "Hotel manager",
+    "meaning": "Quản lý khách sạn",
+    "example": "The hotel manager and restaurant manager discussed breakfast service.",
+    "translation": "Quản lý khách sạn và quản lý nhà hàng bàn về dịch vụ bữa sáng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-a9e19d10dfee4604",
+    "word": "HR manager",
+    "meaning": "Trưởng phòng nhân sự",
+    "example": "The HR manager updated the personnel records before the inspection.",
+    "translation": "Trưởng phòng nhân sự cập nhật hồ sơ nhân sự trước đợt kiểm tra.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-e3b7666b58a13724",
+    "word": "Interior designer",
+    "meaning": "Nhà thiết kế nội thất",
+    "example": "The interior designer chose the colors, and the decorator painted the walls.",
+    "translation": "Nhà thiết kế nội thất chọn màu sắc, còn người làm nghề trang trí sơn các bức tường.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d673cd6d56fcf8b4",
+    "word": "Internal",
+    "meaning": "Nội bộ, bên trong",
+    "example": "An internal announcement invited staff to apply for international assignments.",
+    "translation": "Một thông báo nội bộ mời nhân viên đăng ký các nhiệm vụ quốc tế.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-faf3f04c7cd5d7f3",
+    "word": "Invite",
+    "meaning": "Mời",
+    "example": "We will invite successful applicants to join the team in June.",
+    "translation": "Chúng tôi sẽ mời những ứng viên trúng tuyển gia nhập nhóm vào tháng Sáu.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-260a598d080c54c8",
+    "word": "IT Consultant",
+    "meaning": "Tư vấn viên Công nghệ thông tin",
+    "example": "The IT consultant asked an IT support specialist to investigate the problem.",
+    "translation": "Tư vấn viên công nghệ thông tin nhờ một chuyên gia hỗ trợ công nghệ thông tin kiểm tra sự cố.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-5b47d7fca39e9ac3",
+    "word": "IT Support Specialist",
+    "meaning": "Chuyên gia hỗ trợ Công nghệ thông tin",
+    "example": "The IT consultant asked an IT support specialist to investigate the problem.",
+    "translation": "Tư vấn viên công nghệ thông tin nhờ một chuyên gia hỗ trợ công nghệ thông tin kiểm tra sự cố.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4fe1240e68728916",
+    "word": "Job description",
+    "meaning": "Bản mô tả công việc",
+    "example": "Read the job description carefully before submitting your application.",
+    "translation": "Đọc kỹ bản mô tả công việc trước khi nộp hồ sơ ứng tuyển.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-1dbafbec713d86d9",
+    "word": "Job description",
+    "meaning": "Mô tả công việc",
+    "example": "Read the job description carefully before submitting your application.",
+    "translation": "Đọc kỹ bản mô tả công việc trước khi nộp hồ sơ ứng tuyển.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-9302958cedf98dd8",
+    "word": "Job listing",
+    "meaning": "Danh sách việc làm",
+    "example": "The job listing includes the location, salary, and application deadline.",
+    "translation": "Danh sách việc làm có địa điểm, mức lương và hạn cuối ứng tuyển.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-004586a130e4e8c7",
+    "word": "Job offer",
+    "meaning": "Lời mời làm việc",
+    "example": "She received a job offer after applying for a job opening at the museum.",
+    "translation": "Cô ấy nhận được lời mời làm việc sau khi ứng tuyển vào một vị trí đang tuyển ở bảo tàng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-56e05cf19aca44d8",
+    "word": "Job opening",
+    "meaning": "Cơ hội việc làm",
+    "example": "She received a job offer after applying for a job opening at the museum.",
+    "translation": "Cô ấy nhận được lời mời làm việc sau khi ứng tuyển vào một vị trí đang tuyển ở bảo tàng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4faa2a8064592ba6",
+    "word": "Job opening",
+    "meaning": "Vị trí đang tuyển dụng",
+    "example": "She received a job offer after applying for a job opening at the museum.",
+    "translation": "Cô ấy nhận được lời mời làm việc sau khi ứng tuyển vào một vị trí đang tuyển ở bảo tàng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-13419b3569b4d67b",
+    "word": "Journalist",
+    "meaning": "Nhà báo",
+    "example": "The journalist introduced a reporter who was covering the factory opening.",
+    "translation": "Nhà báo giới thiệu một phóng viên đang đưa tin về lễ khai trương nhà máy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-581de2f4656f7f58",
+    "word": "Keep up with",
+    "meaning": "Theo kịp, bắt kịp, đạt sao cho bằng được",
+    "example": "Employees update their knowledge to keep up with changes in the industry.",
+    "translation": "Nhân viên cập nhật kiến thức để theo kịp những thay đổi trong ngành.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-435d2c763ea2c9dd",
+    "word": "Keep up with",
+    "meaning": "Theo kịp, cập nhật theo",
+    "example": "Employees update their knowledge to keep up with changes in the industry.",
+    "translation": "Nhân viên cập nhật kiến thức để theo kịp những thay đổi trong ngành.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-a8df456e3dff0e29",
+    "word": "Lawyer",
+    "meaning": "Luật sư",
+    "example": "The lawyer explained how the new law affects employment contracts.",
+    "translation": "Luật sư giải thích điều luật mới ảnh hưởng thế nào đến hợp đồng lao động.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-21b312638aee84e3",
+    "word": "Log on",
+    "meaning": "Đăng nhập vào hệ thống",
+    "example": "Please log on to the employee portal before the training session.",
+    "translation": "Vui lòng đăng nhập vào cổng thông tin nhân viên trước buổi đào tạo.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-99f56e9036da1571",
+    "word": "Look up to",
+    "meaning": "Khâm phục, ngưỡng mộ",
+    "example": "It is natural to look up to somebody who encourages your development.",
+    "translation": "Ngưỡng mộ một người khuyến khích bạn phát triển là điều tự nhiên.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-220b2f94e1258ba5",
+    "word": "Look up to",
+    "meaning": "Tôn kính, khâm phục, kính trọng",
+    "example": "It is natural to look up to somebody who encourages your development.",
+    "translation": "Ngưỡng mộ một người khuyến khích bạn phát triển là điều tự nhiên.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-103395b990fcfcce",
+    "word": "Look up to somebody",
+    "meaning": "Tôn trọng, ngưỡng mộ ai đó",
+    "example": "It is natural to look up to somebody who encourages your development.",
+    "translation": "Ngưỡng mộ một người khuyến khích bạn phát triển là điều tự nhiên.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-e5182323380ba962",
+    "word": "Management consultant",
+    "meaning": "Tư vấn quản lý",
+    "example": "The consultant introduced a management consultant who specializes in small businesses.",
+    "translation": "Chuyên viên tư vấn giới thiệu một cố vấn quản lý chuyên về doanh nghiệp nhỏ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-c922721506c679e0",
+    "word": "Marketing director",
+    "meaning": "Giám đốc marketing",
+    "example": "A senior executive asked the marketing director to present the strategy.",
+    "translation": "Một nhà quản lý cấp cao yêu cầu giám đốc marketing trình bày chiến lược.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-1c48142d2fa18538",
+    "word": "Mobile Application Developer",
+    "meaning": "Nhà phát triển ứng dụng di động",
+    "example": "The mobile application developer worked with a web developer on the booking service.",
+    "translation": "Nhà phát triển ứng dụng di động làm việc với một nhà phát triển web về dịch vụ đặt chỗ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-8a261cc7ab88a623",
+    "word": "Motivated",
+    "meaning": "Có động lực, có tinh thần làm việc",
+    "example": "Clear goals give employees motivation and help them stay motivated.",
+    "translation": "Mục tiêu rõ ràng tạo động lực cho nhân viên và giúp họ giữ tinh thần làm việc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-5e79e0b0698b6ae9",
+    "word": "Motivation",
+    "meaning": "Động lực",
+    "example": "Clear goals give employees motivation and help them stay motivated.",
+    "translation": "Mục tiêu rõ ràng tạo động lực cho nhân viên và giúp họ giữ tinh thần làm việc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-b91caca9fe49bde1",
+    "word": "Music teacher",
+    "meaning": "Giáo viên dạy nhạc",
+    "example": "The music teacher helped a young singer prepare for the concert.",
+    "translation": "Giáo viên dạy nhạc giúp một ca sĩ trẻ chuẩn bị cho buổi hòa nhạc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-80caa0d46ee74cc1",
+    "word": "Musician",
+    "meaning": "Nhạc sĩ",
+    "example": "The composer discussed the new piece with a musician from the orchestra.",
+    "translation": "Nhà soạn nhạc trao đổi về tác phẩm mới với một nhạc sĩ trong dàn nhạc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-a2a0c37142e9d729",
+    "word": "Network Administrator",
+    "meaning": "Quản trị mạng",
+    "example": "The cybersecurity analyst notified the network administrator about unusual traffic.",
+    "translation": "Nhà phân tích an ninh mạng thông báo cho quản trị viên mạng về lưu lượng bất thường.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-b9ae959f31d9630c",
+    "word": "Nurse",
+    "meaning": "Y tá",
+    "example": "The midwife and nurse prepared the room for the new arrival.",
+    "translation": "Nữ hộ sinh và y tá chuẩn bị phòng để đón em bé sắp chào đời.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-9180d99461fa5737",
+    "word": "Occupation",
+    "meaning": "Nghề nghiệp",
+    "example": "Please state your current occupation on the application form.",
+    "translation": "Vui lòng ghi nghề nghiệp hiện tại vào mẫu đơn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-901f4dfe8b2736b2",
+    "word": "Office worker",
+    "meaning": "Nhân viên văn phòng",
+    "example": "The office worker checks email before attending the morning meeting.",
+    "translation": "Nhân viên văn phòng kiểm tra email trước khi tham dự cuộc họp buổi sáng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-c203c1b1d275d67f",
+    "word": "On track",
+    "meaning": "Theo dõi, đi tìm",
+    "example": "The project is on track to finish before the deadline.",
+    "translation": "Dự án đang đúng tiến độ để hoàn thành trước hạn cuối.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-9dd0da295510670b",
+    "word": "On track",
+    "meaning": "Đúng tiến độ, đi đúng hướng",
+    "example": "The project is on track to finish before the deadline.",
+    "translation": "Dự án đang đúng tiến độ để hoàn thành trước hạn cuối.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-cbfc6fb73ad6707d",
+    "word": "Orientation",
+    "meaning": "Chương trình định hướng cho nhân viên mới",
+    "example": "New employees attend orientation before starting their regular duties.",
+    "translation": "Nhân viên mới tham dự chương trình định hướng trước khi bắt đầu nhiệm vụ thường lệ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-75ad3682190eb842",
+    "word": "Personal assistant",
+    "meaning": "Trợ lý riêng",
+    "example": "Her personal assistant arranged the meetings and booked the flights.",
+    "translation": "Trợ lý riêng của cô ấy sắp xếp các cuộc họp và đặt vé máy bay.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-1f99ca6280ec3d3d",
+    "word": "Personnel",
+    "meaning": "Nhân sự, đội ngũ nhân viên",
+    "example": "The HR manager updated the personnel records before the inspection.",
+    "translation": "Trưởng phòng nhân sự cập nhật hồ sơ nhân sự trước đợt kiểm tra.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-da52b6ac005617bd",
+    "word": "Photographer",
+    "meaning": "Nhiếp ảnh gia",
+    "example": "The film director discussed the lighting with a photographer.",
+    "translation": "Đạo diễn phim trao đổi về ánh sáng với một nhiếp ảnh gia.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d26ca8a61cd999d8",
+    "word": "Physician",
+    "meaning": "Bác sĩ",
+    "example": "The doctor introduced a physician who would supervise the clinic.",
+    "translation": "Bác sĩ giới thiệu một bác sĩ sẽ phụ trách giám sát phòng khám.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4c0a043bbe703162",
+    "word": "Pilot",
+    "meaning": "Phi công",
+    "example": "The flight attendant informed passengers that the pilot was preparing for departure.",
+    "translation": "Tiếp viên hàng không thông báo với hành khách rằng phi công đang chuẩn bị khởi hành.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-bb5c0ab411e3c08f",
+    "word": "Poet",
+    "meaning": "Nhà thơ",
+    "example": "The playwright invited a poet to discuss language at the festival.",
+    "translation": "Nhà soạn kịch mời một nhà thơ thảo luận về ngôn ngữ tại lễ hội.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-1471683bdea0a13f",
+    "word": "Police officer",
+    "meaning": "cảnh sát",
+    "example": "The detective asked a police officer to secure the scene.",
+    "translation": "Thám tử yêu cầu một cảnh sát bảo vệ hiện trường.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-fdc97b88a9d7c41f",
+    "word": "Politician",
+    "meaning": "Chính trị gia",
+    "example": "The politician answered questions about the proposed employment policy.",
+    "translation": "Chính trị gia trả lời câu hỏi về chính sách việc làm được đề xuất.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-436db77279d88535",
+    "word": "Preparation",
+    "meaning": "Sự chuẩn bị",
+    "example": "Careful preparation helped her answer the interview questions confidently.",
+    "translation": "Sự chuẩn bị cẩn thận giúp cô ấy tự tin trả lời các câu hỏi phỏng vấn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-a470373987f51dee",
+    "word": "Priest",
+    "meaning": "Thầy tu",
+    "example": "The priest introduced the new vicar to the parish community.",
+    "translation": "Vị linh mục giới thiệu cha xứ mới với cộng đồng giáo xứ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-24c4111fb1880b14",
+    "word": "Prison officer",
+    "meaning": "Cai ngục",
+    "example": "The prison officer checked that every door was securely locked.",
+    "translation": "Cai ngục kiểm tra để bảo đảm mọi cửa đều được khóa chắc chắn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d9c4fb825db149f2",
+    "word": "Profession",
+    "meaning": "Nghề chuyên môn",
+    "example": "Nursing is a demanding profession that requires patience and care.",
+    "translation": "Điều dưỡng là một nghề chuyên môn đòi hỏi sự kiên nhẫn và tận tâm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-11e1f0bca40e6487",
+    "word": "Profession",
+    "meaning": "Nghề nghiệp, ngành nghề chuyên môn",
+    "example": "Nursing is a demanding profession that requires patience and care.",
+    "translation": "Điều dưỡng là một nghề chuyên môn đòi hỏi sự kiên nhẫn và tận tâm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d64de43e76654f6e",
+    "word": "Project manager",
+    "meaning": "Trưởng phòng/ quản lý dự án",
+    "example": "The manager asked the project manager for an updated schedule.",
+    "translation": "Người quản lý yêu cầu quản lý dự án cung cấp lịch trình đã cập nhật.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-497db45e3d4a9f2e",
+    "word": "Recruit",
+    "meaning": "Tuyển dụng (v); tân binh, người mới được tuyển (n)",
+    "example": "The recruiter will recruit experienced staff for the new branch.",
+    "translation": "Chuyên viên tuyển dụng sẽ tuyển nhân viên có kinh nghiệm cho chi nhánh mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-a9a0412e7e50d00b",
+    "word": "Recruit",
+    "meaning": "Tuyển dụng / Nhân viên mới",
+    "example": "The recruiter will recruit experienced staff for the new branch.",
+    "translation": "Chuyên viên tuyển dụng sẽ tuyển nhân viên có kinh nghiệm cho chi nhánh mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-ab1b46a8d1c858b4",
+    "word": "Recruit",
+    "meaning": "Tuyển dụng, chiêu mộ",
+    "example": "The recruiter will recruit experienced staff for the new branch.",
+    "translation": "Chuyên viên tuyển dụng sẽ tuyển nhân viên có kinh nghiệm cho chi nhánh mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-afad90f3cc966d71",
+    "word": "Recruit",
+    "meaning": "nhân viên, thành viên mới",
+    "example": "Each new recruit receives a mentor during the first month.",
+    "translation": "Mỗi nhân viên mới được một người cố vấn hỗ trợ trong tháng đầu tiên.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-c229ebc6cf583c41",
+    "word": "Recruitment",
+    "meaning": "Hoạt động tuyển dụng",
+    "example": "The company is hiring and plans to hire ten graduates through its recruitment program.",
+    "translation": "Công ty đang tuyển dụng và dự định tuyển mười sinh viên mới tốt nghiệp qua chương trình tuyển dụng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-863280d41260d7e8",
+    "word": "Recruitment",
+    "meaning": "Sự tuyển dụng",
+    "example": "The company is hiring and plans to hire ten graduates through its recruitment program.",
+    "translation": "Công ty đang tuyển dụng và dự định tuyển mười sinh viên mới tốt nghiệp qua chương trình tuyển dụng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-c200b9b97a366d84",
+    "word": "Recruitment",
+    "meaning": "Sự tuyển dụng, quy trình tuyển dụng",
+    "example": "The company is hiring and plans to hire ten graduates through its recruitment program.",
+    "translation": "Công ty đang tuyển dụng và dự định tuyển mười sinh viên mới tốt nghiệp qua chương trình tuyển dụng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-e673d8479b0e2b16",
+    "word": "Reference",
+    "meaning": "Người giới thiệu/thư giới thiệu",
+    "example": "Please provide a reference who can discuss your previous work.",
+    "translation": "Vui lòng cung cấp một người giới thiệu có thể nhận xét về công việc trước đây của bạn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-3757db6719de6d16",
+    "word": "Reference",
+    "meaning": "Người tham chiếu; thư hoặc thông tin giới thiệu",
+    "example": "Please provide a reference who can discuss your previous work.",
+    "translation": "Vui lòng cung cấp một người giới thiệu có thể nhận xét về công việc trước đây của bạn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-038b26f78ba264c3",
+    "word": "Reject",
+    "meaning": "Từ chối, bác bỏ (v); sản phẩm bị loại, đồ phế phẩm (n)",
+    "example": "The company may reject applications that arrive after the deadline.",
+    "translation": "Công ty có thể từ chối những hồ sơ đến sau hạn cuối.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-4b8d21c37c3d21e5",
+    "word": "Reject",
+    "meaning": "Từ chối, không nhận vào",
+    "example": "The company may reject applications that arrive after the deadline.",
+    "translation": "Công ty có thể từ chối những hồ sơ đến sau hạn cuối.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-e387ecc561f257f4",
+    "word": "Relevant",
+    "meaning": "Liên quan, phù hợp",
+    "example": "Please describe any relevant experience in your application letter.",
+    "translation": "Vui lòng mô tả kinh nghiệm liên quan trong thư ứng tuyển.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-7b624c519d6cf10c",
+    "word": "Reporter",
+    "meaning": "Phóng viên",
+    "example": "The journalist introduced a reporter who was covering the factory opening.",
+    "translation": "Nhà báo giới thiệu một phóng viên đang đưa tin về lễ khai trương nhà máy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-7eca119d91c987bc",
+    "word": "Requirement",
+    "meaning": "Yêu cầu, điều kiện cần",
+    "example": "Relevant work experience is a basic requirement for this role.",
+    "translation": "Kinh nghiệm làm việc liên quan là một yêu cầu cơ bản của vai trò này.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-b005ed252127e635",
+    "word": "Requirement",
+    "meaning": "Yêu cầu, điều kiện cần đáp ứng",
+    "example": "Relevant work experience is a basic requirement for this role.",
+    "translation": "Kinh nghiệm làm việc liên quan là một yêu cầu cơ bản của vai trò này.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-667a0955417d66d4",
+    "word": "Resort Manager",
+    "meaning": "Quản lý khu nghỉ dưỡng",
+    "example": "The event planner met the resort manager to discuss the conference.",
+    "translation": "Người lập kế hoạch sự kiện gặp quản lý khu nghỉ dưỡng để bàn về hội nghị.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-8f34e1a44ea695b2",
+    "word": "Restaurant Manager",
+    "meaning": "Quản lý nhà hàng",
+    "example": "The hotel manager and restaurant manager discussed breakfast service.",
+    "translation": "Quản lý khách sạn và quản lý nhà hàng bàn về dịch vụ bữa sáng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-a9ef5d31f72fc209",
+    "word": "Sales assistant",
+    "meaning": "Trợ lý bán hàng",
+    "example": "The sales assistant helped a customer choose the right size.",
+    "translation": "Trợ lý bán hàng giúp một khách hàng chọn đúng kích cỡ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-8fdf6430e47db711",
+    "word": "Sales representative",
+    "meaning": "Nhân viên đại diện kinh doanh",
+    "example": "The sales representative visited the client to demonstrate the product.",
+    "translation": "Đại diện kinh doanh đến gặp khách hàng để trình diễn sản phẩm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-cddc46810732405b",
+    "word": "Sales Representative",
+    "meaning": "Đại diện bán hàng",
+    "example": "The sales representative visited the client to demonstrate the product.",
+    "translation": "Đại diện kinh doanh đến gặp khách hàng để trình diễn sản phẩm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-f3a87d4013d9f11a",
+    "word": "Scientist",
+    "meaning": "Nhà khoa học",
+    "example": "The researcher asked another scientist to review the experimental results.",
+    "translation": "Nhà nghiên cứu nhờ một nhà khoa học khác xem xét các kết quả thí nghiệm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ec49db576ac9b005",
+    "word": "Sea captain",
+    "meaning": "Thuyền trưởng",
+    "example": "The sea captain checked the weather before leaving the port.",
+    "translation": "Thuyền trưởng kiểm tra thời tiết trước khi rời cảng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-6445cccbe2dd99dd",
+    "word": "Selection",
+    "meaning": "Sự lựa chọn, tuyển chọn",
+    "example": "The selection process includes an interview to assess each applicant's suitability.",
+    "translation": "Quy trình tuyển chọn có một cuộc phỏng vấn để đánh giá sự phù hợp của từng ứng viên.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-c7ea50bde447356e",
+    "word": "Set up",
+    "meaning": "Thiết lập, thành lập, sắp xếp",
+    "example": "The manager will set up an interview with the shortlisted candidates.",
+    "translation": "Quản lý sẽ sắp xếp một cuộc phỏng vấn với các ứng viên trong danh sách rút gọn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d8c6eaea55cfa945",
+    "word": "Shop assistant",
+    "meaning": "Nhân viên bán hàng",
+    "example": "The shop assistant showed me where to find the notebooks.",
+    "translation": "Nhân viên bán hàng chỉ cho tôi chỗ tìm những cuốn sổ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-15e382899db87acc",
+    "word": "Singer",
+    "meaning": "Ca sĩ",
+    "example": "The music teacher helped a young singer prepare for the concert.",
+    "translation": "Giáo viên dạy nhạc giúp một ca sĩ trẻ chuẩn bị cho buổi hòa nhạc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-94a961d0301b7a7a",
+    "word": "Skill",
+    "meaning": "Kỹ năng",
+    "example": "Negotiating delivery dates is a useful skill for this position.",
+    "translation": "Đàm phán ngày giao hàng là một kỹ năng hữu ích cho vị trí này.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4d390eab92b77587",
+    "word": "Skilled",
+    "meaning": "Có tay nghề, có kỹ năng",
+    "example": "The factory needs skilled technicians to maintain its new equipment.",
+    "translation": "Nhà máy cần các kỹ thuật viên có tay nghề để bảo trì thiết bị mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-7ba5eeaf744c132e",
+    "word": "Social worker",
+    "meaning": "Nhân viên công tác xã hội",
+    "example": "The social worker helped the family apply for housing assistance.",
+    "translation": "Nhân viên công tác xã hội giúp gia đình nộp đơn xin hỗ trợ nhà ở.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-db3d15166366dd03",
+    "word": "Software Developer",
+    "meaning": "Nhà phát triển phần mềm",
+    "example": "The software developer fixed a bug in the online booking system.",
+    "translation": "Nhà phát triển phần mềm sửa một lỗi trong hệ thống đặt chỗ trực tuyến.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-2da9c417a04b2aaa",
+    "word": "Software Engineer",
+    "meaning": "Kỹ sư phần mềm",
+    "example": "The software engineer tested the payment service before launch.",
+    "translation": "Kỹ sư phần mềm kiểm thử dịch vụ thanh toán trước khi ra mắt.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-6c6e695ba324cfd0",
+    "word": "Store manager",
+    "meaning": "Quản lý cửa hàng",
+    "example": "The shopkeeper hired a store manager to supervise daily operations.",
+    "translation": "Chủ cửa hàng thuê một quản lý cửa hàng để giám sát hoạt động hằng ngày.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-9fb33636bc02e6d6",
+    "word": "Suitable",
+    "meaning": "Phù hợp, thích hợp",
+    "example": "We are looking for a suitable candidate to lead this project.",
+    "translation": "Chúng tôi đang tìm một ứng viên phù hợp để lãnh đạo dự án này.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-52161c6ac1f92c53",
+    "word": "Surgeon",
+    "meaning": "Bác sĩ phẫu thuật",
+    "example": "The surgeon explained the procedure to the patient before the operation.",
+    "translation": "Bác sĩ phẫu thuật giải thích quy trình cho bệnh nhân trước ca mổ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-f973e3f9119c5762",
+    "word": "System Administrator",
+    "meaning": "Quản trị hệ thống",
+    "example": "The database administrator and system administrator coordinated the overnight maintenance.",
+    "translation": "Quản trị viên cơ sở dữ liệu và quản trị viên hệ thống phối hợp thực hiện bảo trì qua đêm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0533ba71ad105e49",
+    "word": "Teaching assistant",
+    "meaning": "Trợ giảng",
+    "example": "The professor invited a lecturer and a teaching assistant to discuss the course.",
+    "translation": "Giáo sư mời một giảng viên và một trợ giảng đến thảo luận về khóa học.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-05a62060abd37a16",
+    "word": "Tour guide",
+    "meaning": "Hướng dẫn viên du lịch",
+    "example": "The travel agent introduced a tour guide who knew the city well.",
+    "translation": "Đại lý du lịch giới thiệu một hướng dẫn viên rất am hiểu thành phố.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-56309faec2fd9d43",
+    "word": "Traffic Officer",
+    "meaning": "Cảnh sát giao thông",
+    "example": "The traffic officer directed vehicles away from the construction site.",
+    "translation": "Cảnh sát giao thông hướng dẫn xe cộ đi tránh khu vực thi công.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-5d0bcaabbfb57f26",
+    "word": "Trainer",
+    "meaning": "Người đào tạo, huấn luyện viên",
+    "example": "The trainer will train each trainee to operate the equipment safely.",
+    "translation": "Người đào tạo sẽ hướng dẫn từng nhân viên tập sự vận hành thiết bị an toàn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-e6431a681de5a4ee",
+    "word": "Training program",
+    "meaning": "Chương trình đào tạo",
+    "example": "The training program includes practical training and a weekly training session.",
+    "translation": "Chương trình đào tạo bao gồm thực hành và một buổi đào tạo hằng tuần.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-07d366921b616b52",
+    "word": "Training session",
+    "meaning": "Buổi đào tạo",
+    "example": "The training program includes practical training and a weekly training session.",
+    "translation": "Chương trình đào tạo bao gồm thực hành và một buổi đào tạo hằng tuần.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-324f6b4f5b182e9a",
+    "word": "Travel agent",
+    "meaning": "Đại lý du lịch",
+    "example": "The travel agent introduced a tour guide who knew the city well.",
+    "translation": "Đại lý du lịch giới thiệu một hướng dẫn viên rất am hiểu thành phố.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d6669703b1d2c927",
+    "word": "Update",
+    "meaning": "Thông tin cập nhật (n); cập nhật (v)",
+    "example": "Please update your contact information and send us a brief update afterward.",
+    "translation": "Vui lòng cập nhật thông tin liên hệ và gửi cho chúng tôi một thông báo ngắn sau đó.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-c358e168543280fa",
+    "word": "Vacancy",
+    "meaning": "Phòng trống; chỗ còn trống",
+    "example": "There is a vacancy for an accountant at the new branch.",
+    "translation": "Có một vị trí kế toán còn trống tại chi nhánh mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-187e9f9e9bee87c4",
+    "word": "Vacancy",
+    "meaning": "Vị trí còn trống",
+    "example": "There is a vacancy for an accountant at the new branch.",
+    "translation": "Có một vị trí kế toán còn trống tại chi nhánh mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-2f7bb2a350da0494",
+    "word": "Vacancy",
+    "meaning": "Vị trí còn trống; chỗ trống",
+    "example": "There is a vacancy for an accountant at the new branch.",
+    "translation": "Có một vị trí kế toán còn trống tại chi nhánh mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-f8ee9fbf95dac1e1",
+    "word": "Vacancy",
+    "meaning": "Vị trí tuyển dụng",
+    "example": "There is a vacancy for an accountant at the new branch.",
+    "translation": "Có một vị trí kế toán còn trống tại chi nhánh mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-c7148e22e3816cce",
+    "word": "Wage",
+    "meaning": "Tiền công, tiền lương",
+    "example": "Her hourly wage increased, giving her a more stable income.",
+    "translation": "Tiền công theo giờ của cô ấy tăng, giúp cô có thu nhập ổn định hơn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-c06e0410e34b5e1b",
+    "word": "Weakness",
+    "meaning": "Điểm yếu",
+    "example": "She discussed a professional strength and a weakness during the interview.",
+    "translation": "Cô ấy nói về một điểm mạnh và một điểm yếu trong công việc khi phỏng vấn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-9805f68ff330bd8b",
+    "word": "Weakness",
+    "meaning": "Điểm yếu, hạn chế",
+    "example": "She discussed a professional strength and a weakness during the interview.",
+    "translation": "Cô ấy nói về một điểm mạnh và một điểm yếu trong công việc khi phỏng vấn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4f7280f69e4fdaf3",
+    "word": "Web designer",
+    "meaning": "Nhà thiết kế trang web",
+    "example": "The programmer discussed the navigation menu with the web designer.",
+    "translation": "Lập trình viên trao đổi về thanh điều hướng với nhà thiết kế trang web.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-68e5413a9731b1a4",
+    "word": "Web developer",
+    "meaning": "Nhà phát triển trang web",
+    "example": "The mobile application developer worked with a web developer on the booking service.",
+    "translation": "Nhà phát triển ứng dụng di động làm việc với một nhà phát triển web về dịch vụ đặt chỗ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-a05e373aa45e0b30",
+    "word": "Workshop",
+    "meaning": "Buổi hội thảo thực hành, buổi đào tạo chuyên đề",
+    "example": "Employees can upskill by attending a workshop on digital tools.",
+    "translation": "Nhân viên có thể nâng cao kỹ năng bằng cách tham gia một hội thảo về công cụ kỹ thuật số.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-9ee1fdb7af58cc68",
+    "word": "Writer",
+    "meaning": "Nhà văn",
+    "example": "The author invited another writer to review her first manuscript.",
+    "translation": "Tác giả mời một nhà văn khác đọc và nhận xét bản thảo đầu tiên của cô ấy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ad9fb723fb07ce2b",
+    "word": "Antique dealer",
+    "meaning": "Người buôn đồ cổ",
+    "example": "The antique dealer bought an old cabinet, while the art dealer examined a painting.",
+    "translation": "Người buôn đồ cổ mua một chiếc tủ cũ, còn người buôn tác phẩm nghệ thuật xem xét một bức tranh.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-9544ce358cbd7901",
+    "word": "Appoint",
+    "meaning": "Bổ nhiệm, chỉ định",
+    "example": "The board will appoint a new director next month.",
+    "translation": "Ban quản trị sẽ bổ nhiệm một giám đốc mới vào tháng sau.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-a1468a29336171fb",
+    "word": "Apprentice",
+    "meaning": "Người học việc; người học nghề",
+    "example": "The apprentice learns to repair engines under an experienced mechanic's supervision.",
+    "translation": "Người học nghề học sửa động cơ dưới sự hướng dẫn của một thợ máy giàu kinh nghiệm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0bc79865f23a9b67",
+    "word": "Astronaut",
+    "meaning": "Phi hành gia",
+    "example": "The astronaut described life in space while the astronomer explained the stars.",
+    "translation": "Phi hành gia mô tả cuộc sống ngoài không gian, còn nhà thiên văn học giải thích về các ngôi sao.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-76f20b43b07b8ea4",
+    "word": "Auditor",
+    "meaning": "Kiểm toán",
+    "example": "The auditor reviewed the financial records prepared by the bookkeeper.",
+    "translation": "Kiểm toán viên xem xét hồ sơ tài chính do nhân viên kế toán lập.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ddf9b8ce6286f100",
+    "word": "Auditor",
+    "meaning": "Kiểm toán viên",
+    "example": "The auditor reviewed the financial records prepared by the bookkeeper.",
+    "translation": "Kiểm toán viên xem xét hồ sơ tài chính do nhân viên kế toán lập.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0c2af4a807daaf19",
+    "word": "Banker",
+    "meaning": "Nhân viên ngân hàng",
+    "example": "The banker explained the loan options available at the bank.",
+    "translation": "Nhân viên ngân hàng giải thích các lựa chọn vay có tại ngân hàng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-b0be57388f281e63",
+    "word": "Banquet Manager",
+    "meaning": "Quản lý sự kiện tiệc cưới",
+    "example": "The banquet manager checked the seating plan before the wedding reception.",
+    "translation": "Quản lý tiệc cưới kiểm tra sơ đồ chỗ ngồi trước tiệc chiêu đãi.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ba5362e1f71e4870",
+    "word": "Barber",
+    "meaning": "thợ cắt tóc",
+    "example": "The barber cuts short hair, while the hairdresser also offers coloring services.",
+    "translation": "Thợ cắt tóc chuyên cắt tóc ngắn, còn thợ làm tóc cũng cung cấp dịch vụ nhuộm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-72ba4613fd95d72b",
+    "word": "Barrister",
+    "meaning": "Luật sư bào chữa",
+    "example": "The solicitor prepared the documents before the barrister represented the client in court.",
+    "translation": "Cố vấn luật chuẩn bị tài liệu trước khi luật sư bào chữa đại diện cho khách hàng tại tòa.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-f655971e714640ba",
+    "word": "Bartender",
+    "meaning": "Nhân viên pha chế (đồ uống có cồn)",
+    "example": "The barista serves coffee in the morning, and the bartender mixes cocktails at night.",
+    "translation": "Nhân viên pha chế cà phê phục vụ vào buổi sáng, còn nhân viên pha chế đồ uống có cồn pha cocktail vào buổi tối.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-9d09f20bd90e622c",
+    "word": "Biologist",
+    "meaning": "Nhà sinh vật học",
+    "example": "The biologist studied river animals, while the botanist examined plants along the bank.",
+    "translation": "Nhà sinh vật học nghiên cứu động vật dưới sông, còn nhà thực vật học xem xét cây cối ven bờ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-68418d66b375a1b6",
+    "word": "Blacksmith",
+    "meaning": "Thợ rèn",
+    "example": "The blacksmith shaped the iron, and the welder joined the metal pieces.",
+    "translation": "Thợ rèn tạo hình sắt, còn thợ hàn nối các mảnh kim loại.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-a8f41bfc994d8282",
+    "word": "Bodyguard",
+    "meaning": "Vệ sĩ",
+    "example": "A bodyguard escorted the singer past the bouncer at the entrance.",
+    "translation": "Một vệ sĩ hộ tống ca sĩ đi qua nhân viên bảo vệ đứng ở lối vào.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-28a52017dccc5a2a",
+    "word": "Builder",
+    "meaning": "Thợ xây",
+    "example": "The builder hired a bricklayer and another construction worker to repair the wall.",
+    "translation": "Thợ xây thuê một thợ hồ và một công nhân xây dựng khác để sửa bức tường.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-563000775b1c9d71",
+    "word": "Businessman",
+    "meaning": "Nam doanh nhân",
+    "example": "A local businessman and businesswoman opened a training center together.",
+    "translation": "Một nam doanh nhân và một nữ doanh nhân địa phương cùng mở một trung tâm đào tạo.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0c8e74a86d7ca382",
+    "word": "Butcher",
+    "meaning": "người bán thịt",
+    "example": "The butcher sells fresh meat next to the fishmonger's stall.",
+    "translation": "Người bán thịt bán thịt tươi cạnh quầy của người bán cá.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4ca01a05297656f5",
+    "word": "Carpenter",
+    "meaning": "Thợ mộc",
+    "example": "The carpenter repaired the door before the plasterer finished the surrounding wall.",
+    "translation": "Thợ mộc sửa cửa trước khi thợ trát vữa hoàn thiện phần tường xung quanh.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-1248377e5869b840",
+    "word": "Cashier",
+    "meaning": "Nhân viên thu ngân",
+    "example": "The cashier counted the money before closing the register.",
+    "translation": "Nhân viên thu ngân đếm tiền trước khi đóng máy tính tiền.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-472f3ed866f77ce8",
+    "word": "Cashier",
+    "meaning": "Thu ngân",
+    "example": "The cashier counted the money before closing the register.",
+    "translation": "Nhân viên thu ngân đếm tiền trước khi đóng máy tính tiền.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-1543a49c2b15613b",
+    "word": "Chemist",
+    "meaning": "Nhà hóa học",
+    "example": "The chemist asked the lab technician to label the samples.",
+    "translation": "Nhà hóa học yêu cầu nhân viên phòng thí nghiệm dán nhãn các mẫu.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-8224bbea8a4326db",
+    "word": "Chemist",
+    "meaning": "Nhà hóa học, dược sĩ (ở hiệu thuốc)",
+    "example": "The chemist asked the lab technician to label the samples.",
+    "translation": "Nhà hóa học yêu cầu nhân viên phòng thí nghiệm dán nhãn các mẫu.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-208c27e1bcdb019e",
+    "word": "Chimney sweep",
+    "meaning": "thợ cạo ống khói",
+    "example": "The chimney sweep removed soot before the family used the fireplace.",
+    "translation": "Thợ cạo ống khói loại bỏ muội than trước khi gia đình sử dụng lò sưởi.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-1e8f1703be0de994",
+    "word": "Cleaner",
+    "meaning": "Lao công",
+    "example": "The cleaner tidied the lobby while the housekeeper prepared the guest rooms.",
+    "translation": "Nhân viên vệ sinh dọn sảnh, còn nhân viên dọn phòng chuẩn bị các phòng cho khách.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-998078e31535fa09",
+    "word": "Comedian",
+    "meaning": "Diễn viên hài",
+    "example": "The comedian rehearsed a short performance for the company celebration.",
+    "translation": "Diễn viên hài tập một tiết mục ngắn cho lễ kỷ niệm của công ty.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-cd464df86a5f42a8",
+    "word": "Compensation",
+    "meaning": "Tiền bồi thường",
+    "example": "Employees received compensation for income lost during the temporary closure.",
+    "translation": "Nhân viên nhận tiền bồi thường cho khoản thu nhập bị mất trong thời gian tạm đóng cửa.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-49bb3e76424c9ed1",
+    "word": "Compensation",
+    "meaning": "Tiền lương và các khoản đãi ngộ; sự bồi thường",
+    "example": "Employees received compensation for income lost during the temporary closure.",
+    "translation": "Nhân viên nhận tiền bồi thường cho khoản thu nhập bị mất trong thời gian tạm đóng cửa.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ef04a469ea450a10",
+    "word": "Competence",
+    "meaning": "Năng lực, khả năng đáp ứng yêu cầu",
+    "example": "The practical test measures competence in handling customer complaints.",
+    "translation": "Bài kiểm tra thực hành đánh giá năng lực xử lý khiếu nại của khách hàng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-a459b8f91cd30880",
+    "word": "Competency",
+    "meaning": "Năng lực, khả năng thực hiện công việc",
+    "example": "Clear written communication is an essential competency for this role.",
+    "translation": "Giao tiếp bằng văn bản rõ ràng là một năng lực thiết yếu cho vai trò này.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-8fd6b45ca4a6471f",
+    "word": "Competent",
+    "meaning": "Có năng lực, đủ khả năng",
+    "example": "We need a competent supervisor who can guide new employees.",
+    "translation": "Chúng tôi cần một người giám sát có năng lực, có thể hướng dẫn nhân viên mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-200e0ac44829e21f",
+    "word": "Composer",
+    "meaning": "Nhà soạn nhạc",
+    "example": "The composer discussed the new piece with a musician from the orchestra.",
+    "translation": "Nhà soạn nhạc trao đổi về tác phẩm mới với một nhạc sĩ trong dàn nhạc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ef51f4314b409a7e",
+    "word": "Conductor",
+    "meaning": "Người bán vé (xe điện, xe buýt)",
+    "example": "The bus conductor checked our tickets after we boarded.",
+    "translation": "Người bán vé xe buýt kiểm tra vé của chúng tôi sau khi lên xe.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0f2805cf91c71e8c",
+    "word": "Cybersecurity Analyst",
+    "meaning": "Nhà phân tích an ninh mạng",
+    "example": "The cybersecurity analyst notified the network administrator about unusual traffic.",
+    "translation": "Nhà phân tích an ninh mạng thông báo cho quản trị viên mạng về lưu lượng bất thường.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-3f10e5eb16a811ed",
+    "word": "Dancer",
+    "meaning": "Vũ công",
+    "example": "The choreographer demonstrated the new steps to each dancer.",
+    "translation": "Biên đạo múa làm mẫu các động tác mới cho từng vũ công.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-b9174eeb72589f9a",
+    "word": "Database Administrator",
+    "meaning": "Quản trị cơ sở dữ liệu",
+    "example": "The database administrator and system administrator coordinated the overnight maintenance.",
+    "translation": "Quản trị viên cơ sở dữ liệu và quản trị viên hệ thống phối hợp thực hiện bảo trì qua đêm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-f0f1e9135e6a71ce",
+    "word": "Dentist",
+    "meaning": "Nha sĩ",
+    "example": "The dental hygienist cleaned my teeth before the dentist examined them.",
+    "translation": "Chuyên viên vệ sinh răng miệng làm sạch răng của tôi trước khi nha sĩ kiểm tra.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-1b860f3e39b78180",
+    "word": "Diplomat",
+    "meaning": "Nhà ngoại giao",
+    "example": "The diplomat worked with an interpreter during the international meeting.",
+    "translation": "Nhà ngoại giao làm việc với một phiên dịch viên trong cuộc họp quốc tế.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-bdc33a7255f62e17",
+    "word": "Driving instructor",
+    "meaning": "Giáo viên dạy lái xe",
+    "example": "The driving instructor explained how to park safely.",
+    "translation": "Giáo viên dạy lái xe giải thích cách đỗ xe an toàn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-3512832b2047e2e5",
+    "word": "Economist",
+    "meaning": "Chuyên gia kinh tế",
+    "example": "The financial adviser asked an economist about the latest market trends.",
+    "translation": "Nhà cố vấn tài chính hỏi một chuyên gia kinh tế về xu hướng thị trường mới nhất.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0fb60f0f76e3fcee",
+    "word": "Electrician",
+    "meaning": "Thợ điện",
+    "example": "The electrician checked the wiring, and the plumber repaired a leaking pipe.",
+    "translation": "Thợ điện kiểm tra dây dẫn, còn thợ sửa ống nước sửa một đường ống bị rò.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-6376c436f7e0809d",
+    "word": "Eligibility",
+    "meaning": "Điều kiện đủ tiêu chuẩn",
+    "example": "Check your eligibility before applying; only experienced supervisors are eligible.",
+    "translation": "Kiểm tra điều kiện của bạn trước khi ứng tuyển; chỉ những người giám sát có kinh nghiệm mới đủ tiêu chuẩn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-5dd051fd3d7912e0",
+    "word": "Eligible",
+    "meaning": "Đủ điều kiện, đủ tiêu chuẩn",
+    "example": "Check your eligibility before applying; only experienced supervisors are eligible.",
+    "translation": "Kiểm tra điều kiện của bạn trước khi ứng tuyển; chỉ những người giám sát có kinh nghiệm mới đủ tiêu chuẩn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-46df401a3c96e72a",
+    "word": "Event Planner",
+    "meaning": "Người lập kế hoạch tổ chức sự kiện",
+    "example": "The event planner met the resort manager to discuss the conference.",
+    "translation": "Người lập kế hoạch sự kiện gặp quản lý khu nghỉ dưỡng để bàn về hội nghị.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-bd92ad6bf25f538b",
+    "word": "Financial adviser",
+    "meaning": "Nhà cố vấn tài chính",
+    "example": "The financial adviser asked an economist about the latest market trends.",
+    "translation": "Nhà cố vấn tài chính hỏi một chuyên gia kinh tế về xu hướng thị trường mới nhất.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d8031a5e0f32da67",
+    "word": "Flight attendant",
+    "meaning": "Tiếp viên hàng không",
+    "example": "The flight attendant informed passengers that the pilot was preparing for departure.",
+    "translation": "Tiếp viên hàng không thông báo với hành khách rằng phi công đang chuẩn bị khởi hành.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-44b44427b318d762",
+    "word": "Forensic scientist",
+    "meaning": "Nhân viên pháp y",
+    "example": "The forensic scientist carefully labeled the evidence collected at the scene.",
+    "translation": "Nhân viên pháp y cẩn thận dán nhãn bằng chứng thu thập tại hiện trường.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-aff89cf42d1a0a40",
+    "word": "Gardener",
+    "meaning": "Thợ làm vườn",
+    "example": "The farmer grows vegetables, and the gardener maintains the hotel's flower beds.",
+    "translation": "Người nông dân trồng rau, còn thợ làm vườn chăm sóc các luống hoa của khách sạn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-796f61f75dea5e6d",
+    "word": "Geologist",
+    "meaning": "Nhà khoa học địa chất",
+    "example": "The geologist examined rock samples before the construction project began.",
+    "translation": "Nhà địa chất học kiểm tra mẫu đá trước khi dự án xây dựng bắt đầu.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-90d43538156f7e81",
+    "word": "Historian",
+    "meaning": "Nhà sử học",
+    "example": "The archaeologist and historian studied objects found beneath the old town.",
+    "translation": "Nhà khảo cổ học và nhà sử học nghiên cứu các đồ vật được tìm thấy bên dưới khu phố cổ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-08f07d69e5a9fd03",
+    "word": "Home health aide",
+    "meaning": "Trợ lý sức khỏe tại nhà",
+    "example": "A carer and a home health aide help him live independently at home.",
+    "translation": "Một người chăm sóc và một trợ lý sức khỏe tại nhà giúp ông ấy sống tự lập tại nhà.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-e504ac6c4b4285a0",
+    "word": "Hotel porter",
+    "meaning": "Nhân viên khuân đồ khách sạn",
+    "example": "The bellman greeted us, and another hotel porter carried our suitcases upstairs.",
+    "translation": "Nhân viên hành lý chào chúng tôi, rồi một nhân viên khuân đồ khác mang va li lên tầng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-852d7ef079569826",
+    "word": "Housekeeper",
+    "meaning": "Nhân viên dọn phòng",
+    "example": "The cleaner tidied the lobby while the housekeeper prepared the guest rooms.",
+    "translation": "Nhân viên vệ sinh dọn sảnh, còn nhân viên dọn phòng chuẩn bị các phòng cho khách.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-45cdf8f14e8d7bd1",
+    "word": "Housewife",
+    "meaning": "Nội trợ",
+    "example": "After years as a housewife, she decided to return to paid work.",
+    "translation": "Sau nhiều năm làm nội trợ, cô ấy quyết định quay lại công việc có thu nhập.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-5e77dd017ff7c8d8",
+    "word": "Illustrator",
+    "meaning": "Họa sĩ minh họa",
+    "example": "The artist hired an illustrator to create drawings for her book.",
+    "translation": "Nữ họa sĩ thuê một họa sĩ minh họa để vẽ tranh cho cuốn sách của mình.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4e82804f6dfaa14c",
+    "word": "Improper",
+    "meaning": "Không phù hợp, không thích đáng",
+    "example": "Sharing confidential interview notes with other applicants would be improper.",
+    "translation": "Chia sẻ ghi chú phỏng vấn mật với các ứng viên khác là không phù hợp.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-897bb0f96d7b4684",
+    "word": "Inconvenience",
+    "meaning": "Sự bất tiện, phiền hà",
+    "example": "We apologize for the inconvenience caused by rescheduling your interview.",
+    "translation": "Chúng tôi xin lỗi vì sự bất tiện do đổi lịch phỏng vấn của bạn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-b500213b481377ff",
+    "word": "Inexperienced",
+    "meaning": "Thiếu kinh nghiệm",
+    "example": "A mentor can help an inexperienced employee handle difficult situations.",
+    "translation": "Người cố vấn có thể giúp một nhân viên thiếu kinh nghiệm xử lý những tình huống khó.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-e68b0268456a94ea",
+    "word": "Intern",
+    "meaning": "Thực tập sinh",
+    "example": "The intern gained practical experience during a three-month internship.",
+    "translation": "Thực tập sinh có thêm kinh nghiệm thực tế trong kỳ thực tập ba tháng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-10605c275f75b542",
+    "word": "Internship",
+    "meaning": "Kỳ thực tập",
+    "example": "The intern gained practical experience during a three-month internship.",
+    "translation": "Thực tập sinh có thêm kinh nghiệm thực tế trong kỳ thực tập ba tháng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4d4806e5e5ab2403",
+    "word": "Internship",
+    "meaning": "Kỳ thực tập, chương trình thực tập",
+    "example": "The intern gained practical experience during a three-month internship.",
+    "translation": "Thực tập sinh có thêm kinh nghiệm thực tế trong kỳ thực tập ba tháng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-17eaf1666fbbea78",
+    "word": "Interpreter",
+    "meaning": "Phiên dịch viên",
+    "example": "The diplomat worked with an interpreter during the international meeting.",
+    "translation": "Nhà ngoại giao làm việc với một phiên dịch viên trong cuộc họp quốc tế.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-f8f7b4ddcbcf560c",
+    "word": "Interviewer",
+    "meaning": "Người phỏng vấn",
+    "example": "The interviewer explained the next steps at the end of the interview.",
+    "translation": "Người phỏng vấn giải thích các bước tiếp theo vào cuối buổi phỏng vấn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-dbe52dd99870397b",
+    "word": "Investment analyst",
+    "meaning": "Nhà phân tích đầu tư",
+    "example": "The investment analyst compared the risks of several proposed projects.",
+    "translation": "Nhà phân tích đầu tư so sánh rủi ro của một số dự án được đề xuất.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-9465ebd15cc805ac",
+    "word": "Lab technician",
+    "meaning": "Nhân viên phòng thí nghiệm",
+    "example": "The chemist asked the lab technician to label the samples.",
+    "translation": "Nhà hóa học yêu cầu nhân viên phòng thí nghiệm dán nhãn các mẫu.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-3d878596edde0d67",
+    "word": "lap dancer",
+    "meaning": "gái nhảy",
+    "example": "The documentary interviewed a former lap dancer about her working conditions.",
+    "translation": "Bộ phim tài liệu phỏng vấn một cựu vũ nữ nhảy sát khách về điều kiện làm việc của cô ấy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-dfd897d697171bb4",
+    "word": "Lecturer",
+    "meaning": "Giảng viên",
+    "example": "The professor invited a lecturer and a teaching assistant to discuss the course.",
+    "translation": "Giáo sư mời một giảng viên và một trợ giảng đến thảo luận về khóa học.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-c02deb971342679f",
+    "word": "Librarian",
+    "meaning": "Thủ thư",
+    "example": "The librarian helped a visitor find books about local history.",
+    "translation": "Thủ thư giúp một khách tham quan tìm sách về lịch sử địa phương.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0e828f1dfd92effb",
+    "word": "Lorry driver",
+    "meaning": "Tài xế xe tải",
+    "example": "The dispatcher asked a lorry driver to replace the absent driver.",
+    "translation": "Điều phối viên nhờ một tài xế xe tải thay cho người lái xe vắng mặt.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-847426bb4095c0b8",
+    "word": "Magistrate",
+    "meaning": "Quan tòa sơ thẩm",
+    "example": "The magistrate listened carefully before announcing the court's decision.",
+    "translation": "Quan tòa sơ thẩm lắng nghe cẩn thận trước khi công bố quyết định của tòa.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-68a33c2fca2a311d",
+    "word": "Master of Ceremonies (M C)",
+    "meaning": "Dẫn chương trình truyền hình",
+    "example": "The master of ceremonies welcomed the guests before introducing the speakers.",
+    "translation": "Người dẫn chương trình chào khách trước khi giới thiệu các diễn giả.",
+    "batch": "hiring-codex",
+    "targetForm": "master of ceremonies"
+  },
+  {
+    "id": "topic-46fcc05cd311e467",
+    "word": "Mathematician",
+    "meaning": "Nhà toán học",
+    "example": "The mathematician and physicist worked together on the research project.",
+    "translation": "Nhà toán học và nhà vật lý cùng làm việc trong dự án nghiên cứu.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-bf10431356a34fa4",
+    "word": "Mechanic",
+    "meaning": "Thợ sửa máy, thợ cơ khí",
+    "example": "The mechanic asked a technician to test the engine's electrical system.",
+    "translation": "Thợ máy nhờ một kỹ thuật viên kiểm tra hệ thống điện của động cơ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-5de7845f43e07d8e",
+    "word": "Medical Interpreter",
+    "meaning": "Phiên dịch viên y tế",
+    "example": "A medical interpreter helped the patient understand the doctor's questions.",
+    "translation": "Một phiên dịch viên y tế giúp bệnh nhân hiểu những câu hỏi của bác sĩ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d2aa0d1c0a4536c0",
+    "word": "Mental Health Counselor",
+    "meaning": "Cố vấn tâm lý",
+    "example": "The mental health counselor listened without judgment during the appointment.",
+    "translation": "Cố vấn tâm lý lắng nghe mà không phán xét trong buổi hẹn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-ec18691de5d62f02",
+    "word": "Mentor",
+    "meaning": "Người cố vấn",
+    "example": "A mentor can help an inexperienced employee handle difficult situations.",
+    "translation": "Người cố vấn có thể giúp một nhân viên thiếu kinh nghiệm xử lý những tình huống khó.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-dcee437378065af7",
+    "word": "Mentor",
+    "meaning": "Người cố vấn (n); hướng dẫn, cố vấn (v)",
+    "example": "A mentor can help an inexperienced employee handle difficult situations.",
+    "translation": "Người cố vấn có thể giúp một nhân viên thiếu kinh nghiệm xử lý những tình huống khó.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-19b56c1742270e69",
+    "word": "mercenary",
+    "meaning": "lính đánh thuê",
+    "example": "The historian studied letters written by a mercenary during the war.",
+    "translation": "Nhà sử học nghiên cứu những lá thư do một lính đánh thuê viết trong chiến tranh.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-fbaefc4a5b3e9f0d",
+    "word": "Midwife",
+    "meaning": "Nữ hộ sinh",
+    "example": "The midwife and nurse prepared the room for the new arrival.",
+    "translation": "Nữ hộ sinh và y tá chuẩn bị phòng để đón em bé sắp chào đời.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-e33f54bf33c225dd",
+    "word": "Nanny",
+    "meaning": "Bảo mẫu",
+    "example": "The nanny takes the children to school each morning.",
+    "translation": "Bảo mẫu đưa những đứa trẻ đến trường mỗi sáng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-5a206e6a03c04035",
+    "word": "Pharmacist",
+    "meaning": "Dược sĩ",
+    "example": "The pharmacist checked the prescription before preparing the medicine.",
+    "translation": "Dược sĩ kiểm tra đơn thuốc trước khi chuẩn bị thuốc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-3c80d3557f8365da",
+    "word": "Physicist",
+    "meaning": "Nhà vật lý",
+    "example": "The mathematician and physicist worked together on the research project.",
+    "translation": "Nhà toán học và nhà vật lý cùng làm việc trong dự án nghiên cứu.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-1f82dbba6857b7d2",
+    "word": "pimp",
+    "meaning": "ma cô",
+    "example": "The investigation examined how a pimp exploited vulnerable people.",
+    "translation": "Cuộc điều tra xem xét cách một kẻ môi giới mại dâm bóc lột những người dễ bị tổn thương.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-85713e0efcc9c00a",
+    "word": "Playwright",
+    "meaning": "Nhà soạn kịch",
+    "example": "The playwright invited a poet to discuss language at the festival.",
+    "translation": "Nhà soạn kịch mời một nhà thơ thảo luận về ngôn ngữ tại lễ hội.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-77d5464ea30401dc",
+    "word": "Plumber",
+    "meaning": "Thợ sửa ống nước",
+    "example": "The electrician checked the wiring, and the plumber repaired a leaking pipe.",
+    "translation": "Thợ điện kiểm tra dây dẫn, còn thợ sửa ống nước sửa một đường ống bị rò.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-50ca74bc673de8de",
+    "word": "Programmer",
+    "meaning": "Lập trình viên",
+    "example": "The programmer discussed the navigation menu with the web designer.",
+    "translation": "Lập trình viên trao đổi về thanh điều hướng với nhà thiết kế trang web.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-22cfdfcbfe181499",
+    "word": "Prosecutor",
+    "meaning": "Công tố viên",
+    "example": "The judge asked the prosecutor to explain the evidence.",
+    "translation": "Thẩm phán yêu cầu công tố viên giải thích bằng chứng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-26f7f386d5067cbd",
+    "word": "prostitute",
+    "meaning": "gái mại dâm",
+    "example": "The social worker helped a former prostitute find housing and training.",
+    "translation": "Nhân viên công tác xã hội giúp một người từng làm nghề mại dâm tìm chỗ ở và cơ hội đào tạo.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-2a377a3f3e77e278",
+    "word": "Psychiatrist",
+    "meaning": "Nhà tâm lý học",
+    "example": "The psychiatrist met the patient to review the treatment plan.",
+    "translation": "Bác sĩ tâm thần gặp bệnh nhân để xem xét kế hoạch điều trị.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-c468101d66fcdfac",
+    "word": "Qualification",
+    "meaning": "Bằng cấp, trình độ",
+    "example": "A teaching qualification is required for this position.",
+    "translation": "Vị trí này yêu cầu bằng cấp giảng dạy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-2998850260069810",
+    "word": "Qualification",
+    "meaning": "Bằng cấp, trình độ chuyên môn, điều kiện năng lực",
+    "example": "A teaching qualification is required for this position.",
+    "translation": "Vị trí này yêu cầu bằng cấp giảng dạy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d691075ec46788eb",
+    "word": "Qualification",
+    "meaning": "Bằng cấp, trình độ, năng lực chuyên môn",
+    "example": "A teaching qualification is required for this position.",
+    "translation": "Vị trí này yêu cầu bằng cấp giảng dạy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-5ed1db9de65bb8b1",
+    "word": "Qualification",
+    "meaning": "Trình độ chuyên môn",
+    "example": "A teaching qualification is required for this position.",
+    "translation": "Vị trí này yêu cầu bằng cấp giảng dạy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-f1dbadf3c60123f3",
+    "word": "Qualification",
+    "meaning": "năng lực, trình độ",
+    "example": "A teaching qualification is required for this position.",
+    "translation": "Vị trí này yêu cầu bằng cấp giảng dạy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-568d40218661e420",
+    "word": "Qualification requirement",
+    "meaning": "Yêu cầu về trình độ, bằng cấp",
+    "example": "Check each qualification requirement before applying for the position.",
+    "translation": "Kiểm tra từng yêu cầu về bằng cấp trước khi ứng tuyển vào vị trí này.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-79aebccad653df44",
+    "word": "Rabbi",
+    "meaning": "giáo sĩ Do thái",
+    "example": "The rabbi welcomed visitors to the community's cultural event.",
+    "translation": "Giáo sĩ Do Thái chào đón khách đến sự kiện văn hóa của cộng đồng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-829985f05ed139da",
+    "word": "Recruiter",
+    "meaning": "Người tuyển dụng, chuyên viên tuyển dụng",
+    "example": "The recruiter will recruit experienced staff for the new branch.",
+    "translation": "Chuyên viên tuyển dụng sẽ tuyển nhân viên có kinh nghiệm cho chi nhánh mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-603747c4771d5e75",
+    "word": "Recruiter",
+    "meaning": "Nhà tuyển dụng; chuyên viên tuyển dụng",
+    "example": "The recruiter will recruit experienced staff for the new branch.",
+    "translation": "Chuyên viên tuyển dụng sẽ tuyển nhân viên có kinh nghiệm cho chi nhánh mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-451a59e740aa1ac8",
+    "word": "Recruitment consultant",
+    "meaning": "Cố vấn tuyển dụng",
+    "example": "A recruitment consultant helped the company find suitable engineers.",
+    "translation": "Một cố vấn tuyển dụng giúp công ty tìm các kỹ sư phù hợp.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-24cc034d4b212d5f",
+    "word": "Researcher",
+    "meaning": "Nhà nghiên cứu",
+    "example": "The researcher asked another scientist to review the experimental results.",
+    "translation": "Nhà nghiên cứu nhờ một nhà khoa học khác xem xét các kết quả thí nghiệm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-277124c9716cc723",
+    "word": "Retain",
+    "meaning": "Giữ chân, duy trì",
+    "example": "Flexible working hours help the company retain experienced staff.",
+    "translation": "Giờ làm linh hoạt giúp công ty giữ chân nhân viên có kinh nghiệm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-47f093d52b1c86e5",
+    "word": "Room Service Attendant",
+    "meaning": "Nhân viên phục vụ phòng",
+    "example": "The room service attendant delivered breakfast to the guest's door.",
+    "translation": "Nhân viên phục vụ phòng mang bữa sáng đến cửa phòng của khách.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-7ed74efe28532e5d",
+    "word": "Salesman",
+    "meaning": "Nhân viên bán hàng nam",
+    "example": "The salesman and saleswoman compared their customers' most common questions.",
+    "translation": "Nhân viên bán hàng nam và nhân viên bán hàng nữ so sánh những câu hỏi khách hàng thường hỏi nhất.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-13c8e4c049ec1830",
+    "word": "Sculptor",
+    "meaning": "Nhà điêu khắc",
+    "example": "The sculptor displayed a new stone sculpture outside the gallery.",
+    "translation": "Nhà điêu khắc trưng bày một tác phẩm bằng đá mới bên ngoài phòng triển lãm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ddfcd8859949f056",
+    "word": "Shipping Clerk",
+    "meaning": "Nhân viên giao hàng",
+    "example": "The shipping clerk checked the paperwork while the dockworker unloaded the cargo.",
+    "translation": "Nhân viên giao hàng kiểm tra giấy tờ trong khi công nhân cảng dỡ hàng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-6a3f3f7501eabe50",
+    "word": "Solicitor",
+    "meaning": "cố vấn luật pháp",
+    "example": "The solicitor prepared the documents before the barrister represented the client in court.",
+    "translation": "Cố vấn luật chuẩn bị tài liệu trước khi luật sư bào chữa đại diện cho khách hàng tại tòa.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4f77d6853fa10b31",
+    "word": "Suitability",
+    "meaning": "Sự phù hợp",
+    "example": "The selection process includes an interview to assess each applicant's suitability.",
+    "translation": "Quy trình tuyển chọn có một cuộc phỏng vấn để đánh giá sự phù hợp của từng ứng viên.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-29fdad429da6fd4d",
+    "word": "Tailor",
+    "meaning": "Thợ may",
+    "example": "The tailor measured the jacket before making the requested alterations.",
+    "translation": "Thợ may đo chiếc áo khoác trước khi sửa theo yêu cầu.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-96b797f67e61b43b",
+    "word": "Technician",
+    "meaning": "Kỹ thuật viên",
+    "example": "The mechanic asked a technician to test the engine's electrical system.",
+    "translation": "Thợ máy nhờ một kỹ thuật viên kiểm tra hệ thống điện của động cơ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-29b2dd87ab012457",
+    "word": "Time-consuming",
+    "meaning": "Tốn thời gian",
+    "example": "Reviewing hundreds of applications can be a time-consuming task.",
+    "translation": "Xem xét hàng trăm hồ sơ ứng tuyển có thể là một công việc tốn thời gian.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-433a1b9e4525b574",
+    "word": "Trainee",
+    "meaning": "Người đang được đào tạo",
+    "example": "The trainer will train each trainee to operate the equipment safely.",
+    "translation": "Người đào tạo sẽ hướng dẫn từng nhân viên tập sự vận hành thiết bị an toàn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-b0eab79e4bafdff1",
+    "word": "Trainee",
+    "meaning": "Nhân viên tập sự; người được đào tạo",
+    "example": "The trainer will train each trainee to operate the equipment safely.",
+    "translation": "Người đào tạo sẽ hướng dẫn từng nhân viên tập sự vận hành thiết bị an toàn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-dd8a40d7133abb71",
+    "word": "Translator",
+    "meaning": "Phiên dịch",
+    "example": "The linguist worked with a translator to compare the two written versions.",
+    "translation": "Nhà ngôn ngữ học làm việc với một biên dịch viên để so sánh hai bản viết.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-be17fd7b10bf539c",
+    "word": "Tutor",
+    "meaning": "Gia sư",
+    "example": "Each new tutor must undergo a background check before teaching.",
+    "translation": "Mỗi gia sư mới phải trải qua kiểm tra lý lịch trước khi giảng dạy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-3408aa370d81a149",
+    "word": "Undergo",
+    "meaning": "Trải qua, tham gia một quá trình",
+    "example": "Each new tutor must undergo a background check before teaching.",
+    "translation": "Mỗi gia sư mới phải trải qua kiểm tra lý lịch trước khi giảng dạy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d1adccafd6423d41",
+    "word": "Veterinary surgeon",
+    "meaning": "Bác sĩ thú y",
+    "example": "The veterinarian referred the injured dog to a veterinary surgeon.",
+    "translation": "Bác sĩ thú y chuyển chú chó bị thương đến một bác sĩ phẫu thuật thú y.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-17276d08d0d35987",
+    "word": "Vicar",
+    "meaning": "Cha xứ",
+    "example": "The priest introduced the new vicar to the parish community.",
+    "translation": "Vị linh mục giới thiệu cha xứ mới với cộng đồng giáo xứ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-e10f929f348fc526",
+    "word": "Waiter",
+    "meaning": "Bồi bàn nam",
+    "example": "The waiter and waitress prepared the tables before the restaurant opened.",
+    "translation": "Nam phục vụ và nữ phục vụ chuẩn bị bàn trước khi nhà hàng mở cửa.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-55c13bb803a8090d",
+    "word": "Waitress",
+    "meaning": "Bồi bàn nữ",
+    "example": "The waiter and waitress prepared the tables before the restaurant opened.",
+    "translation": "Nam phục vụ và nữ phục vụ chuẩn bị bàn trước khi nhà hàng mở cửa.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-82e0f5e321c78825",
+    "word": "Weaken",
+    "meaning": "Làm suy yếu, khiến giảm sút",
+    "example": "Frequent staff changes can weaken communication within the team.",
+    "translation": "Những thay đổi nhân sự thường xuyên có thể làm suy yếu giao tiếp trong nhóm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-030e991da15edcb8",
+    "word": "Workforce",
+    "meaning": "Lực lượng lao động",
+    "example": "The company needs more skilled labor to expand its workforce.",
+    "translation": "Công ty cần thêm lao động có tay nghề để mở rộng lực lượng lao động.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-dd0a4fbbe1fcbef1",
+    "word": "Actuary",
+    "meaning": "Chuyên gia phân tích thống kê",
+    "example": "The actuary used statistics to estimate the insurer's future costs.",
+    "translation": "Chuyên gia thống kê định phí dùng số liệu thống kê để ước tính chi phí tương lai của công ty bảo hiểm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-7d6cc4b27e36ec61",
+    "word": "Agronomist",
+    "meaning": "Nhà khoa học nông nghiệp",
+    "example": "The agronomist recommended agricultural methods that improve the soil.",
+    "translation": "Nhà khoa học nông nghiệp đề xuất các phương pháp canh tác giúp cải thiện đất.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-5312f2d751c8cade",
+    "word": "Archaeologist",
+    "meaning": "Nhà khảo cổ học",
+    "example": "The archaeologist and historian studied objects found beneath the old town.",
+    "translation": "Nhà khảo cổ học và nhà sử học nghiên cứu các đồ vật được tìm thấy bên dưới khu phố cổ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-1b18ecad64061952",
+    "word": "Assembler",
+    "meaning": "Công nhân lắp ráp",
+    "example": "The assembler checks every component before putting the machine together.",
+    "translation": "Công nhân lắp ráp kiểm tra từng linh kiện trước khi lắp chiếc máy.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0c4ec26315163f2c",
+    "word": "Astronomer",
+    "meaning": "Nhà thiên văn học",
+    "example": "The astronaut described life in space while the astronomer explained the stars.",
+    "translation": "Phi hành gia mô tả cuộc sống ngoài không gian, còn nhà thiên văn học giải thích về các ngôi sao.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-fbc87a86a3bd07b9",
+    "word": "Barista",
+    "meaning": "Nhân viên pha chế cà phê",
+    "example": "The barista serves coffee in the morning, and the bartender mixes cocktails at night.",
+    "translation": "Nhân viên pha chế cà phê phục vụ vào buổi sáng, còn nhân viên pha chế đồ uống có cồn pha cocktail vào buổi tối.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ae1d6668fd16bf61",
+    "word": "Beautician",
+    "meaning": "Chuyên viên sắc đẹp",
+    "example": "The beautician discussed suitable skincare products with her client.",
+    "translation": "Chuyên viên làm đẹp trao đổi với khách hàng về những sản phẩm chăm sóc da phù hợp.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-324bf1fcbaf226f2",
+    "word": "Beautician",
+    "meaning": "Nhân viên làm đẹp",
+    "example": "The beautician discussed suitable skincare products with her client.",
+    "translation": "Chuyên viên làm đẹp trao đổi với khách hàng về những sản phẩm chăm sóc da phù hợp.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-7e4a16ece25e2fc3",
+    "word": "Bellman",
+    "meaning": "Nhân viên mang vác hành lý",
+    "example": "The bellman greeted us, and another hotel porter carried our suitcases upstairs.",
+    "translation": "Nhân viên hành lý chào chúng tôi, rồi một nhân viên khuân đồ khác mang va li lên tầng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0d4c170e6763ea4f",
+    "word": "Bookkeeper",
+    "meaning": "Nhân viên kế toán",
+    "example": "The auditor reviewed the financial records prepared by the bookkeeper.",
+    "translation": "Kiểm toán viên xem xét hồ sơ tài chính do nhân viên kế toán lập.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-6d4b8ecd2e1f9ba9",
+    "word": "Bookmaker",
+    "meaning": "Nhà cái cá cược",
+    "example": "The bookmaker recorded the bets before the race began.",
+    "translation": "Nhà cái ghi lại các khoản đặt cược trước khi cuộc đua bắt đầu.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-93a9d73df37d69a9",
+    "word": "Botanist",
+    "meaning": "Nhà thực vật học",
+    "example": "The biologist studied river animals, while the botanist examined plants along the bank.",
+    "translation": "Nhà sinh vật học nghiên cứu động vật dưới sông, còn nhà thực vật học xem xét cây cối ven bờ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-994f5b7963801aea",
+    "word": "Bouncer",
+    "meaning": "Bảo vệ (đứng ở cửa)",
+    "example": "A bodyguard escorted the singer past the bouncer at the entrance.",
+    "translation": "Một vệ sĩ hộ tống ca sĩ đi qua nhân viên bảo vệ đứng ở lối vào.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-69b89123a372ca6d",
+    "word": "Bricklayer",
+    "meaning": "Thợ hồ",
+    "example": "The builder hired a bricklayer and another construction worker to repair the wall.",
+    "translation": "Thợ xây thuê một thợ hồ và một công nhân xây dựng khác để sửa bức tường.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-90f34c624522558a",
+    "word": "Businesswoman",
+    "meaning": "Nữ doanh nhân",
+    "example": "A local businessman and businesswoman opened a training center together.",
+    "translation": "Một nam doanh nhân và một nữ doanh nhân địa phương cùng mở một trung tâm đào tạo.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-3f847f50840ec44e",
+    "word": "Carer",
+    "meaning": "người chăm sóc",
+    "example": "A carer and a home health aide help him live independently at home.",
+    "translation": "Một người chăm sóc và một trợ lý sức khỏe tại nhà giúp ông ấy sống tự lập tại nhà.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-e2cf7f23f9a3ac92",
+    "word": "Chiropractor",
+    "meaning": "Bác sĩ Trị liệu Thần kinh Cột sống",
+    "example": "The chiropractor explained the examination before asking the patient to move.",
+    "translation": "Bác sĩ trị liệu thần kinh cột sống giải thích quy trình khám trước khi yêu cầu bệnh nhân cử động.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-294a19bba913d2a8",
+    "word": "Choreographer",
+    "meaning": "Biên đạo múa",
+    "example": "The choreographer demonstrated the new steps to each dancer.",
+    "translation": "Biên đạo múa làm mẫu các động tác mới cho từng vũ công.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-122222087c15797b",
+    "word": "Commensurate with",
+    "meaning": "Tương xứng với, tương ứng với",
+    "example": "The salary will be commensurate with your experience and responsibilities.",
+    "translation": "Mức lương sẽ tương xứng với kinh nghiệm và trách nhiệm của bạn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-8fd8be62d8890a48",
+    "word": "Concierge",
+    "meaning": "Nhân viên hỗ trợ (ở khu vực tiền sảnh của các khách sạn)",
+    "example": "The concierge asked the guest relations manager to handle a special request.",
+    "translation": "Nhân viên hỗ trợ khách nhờ quản lý quan hệ khách hàng xử lý một yêu cầu đặc biệt.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-1d71140fa841b215",
+    "word": "Curriculum vitae",
+    "meaning": "Bản lý lịch; CV",
+    "example": "Update your curriculum vitae and your online professional profile before applying.",
+    "translation": "Cập nhật sơ yếu lý lịch và hồ sơ nghề nghiệp trực tuyến trước khi ứng tuyển.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-2fa7948a1cc8fed8",
+    "word": "Curriculum vitae",
+    "meaning": "Sơ yếu lý lịch, CV",
+    "example": "Update your curriculum vitae and your online professional profile before applying.",
+    "translation": "Cập nhật sơ yếu lý lịch và hồ sơ nghề nghiệp trực tuyến trước khi ứng tuyển.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d8449451eeb9233d",
+    "word": "Decorator",
+    "meaning": "Người làm nghề trang trí",
+    "example": "The interior designer chose the colors, and the decorator painted the walls.",
+    "translation": "Nhà thiết kế nội thất chọn màu sắc, còn người làm nghề trang trí sơn các bức tường.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-5190b9da63440996",
+    "word": "Dental hygienist",
+    "meaning": "Chuyên viên vệ sinh răng miệng",
+    "example": "The dental hygienist cleaned my teeth before the dentist examined them.",
+    "translation": "Chuyên viên vệ sinh răng miệng làm sạch răng của tôi trước khi nha sĩ kiểm tra.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-8cdefe4fee7435b5",
+    "word": "DevOps Engineer",
+    "meaning": "Kỹ sư DevOps",
+    "example": "The cloud engineer and DevOps engineer planned a safer deployment process.",
+    "translation": "Kỹ sư điện toán đám mây và kỹ sư DevOps lập kế hoạch triển khai an toàn hơn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4d4fc0ef26a951eb",
+    "word": "Dispatcher",
+    "meaning": "Điều phối viên",
+    "example": "The dispatcher asked a lorry driver to replace the absent driver.",
+    "translation": "Điều phối viên nhờ một tài xế xe tải thay cho người lái xe vắng mặt.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-a9daeadb1a5ae0c4",
+    "word": "Dockworker",
+    "meaning": "Công nhân bốc xếp ở cảng",
+    "example": "The shipping clerk checked the paperwork while the dockworker unloaded the cargo.",
+    "translation": "Nhân viên giao hàng kiểm tra giấy tờ trong khi công nhân cảng dỡ hàng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-465361a959039ee7",
+    "word": "Equity",
+    "meaning": "Vốn chủ sở hữu; cổ phần",
+    "example": "Employees may receive equity in the company as part of their compensation.",
+    "translation": "Nhân viên có thể nhận cổ phần trong công ty như một phần trong chế độ đãi ngộ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-16a4baeb088b0a15",
+    "word": "Fishmonger",
+    "meaning": "người bán cá",
+    "example": "The butcher sells fresh meat next to the fishmonger's stall.",
+    "translation": "Người bán thịt bán thịt tươi cạnh quầy của người bán cá.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-f6fff3fc937efbf3",
+    "word": "Florist",
+    "meaning": "Người bán hoa",
+    "example": "The florist prepared fresh flowers for the hotel reception.",
+    "translation": "Người bán hoa chuẩn bị hoa tươi cho quầy lễ tân khách sạn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-f2fc706ca7c6fba2",
+    "word": "forger",
+    "meaning": "người giả mạo (chữ ký, giấy tờ…)",
+    "example": "The investigator discovered that a forger had altered the signatures.",
+    "translation": "Điều tra viên phát hiện một kẻ làm giả đã sửa các chữ ký.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-66baeb55e7d8dcde",
+    "word": "Glazier",
+    "meaning": "Thợ lắp kính",
+    "example": "The roofer repaired the roof, and the glazier replaced the broken window.",
+    "translation": "Thợ sửa mái sửa mái nhà, còn thợ lắp kính thay cửa sổ bị vỡ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4730e74c99cc8426",
+    "word": "Greengrocer",
+    "meaning": "Người bán rau củ, trái cây",
+    "example": "The greengrocer arranged fresh vegetables outside the shop.",
+    "translation": "Người bán rau củ bày rau tươi bên ngoài cửa hàng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0afdb719b153ba62",
+    "word": "Groundsman",
+    "meaning": "Nhân viên giữ sân bóng",
+    "example": "The groundsman checked the football pitch before the match.",
+    "translation": "Nhân viên giữ sân bóng kiểm tra sân trước trận đấu.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0f5ea3de6e9b526d",
+    "word": "Hairdresser",
+    "meaning": "Thợ làm tóc",
+    "example": "The barber cuts short hair, while the hairdresser also offers coloring services.",
+    "translation": "Thợ cắt tóc chuyên cắt tóc ngắn, còn thợ làm tóc cũng cung cấp dịch vụ nhuộm.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-f33b0900881974f7",
+    "word": "Intently",
+    "meaning": "Chăm chú, tập trung",
+    "example": "The applicant listened intently while the interviewer described the position.",
+    "translation": "Ứng viên chăm chú lắng nghe khi người phỏng vấn mô tả vị trí.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-524245ec5f5ffb49",
+    "word": "Linguist",
+    "meaning": "Nhà ngôn ngữ học",
+    "example": "The linguist worked with a translator to compare the two written versions.",
+    "translation": "Nhà ngôn ngữ học làm việc với một biên dịch viên để so sánh hai bản viết.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0aef8fb23ff78d0c",
+    "word": "Masseuse",
+    "meaning": "Nhân viên xoa bóp",
+    "example": "The hotel employs a qualified masseuse at its spa.",
+    "translation": "Khách sạn tuyển một nhân viên xoa bóp có chuyên môn tại khu spa.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-f3ef88a000cfb96c",
+    "word": "Medical Coder",
+    "meaning": "Lập trình viên y tế",
+    "example": "The medical coder assigns standardized codes to diagnoses in patient records.",
+    "translation": "Nhân viên mã hóa hồ sơ y tế gán mã chuẩn cho các chẩn đoán trong hồ sơ bệnh nhân.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ecdf46cd8ce4ff39",
+    "word": "Medical Laboratory Technologist",
+    "meaning": "Kỹ thuật viên phòng xét nghiệm y tế",
+    "example": "The medical laboratory technologist checked the sample labels before processing them.",
+    "translation": "Kỹ thuật viên phòng xét nghiệm y tế kiểm tra nhãn các mẫu trước khi xử lý.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-710e7d367afa81d1",
+    "word": "Meteorologist",
+    "meaning": "Nhà khí tượng học",
+    "example": "The meteorologist prepared a weather forecast for the morning broadcast.",
+    "translation": "Nhà khí tượng học chuẩn bị bản dự báo thời tiết cho chương trình phát sóng buổi sáng.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-4e68d47472ffa8bd",
+    "word": "Nutritionist",
+    "meaning": "Chuyên gia dinh dưỡng",
+    "example": "The nutritionist discussed meal planning with the school's kitchen staff.",
+    "translation": "Chuyên gia dinh dưỡng trao đổi về việc lên kế hoạch bữa ăn với nhân viên bếp của trường.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-e859031acb7baae2",
+    "word": "On track ɒn trak",
+    "meaning": "Theo dõi, đi tìm",
+    "example": "The project is on track to finish before the deadline.",
+    "translation": "Dự án đang đúng tiến độ để hoàn thành trước hạn cuối.",
+    "batch": "hiring-codex",
+    "targetForm": "on track"
+  },
+  {
+    "id": "topic-918b51d1dbceb909",
+    "word": "Optician",
+    "meaning": "Bác sĩ nhãn khoa",
+    "example": "The optician adjusted the frames so the glasses fit comfortably.",
+    "translation": "Chuyên viên kính mắt điều chỉnh gọng để chiếc kính vừa vặn và dễ chịu.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-022b7643c01dde0c",
+    "word": "Paramedic",
+    "meaning": "Trợ lý y tế",
+    "example": "The paramedic checked the passenger while the ambulance was being prepared.",
+    "translation": "Nhân viên cấp cứu kiểm tra hành khách trong lúc xe cứu thương được chuẩn bị.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-1ef4893caa7ea2bd",
+    "word": "Physiotherapist",
+    "meaning": "Nhà vật lý trị liệu",
+    "example": "The physiotherapist helped the athlete practice movements after an injury.",
+    "translation": "Nhà vật lý trị liệu giúp vận động viên tập các động tác sau chấn thương.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-76b4c1db8d43e5f1",
+    "word": "pickpocket",
+    "meaning": "kẻ móc túi",
+    "example": "A security camera recorded a pickpocket taking a passenger's wallet.",
+    "translation": "Camera an ninh ghi lại cảnh một kẻ móc túi lấy ví của hành khách.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-aad71bb00528da85",
+    "word": "Plasterer",
+    "meaning": "thợ trát vữa",
+    "example": "The carpenter repaired the door before the plasterer finished the surrounding wall.",
+    "translation": "Thợ mộc sửa cửa trước khi thợ trát vữa hoàn thiện phần tường xung quanh.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-50c970b7d45419ba",
+    "word": "Radiologic Technologist",
+    "meaning": "Chuyên gia công nghệ quang học/Kỹ thuật viên chụp X quang",
+    "example": "The radiologic technologist positioned the equipment before taking the X-ray.",
+    "translation": "Kỹ thuật viên chụp X-quang đặt thiết bị đúng vị trí trước khi chụp.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-394585e1645aa7d8",
+    "word": "Refresher course",
+    "meaning": "Khóa học bồi dưỡng, cập nhật kiến thức",
+    "example": "The technician took a refresher course before returning to work.",
+    "translation": "Kỹ thuật viên học một khóa bồi dưỡng trước khi quay lại làm việc.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-25216507d4fe2b64",
+    "word": "Roofer",
+    "meaning": "Thợ sửa mái nhà",
+    "example": "The roofer repaired the roof, and the glazier replaced the broken window.",
+    "translation": "Thợ sửa mái sửa mái nhà, còn thợ lắp kính thay cửa sổ bị vỡ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-85c2fcd60b0a7f18",
+    "word": "Salesperson",
+    "meaning": "Nhân viên bán hàng",
+    "example": "The salesperson answered our questions before demonstrating the new printer.",
+    "translation": "Nhân viên bán hàng trả lời các câu hỏi trước khi trình diễn chiếc máy in mới.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-44899b994d5b305c",
+    "word": "Saleswoman",
+    "meaning": "Nhân viên bán hàng nữ",
+    "example": "The salesman and saleswoman compared their customers' most common questions.",
+    "translation": "Nhân viên bán hàng nam và nhân viên bán hàng nữ so sánh những câu hỏi khách hàng thường hỏi nhất.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-762e40a449d6d330",
+    "word": "Shopkeeper",
+    "meaning": "Chủ cửa hàng",
+    "example": "The shopkeeper hired a store manager to supervise daily operations.",
+    "translation": "Chủ cửa hàng thuê một quản lý cửa hàng để giám sát hoạt động hằng ngày.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-9c4b3c35506149c6",
+    "word": "Shortlist",
+    "meaning": "Danh sách rút gọn ứng viên",
+    "example": "The candidate was pleased to be included on the interview shortlist.",
+    "translation": "Ứng viên vui khi được đưa vào danh sách rút gọn để phỏng vấn.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-665d3d37684a524d",
+    "word": "smuggler",
+    "meaning": "người buôn lậu",
+    "example": "The customs officer found goods hidden by a smuggler.",
+    "translation": "Nhân viên hải quan phát hiện hàng hóa do một kẻ buôn lậu cất giấu.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-957bfc336214574a",
+    "word": "Sous Chef",
+    "meaning": "Bếp phó",
+    "example": "The chef planned the menu, the sous chef organized preparation, and each cook received a task.",
+    "translation": "Bếp trưởng lên thực đơn, bếp phó tổ chức khâu chuẩn bị, và mỗi đầu bếp được giao một nhiệm vụ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-0c52b4915ff9dd90",
+    "word": "Telephonist",
+    "meaning": "Nhân viên trực điện thoại",
+    "example": "The telephonist transferred the caller to the reservations department.",
+    "translation": "Nhân viên trực điện thoại chuyển cuộc gọi đến bộ phận đặt chỗ.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-d0cf45216215349e",
+    "word": "Tiler",
+    "meaning": "Thợ lát gạch",
+    "example": "The tiler replaced the damaged tiles in the entrance hall.",
+    "translation": "Thợ lát gạch thay những viên gạch bị hỏng trong sảnh vào.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "prep-64a142d56ffcda98",
+    "word": "Time-consuming tʌɪm kənˈsjuːmɪŋ",
+    "meaning": "Tốn thời gian",
+    "example": "Reviewing hundreds of applications can be a time-consuming task.",
+    "translation": "Xem xét hàng trăm hồ sơ ứng tuyển có thể là một công việc tốn thời gian.",
+    "batch": "hiring-codex",
+    "targetForm": "time-consuming"
+  },
+  {
+    "id": "topic-36b6c57230807257",
+    "word": "Upskill",
+    "meaning": "Nâng cao kỹ năng",
+    "example": "Employees can upskill by attending a workshop on digital tools.",
+    "translation": "Nhân viên có thể nâng cao kỹ năng bằng cách tham gia một hội thảo về công cụ kỹ thuật số.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-24acdec019b4e502",
+    "word": "Veterinarian",
+    "meaning": "Bác sĩ thú y",
+    "example": "The veterinarian referred the injured dog to a veterinary surgeon.",
+    "translation": "Bác sĩ thú y chuyển chú chó bị thương đến một bác sĩ phẫu thuật thú y.",
+    "batch": "hiring-codex"
+  },
+  {
+    "id": "topic-ae2a464e707278cd",
+    "word": "Welder",
+    "meaning": "Thợ hàn",
+    "example": "The blacksmith shaped the iron, and the welder joined the metal pieces.",
+    "translation": "Thợ rèn tạo hình sắt, còn thợ hàn nối các mảnh kim loại.",
+    "batch": "hiring-codex"
+  }
+]

@@ -1,0 +1,2091 @@
+[
+  {
+    "id": "topic-8b8cadce3cb82ff6",
+    "word": "Analysis",
+    "meaning": "Sự phân tích",
+    "example": "Our analysis shows that demand rises before the summer holidays.",
+    "translation": "Phân tích của chúng tôi cho thấy nhu cầu tăng trước kỳ nghỉ hè.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-79849269708b1bf4",
+    "word": "Buy",
+    "meaning": "Mua",
+    "example": "We plan to buy new equipment for the production team.",
+    "translation": "Chúng tôi dự định mua thiết bị mới cho nhóm sản xuất.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-890875f4bf34184d",
+    "word": "Change",
+    "meaning": "Thay đổi",
+    "example": "Please change the delivery address before the order is shipped.",
+    "translation": "Vui lòng thay đổi địa chỉ giao hàng trước khi đơn hàng được gửi đi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-7f4f41a7a13cdfba",
+    "word": "Client",
+    "meaning": "Khách hàng",
+    "example": "The client requested a revised proposal by Friday afternoon.",
+    "translation": "Khách hàng yêu cầu một bản đề xuất đã chỉnh sửa trước chiều thứ Sáu.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-5d111c969a08c59d",
+    "word": "Cost-effective",
+    "meaning": "Tiết kiệm chi phí, hiệu quả về chi phí",
+    "example": "Sharing a warehouse is a cost-effective solution for small businesses.",
+    "translation": "Dùng chung nhà kho là một giải pháp tiết kiệm chi phí cho các doanh nghiệp nhỏ.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-ee6449c90bfef372",
+    "word": "Count",
+    "meaning": "Số lượng, lần đếm (n); đếm (v)",
+    "example": "Please count the boxes before signing the delivery form.",
+    "translation": "Vui lòng đếm các thùng trước khi ký phiếu giao hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-385bd53d2abb1524",
+    "word": "Damage",
+    "meaning": "Thiệt hại, hư hỏng; làm hư hại",
+    "example": "The inspection found no damage to the goods inside the container.",
+    "translation": "Việc kiểm tra không phát hiện hư hỏng ở hàng hóa bên trong công-ten-nơ.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-c23e154ebc564635",
+    "word": "Demand",
+    "meaning": "Nhu cầu",
+    "example": "Demand for electric bicycles has increased in our city.",
+    "translation": "Nhu cầu về xe đạp điện đã tăng ở thành phố chúng tôi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-5f0ed3862e2b2957",
+    "word": "Design",
+    "meaning": "Thiết kế (n, v)",
+    "example": "The team will design a lighter package for the new product.",
+    "translation": "Nhóm sẽ thiết kế bao bì nhẹ hơn cho sản phẩm mới.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-e8ac43b92f380692",
+    "word": "Development",
+    "meaning": "Sự phát triển; quá trình phát triển sản phẩm",
+    "example": "Product development takes longer when customer requirements keep changing.",
+    "translation": "Quá trình phát triển sản phẩm mất nhiều thời gian hơn khi yêu cầu của khách hàng liên tục thay đổi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-16e9f3315c6324d1",
+    "word": "Exchange",
+    "meaning": "Đổi lại",
+    "example": "You can exchange this shirt for a different size.",
+    "translation": "Bạn có thể đổi chiếc áo này lấy một cỡ khác.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-f97f1568cf29855c",
+    "word": "Function",
+    "meaning": "Chức năng; hoạt động",
+    "example": "The main function of this sensor is to detect overheating.",
+    "translation": "Chức năng chính của cảm biến này là phát hiện tình trạng quá nhiệt.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-f380845893f8b5f4",
+    "word": "Immediately",
+    "meaning": "Ngay lập tức",
+    "example": "Please contact the supplier immediately if the goods arrive damaged.",
+    "translation": "Vui lòng liên hệ nhà cung cấp ngay lập tức nếu hàng đến nơi trong tình trạng hư hỏng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-179225a442417f20",
+    "word": "Legal",
+    "meaning": "Hợp pháp",
+    "example": "The company sought advice on whether the proposed arrangement was legal.",
+    "translation": "Công ty xin tư vấn xem thỏa thuận được đề xuất có hợp pháp hay không.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-e4ce00605bb4c45a",
+    "word": "Marketing",
+    "meaning": "Ngành tiếp thị",
+    "example": "She studied marketing before joining a consumer goods company.",
+    "translation": "Cô ấy học ngành tiếp thị trước khi gia nhập một công ty hàng tiêu dùng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-0a2b16e5d51b1e76",
+    "word": "Media",
+    "meaning": "Phương tiện truyền thông",
+    "example": "Local media reported the opening of our new factory.",
+    "translation": "Các phương tiện truyền thông địa phương đưa tin về việc khai trương nhà máy mới của chúng tôi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-2aef1c9327866482",
+    "word": "Offer",
+    "meaning": "Lời đề nghị",
+    "example": "The supplier accepted our offer after a short negotiation.",
+    "translation": "Nhà cung cấp chấp nhận lời đề nghị của chúng tôi sau một cuộc đàm phán ngắn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-0291cb2dfeffaed6",
+    "word": "Operation",
+    "meaning": "Hoạt động, quá trình vận hành",
+    "example": "The factory stopped operation while engineers inspected the damaged equipment.",
+    "translation": "Nhà máy ngừng hoạt động trong lúc các kỹ sư kiểm tra thiết bị hư hỏng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-42179b902d42a824",
+    "word": "Opportunity",
+    "meaning": "Cơ hội",
+    "example": "The trade fair gave us an opportunity to meet new suppliers.",
+    "translation": "Hội chợ thương mại tạo cho chúng tôi cơ hội gặp những nhà cung cấp mới.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-02487a959d5bab87",
+    "word": "Order",
+    "meaning": "Đơn hàng",
+    "example": "Your order will be ready for collection tomorrow morning.",
+    "translation": "Đơn hàng của bạn sẽ sẵn sàng để nhận vào sáng mai.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-85c41b3a57c5e57c",
+    "word": "Parties",
+    "meaning": "Các bên tham gia",
+    "example": "Both parties must sign the agreement before work begins.",
+    "translation": "Cả hai bên phải ký thỏa thuận trước khi công việc bắt đầu.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-53ed25b08bf2404f",
+    "word": "Party",
+    "meaning": "Bên (trong hợp đồng)",
+    "example": "Either party may request a meeting to discuss the contract.",
+    "translation": "Một trong hai bên có thể yêu cầu họp để thảo luận về hợp đồng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-69b3b4a465e27e91",
+    "word": "Party",
+    "meaning": "Bên tham gia hợp đồng",
+    "example": "Either party may request a meeting to discuss the contract.",
+    "translation": "Một trong hai bên có thể yêu cầu họp để thảo luận về hợp đồng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-8d758968c7e0a176",
+    "word": "Party",
+    "meaning": "bên( sự vật, người)",
+    "example": "Either party may request a meeting to discuss the contract.",
+    "translation": "Một trong hai bên có thể yêu cầu họp để thảo luận về hợp đồng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-ac7a2e404b833917",
+    "word": "Pay",
+    "meaning": "Thanh toán",
+    "example": "Please pay the invoice within the agreed thirty-day period.",
+    "translation": "Vui lòng thanh toán hóa đơn trong thời hạn ba mươi ngày đã thỏa thuận.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-66c45a83c568751b",
+    "word": "Performance",
+    "meaning": "Hiệu suất, kết quả hoạt động",
+    "example": "We review the performance of each store at the end of every quarter.",
+    "translation": "Chúng tôi xem xét kết quả hoạt động của từng cửa hàng vào cuối mỗi quý.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-6920389ac10861ab",
+    "word": "Period",
+    "meaning": "Thời gian",
+    "example": "The discount applies only during the promotional period shown below.",
+    "translation": "Mức giảm giá chỉ áp dụng trong khoảng thời gian khuyến mãi được ghi bên dưới.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-c306f84bb1c013a9",
+    "word": "Potential",
+    "meaning": "Tiềm năng",
+    "example": "The sales team contacted potential buyers after the exhibition.",
+    "translation": "Nhóm bán hàng liên hệ những người mua tiềm năng sau triển lãm.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-72793b45f3f5a544",
+    "word": "Price",
+    "meaning": "Giá",
+    "example": "The price includes delivery to your office and basic installation.",
+    "translation": "Giá đã bao gồm giao hàng đến văn phòng của bạn và lắp đặt cơ bản.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-9ab48475388527ce",
+    "word": "Product",
+    "meaning": "Sản phẩm",
+    "example": "Every product is inspected before it leaves the factory.",
+    "translation": "Mỗi sản phẩm đều được kiểm tra trước khi rời nhà máy.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-ad69b6e91d25f33d",
+    "word": "Project",
+    "meaning": "Dự án; dự kiến, dự báo",
+    "example": "The project will create additional storage space for our growing business.",
+    "translation": "Dự án sẽ tạo thêm không gian lưu trữ cho doanh nghiệp đang phát triển của chúng tôi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-33c86d86401a23e4",
+    "word": "Reach",
+    "meaning": "Tiếp cận",
+    "example": "Online advertising helps small businesses reach customers in other regions.",
+    "translation": "Quảng cáo trực tuyến giúp các doanh nghiệp nhỏ tiếp cận khách hàng ở những khu vực khác.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-eab46e823ec5052d",
+    "word": "Record",
+    "meaning": "Hồ sơ, bản ghi (n); ghi lại (v)",
+    "example": "Please record the batch number on the inspection form.",
+    "translation": "Vui lòng ghi lại số lô trên phiếu kiểm tra.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-f69531ff97462802",
+    "word": "Reduce",
+    "meaning": "Giảm, làm giảm",
+    "example": "Better packaging can reduce the number of damaged deliveries.",
+    "translation": "Bao bì tốt hơn có thể giảm số lần giao hàng bị hư hỏng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-a0f07c9441c45f21",
+    "word": "Regular",
+    "meaning": "Đều đặn, thường xuyên",
+    "example": "Regular inspections help us identify problems before production stops.",
+    "translation": "Việc kiểm tra thường xuyên giúp chúng tôi phát hiện vấn đề trước khi sản xuất ngừng lại.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-38d1c0d7819192a1",
+    "word": "Remove",
+    "meaning": "Loại bỏ, di chuyển ra khỏi",
+    "example": "Please remove the old labels before reusing these boxes.",
+    "translation": "Vui lòng gỡ bỏ nhãn cũ trước khi dùng lại những chiếc hộp này.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-0e895c10508f139a",
+    "word": "Require",
+    "meaning": "Yêu cầu",
+    "example": "Large orders require written approval from the purchasing manager.",
+    "translation": "Những đơn hàng lớn cần có sự chấp thuận bằng văn bản của quản lý mua hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-6207fb164cdf642b",
+    "word": "Research",
+    "meaning": "Nghiên cứu",
+    "example": "Our research suggests that customers prefer simpler packaging.",
+    "translation": "Nghiên cứu của chúng tôi cho thấy khách hàng thích bao bì đơn giản hơn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-ab6a063272110bd7",
+    "word": "Research",
+    "meaning": "Nghiên cứu (n, v)",
+    "example": "Our research suggests that customers prefer simpler packaging.",
+    "translation": "Nghiên cứu của chúng tôi cho thấy khách hàng thích bao bì đơn giản hơn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-28e2de7e3f9954da",
+    "word": "Research",
+    "meaning": "Nghiên cứu; nghiên cứu",
+    "example": "Our research suggests that customers prefer simpler packaging.",
+    "translation": "Nghiên cứu của chúng tôi cho thấy khách hàng thích bao bì đơn giản hơn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-f08203c0ee1d1116",
+    "word": "Responsibility",
+    "meaning": "Trách nhiệm",
+    "example": "Checking each shipment is the warehouse supervisor's responsibility.",
+    "translation": "Kiểm tra từng lô hàng là trách nhiệm của người giám sát kho.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-0a4be8a8b9664e32",
+    "word": "Run",
+    "meaning": "Điều hành, vận hành; quản lý",
+    "example": "They run a small company that exports handmade furniture.",
+    "translation": "Họ điều hành một công ty nhỏ xuất khẩu đồ nội thất thủ công.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-64262f33a2b676be",
+    "word": "Sales",
+    "meaning": "Doanh số, hoạt động bán hàng",
+    "example": "Sales increased after we introduced a faster delivery service.",
+    "translation": "Doanh số tăng sau khi chúng tôi triển khai dịch vụ giao hàng nhanh hơn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-8504fc8538c164f7",
+    "word": "Sales",
+    "meaning": "Doanh thu",
+    "example": "Sales increased after we introduced a faster delivery service.",
+    "translation": "Doanh số tăng sau khi chúng tôi triển khai dịch vụ giao hàng nhanh hơn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-6dc0a32b2c5131f2",
+    "word": "Sell",
+    "meaning": "Bán",
+    "example": "We sell replacement parts through our online store.",
+    "translation": "Chúng tôi bán phụ tùng thay thế qua cửa hàng trực tuyến.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-0695411dc76feec3",
+    "word": "Specific",
+    "meaning": "Cụ thể",
+    "example": "Please give us a specific delivery date rather than a general estimate.",
+    "translation": "Vui lòng cho chúng tôi một ngày giao hàng cụ thể thay vì ước tính chung chung.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-f1c0521a1b7927d8",
+    "word": "Specific",
+    "meaning": "Cụ thể, riêng biệt",
+    "example": "Please give us a specific delivery date rather than a general estimate.",
+    "translation": "Vui lòng cho chúng tôi một ngày giao hàng cụ thể thay vì ước tính chung chung.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-fd13454fb7cf9681",
+    "word": "Stock",
+    "meaning": "Hàng hóa, hàng tồn kho",
+    "example": "We have enough stock to fill all orders received this week.",
+    "translation": "Chúng tôi có đủ hàng tồn kho để đáp ứng mọi đơn hàng nhận được trong tuần này.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-62dd978010c5c799",
+    "word": "Stock",
+    "meaning": "Hàng tồn kho, nguồn hàng (n); dự trữ hàng (v)",
+    "example": "We have enough stock to fill all orders received this week.",
+    "translation": "Chúng tôi có đủ hàng tồn kho để đáp ứng mọi đơn hàng nhận được trong tuần này.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-61b1a0d6c0d0d454",
+    "word": "Store",
+    "meaning": "Lưu trữ, cất giữ (v); cửa hàng, kho chứa (n)",
+    "example": "Store the spare parts in a cool, dry place.",
+    "translation": "Cất giữ phụ tùng ở nơi khô ráo, thoáng mát.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-e9e514afbb4b1e8c",
+    "word": "Strength",
+    "meaning": "Điểm mạnh",
+    "example": "Reliable delivery is a major strength of our distribution network.",
+    "translation": "Giao hàng đáng tin cậy là một điểm mạnh lớn của mạng lưới phân phối của chúng tôi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-5890427ad6531c49",
+    "word": "Supply",
+    "meaning": "Cung cấp, nguồn cung",
+    "example": "A steady supply of raw materials is essential for this factory.",
+    "translation": "Nguồn cung nguyên liệu ổn định là điều thiết yếu đối với nhà máy này.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-bf577702793d07c6",
+    "word": "Target",
+    "meaning": "Mục tiêu; nhắm đến",
+    "example": "Our target is to reduce packaging waste by twenty percent.",
+    "translation": "Mục tiêu của chúng tôi là giảm hai mươi phần trăm lượng rác thải bao bì.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-d9044f80fbb1b99b",
+    "word": "Target",
+    "meaning": "Mục tiêu; nhắm đến; mục tiêu",
+    "example": "Our target is to reduce packaging waste by twenty percent.",
+    "translation": "Mục tiêu của chúng tôi là giảm hai mươi phần trăm lượng rác thải bao bì.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-863dedb2b9e00620",
+    "word": "Term",
+    "meaning": "Điều khoản",
+    "example": "This term requires the supplier to replace damaged goods.",
+    "translation": "Điều khoản này yêu cầu nhà cung cấp thay thế hàng hóa bị hỏng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-a2d48a0f8661d169",
+    "word": "Term",
+    "meaning": "Điều khoản, thời hạn",
+    "example": "This term requires the supplier to replace damaged goods.",
+    "translation": "Điều khoản này yêu cầu nhà cung cấp thay thế hàng hóa bị hỏng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-156e7cba0ab44703",
+    "word": "Test",
+    "meaning": "Bài kiểm tra, thử nghiệm (n); kiểm tra, thử nghiệm (v)",
+    "example": "We will test the new packaging before placing a large order.",
+    "translation": "Chúng tôi sẽ thử nghiệm bao bì mới trước khi đặt một đơn hàng lớn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-898a8ad6d8629728",
+    "word": "Track",
+    "meaning": "Theo dõi",
+    "example": "Use the tracking number to track your shipment online.",
+    "translation": "Dùng mã vận đơn để theo dõi lô hàng của bạn trực tuyến.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-4ae57795a9685533",
+    "word": "Transfer",
+    "meaning": "Chuyển nhượng",
+    "example": "The owner plans to transfer the business to her daughter.",
+    "translation": "Người chủ dự định chuyển nhượng doanh nghiệp cho con gái mình.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-75433a9341dc6d06",
+    "word": "Unique",
+    "meaning": "Độc đáo, riêng biệt",
+    "example": "Each handmade bowl has a unique pattern and color.",
+    "translation": "Mỗi chiếc bát thủ công đều có hoa văn và màu sắc riêng biệt.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-5c47f10a1113c23d",
+    "word": "According to",
+    "meaning": "Theo, căn cứ theo",
+    "example": "According to the report, our busiest sales period begins in November.",
+    "translation": "Theo báo cáo, giai đoạn bán hàng nhộn nhịp nhất của chúng tôi bắt đầu vào tháng Mười Một.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-d9ffa6e4dfdde3a0",
+    "word": "Accuracy",
+    "meaning": "Độ chính xác",
+    "example": "Please check the accuracy of these figures before publishing the report.",
+    "translation": "Vui lòng kiểm tra độ chính xác của những số liệu này trước khi công bố báo cáo.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-6be28f5b7ff544fe",
+    "word": "Advertising",
+    "meaning": "Hoạt động quảng cáo",
+    "example": "The company spends more on online advertising than printed brochures.",
+    "translation": "Công ty chi cho quảng cáo trực tuyến nhiều hơn cho tờ giới thiệu in sẵn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-dedba7a8394dd207",
+    "word": "Agreement",
+    "meaning": "Sự thỏa thuận, hợp đồng",
+    "example": "We reached an agreement on the price and delivery schedule.",
+    "translation": "Chúng tôi đã đạt được thỏa thuận về giá và lịch giao hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-1c2095717e9c2cf4",
+    "word": "Agreement",
+    "meaning": "Thỏa thuận",
+    "example": "We reached an agreement on the price and delivery schedule.",
+    "translation": "Chúng tôi đã đạt được thỏa thuận về giá và lịch giao hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-0cda2823a7289b2f",
+    "word": "Assumption",
+    "meaning": "Giả định",
+    "example": "Our budget is based on the assumption that fuel prices remain stable.",
+    "translation": "Ngân sách của chúng tôi dựa trên giả định rằng giá nhiên liệu giữ ổn định.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-4a779a2760679d52",
+    "word": "Availability",
+    "meaning": "Tình trạng sẵn có, tình trạng còn trống",
+    "example": "Please confirm the availability of these parts before accepting the order.",
+    "translation": "Vui lòng xác nhận tình trạng sẵn có của những phụ tùng này trước khi nhận đơn hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-859c8b9fd77b8b64",
+    "word": "Breakdown",
+    "meaning": "Sự hỏng hóc, sự cố",
+    "example": "A machine breakdown delayed production for several hours.",
+    "translation": "Một sự cố hỏng máy khiến hoạt động sản xuất bị chậm vài giờ.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-40456dbf9275c25d",
+    "word": "Campaign",
+    "meaning": "(n) Chiến dịch; cuộc vận động; (v) Vận động cho một mục tiêu",
+    "example": "The campaign will introduce our new products to younger customers.",
+    "translation": "Chiến dịch sẽ giới thiệu các sản phẩm mới của chúng tôi đến những khách hàng trẻ hơn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-fb123f0a74692efb",
+    "word": "Catering",
+    "meaning": "Dịch vụ cung cấp đồ ăn, thức uống",
+    "example": "The catering company will provide lunch for all conference guests.",
+    "translation": "Công ty cung cấp dịch vụ ăn uống sẽ chuẩn bị bữa trưa cho tất cả khách dự hội nghị.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-592fe0cfe46f200d",
+    "word": "Chain",
+    "meaning": "Chuỗi (khách sạn, doanh nghiệp)",
+    "example": "The supermarket chain plans to open three new stores.",
+    "translation": "Chuỗi siêu thị dự định mở thêm ba cửa hàng mới.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-7c8c6a66636de0dc",
+    "word": "Claim",
+    "meaning": "Lời tuyên bố, yêu cầu bồi thường; khẳng định, yêu cầu",
+    "example": "Please submit your claim with photographs of the damaged package.",
+    "translation": "Vui lòng nộp yêu cầu bồi thường kèm ảnh chụp kiện hàng bị hư hỏng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-4080c2636de2e6b7",
+    "word": "Claim",
+    "meaning": "Đơn yêu cầu, khiếu nại",
+    "example": "Please submit your claim with photographs of the damaged package.",
+    "translation": "Vui lòng nộp yêu cầu bồi thường kèm ảnh chụp kiện hàng bị hư hỏng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-3d9f022a4c204b16",
+    "word": "Component",
+    "meaning": "Bộ phận, linh kiện",
+    "example": "A faulty component caused the entire system to shut down.",
+    "translation": "Một linh kiện bị lỗi khiến toàn bộ hệ thống ngừng hoạt động.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-b5029ea326e04de8",
+    "word": "Confident",
+    "meaning": "Tự tin; tin tưởng",
+    "example": "We are confident that the new design meets your requirements.",
+    "translation": "Chúng tôi tin tưởng rằng thiết kế mới đáp ứng các yêu cầu của bạn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-31c2b96ba4069007",
+    "word": "Coverage",
+    "meaning": "Phạm vi bảo hành",
+    "example": "Check the warranty coverage before requesting a free repair.",
+    "translation": "Kiểm tra phạm vi bảo hành trước khi yêu cầu sửa chữa miễn phí.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-5c7dcef7daf4c30a",
+    "word": "Coverage",
+    "meaning": "Sự bảo vệ, phạm vi bảo hành",
+    "example": "Check the warranty coverage before requesting a free repair.",
+    "translation": "Kiểm tra phạm vi bảo hành trước khi yêu cầu sửa chữa miễn phí.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-acb8ee985800a297",
+    "word": "Damaged",
+    "meaning": "Bị hư hỏng",
+    "example": "Please separate the damaged items from the rest of the shipment.",
+    "translation": "Vui lòng tách những mặt hàng bị hư hỏng khỏi phần còn lại của lô hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-24f0e3353c0ca29c",
+    "word": "Define",
+    "meaning": "Xác định, định nghĩa",
+    "example": "We need to define the project's goals before assigning tasks.",
+    "translation": "Chúng ta cần xác định mục tiêu của dự án trước khi phân công nhiệm vụ.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-92787c61285f7a94",
+    "word": "Dispute",
+    "meaning": "Tranh chấp",
+    "example": "The two companies settled the dispute through direct negotiation.",
+    "translation": "Hai công ty giải quyết tranh chấp thông qua đàm phán trực tiếp.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-2faa93c003c30bb8",
+    "word": "Establish",
+    "meaning": "Thiết lập, thành lập",
+    "example": "They plan to establish a distribution center near the port.",
+    "translation": "Họ dự định thành lập một trung tâm phân phối gần cảng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-5233e0d794d8bb67",
+    "word": "Expand",
+    "meaning": "Mở rộng",
+    "example": "We hope to expand our delivery service to neighboring cities.",
+    "translation": "Chúng tôi hy vọng mở rộng dịch vụ giao hàng sang các thành phố lân cận.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-4e3b19772452def1",
+    "word": "Expansion",
+    "meaning": "Sự mở rộng",
+    "example": "The expansion of our warehouse will begin next month.",
+    "translation": "Việc mở rộng nhà kho của chúng tôi sẽ bắt đầu vào tháng tới.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-8001d0cb6a05a7b2",
+    "word": "Extend",
+    "meaning": "Kéo dài",
+    "example": "Could you extend the deadline by two working days?",
+    "translation": "Bạn có thể kéo dài thời hạn thêm hai ngày làm việc không?",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-408a53913190e23b",
+    "word": "Extension",
+    "meaning": "Sự gia hạn; phần mở rộng",
+    "example": "The supplier has requested an extension of the delivery deadline.",
+    "translation": "Nhà cung cấp đã yêu cầu gia hạn thời hạn giao hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-6000aaefff07fb65",
+    "word": "Fault",
+    "meaning": "Lỗi, sự cố",
+    "example": "The technician found a fault in the machine's cooling system.",
+    "translation": "Kỹ thuật viên phát hiện một lỗi trong hệ thống làm mát của máy.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-3a84057f71525eaf",
+    "word": "Feedback",
+    "meaning": "Phản hồi",
+    "example": "Customer feedback helped us improve the shape of the handle.",
+    "translation": "Phản hồi của khách hàng đã giúp chúng tôi cải tiến hình dạng tay cầm.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-07b82474a60d4a94",
+    "word": "Finance",
+    "meaning": "Tài chính (n); tài trợ, cấp vốn (v)",
+    "example": "The bank agreed to finance the purchase of new machinery.",
+    "translation": "Ngân hàng đồng ý cấp vốn để mua máy móc mới.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-462119ec05a3d48c",
+    "word": "Flexible",
+    "meaning": "Linh hoạt",
+    "example": "A flexible schedule allows the team to respond to urgent orders.",
+    "translation": "Lịch trình linh hoạt giúp nhóm đáp ứng các đơn hàng khẩn cấp.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-8cd66b7b8838f014",
+    "word": "Forecast",
+    "meaning": "Dự báo; dự báo",
+    "example": "The sales forecast helps us plan next quarter's production.",
+    "translation": "Dự báo doanh số giúp chúng tôi lập kế hoạch sản xuất cho quý tới.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-972b5d606973869f",
+    "word": "Function properly",
+    "meaning": "Hoạt động bình thường",
+    "example": "The printer will not function properly without the correct driver.",
+    "translation": "Máy in sẽ không hoạt động bình thường nếu thiếu trình điều khiển phù hợp.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-33d3a5334d38be58",
+    "word": "Gather",
+    "meaning": "Thu thập( thông tin)",
+    "example": "We will gather customer opinions before changing the package design.",
+    "translation": "Chúng tôi sẽ thu thập ý kiến khách hàng trước khi thay đổi thiết kế bao bì.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-3cc545a86a6023dd",
+    "word": "Generate",
+    "meaning": "Làm ra, tạo ra, phát ra",
+    "example": "The new service should generate enough revenue to cover its costs.",
+    "translation": "Dịch vụ mới dự kiến tạo ra đủ doanh thu để trang trải chi phí.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-47a2d872e4af8a91",
+    "word": "Generate",
+    "meaning": "Tạo ra, sinh ra",
+    "example": "The new service should generate enough revenue to cover its costs.",
+    "translation": "Dịch vụ mới dự kiến tạo ra đủ doanh thu để trang trải chi phí.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-fbc6508461f61886",
+    "word": "Generate",
+    "meaning": "Tạo ra, sản sinh",
+    "example": "The new service should generate enough revenue to cover its costs.",
+    "translation": "Dịch vụ mới dự kiến tạo ra đủ doanh thu để trang trải chi phí.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-4bf48c2291e4bdbd",
+    "word": "Goods",
+    "meaning": "Hàng hóa",
+    "example": "All goods must be inspected before they enter the warehouse.",
+    "translation": "Tất cả hàng hóa phải được kiểm tra trước khi nhập kho.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-6cfc1d0331918a7f",
+    "word": "Guarantee",
+    "meaning": "Cam kết, bảo hành",
+    "example": "The product comes with a written guarantee against manufacturing defects.",
+    "translation": "Sản phẩm đi kèm cam kết bảo hành bằng văn bản đối với các lỗi sản xuất.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-bba692e7869e1d9d",
+    "word": "Identify",
+    "meaning": "Xác định, nhận diện",
+    "example": "The barcode helps workers identify each item quickly.",
+    "translation": "Mã vạch giúp công nhân nhận diện từng mặt hàng nhanh chóng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-fd89d5ef675b1624",
+    "word": "Implement",
+    "meaning": "Triển khai, thực hiện",
+    "example": "We will implement the new ordering system in stages.",
+    "translation": "Chúng tôi sẽ triển khai hệ thống đặt hàng mới theo từng giai đoạn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-87e6c4349bb245e1",
+    "word": "Implementation",
+    "meaning": "Sự triển khai, thực hiện",
+    "example": "Implementation of the new system will require additional staff training.",
+    "translation": "Việc triển khai hệ thống mới sẽ cần đào tạo thêm cho nhân viên.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-9f735065b608e126",
+    "word": "Implementation",
+    "meaning": "Việc triển khai, thực hiện",
+    "example": "Implementation of the new system will require additional staff training.",
+    "translation": "Việc triển khai hệ thống mới sẽ cần đào tạo thêm cho nhân viên.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-a40e466b7acadb66",
+    "word": "Improvement",
+    "meaning": "Sự cải thiện",
+    "example": "The latest figures show a clear improvement in delivery times.",
+    "translation": "Số liệu mới nhất cho thấy thời gian giao hàng được cải thiện rõ rệt.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-786b39df43b60964",
+    "word": "Innovation",
+    "meaning": "Sự đổi mới, sáng kiến",
+    "example": "Innovation helps the company develop useful products for changing markets.",
+    "translation": "Sự đổi mới giúp công ty phát triển những sản phẩm hữu ích cho các thị trường đang thay đổi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-1f1902c1d1153839",
+    "word": "Innovative",
+    "meaning": "Có tính đổi mới, sáng tạo",
+    "example": "Their innovative packaging keeps food fresh without using extra plastic.",
+    "translation": "Bao bì sáng tạo của họ giữ thực phẩm tươi mà không dùng thêm nhựa.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-fcad25fa5e8357c8",
+    "word": "Inspection",
+    "meaning": "Sự kiểm tra, đợt kiểm tra",
+    "example": "The final inspection revealed scratches on several metal panels.",
+    "translation": "Đợt kiểm tra cuối cùng phát hiện vết xước trên vài tấm kim loại.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-0ab922e478f245ce",
+    "word": "Install",
+    "meaning": "Lắp đặt",
+    "example": "A technician will install the new equipment on Monday.",
+    "translation": "Một kỹ thuật viên sẽ lắp đặt thiết bị mới vào thứ Hai.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-e2b6cd949a1b86bf",
+    "word": "Install",
+    "meaning": "Lắp đặt, cài đặt",
+    "example": "A technician will install the new equipment on Monday.",
+    "translation": "Một kỹ thuật viên sẽ lắp đặt thiết bị mới vào thứ Hai.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-8f34a013018e30d5",
+    "word": "Installation",
+    "meaning": "Sự lắp đặt",
+    "example": "The installation of the new production line took three days.",
+    "translation": "Việc lắp đặt dây chuyền sản xuất mới mất ba ngày.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-6023fc93c8650ee9",
+    "word": "Inventory",
+    "meaning": "Hàng hóa, kiểm kê kho hàng",
+    "example": "We check our inventory every Friday to avoid running out of stock.",
+    "translation": "Chúng tôi kiểm kê hàng hóa mỗi thứ Sáu để tránh hết hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-a3b58ed23f6232fc",
+    "word": "Item",
+    "meaning": "Mặt hàng, món hàng",
+    "example": "Please place each item in a separate protective sleeve.",
+    "translation": "Vui lòng đặt từng mặt hàng vào một túi bọc bảo vệ riêng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-724cd572bfceb094",
+    "word": "Label",
+    "meaning": "Nhãn, mác",
+    "example": "The label shows the manufacturing date and storage instructions.",
+    "translation": "Nhãn ghi ngày sản xuất và hướng dẫn bảo quản.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-0d4561c5f981d824",
+    "word": "Launch",
+    "meaning": "Ra mắt",
+    "example": "We plan to launch the new product at the spring trade fair.",
+    "translation": "Chúng tôi dự định ra mắt sản phẩm mới tại hội chợ thương mại mùa xuân.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-12cc3ca9fc4e739f",
+    "word": "Launch",
+    "meaning": "Ra mắt; sự ra mắt",
+    "example": "We plan to launch the new product at the spring trade fair.",
+    "translation": "Chúng tôi dự định ra mắt sản phẩm mới tại hội chợ thương mại mùa xuân.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-9cf65e161fd160f8",
+    "word": "Launch",
+    "meaning": "Sự ra mắt (n); ra mắt, tung ra thị trường (v)",
+    "example": "We plan to launch the new product at the spring trade fair.",
+    "translation": "Chúng tôi dự định ra mắt sản phẩm mới tại hội chợ thương mại mùa xuân.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-715b23e0472f2b3e",
+    "word": "Lease agreement",
+    "meaning": "Hợp đồng thuê",
+    "example": "Read the lease agreement carefully before renting the office.",
+    "translation": "Đọc kỹ hợp đồng thuê trước khi thuê văn phòng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-17136ee3cc008e28",
+    "word": "Lease term",
+    "meaning": "Thời hạn thuê",
+    "example": "The lease term begins in June and lasts two years.",
+    "translation": "Thời hạn thuê bắt đầu vào tháng Sáu và kéo dài hai năm.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-e17a3bf4f626e9d0",
+    "word": "Life insurance",
+    "meaning": "bảo hiểm nhân thọ",
+    "example": "She reviewed her life insurance policy after her child was born.",
+    "translation": "Cô ấy xem lại hợp đồng bảo hiểm nhân thọ sau khi con ra đời.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-b7a3f6e5c66ee47b",
+    "word": "Logical",
+    "meaning": "Hợp lý, logic",
+    "example": "Moving storage closer to production seems like a logical next step.",
+    "translation": "Chuyển kho đến gần khu sản xuất có vẻ là bước tiếp theo hợp lý.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-8ead07bf0479f531",
+    "word": "Loyalty",
+    "meaning": "Lòng trung thành",
+    "example": "Consistent service has earned the loyalty of many long-term customers.",
+    "translation": "Dịch vụ ổn định đã giúp công ty có được lòng trung thành của nhiều khách hàng lâu năm.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-2e20d4fe9f90fa58",
+    "word": "Maintain",
+    "meaning": "Bảo trì, duy trì",
+    "example": "Regular inspections help us maintain the equipment in good condition.",
+    "translation": "Việc kiểm tra thường xuyên giúp chúng tôi duy trì thiết bị trong tình trạng tốt.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-9d97c4b19bed3e72",
+    "word": "Maintain",
+    "meaning": "Duy trì",
+    "example": "Regular inspections help us maintain the equipment in good condition.",
+    "translation": "Việc kiểm tra thường xuyên giúp chúng tôi duy trì thiết bị trong tình trạng tốt.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-371ffa3b6201a3f0",
+    "word": "Maintain",
+    "meaning": "Duy trì, bảo dưỡng",
+    "example": "Regular inspections help us maintain the equipment in good condition.",
+    "translation": "Việc kiểm tra thường xuyên giúp chúng tôi duy trì thiết bị trong tình trạng tốt.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-06ac9ce905973634",
+    "word": "Maintenance",
+    "meaning": "Bảo dưỡng",
+    "example": "The machine requires maintenance after every thousand hours of operation.",
+    "translation": "Máy cần được bảo dưỡng sau mỗi một nghìn giờ vận hành.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-b3125e2deada5f8e",
+    "word": "Maintenance fee",
+    "meaning": "Phí bảo trì",
+    "example": "The monthly maintenance fee covers cleaning of the shared areas.",
+    "translation": "Phí bảo trì hằng tháng bao gồm việc vệ sinh các khu vực chung.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-06e370f46d50536a",
+    "word": "Manual",
+    "meaning": "Sách hướng dẫn sử dụng",
+    "example": "Read the manual before connecting the machine to a power supply.",
+    "translation": "Đọc sách hướng dẫn sử dụng trước khi nối máy với nguồn điện.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-07245f137ae64d43",
+    "word": "Manufacturing",
+    "meaning": "Hoạt động sản xuất",
+    "example": "Manufacturing accounts for most of the company's energy consumption.",
+    "translation": "Hoạt động sản xuất chiếm phần lớn mức tiêu thụ năng lượng của công ty.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-e10030b409a584ad",
+    "word": "Market Research",
+    "meaning": "Nghiên cứu thị trường",
+    "example": "Market research revealed a growing interest in refillable containers.",
+    "translation": "Nghiên cứu thị trường cho thấy khách hàng ngày càng quan tâm đến các hộp đựng có thể nạp lại.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-e8be5ccb3ed142cd",
+    "word": "Monthly rent",
+    "meaning": "Tiền thuê hằng tháng",
+    "example": "The monthly rent includes water but does not include electricity.",
+    "translation": "Tiền thuê hằng tháng bao gồm tiền nước nhưng không bao gồm tiền điện.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-b259b6cd1dbe22b1",
+    "word": "Obligation",
+    "meaning": "Nghĩa vụ",
+    "example": "The supplier has an obligation to deliver the agreed quantity.",
+    "translation": "Nhà cung cấp có nghĩa vụ giao đúng số lượng đã thỏa thuận.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-4225e7319f9481df",
+    "word": "Operator",
+    "meaning": "Người vận hành",
+    "example": "The operator stopped the machine after hearing an unusual noise.",
+    "translation": "Người vận hành dừng máy sau khi nghe thấy tiếng động bất thường.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-692112877644e5bf",
+    "word": "Outcome",
+    "meaning": "Kết quả",
+    "example": "We will evaluate the outcome after the trial period ends.",
+    "translation": "Chúng tôi sẽ đánh giá kết quả sau khi giai đoạn thử nghiệm kết thúc.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-d819122979ae5c95",
+    "word": "Package",
+    "meaning": "Gói, kiện hàng",
+    "example": "The package arrived at our office earlier than expected.",
+    "translation": "Kiện hàng đến văn phòng chúng tôi sớm hơn dự kiến.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-ce38ea4aac138af9",
+    "word": "Policy",
+    "meaning": "Chính sách; đường lối",
+    "example": "Our return policy is printed on the back of every receipt.",
+    "translation": "Chính sách đổi trả của chúng tôi được in ở mặt sau của mỗi biên lai.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-b4ef228cb816cac4",
+    "word": "Prepare",
+    "meaning": "Chuẩn bị",
+    "example": "Please prepare a list of materials needed for the project.",
+    "translation": "Vui lòng chuẩn bị danh sách các vật liệu cần cho dự án.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-d0a5bef5013b5fa8",
+    "word": "Prevention",
+    "meaning": "Sự phòng ngừa",
+    "example": "Fire prevention is an important part of our warehouse safety training.",
+    "translation": "Phòng ngừa hỏa hoạn là một phần quan trọng trong chương trình đào tạo an toàn kho của chúng tôi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-3e6ec5d55e994354",
+    "word": "Priority",
+    "meaning": "Ưu tiên",
+    "example": "Our first priority is to complete the customer's urgent order.",
+    "translation": "Ưu tiên hàng đầu của chúng tôi là hoàn thành đơn hàng khẩn cấp của khách hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-c885aec5a68b09e4",
+    "word": "Promote",
+    "meaning": "Quảng bá, xúc tiến",
+    "example": "We will promote the new service through local radio stations.",
+    "translation": "Chúng tôi sẽ quảng bá dịch vụ mới qua các đài phát thanh địa phương.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-9ea6feece65cca8e",
+    "word": "Promotion",
+    "meaning": "Hoạt động quảng bá, chương trình khuyến mãi",
+    "example": "The promotion offers customers a discount on their first order.",
+    "translation": "Chương trình khuyến mãi giảm giá cho khách hàng trong đơn đặt hàng đầu tiên.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-56cb27efb7e2792d",
+    "word": "Promotion",
+    "meaning": "Khuyến mãi",
+    "example": "The promotion offers customers a discount on their first order.",
+    "translation": "Chương trình khuyến mãi giảm giá cho khách hàng trong đơn đặt hàng đầu tiên.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-ef47aaf0cdc3d901",
+    "word": "Property management",
+    "meaning": "Quản lý bất động sản",
+    "example": "The property management team handles repairs for all tenants.",
+    "translation": "Nhóm quản lý bất động sản xử lý việc sửa chữa cho tất cả người thuê.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-3895a2fa4b56f202",
+    "word": "Proposal",
+    "meaning": "Đề xuất",
+    "example": "Please send your proposal with an estimated budget and timeline.",
+    "translation": "Vui lòng gửi bản đề xuất kèm ngân sách ước tính và tiến độ dự kiến.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-681980f2160f027b",
+    "word": "Proposal",
+    "meaning": "Đề xuất, bản đề xuất",
+    "example": "Please send your proposal with an estimated budget and timeline.",
+    "translation": "Vui lòng gửi bản đề xuất kèm ngân sách ước tính và tiến độ dự kiến.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-5fde1e708f25476c",
+    "word": "Provision",
+    "meaning": "dự phòng, điều khoản",
+    "example": "One provision requires the tenant to report damage promptly.",
+    "translation": "Một điều khoản yêu cầu người thuê báo cáo hư hỏng kịp thời.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-db74cc2ad7064541",
+    "word": "Provision",
+    "meaning": "Điều khoản, quy định",
+    "example": "One provision requires the tenant to report damage promptly.",
+    "translation": "Một điều khoản yêu cầu người thuê báo cáo hư hỏng kịp thời.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-63e1ab391ed128c9",
+    "word": "Push Strategy",
+    "meaning": "Chiến lược tiếp thị đẩy",
+    "example": "The company uses a push strategy to encourage retailers to stock its products.",
+    "translation": "Công ty sử dụng chiến lược tiếp thị đẩy để khuyến khích nhà bán lẻ dự trữ sản phẩm của mình.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-46e0c33283522dd0",
+    "word": "Recommendation",
+    "meaning": "Lời khuyên, đề xuất, kiến nghị",
+    "example": "We accepted the consultant's recommendation to simplify our ordering process.",
+    "translation": "Chúng tôi chấp nhận đề xuất của chuyên gia tư vấn về việc đơn giản hóa quy trình đặt hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-f0218212b3d02825",
+    "word": "Reflection",
+    "meaning": "Sự phản chiếu; sự suy ngẫm",
+    "example": "After some reflection, the team decided to revise its original plan.",
+    "translation": "Sau một thời gian suy ngẫm, nhóm quyết định sửa lại kế hoạch ban đầu.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-4f1771d777ab5502",
+    "word": "Rent",
+    "meaning": "Tiền thuê (n); thuê hoặc cho thuê (v)",
+    "example": "The company plans to rent a larger warehouse near the highway.",
+    "translation": "Công ty dự định thuê một nhà kho lớn hơn gần đường cao tốc.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-632542d8335886bd",
+    "word": "Rental",
+    "meaning": "Tiền thuê, việc cho thuê (n); thuộc về việc thuê (adj)",
+    "example": "The monthly rental for this office includes basic furniture.",
+    "translation": "Tiền thuê hằng tháng của văn phòng này bao gồm đồ nội thất cơ bản.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-efb7d7236a970d71",
+    "word": "Rental property",
+    "meaning": "Bất động sản cho thuê",
+    "example": "The agent showed us a rental property suitable for a small office.",
+    "translation": "Người môi giới cho chúng tôi xem một bất động sản cho thuê phù hợp làm văn phòng nhỏ.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-bc71a15c959d7cb2",
+    "word": "Repair",
+    "meaning": "Sửa chữa",
+    "example": "We need to repair the loading door before the next delivery.",
+    "translation": "Chúng tôi cần sửa cửa khu bốc hàng trước lần giao hàng tiếp theo.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-5e372bf098f083a8",
+    "word": "Repair",
+    "meaning": "Sửa chữa; sự sửa chữa",
+    "example": "We need to repair the loading door before the next delivery.",
+    "translation": "Chúng tôi cần sửa cửa khu bốc hàng trước lần giao hàng tiếp theo.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-ddc96b933e0c5b88",
+    "word": "Replacement",
+    "meaning": "Sự thay thế, bộ phận thay thế",
+    "example": "The supplier sent a replacement for the damaged control panel.",
+    "translation": "Nhà cung cấp gửi một bộ phận thay thế cho bảng điều khiển bị hỏng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-ea0579d804c17622",
+    "word": "Reputation",
+    "meaning": "Danh tiếng, uy tín",
+    "example": "Reliable service has helped the company build a strong reputation.",
+    "translation": "Dịch vụ đáng tin cậy đã giúp công ty xây dựng uy tín vững chắc.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-1f84db4447708fae",
+    "word": "Resolve",
+    "meaning": "Giải quyết, xử lý",
+    "example": "Please contact customer service so we can resolve this issue.",
+    "translation": "Vui lòng liên hệ bộ phận chăm sóc khách hàng để chúng tôi giải quyết vấn đề này.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-55faca1f85b1f56d",
+    "word": "Resource",
+    "meaning": "Nguồn lực, tài nguyên",
+    "example": "Skilled staff are a valuable resource for our growing business.",
+    "translation": "Nhân sự có chuyên môn là một nguồn lực quý giá cho doanh nghiệp đang phát triển của chúng tôi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-c8ff8b4f0f7e4683",
+    "word": "Resource",
+    "meaning": "Nguồn lực, tài nguyên, nguồn vốn",
+    "example": "Skilled staff are a valuable resource for our growing business.",
+    "translation": "Nhân sự có chuyên môn là một nguồn lực quý giá cho doanh nghiệp đang phát triển của chúng tôi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-727f69cf651361f9",
+    "word": "Retail",
+    "meaning": "Bán lẻ; thuộc bán lẻ",
+    "example": "The company sells its products through retail stores and online channels.",
+    "translation": "Công ty bán sản phẩm qua các cửa hàng bán lẻ và những kênh trực tuyến.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-f28771379cf3960d",
+    "word": "Routine",
+    "meaning": "Định kỳ, thường lệ; công việc thường lệ",
+    "example": "Routine checks help the maintenance team detect small problems early.",
+    "translation": "Việc kiểm tra định kỳ giúp nhóm bảo trì phát hiện sớm những vấn đề nhỏ.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-1b20c35be0ed6e97",
+    "word": "Scan",
+    "meaning": "Quét mã, quét dữ liệu (v); bản quét (n)",
+    "example": "Please scan the barcode before placing the box on the shelf.",
+    "translation": "Vui lòng quét mã vạch trước khi đặt hộp lên kệ.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-28191a2f01b33bc8",
+    "word": "Security deposit",
+    "meaning": "Tiền đặt cọc bảo đảm",
+    "example": "The landlord requested a security deposit before handing over the keys.",
+    "translation": "Chủ nhà yêu cầu một khoản đặt cọc bảo đảm trước khi bàn giao chìa khóa.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-91086bf260a09bd5",
+    "word": "Set a goal",
+    "meaning": "Đặt mục tiêu",
+    "example": "We should set a goal before planning the next sales campaign.",
+    "translation": "Chúng ta nên đặt mục tiêu trước khi lập kế hoạch cho chiến dịch bán hàng tiếp theo.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-2b6b1cbc4bb853d0",
+    "word": "Solve",
+    "meaning": "Giải quyết, tìm ra lời giải",
+    "example": "The engineers worked together to solve the recurring production problem.",
+    "translation": "Các kỹ sư cùng làm việc để giải quyết vấn đề sản xuất thường xuyên tái diễn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-0ccb51d356e3aed6",
+    "word": "Spare part",
+    "meaning": "Phụ tùng thay thế",
+    "example": "We keep a spare part for this pump in the warehouse.",
+    "translation": "Chúng tôi giữ một phụ tùng thay thế cho chiếc bơm này trong kho.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-8e9c21002758d7e2",
+    "word": "Storage",
+    "meaning": "Việc lưu trữ, kho chứa",
+    "example": "The new building provides additional storage for seasonal products.",
+    "translation": "Tòa nhà mới cung cấp thêm chỗ lưu trữ cho các sản phẩm theo mùa.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-076b93bf088a36e3",
+    "word": "Subject to",
+    "meaning": "Chịu sự chi phối của; phụ thuộc vào; tuân theo",
+    "example": "The delivery date is subject to the availability of materials.",
+    "translation": "Ngày giao hàng phụ thuộc vào tình trạng sẵn có của vật liệu.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-b2bc15d1fd641da7",
+    "word": "Supplier",
+    "meaning": "Nhà cung cấp",
+    "example": "Our supplier agreed to deliver smaller quantities more frequently.",
+    "translation": "Nhà cung cấp của chúng tôi đồng ý giao số lượng nhỏ hơn với tần suất thường xuyên hơn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-d046a13881da2855",
+    "word": "Sustainable",
+    "meaning": "Bền vững",
+    "example": "Reusable packaging is part of our plan for sustainable growth.",
+    "translation": "Bao bì tái sử dụng là một phần trong kế hoạch tăng trưởng bền vững của chúng tôi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-dca19c8435b1e8f9",
+    "word": "Timeline",
+    "meaning": "Tiến độ, mốc thời gian",
+    "example": "The timeline shows when each stage of the project should finish.",
+    "translation": "Tiến độ cho biết khi nào từng giai đoạn của dự án cần hoàn thành.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-a33e53ff31d64e0d",
+    "word": "Utility bill",
+    "meaning": "Hóa đơn điện, nước và dịch vụ tiện ích",
+    "example": "Please keep each utility bill for the monthly expense report.",
+    "translation": "Vui lòng giữ từng hóa đơn điện, nước và tiện ích cho báo cáo chi phí hằng tháng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-92e1d6247abece62",
+    "word": "Valid",
+    "meaning": "Hợp lệ, có giá trị",
+    "example": "This discount code is valid until the end of the month.",
+    "translation": "Mã giảm giá này có giá trị đến cuối tháng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-3210029a506a6dd2",
+    "word": "Valuable",
+    "meaning": "Có giá trị",
+    "example": "Customer feedback provides valuable information for future product improvements.",
+    "translation": "Phản hồi của khách hàng cung cấp thông tin có giá trị cho những cải tiến sản phẩm sau này.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-ede7a047ced84b21",
+    "word": "Vary",
+    "meaning": "Thay đổi",
+    "example": "Shipping charges vary depending on the size and weight of the package.",
+    "translation": "Phí vận chuyển thay đổi tùy theo kích thước và trọng lượng của kiện hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-6a35cf50c66f63ff",
+    "word": "Venue",
+    "meaning": "Địa điểm tổ chức",
+    "example": "The organizer selected a larger venue for this year's trade exhibition.",
+    "translation": "Người tổ chức chọn một địa điểm lớn hơn cho triển lãm thương mại năm nay.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-990eac7da885c754",
+    "word": "Venue",
+    "meaning": "Địa điểm tổ chức sự kiện hoặc hoạt động",
+    "example": "The organizer selected a larger venue for this year's trade exhibition.",
+    "translation": "Người tổ chức chọn một địa điểm lớn hơn cho triển lãm thương mại năm nay.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-8eb77f082aa48350",
+    "word": "Visible",
+    "meaning": "Có thể nhìn thấy, dễ nhận thấy",
+    "example": "The new signs make the emergency exits clearly visible.",
+    "translation": "Những biển báo mới giúp các lối thoát hiểm trở nên dễ nhìn thấy.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-0ec331722b441665",
+    "word": "Warehouse",
+    "meaning": "Kho hàng",
+    "example": "The warehouse is closed to visitors during loading operations.",
+    "translation": "Kho hàng không cho khách vào trong lúc bốc xếp hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-dd5872160577114b",
+    "word": "Witness",
+    "meaning": "Người chứng kiến",
+    "example": "A witness described the delivery truck involved in the accident.",
+    "translation": "Một người chứng kiến mô tả chiếc xe tải giao hàng liên quan đến vụ tai nạn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-c32d4606e7ee2462",
+    "word": "Adjustment",
+    "meaning": "Sự điều chỉnh",
+    "example": "A small adjustment to the machine reduced material waste.",
+    "translation": "Một điều chỉnh nhỏ ở máy đã giảm lượng vật liệu bị lãng phí.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-5481e97e4984d661",
+    "word": "Advertise",
+    "meaning": "Quảng cáo",
+    "example": "We advertise our services in local newspapers and online.",
+    "translation": "Chúng tôi quảng cáo dịch vụ trên báo địa phương và trực tuyến.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-46e8e5ec51d5bb3f",
+    "word": "Advertiser",
+    "meaning": "Nhà quảng cáo",
+    "example": "The advertiser requested a clearer image for the magazine campaign.",
+    "translation": "Nhà quảng cáo yêu cầu một hình ảnh rõ hơn cho chiến dịch trên tạp chí.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-bf2e3f7277af9870",
+    "word": "Aggressive",
+    "meaning": "Hung dữ",
+    "example": "An aggressive dog was blocking the entrance to the warehouse.",
+    "translation": "Một con chó hung dữ đang chặn lối vào nhà kho.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-adb8932b346ecca5",
+    "word": "Aggressive",
+    "meaning": "Quyết liệt, mạo hiểm",
+    "example": "Their aggressive pricing strategy helped them gain market share quickly.",
+    "translation": "Chiến lược định giá quyết liệt giúp họ nhanh chóng giành thêm thị phần.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-b1d1777513a25b6c",
+    "word": "Anticipate",
+    "meaning": "Dự đoán, lường trước",
+    "example": "We anticipate higher demand during the holiday shopping season.",
+    "translation": "Chúng tôi dự đoán nhu cầu sẽ cao hơn trong mùa mua sắm dịp lễ.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-265e7a44ddfbd95d",
+    "word": "Association",
+    "meaning": "Sự kết hợp",
+    "example": "The association of art with technology makes the exhibition distinctive.",
+    "translation": "Sự kết hợp nghệ thuật với công nghệ tạo nét đặc trưng cho triển lãm.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-06c81393d86389d0",
+    "word": "Assurance",
+    "meaning": "Sự cam kết, sự bảo đảm",
+    "example": "The manager gave us an assurance that the problem would be investigated.",
+    "translation": "Quản lý cam kết với chúng tôi rằng vấn đề sẽ được điều tra.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-8f1b26d23f36e230",
+    "word": "Attain",
+    "meaning": "Đạt được (mục đích)",
+    "example": "The team worked hard to attain its annual sales target.",
+    "translation": "Nhóm làm việc chăm chỉ để đạt mục tiêu doanh số hằng năm.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-df47de13fe2c3386",
+    "word": "Binding",
+    "meaning": "Ràng buộc",
+    "example": "The signed agreement creates binding obligations for both companies.",
+    "translation": "Thỏa thuận đã ký tạo ra những nghĩa vụ ràng buộc đối với cả hai công ty.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-1a19adb6088103ee",
+    "word": "Branding",
+    "meaning": "Hoạt động xây dựng thương hiệu",
+    "example": "Consistent colors and packaging are important elements of our branding.",
+    "translation": "Màu sắc và bao bì nhất quán là những yếu tố quan trọng trong hoạt động xây dựng thương hiệu của chúng tôi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-aa509c7951792670",
+    "word": "Capacity",
+    "meaning": "Dung lượng, sức chứa, năng lực",
+    "example": "The new warehouse has enough capacity for our growing inventory.",
+    "translation": "Nhà kho mới có đủ sức chứa cho lượng hàng tồn kho đang tăng của chúng tôi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-2046220ca7abf5aa",
+    "word": "Capacity",
+    "meaning": "Năng lực, công suất",
+    "example": "The new warehouse has enough capacity for our growing inventory.",
+    "translation": "Nhà kho mới có đủ sức chứa cho lượng hàng tồn kho đang tăng của chúng tôi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-476bac59e032de40",
+    "word": "Capacity",
+    "meaning": "Sức chứa, dung lượng",
+    "example": "The new warehouse has enough capacity for our growing inventory.",
+    "translation": "Nhà kho mới có đủ sức chứa cho lượng hàng tồn kho đang tăng của chúng tôi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-cee793d9bb609838",
+    "word": "Collaborate",
+    "meaning": "Cộng tác, phối hợp",
+    "example": "Our designers collaborate with engineers to improve product durability.",
+    "translation": "Các nhà thiết kế cộng tác với những kỹ sư để cải thiện độ bền của sản phẩm.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-3f273e06bf1d9b6c",
+    "word": "Commission",
+    "meaning": "Hoa hồng",
+    "example": "The agent earns a commission on every completed sale.",
+    "translation": "Người đại lý nhận hoa hồng cho mỗi giao dịch bán hàng hoàn tất.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-4dba41043533cf54",
+    "word": "Compliance",
+    "meaning": "Sự tuân thủ",
+    "example": "The inspection will check compliance with our internal safety procedures.",
+    "translation": "Đợt kiểm tra sẽ xem xét việc tuân thủ những quy trình an toàn nội bộ của chúng tôi.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-6dc39ee36d828896",
+    "word": "Conservative",
+    "meaning": "Thận trọng, bảo thủ",
+    "example": "We used a conservative estimate when preparing next year's budget.",
+    "translation": "Chúng tôi sử dụng một ước tính thận trọng khi lập ngân sách cho năm tới.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-873a9e6afc8c574e",
+    "word": "Discard",
+    "meaning": "Loại bỏ, vứt bỏ",
+    "example": "Discard any packaging that is wet or visibly damaged.",
+    "translation": "Loại bỏ mọi bao bì bị ướt hoặc hư hỏng rõ rệt.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-cf106ec1fbec9392",
+    "word": "Discarded",
+    "meaning": "Bị loại bỏ, bị vứt đi",
+    "example": "The discarded boxes will be collected for recycling tomorrow.",
+    "translation": "Những chiếc hộp bị loại bỏ sẽ được thu gom để tái chế vào ngày mai.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-163fcaf029c07351",
+    "word": "Dispose",
+    "meaning": "Loại bỏ, xử lý",
+    "example": "Please dispose of used batteries in the designated collection bin.",
+    "translation": "Vui lòng xử lý pin đã qua sử dụng bằng cách bỏ vào thùng thu gom được chỉ định.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-730c79506eec0936",
+    "word": "Dispose of",
+    "meaning": "Loại bỏ, xử lý",
+    "example": "Please dispose of used batteries in the designated collection bin.",
+    "translation": "Vui lòng xử lý pin đã qua sử dụng bằng cách bỏ vào thùng thu gom được chỉ định.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-cf402e68224de011",
+    "word": "Enterprise",
+    "meaning": "Doanh nghiệp; dự án hoặc hoạt động kinh doanh",
+    "example": "The family enterprise now supplies furniture to several hotels.",
+    "translation": "Doanh nghiệp gia đình hiện cung cấp đồ nội thất cho vài khách sạn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-3a1c4fc9b0f69907",
+    "word": "Entitlement",
+    "meaning": "Quyền được hưởng, quyền lợi",
+    "example": "The policy explains each employee's entitlement to paid leave.",
+    "translation": "Chính sách giải thích quyền được nghỉ phép có lương của mỗi nhân viên.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-f5c71342fa59406d",
+    "word": "Exclusion",
+    "meaning": "Điều khoản loại trừ",
+    "example": "Read the exclusion concerning accidental damage before choosing this warranty.",
+    "translation": "Đọc điều khoản loại trừ liên quan đến hư hỏng do tai nạn trước khi chọn gói bảo hành này.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-afc79ad99e38db3d",
+    "word": "Expiration",
+    "meaning": "Sự hết hạn",
+    "example": "Check the expiration date before renewing the service agreement.",
+    "translation": "Kiểm tra ngày hết hạn trước khi gia hạn thỏa thuận dịch vụ.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-8afcec669455cab2",
+    "word": "Fad",
+    "meaning": "Mốt nhất thời",
+    "example": "The buyer worried that the popular toy was only a passing fad.",
+    "translation": "Người mua hàng lo rằng món đồ chơi được ưa chuộng chỉ là một mốt nhất thời.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-00cf0dc0ef68e7d9",
+    "word": "Faulty",
+    "meaning": "Bị lỗi, có khuyết điểm",
+    "example": "The faulty switch must be replaced before the machine is used.",
+    "translation": "Công tắc bị lỗi phải được thay trước khi sử dụng máy.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-cac1fd766b286db9",
+    "word": "Faulty",
+    "meaning": "Lỗi, hỏng",
+    "example": "The faulty switch must be replaced before the machine is used.",
+    "translation": "Công tắc bị lỗi phải được thay trước khi sử dụng máy.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-85f240ea0b11714e",
+    "word": "Feasibility",
+    "meaning": "Tính khả thi",
+    "example": "We will study the feasibility of opening a second factory.",
+    "translation": "Chúng tôi sẽ nghiên cứu tính khả thi của việc mở một nhà máy thứ hai.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-6bb1ab6857c7f69e",
+    "word": "Feasible",
+    "meaning": "Khả thi",
+    "example": "The engineer confirmed that the proposed design was technically feasible.",
+    "translation": "Kỹ sư xác nhận rằng thiết kế được đề xuất là khả thi về mặt kỹ thuật.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-b81d60164c780098",
+    "word": "Forecasting",
+    "meaning": "Hoạt động dự báo",
+    "example": "Better forecasting helps retailers avoid ordering too much seasonal stock.",
+    "translation": "Hoạt động dự báo tốt hơn giúp nhà bán lẻ tránh đặt quá nhiều hàng theo mùa.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-c1d076e70f59de01",
+    "word": "Furnished",
+    "meaning": "Có sẵn đồ nội thất",
+    "example": "The furnished office includes desks, chairs, and a meeting table.",
+    "translation": "Văn phòng có sẵn nội thất bao gồm bàn làm việc, ghế và bàn họp.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-5e3ffa2e036dde16",
+    "word": "Geographical pricing",
+    "meaning": "Định vị theo vị trí địa lý",
+    "example": "Geographical pricing allows the company to charge different prices in different regions.",
+    "translation": "Định giá theo vị trí địa lý cho phép công ty áp dụng những mức giá khác nhau ở các khu vực khác nhau.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-44c38a52e0dd0f7e",
+    "word": "Indicator",
+    "meaning": "Dấu hiệu, chỉ số",
+    "example": "Repeat purchases are a useful indicator of customer satisfaction.",
+    "translation": "Những lần mua lại là một chỉ số hữu ích về mức độ hài lòng của khách hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-bca139fcfcd9136d",
+    "word": "Inspect",
+    "meaning": "Kiểm tra, thanh tra",
+    "example": "Please inspect the goods before accepting the delivery.",
+    "translation": "Vui lòng kiểm tra hàng hóa trước khi nhận hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-ee9118231bd4e23a",
+    "word": "Intellectual Property (IP)",
+    "meaning": "Tài sản trí tuệ (Bảo vệ phát minh)",
+    "example": "Our intellectual property (IP) includes the original designs for these products.",
+    "translation": "Tài sản trí tuệ của chúng tôi bao gồm những thiết kế gốc của các sản phẩm này.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-f3b3c94dbfa53ea5",
+    "word": "Iteration",
+    "meaning": "Lặp lại/Vòng lặp (Cải tiến sản phẩm)",
+    "example": "Each iteration of the design incorporates feedback from product testers.",
+    "translation": "Mỗi vòng cải tiến thiết kế đều tiếp thu phản hồi từ những người thử nghiệm sản phẩm.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-db7589042b29c38a",
+    "word": "Landlord",
+    "meaning": "Chủ nhà, bên cho thuê",
+    "example": "The landlord arranged for a plumber to repair the leaking pipe.",
+    "translation": "Chủ nhà thu xếp để một thợ sửa ống nước sửa đường ống bị rò rỉ.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-cd07e29eda3cac34",
+    "word": "Malfunction",
+    "meaning": "Sự cố, trục trặc; hoạt động sai",
+    "example": "A software malfunction prevented the machine from starting this morning.",
+    "translation": "Một trục trặc phần mềm khiến máy không khởi động được sáng nay.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-fb1de23d4eaf0e00",
+    "word": "Merger",
+    "meaning": "Sự sáp nhập, hợp nhất",
+    "example": "The merger brought the two regional suppliers under one management team.",
+    "translation": "Việc sáp nhập đưa hai nhà cung cấp trong khu vực về chung một đội ngũ quản lý.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-dbc454d49e4988c5",
+    "word": "Minimum Viable Product (MVP)",
+    "meaning": "Sản phẩm khả dụng tối thiểu",
+    "example": "We released a minimum viable product (MVP) to gather early customer feedback.",
+    "translation": "Chúng tôi ra mắt một sản phẩm khả dụng tối thiểu để thu thập phản hồi ban đầu của khách hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-69aa0d4b7d873031",
+    "word": "Modification",
+    "meaning": "Sự điều chỉnh, sửa đổi",
+    "example": "The modification makes the handle easier to grip.",
+    "translation": "Sự sửa đổi giúp tay cầm dễ nắm hơn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-cfeeb564266f57e5",
+    "word": "Modify",
+    "meaning": "Điều chỉnh, sửa đổi",
+    "example": "We can modify the design to fit your storage space.",
+    "translation": "Chúng tôi có thể điều chỉnh thiết kế cho phù hợp với không gian lưu trữ của bạn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-6844a8e392860232",
+    "word": "Negotiate",
+    "meaning": "Đàm phán",
+    "example": "The purchasing team will negotiate a lower price for larger orders.",
+    "translation": "Nhóm mua hàng sẽ đàm phán mức giá thấp hơn cho những đơn hàng lớn hơn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-1d7b129687d106e9",
+    "word": "Occupy",
+    "meaning": "Chiếm giữ; sử dụng, ở tại một địa điểm",
+    "example": "Our company will occupy the entire second floor of the building.",
+    "translation": "Công ty chúng tôi sẽ sử dụng toàn bộ tầng hai của tòa nhà.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-8033d024ac2e7b2d",
+    "word": "Prototype",
+    "meaning": "Sản phẩm mẫu, nguyên mẫu",
+    "example": "The prototype helped customers understand how the new device would work.",
+    "translation": "Sản phẩm mẫu giúp khách hàng hiểu thiết bị mới sẽ hoạt động như thế nào.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-975b10d13a3fd113",
+    "word": "Receipt",
+    "meaning": "Hóa đơn, biên lai",
+    "example": "Please keep your receipt as proof of purchase.",
+    "translation": "Vui lòng giữ biên lai làm bằng chứng mua hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-426f19bb3d380731",
+    "word": "Redundant",
+    "meaning": "Thừa, dư thừa, không cần thiết",
+    "example": "We removed redundant steps to simplify the approval process.",
+    "translation": "Chúng tôi loại bỏ những bước dư thừa để đơn giản hóa quy trình phê duyệt.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-3d6b171e51aa6fb6",
+    "word": "Renew",
+    "meaning": "Gia hạn",
+    "example": "Please renew the lease before the current agreement expires.",
+    "translation": "Vui lòng gia hạn hợp đồng thuê trước khi thỏa thuận hiện tại hết hạn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-cef4dcfc6d7ad5bf",
+    "word": "Renew",
+    "meaning": "Gia hạn, làm mới hợp đồng",
+    "example": "Please renew the lease before the current agreement expires.",
+    "translation": "Vui lòng gia hạn hợp đồng thuê trước khi thỏa thuận hiện tại hết hạn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-dd7938cf683146f9",
+    "word": "Renewal",
+    "meaning": "Gia hạn",
+    "example": "The renewal of our service contract is due next month.",
+    "translation": "Việc gia hạn hợp đồng dịch vụ của chúng tôi đến hạn vào tháng tới.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-b36a83e401d1d93f",
+    "word": "Renewal",
+    "meaning": "Sự gia hạn",
+    "example": "The renewal of our service contract is due next month.",
+    "translation": "Việc gia hạn hợp đồng dịch vụ của chúng tôi đến hạn vào tháng tới.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-bf70e8fa257abd4d",
+    "word": "Shortage",
+    "meaning": "Sự thiếu hụt, tình trạng thiếu hàng",
+    "example": "A shortage of materials has delayed several large orders.",
+    "translation": "Tình trạng thiếu vật liệu đã làm chậm một số đơn hàng lớn.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-1525534b61eedc68",
+    "word": "Specification",
+    "meaning": "Thông số kỹ thuật; bản mô tả yêu cầu",
+    "example": "The specification requires a waterproof cover and a reinforced handle.",
+    "translation": "Bản mô tả yêu cầu quy định phải có lớp phủ chống nước và tay cầm được gia cố.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-40d2ac64c499c58a",
+    "word": "Surplus",
+    "meaning": "Phần dư, lượng thừa (n); dư thừa (adj)",
+    "example": "The company donated its surplus office furniture to a local charity.",
+    "translation": "Công ty tặng số đồ nội thất văn phòng dư thừa cho một tổ chức từ thiện địa phương.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-a611aac85bc06c7a",
+    "word": "Systematic",
+    "meaning": "Có hệ thống, bài bản",
+    "example": "A systematic review of complaints revealed a common packaging problem.",
+    "translation": "Việc xem xét các khiếu nại một cách có hệ thống phát hiện một vấn đề bao bì phổ biến.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-2e4b29569d9448b9",
+    "word": "Tenant",
+    "meaning": "Người thuê nhà hoặc mặt bằng",
+    "example": "Each tenant has a key to the shared entrance.",
+    "translation": "Mỗi người thuê có một chìa khóa mở lối vào chung.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-94983ecfd020db1c",
+    "word": "Terminate",
+    "meaning": "Chấm dứt",
+    "example": "Either company may terminate the contract after giving written notice.",
+    "translation": "Một trong hai công ty có thể chấm dứt hợp đồng sau khi thông báo bằng văn bản.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-7b6ae3329396d732",
+    "word": "Terminate",
+    "meaning": "Chấm dứt hợp đồng",
+    "example": "Either company may terminate the contract after giving written notice.",
+    "translation": "Một trong hai công ty có thể chấm dứt hợp đồng sau khi thông báo bằng văn bản.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-e6535d0687430989",
+    "word": "Termination",
+    "meaning": "Sự chấm dứt hợp đồng",
+    "example": "The termination of the contract delayed the construction project.",
+    "translation": "Việc chấm dứt hợp đồng làm chậm dự án xây dựng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-1466554d87982c76",
+    "word": "Viable",
+    "meaning": "Có tính khả thi",
+    "example": "The survey will help us decide whether the business idea is viable.",
+    "translation": "Cuộc khảo sát sẽ giúp chúng tôi quyết định ý tưởng kinh doanh có khả thi hay không.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-085037585a86cd14",
+    "word": "Warranty",
+    "meaning": "việc bảo hành, giấy bảo hành",
+    "example": "Keep the warranty with your receipt in case the equipment needs repair.",
+    "translation": "Giữ giấy bảo hành cùng biên lai phòng khi thiết bị cần sửa chữa.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-d60a68f268e2b094",
+    "word": "Ascertain",
+    "meaning": "Xác minh, xác định chắc chắn",
+    "example": "We need to ascertain the cause of the fault before replacing any parts.",
+    "translation": "Chúng ta cần xác định chắc chắn nguyên nhân lỗi trước khi thay bất kỳ bộ phận nào.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-ce0066ca7f4ee56e",
+    "word": "Countable",
+    "meaning": "Có thể đếm được",
+    "example": "The warehouse records each countable item as a separate unit.",
+    "translation": "Nhà kho ghi nhận mỗi món hàng có thể đếm được là một đơn vị riêng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-4f3745427de0d0cd",
+    "word": "Disassemble",
+    "meaning": "Tháo rời",
+    "example": "Please disassemble the display stand before putting it into storage.",
+    "translation": "Vui lòng tháo rời giá trưng bày trước khi đưa vào kho.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-6c71bbb2e8c8fb4c",
+    "word": "Evict",
+    "meaning": "Buộc người thuê rời khỏi nhà hoặc mặt bằng",
+    "example": "The landlord asked the court for permission to evict the tenant.",
+    "translation": "Chủ nhà đề nghị tòa án cho phép buộc người thuê rời khỏi nhà.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-532093a5ad0e049d",
+    "word": "Fluctuate",
+    "meaning": "Dao động, biến động",
+    "example": "Fuel prices fluctuate, so transport costs are difficult to predict.",
+    "translation": "Giá nhiên liệu biến động nên chi phí vận chuyển khó dự đoán.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-9046f96a9eee538f",
+    "word": "Get out of (phr v)",
+    "meaning": "Thoát khỏi; tránh thực hiện nghĩa vụ",
+    "example": "The supplier tried to get out of its delivery obligations.",
+    "translation": "Nhà cung cấp tìm cách tránh thực hiện nghĩa vụ giao hàng của mình.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-2ba2691b854c0afa",
+    "word": "Income elasticity",
+    "meaning": "Co giãn (của cầu) theo thu nhập",
+    "example": "Our report estimates income elasticity for several categories of consumer goods.",
+    "translation": "Báo cáo của chúng tôi ước tính độ co giãn của cầu theo thu nhập đối với một số nhóm hàng tiêu dùng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-151b2d7c6f0e5388",
+    "word": "Lock into (phr v)",
+    "meaning": "Ràng buộc vào một thỏa thuận hoặc cam kết",
+    "example": "These terms could lock the company into a costly five-year agreement.",
+    "translation": "Những điều khoản này có thể ràng buộc công ty vào một thỏa thuận năm năm tốn kém.",
+    "batch": "business-codex",
+    "targetForm": "lock the company into"
+  },
+  {
+    "id": "topic-ca4866de30e21612",
+    "word": "Misrepresent",
+    "meaning": "Trình bày sai, mô tả sai sự thật",
+    "example": "The brochure must not misrepresent the product's performance or durability.",
+    "translation": "Tờ giới thiệu không được mô tả sai hiệu suất hoặc độ bền của sản phẩm.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-fcb0cd49854d1bc8",
+    "word": "Prototyping",
+    "meaning": "Tạo mẫu thử nghiệm",
+    "example": "Rapid prototyping lets the team test several designs before production.",
+    "translation": "Việc tạo mẫu thử nhanh giúp nhóm thử nghiệm vài thiết kế trước khi sản xuất.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-c6af4cfb015360e1",
+    "word": "Replenish",
+    "meaning": "Bổ sung, bổ sung lại lượng hàng",
+    "example": "We need to replenish our supply of protective gloves.",
+    "translation": "Chúng tôi cần bổ sung lượng găng tay bảo hộ dự trữ.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-a5c893f90be210c3",
+    "word": "Replenishment",
+    "meaning": "Việc bổ sung hàng hoặc vật tư",
+    "example": "Automatic replenishment helps the store maintain adequate stock levels.",
+    "translation": "Việc bổ sung hàng tự động giúp cửa hàng duy trì lượng hàng tồn kho đầy đủ.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-f67db32b38490d2f",
+    "word": "Restock",
+    "meaning": "Cung cấp lại hàng hóa",
+    "example": "Please restock the shelves before the store opens tomorrow.",
+    "translation": "Vui lòng bổ sung hàng lên kệ trước khi cửa hàng mở cửa vào ngày mai.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-ae9a9ce6466dd29c",
+    "word": "Scalability",
+    "meaning": "Khả năng mở rộng",
+    "example": "We tested the system's scalability by gradually increasing the number of orders.",
+    "translation": "Chúng tôi kiểm tra khả năng mở rộng của hệ thống bằng cách tăng dần số lượng đơn hàng.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-ac017b3564615a98",
+    "word": "Stockroom",
+    "meaning": "Phòng kho",
+    "example": "The extra chairs are stored in the stockroom behind reception.",
+    "translation": "Những chiếc ghế dự phòng được cất trong phòng kho phía sau quầy lễ tân.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-960681fa3ae21c87",
+    "word": "Stocktaking",
+    "meaning": "Việc kiểm kê hàng tồn kho",
+    "example": "The store will close early on Friday for annual stocktaking.",
+    "translation": "Cửa hàng sẽ đóng cửa sớm vào thứ Sáu để kiểm kê hàng tồn kho hằng năm.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-7f56712390eee8c1",
+    "word": "Tedium",
+    "meaning": "Sự buồn tẻ, sự nhàm chán",
+    "example": "Automation reduced the tedium of entering the same figures every day.",
+    "translation": "Tự động hóa làm giảm sự nhàm chán của việc nhập cùng những số liệu mỗi ngày.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-527458bf0450d1ee",
+    "word": "Unfurnished",
+    "meaning": "Không có sẵn đồ nội thất",
+    "example": "The unfurnished apartment gives tenants the freedom to choose their own furniture.",
+    "translation": "Căn hộ không có sẵn nội thất giúp người thuê tự do lựa chọn đồ đạc của mình.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "prep-535532284dca710f",
+    "word": "User Experience (UX)",
+    "meaning": "Trải nghiệm người dùng",
+    "example": "The redesigned checkout improved user experience (UX) by removing unnecessary steps.",
+    "translation": "Quy trình thanh toán được thiết kế lại cải thiện trải nghiệm người dùng bằng cách loại bỏ những bước không cần thiết.",
+    "batch": "business-codex"
+  },
+  {
+    "id": "topic-f87c2addc40df3ad",
+    "word": "Vacate",
+    "meaning": "Rời khỏi, bàn giao mặt bằng",
+    "example": "The tenant agreed to vacate the premises by the end of June.",
+    "translation": "Người thuê đồng ý rời khỏi và bàn giao mặt bằng trước cuối tháng Sáu.",
+    "batch": "business-codex"
+  }
+]

@@ -1,0 +1,2642 @@
+[
+  {
+    "id": "topic-f3ef7ec3380f0089",
+    "word": "Add-on",
+    "meaning": "Sản phẩm hoặc dịch vụ bổ sung",
+    "example": "The travel insurance is an optional add-on to your ticket.",
+    "translation": "Bảo hiểm du lịch là một dịch vụ bổ sung tùy chọn cho vé của bạn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-9075b7e2e69cd5be",
+    "word": "Cheap",
+    "meaning": "Rẻ, giá thấp",
+    "example": "This bag is cheap, but the leather version is expensive.",
+    "translation": "Chiếc túi này rẻ, nhưng phiên bản bằng da thì đắt.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6de50873a615f88c",
+    "word": "Checkout",
+    "meaning": "Quầy thanh toán; thủ tục thanh toán",
+    "example": "The customer left her shopping basket beside the checkout.",
+    "translation": "Khách hàng để giỏ mua sắm cạnh quầy thanh toán.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e5d786e1d8659784",
+    "word": "Compare",
+    "meaning": "So sánh, đối chiếu",
+    "example": "Compare the labels to find the exact size you need.",
+    "translation": "So sánh các nhãn để tìm đúng kích cỡ bạn cần.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c70a492a98c3bca2",
+    "word": "Condition",
+    "meaning": "Tình trạng",
+    "example": "The used bicycle is still in excellent condition.",
+    "translation": "Chiếc xe đạp đã qua sử dụng vẫn ở trong tình trạng rất tốt.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-a9b7840907270a18",
+    "word": "Condition",
+    "meaning": "Điều kiện; tình trạng",
+    "example": "The used bicycle is still in excellent condition.",
+    "translation": "Chiếc xe đạp đã qua sử dụng vẫn ở trong tình trạng rất tốt.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c6300f42f448b5df",
+    "word": "Customer",
+    "meaning": "Khách hàng, người mua hàng",
+    "example": "The customer left her shopping basket beside the checkout.",
+    "translation": "Khách hàng để giỏ mua sắm cạnh quầy thanh toán.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-a5b0f779defabd64",
+    "word": "Delivery",
+    "meaning": "Giao hàng",
+    "example": "Delivery is free for customers who spend over fifty dollars.",
+    "translation": "Giao hàng miễn phí cho khách mua trên năm mươi đô la.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-a49b5576a1163aa3",
+    "word": "Delivery",
+    "meaning": "Sự giao hàng",
+    "example": "Delivery is free for customers who spend over fifty dollars.",
+    "translation": "Giao hàng miễn phí cho khách mua trên năm mươi đô la.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-f36f38b4d067723f",
+    "word": "Delivery",
+    "meaning": "Sự giao hàng, việc giao đồ ăn",
+    "example": "Delivery is free for customers who spend over fifty dollars.",
+    "translation": "Giao hàng miễn phí cho khách mua trên năm mươi đô la.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-85753f1bd8cc9e33",
+    "word": "Delivery",
+    "meaning": "Việc giao hàng, sự vận chuyển",
+    "example": "Delivery is free for customers who spend over fifty dollars.",
+    "translation": "Giao hàng miễn phí cho khách mua trên năm mươi đô la.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-af841ea85c0fb8b5",
+    "word": "Demand",
+    "meaning": "Nhu cầu, sự yêu cầu (n); yêu cầu, đòi hỏi (v)",
+    "example": "Demand for warm coats rises sharply during the winter.",
+    "translation": "Nhu cầu áo khoác ấm tăng mạnh vào mùa đông.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c8fadf6265bcd61e",
+    "word": "Discount",
+    "meaning": "Khoản giảm giá (n); giảm giá (v)",
+    "example": "The store offers a discount on all display models.",
+    "translation": "Cửa hàng giảm giá cho tất cả các mẫu trưng bày.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-2dd18eda34540abc",
+    "word": "Discount",
+    "meaning": "Khoản giảm giá; giảm giá",
+    "example": "The store offers a discount on all display models.",
+    "translation": "Cửa hàng giảm giá cho tất cả các mẫu trưng bày.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c21c4870a517f4c2",
+    "word": "Exact",
+    "meaning": "Chính xác, cụ thể",
+    "example": "Compare the labels to find the exact size you need.",
+    "translation": "So sánh các nhãn để tìm đúng kích cỡ bạn cần.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-8e774f9640a98e6a",
+    "word": "Exchange",
+    "meaning": "Việc đổi hàng, trao đổi (n); đổi hàng, trao đổi (v)",
+    "example": "You can exchange the shirt for a different size.",
+    "translation": "Bạn có thể đổi chiếc áo lấy một cỡ khác.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e05de2e5d0120189",
+    "word": "Exchange",
+    "meaning": "Đổi, trao đổi",
+    "example": "You can exchange the shirt for a different size.",
+    "translation": "Bạn có thể đổi chiếc áo lấy một cỡ khác.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-af4d45a0da6fa406",
+    "word": "Expensive",
+    "meaning": "Đắt đỏ",
+    "example": "This bag is cheap, but the leather version is expensive.",
+    "translation": "Chiếc túi này rẻ, nhưng phiên bản bằng da thì đắt.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-9d7f8f2fc212bd68",
+    "word": "Fresh",
+    "meaning": "Tươi, mới",
+    "example": "The chef buys fresh ingredients at the market every morning.",
+    "translation": "Bếp trưởng mua nguyên liệu tươi ở chợ mỗi sáng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-841157cd33cc4f21",
+    "word": "Function",
+    "meaning": "Chức năng, nhiệm vụ (n); hoạt động, vận hành (v)",
+    "example": "The main function of this switch is to control the lights.",
+    "translation": "Chức năng chính của công tắc này là điều khiển đèn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-541141a65392d8a7",
+    "word": "Handle",
+    "meaning": "Xử lý, giải quyết",
+    "example": "Customer service will handle your request for a replacement.",
+    "translation": "Bộ phận chăm sóc khách hàng sẽ xử lý yêu cầu đổi sản phẩm của bạn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-96855075b767a09f",
+    "word": "Individual",
+    "meaning": "Cá nhân; riêng lẻ, thuộc về từng người",
+    "example": "Each individual item has its own identification number.",
+    "translation": "Mỗi món hàng riêng lẻ đều có mã nhận dạng riêng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-067b81b938bd461c",
+    "word": "Large",
+    "meaning": "Lớn, cỡ lớn",
+    "example": "Would you prefer a small, medium, or large coffee?",
+    "translation": "Bạn muốn một cốc cà phê cỡ nhỏ, vừa hay lớn?",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-689c24a56d64658e",
+    "word": "Order",
+    "meaning": "Đơn gọi món; gọi món, đặt hàng",
+    "example": "Please place an order online before the store closes.",
+    "translation": "Vui lòng đặt hàng trực tuyến trước khi cửa hàng đóng cửa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e16f1a42ff4a54cd",
+    "word": "Order",
+    "meaning": "Đơn đặt hàng, đơn hàng (n); đặt hàng (v)",
+    "example": "Please place an order online before the store closes.",
+    "translation": "Vui lòng đặt hàng trực tuyến trước khi cửa hàng đóng cửa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-aba885429617481d",
+    "word": "Parcel",
+    "meaning": "Bưu kiện, gói hàng (n); chia thành từng phần (v)",
+    "example": "A parcel containing the new uniforms arrived this morning.",
+    "translation": "Một bưu kiện chứa những bộ đồng phục mới đã đến sáng nay.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-fe3d2b6a19ed0f71",
+    "word": "Place an order",
+    "meaning": "Đặt món, đặt hàng",
+    "example": "Please place an order online before the store closes.",
+    "translation": "Vui lòng đặt hàng trực tuyến trước khi cửa hàng đóng cửa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-4008b344bc1a5bfe",
+    "word": "Process",
+    "meaning": "Quá trình; xử lý",
+    "example": "The store can process your payment in a few seconds.",
+    "translation": "Cửa hàng có thể xử lý khoản thanh toán của bạn trong vài giây.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-90c89ddb4e70a33d",
+    "word": "Profile",
+    "meaning": "Hồ sơ; bản mô tả khái quát",
+    "example": "Update the delivery details in your customer profile.",
+    "translation": "Cập nhật thông tin giao hàng trong hồ sơ khách hàng của bạn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "prep-4cdbf8b67a64bb4f",
+    "word": "Return",
+    "meaning": "Hoàn lại, trả lại",
+    "example": "Please return the unused item with its original receipt.",
+    "translation": "Vui lòng trả lại món hàng chưa sử dụng cùng biên lai gốc.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6f1e5fd5a82654d5",
+    "word": "Return",
+    "meaning": "Khoản sinh lời, tỷ suất lợi nhuận; lợi nhuận thu về",
+    "example": "The investment produced a higher return than we expected.",
+    "translation": "Khoản đầu tư mang lại lợi nhuận cao hơn chúng tôi dự kiến.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6034bf0aa9aa937a",
+    "word": "Sale",
+    "meaning": "Khuyến mãi, bán hàng",
+    "example": "The annual sale attracts hundreds of shoppers every weekend.",
+    "translation": "Đợt giảm giá hằng năm thu hút hàng trăm người mua sắm mỗi cuối tuần.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-8ce65d0ed0c5432e",
+    "word": "Sale",
+    "meaning": "Việc bán hàng; đợt giảm giá",
+    "example": "The annual sale attracts hundreds of shoppers every weekend.",
+    "translation": "Đợt giảm giá hằng năm thu hút hàng trăm người mua sắm mỗi cuối tuần.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-3be8e1ac290a7f3d",
+    "word": "Shop",
+    "meaning": "Cửa hàng",
+    "example": "A small book shop recently opened beside the grocery store.",
+    "translation": "Một cửa hàng sách nhỏ vừa mở bên cạnh cửa hàng tạp hóa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-15489cb5a71ca3b2",
+    "word": "Small",
+    "meaning": "Nhỏ, cỡ nhỏ",
+    "example": "Would you prefer a small, medium, or large coffee?",
+    "translation": "Bạn muốn một cốc cà phê cỡ nhỏ, vừa hay lớn?",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-67da5eba19825c1e",
+    "word": "Source",
+    "meaning": "Nguồn, nguồn cung (n); tìm nguồn, tìm nguồn cung cấp (v)",
+    "example": "The bakery uses a local farm as its main source of flour.",
+    "translation": "Tiệm bánh sử dụng một nông trại địa phương làm nguồn cung bột mì chính.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-df305e5d72dde6d3",
+    "word": "Special offer",
+    "meaning": "Ưu đãi đặc biệt",
+    "example": "This special offer includes free delivery and a travel bag.",
+    "translation": "Ưu đãi đặc biệt này bao gồm giao hàng miễn phí và một túi du lịch.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7208492ae50c9abd",
+    "word": "Stock",
+    "meaning": "Hàng hóa, kho hàng",
+    "example": "We have more stock in the warehouse, so this model is still in stock.",
+    "translation": "Chúng tôi còn hàng trong kho, nên mẫu này vẫn còn hàng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c58fe8d50ebed1b9",
+    "word": "Store",
+    "meaning": "Cửa hàng",
+    "example": "A small book shop recently opened beside the grocery store.",
+    "translation": "Một cửa hàng sách nhỏ vừa mở bên cạnh cửa hàng tạp hóa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-0f6a2478d8ca720e",
+    "word": "Total",
+    "meaning": "Tổng số, tổng cộng; toàn bộ",
+    "example": "The subtotal excludes tax, while the total includes all fees.",
+    "translation": "Tổng phụ chưa bao gồm thuế, còn tổng cộng bao gồm mọi khoản phí.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e9adc2986a881962",
+    "word": "Arm",
+    "meaning": "Cánh tay",
+    "example": "She wore a small patch on her upper arm.",
+    "translation": "Cô ấy dán một miếng dán nhỏ ở phần trên cánh tay.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-34d580822eed0aca",
+    "word": "Back",
+    "meaning": "Lưng",
+    "example": "The chair supports your back and has an adjustable neck cushion.",
+    "translation": "Chiếc ghế đỡ lưng và có đệm cổ điều chỉnh được.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-45f59474cd861621",
+    "word": "Ball",
+    "meaning": "Xương khớp ngón chân",
+    "example": "The dancer shifted her weight onto the ball of her foot.",
+    "translation": "Vũ công chuyển trọng lượng lên phần đệm phía trước lòng bàn chân.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-50328a35c37b8744",
+    "word": "Blood",
+    "meaning": "Máu",
+    "example": "The laboratory needs a small blood sample for the blood test.",
+    "translation": "Phòng xét nghiệm cần một mẫu máu nhỏ để làm xét nghiệm máu.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-9ec186da1aa952ed",
+    "word": "Fat",
+    "meaning": "Mỡ",
+    "example": "The diagram shows a layer of fat beneath the skin.",
+    "translation": "Sơ đồ cho thấy một lớp mỡ dưới da.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-987ac9a52e099ae6",
+    "word": "Hair",
+    "meaning": "Tóc",
+    "example": "She brushed her hair and changed the part to the left.",
+    "translation": "Cô ấy chải tóc và chuyển ngôi rẽ sang bên trái.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-957940764072ed73",
+    "word": "Hand",
+    "meaning": "Bàn tay",
+    "example": "He opened his hand and placed the coin on his palm.",
+    "translation": "Anh ấy mở bàn tay và đặt đồng xu lên lòng bàn tay.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-f71ba06962d830fe",
+    "word": "Joint",
+    "meaning": "Khớp",
+    "example": "The model shows how the bones meet at the knee joint.",
+    "translation": "Mô hình cho thấy cách các xương nối với nhau ở khớp gối.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-237ef8ce40e78218",
+    "word": "Mouth",
+    "meaning": "Miệng",
+    "example": "Open your mouth so the dentist can examine your tongue.",
+    "translation": "Hãy mở miệng để nha sĩ có thể kiểm tra lưỡi của bạn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e17eb0720aca8167",
+    "word": "Part",
+    "meaning": "Ngôi rẽ",
+    "example": "She brushed her hair and changed the part to the left.",
+    "translation": "Cô ấy chải tóc và chuyển ngôi rẽ sang bên trái.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c458775a9ad60431",
+    "word": "Remain",
+    "meaning": "Ở lại; tiếp tục duy trì trạng thái",
+    "example": "Please remain in the waiting area until your name is called.",
+    "translation": "Vui lòng ở lại khu vực chờ đến khi tên của bạn được gọi.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-28dc0081371fe1cc",
+    "word": "Responsibility",
+    "meaning": "Trách nhiệm; bổn phận; nghĩa vụ",
+    "example": "The supervisor will take responsibility for the error and be responsible for the correction.",
+    "translation": "Người giám sát sẽ nhận trách nhiệm về sai sót và chịu trách nhiệm sửa chữa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-a081840fd5244a1b",
+    "word": "Result",
+    "meaning": "Kết quả; kết quả xét nghiệm",
+    "example": "The receptionist said that my test result was ready.",
+    "translation": "Nhân viên lễ tân nói rằng kết quả xét nghiệm của tôi đã có.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-89b77902e74432f0",
+    "word": "Save",
+    "meaning": "Cứu sống; cứu nguy; bảo toàn",
+    "example": "The rescue team worked through the night to save the stranded hikers.",
+    "translation": "Đội cứu hộ làm việc suốt đêm để cứu những người đi bộ đường dài bị mắc kẹt.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6f7385606a968f96",
+    "word": "Skin",
+    "meaning": "Da",
+    "example": "The actor wore makeup that matched her skin tone.",
+    "translation": "Diễn viên trang điểm bằng màu phù hợp với màu da của cô ấy.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7b17d0a94c548085",
+    "word": "Statement",
+    "meaning": "Bản kê; bản tường trình; lời tuyên bố",
+    "example": "The witness gave a written statement about the accident.",
+    "translation": "Nhân chứng cung cấp một bản tường trình bằng văn bản về vụ tai nạn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-13e346ff0bf2e527",
+    "word": "Statement",
+    "meaning": "Bản tường trình; lời khai; bản kê",
+    "example": "The witness gave a written statement about the accident.",
+    "translation": "Nhân chứng cung cấp một bản tường trình bằng văn bản về vụ tai nạn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-321f96701faad31d",
+    "word": "Treatment",
+    "meaning": "Sự điều trị; phương pháp điều trị",
+    "example": "The doctor explained the treatment before asking for consent.",
+    "translation": "Bác sĩ giải thích phương pháp điều trị trước khi xin sự đồng ý.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c6df1b47692dcae3",
+    "word": "Affordable",
+    "meaning": "Có giá cả phải chăng",
+    "example": "The new café serves affordable meals at reasonable prices.",
+    "translation": "Quán cà phê mới phục vụ những bữa ăn vừa túi tiền với giá hợp lý.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-1e08b992c57d2bc7",
+    "word": "Affordable",
+    "meaning": "Có khả năng chi trả, giá cả phải chăng",
+    "example": "The new café serves affordable meals at reasonable prices.",
+    "translation": "Quán cà phê mới phục vụ những bữa ăn vừa túi tiền với giá hợp lý.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-331f380096878fef",
+    "word": "Availability",
+    "meaning": "Tình trạng sẵn có, khả năng cung ứng",
+    "example": "Room availability changes quickly during the holiday season.",
+    "translation": "Tình trạng phòng trống thay đổi nhanh trong mùa nghỉ lễ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7a6e654d6d30e96c",
+    "word": "Bar code",
+    "meaning": "Mã vạch",
+    "example": "The cashier scanned the bar code printed beneath the price tag.",
+    "translation": "Thu ngân quét mã vạch được in bên dưới mác giá.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-8e3ff56f9fba6f6f",
+    "word": "Be responsible for",
+    "meaning": "Chịu trách nhiệm về",
+    "example": "The supervisor will take responsibility for the error and be responsible for the correction.",
+    "translation": "Người giám sát sẽ nhận trách nhiệm về sai sót và chịu trách nhiệm sửa chữa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7fbb2b45ec6d4571",
+    "word": "Bulk",
+    "meaning": "Số lượng lớn (n); số lượng lớn, bán theo lô (adj)",
+    "example": "The restaurant buys rice in bulk to reduce costs.",
+    "translation": "Nhà hàng mua gạo với số lượng lớn để giảm chi phí.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-bc9849773a644a98",
+    "word": "Burden",
+    "meaning": "Gánh nặng; tạo gánh nặng",
+    "example": "Unexpected delivery fees can become a burden for small businesses.",
+    "translation": "Phí giao hàng phát sinh có thể trở thành gánh nặng cho các doanh nghiệp nhỏ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-de18cf588b833f9b",
+    "word": "Cancel an order",
+    "meaning": "Hủy đơn hàng",
+    "example": "You can cancel an order before the parcel is dispatched.",
+    "translation": "Bạn có thể hủy đơn hàng trước khi bưu kiện được gửi đi.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-3396e43e36a8e14f",
+    "word": "Catalog",
+    "meaning": "Danh mục, danh mục sản phẩm (n); lập danh mục (v)",
+    "example": "The new catalog includes photographs of every available model.",
+    "translation": "Danh mục sản phẩm mới bao gồm ảnh của mọi mẫu hiện có.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-5c8341c9e3e1d322",
+    "word": "Check out",
+    "meaning": "Làm thủ tục trả phòng",
+    "example": "We need to check out of the hotel before noon.",
+    "translation": "Chúng tôi cần làm thủ tục trả phòng khách sạn trước buổi trưa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6e1a27092c040e41",
+    "word": "Commonly",
+    "meaning": "Thông thường, phổ biến",
+    "example": "This material is commonly used to make reusable shopping bags.",
+    "translation": "Vật liệu này thường được sử dụng để làm túi mua sắm có thể tái sử dụng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-0bc3ebae00f33691",
+    "word": "Confirm an order",
+    "meaning": "Xác nhận đơn hàng",
+    "example": "The supplier will confirm an order after checking stock levels.",
+    "translation": "Nhà cung cấp sẽ xác nhận đơn hàng sau khi kiểm tra lượng hàng tồn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-2ff612779e435adf",
+    "word": "Consistent",
+    "meaning": "Nhất quán, ổn định, đều đặn",
+    "example": "Consistent service helps improve customer satisfaction over time.",
+    "translation": "Dịch vụ ổn định giúp nâng cao sự hài lòng của khách hàng theo thời gian.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-06de280ce5e82a0d",
+    "word": "Convenient",
+    "meaning": "Thuận tiện",
+    "example": "Online shopping is convenient for people who work late.",
+    "translation": "Mua sắm trực tuyến thuận tiện cho những người làm việc muộn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e03485da94318744",
+    "word": "Customer service",
+    "meaning": "Dịch vụ chăm sóc khách hàng",
+    "example": "Customer service will handle your request for a replacement.",
+    "translation": "Bộ phận chăm sóc khách hàng sẽ xử lý yêu cầu đổi sản phẩm của bạn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-5c7323417691c142",
+    "word": "Daily special",
+    "meaning": "Món đặc biệt trong ngày",
+    "example": "Today's daily special is grilled fish with seasonal vegetables.",
+    "translation": "Món đặc biệt trong ngày hôm nay là cá nướng với rau theo mùa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6be9a8de40264bfa",
+    "word": "Deliver",
+    "meaning": "Giao hàng, chuyển giao",
+    "example": "We cannot deliver the parcel without a complete delivery address.",
+    "translation": "Chúng tôi không thể giao bưu kiện nếu không có địa chỉ giao hàng đầy đủ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-4862527799e3bfec",
+    "word": "Delivery address",
+    "meaning": "Địa chỉ giao hàng",
+    "example": "We cannot deliver the parcel without a complete delivery address.",
+    "translation": "Chúng tôi không thể giao bưu kiện nếu không có địa chỉ giao hàng đầy đủ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7f30372a27b47bb0",
+    "word": "Delivery fee",
+    "meaning": "Phí giao hàng",
+    "example": "The delivery service charges a small delivery fee for distant addresses.",
+    "translation": "Dịch vụ giao hàng thu một khoản phí nhỏ đối với những địa chỉ xa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e651cdbf3cacbaff",
+    "word": "Delivery service",
+    "meaning": "Dịch vụ giao hàng",
+    "example": "The delivery service charges a small delivery fee for distant addresses.",
+    "translation": "Dịch vụ giao hàng thu một khoản phí nhỏ đối với những địa chỉ xa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-a861d5ddd19ae6b7",
+    "word": "Delivery time",
+    "meaning": "Thời gian giao hàng",
+    "example": "The estimated arrival time is shown beside the expected delivery time.",
+    "translation": "Thời gian đến dự kiến được hiển thị cạnh thời gian giao hàng dự kiến.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-b5cf577e2a973f64",
+    "word": "Durable",
+    "meaning": "Bền, có độ bền cao",
+    "example": "We need durable chairs that can withstand daily use.",
+    "translation": "Chúng tôi cần những chiếc ghế bền có thể chịu được việc sử dụng hằng ngày.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7ed140fad73811bb",
+    "word": "Essentially",
+    "meaning": "Về cơ bản, cốt yếu",
+    "example": "The two plans are essentially the same, except for delivery options.",
+    "translation": "Về cơ bản, hai gói giống nhau, ngoại trừ các lựa chọn giao hàng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-49d53a81e4193871",
+    "word": "Estimated arrival time",
+    "meaning": "Thời gian đến dự kiến",
+    "example": "The estimated arrival time is shown beside the expected delivery time.",
+    "translation": "Thời gian đến dự kiến được hiển thị cạnh thời gian giao hàng dự kiến.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-5031d8e8cd9762a5",
+    "word": "Fall to",
+    "meaning": "Thuộc về trách nhiệm của ai; rơi vào tay ai",
+    "example": "The final decision will fall to the department manager.",
+    "translation": "Quyết định cuối cùng sẽ thuộc trách nhiệm của trưởng phòng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-07a5fb4e68842442",
+    "word": "In stock",
+    "meaning": "Còn hàng",
+    "example": "We have more stock in the warehouse, so this model is still in stock.",
+    "translation": "Chúng tôi còn hàng trong kho, nên mẫu này vẫn còn hàng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-8f7c03ee4474a005",
+    "word": "Item",
+    "meaning": "Món hàng, mặt hàng, vật phẩm",
+    "example": "One item was missing when I opened the package.",
+    "translation": "Một món hàng bị thiếu khi tôi mở gói hàng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-ceb807e16f54cfe8",
+    "word": "Lunch",
+    "meaning": "Bữa trưa",
+    "example": "Let's order lunch before the restaurant becomes too busy.",
+    "translation": "Hãy đặt bữa trưa trước khi nhà hàng trở nên quá đông.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-ec94e83d3b314958",
+    "word": "Main course",
+    "meaning": "Món chính",
+    "example": "We ordered chicken as the main course and rice as a side dish.",
+    "translation": "Chúng tôi gọi gà làm món chính và cơm làm món ăn kèm.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-577257d71c54fda0",
+    "word": "Meal deal",
+    "meaning": "Suất ăn theo gói ưu đãi",
+    "example": "The meal deal includes a combo meal and a free dessert.",
+    "translation": "Gói ưu đãi bao gồm một suất ăn kết hợp và một món tráng miệng miễn phí.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-897607572d223f58",
+    "word": "Medium",
+    "meaning": "Vừa, cỡ trung bình",
+    "example": "Would you prefer a small, medium, or large coffee?",
+    "translation": "Bạn muốn một cốc cà phê cỡ nhỏ, vừa hay lớn?",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-2f4e660be27b8e80",
+    "word": "Menu",
+    "meaning": "Thực đơn",
+    "example": "The restaurant has added several vegetarian dishes to its menu.",
+    "translation": "Nhà hàng đã bổ sung vài món chay vào thực đơn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-19edc897b193b7ef",
+    "word": "Merchandise",
+    "meaning": "Hàng hóa (n); quảng bá hoặc kinh doanh hàng hóa (v)",
+    "example": "The shop displays its new merchandise near the entrance.",
+    "translation": "Cửa hàng trưng bày hàng hóa mới gần lối vào.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-867a76b9fcba12a6",
+    "word": "Merchandise",
+    "meaning": "Hàng hóa; quảng bá, trưng bày hàng hóa",
+    "example": "The shop displays its new merchandise near the entrance.",
+    "translation": "Cửa hàng trưng bày hàng hóa mới gần lối vào.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-3389857d894732f6",
+    "word": "Order confirmation",
+    "meaning": "Xác nhận đơn hàng",
+    "example": "Your order confirmation contains the items and estimated shipping date.",
+    "translation": "Xác nhận đơn hàng của bạn ghi các món hàng và ngày gửi dự kiến.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-77e8140c8f2d3ea1",
+    "word": "Order lunch",
+    "meaning": "Gọi hoặc đặt bữa trưa",
+    "example": "Let's order lunch before the restaurant becomes too busy.",
+    "translation": "Hãy đặt bữa trưa trước khi nhà hàng trở nên quá đông.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6345544e91e40b29",
+    "word": "Out of stock",
+    "meaning": "Hết hàng",
+    "example": "This out of stock item will remain out of stock until Friday.",
+    "translation": "Mặt hàng đã hết này sẽ tiếp tục hết hàng cho đến thứ Sáu.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-862620b4eab8eddc",
+    "word": "Out of stock item",
+    "meaning": "Mặt hàng đã hết",
+    "example": "This out of stock item will remain out of stock until Friday.",
+    "translation": "Mặt hàng đã hết này sẽ tiếp tục hết hàng cho đến thứ Sáu.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-bb7ebd54a30205e9",
+    "word": "Pay in advance",
+    "meaning": "Thanh toán trước",
+    "example": "Customers must pay in advance for specially made furniture.",
+    "translation": "Khách hàng phải thanh toán trước đối với đồ nội thất làm theo yêu cầu.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-263f8999ee504435",
+    "word": "Portion",
+    "meaning": "Khẩu phần",
+    "example": "The children's menu offers a smaller portion of pasta.",
+    "translation": "Thực đơn dành cho trẻ em có một khẩu phần mì Ý nhỏ hơn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-dd3ce9e2364351fe",
+    "word": "Price tag",
+    "meaning": "Mác giá",
+    "example": "The cashier scanned the bar code printed beneath the price tag.",
+    "translation": "Thu ngân quét mã vạch được in bên dưới mác giá.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c5af8a00661b676f",
+    "word": "Purchase",
+    "meaning": "Mua (v); việc mua hàng (n)",
+    "example": "We plan to purchase new shelves for the office library.",
+    "translation": "Chúng tôi dự định mua những kệ mới cho thư viện văn phòng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-d1886eb2824cf050",
+    "word": "Purchase",
+    "meaning": "Mua sắm",
+    "example": "We plan to purchase new shelves for the office library.",
+    "translation": "Chúng tôi dự định mua những kệ mới cho thư viện văn phòng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-11ef0b662d2872b2",
+    "word": "Purchase",
+    "meaning": "Mua; việc mua hàng",
+    "example": "We plan to purchase new shelves for the office library.",
+    "translation": "Chúng tôi dự định mua những kệ mới cho thư viện văn phòng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-bb72a31ebc0de9e1",
+    "word": "Purchase",
+    "meaning": "Việc mua hàng (n); mua (v)",
+    "example": "We plan to purchase new shelves for the office library.",
+    "translation": "Chúng tôi dự định mua những kệ mới cho thư viện văn phòng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-b32253fc4e463720",
+    "word": "Purchase order",
+    "meaning": "Đơn đặt hàng",
+    "example": "Send a purchase order before the supplier prepares the shipment.",
+    "translation": "Gửi đơn đặt hàng trước khi nhà cung cấp chuẩn bị lô hàng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-a7c185559e3ed799",
+    "word": "Raw",
+    "meaning": "Sống, chưa nấu chín; thô",
+    "example": "The recipe uses raw vegetables and a light lemon dressing.",
+    "translation": "Công thức nấu ăn sử dụng rau sống và nước xốt chanh thanh nhẹ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-22eafffbf798cc2e",
+    "word": "Reasonable",
+    "meaning": "Hợp lý, phải chăng",
+    "example": "The new café serves affordable meals at reasonable prices.",
+    "translation": "Quán cà phê mới phục vụ những bữa ăn vừa túi tiền với giá hợp lý.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-21fa9c80e84f16e1",
+    "word": "Recipe",
+    "meaning": "Công thức nấu ăn",
+    "example": "The recipe uses raw vegetables and a light lemon dressing.",
+    "translation": "Công thức nấu ăn sử dụng rau sống và nước xốt chanh thanh nhẹ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-bfbfc2002be761e1",
+    "word": "Refund",
+    "meaning": "Khoản hoàn tiền (n); hoàn tiền (v)",
+    "example": "The store issued a refund after receiving the returned shoes.",
+    "translation": "Cửa hàng hoàn tiền sau khi nhận lại đôi giày được trả.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c0059365acbcd304",
+    "word": "Refund",
+    "meaning": "Khoản hoàn tiền; hoàn tiền",
+    "example": "The store issued a refund after receiving the returned shoes.",
+    "translation": "Cửa hàng hoàn tiền sau khi nhận lại đôi giày được trả.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-9f2f1f1238c7fb08",
+    "word": "Refund",
+    "meaning": "Khoản tiền hoàn lại (n); hoàn tiền (v)",
+    "example": "The store issued a refund after receiving the returned shoes.",
+    "translation": "Cửa hàng hoàn tiền sau khi nhận lại đôi giày được trả.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-a8bc8766a2e5ef41",
+    "word": "Refund",
+    "meaning": "Sự hoàn lại tiền",
+    "example": "The store issued a refund after receiving the returned shoes.",
+    "translation": "Cửa hàng hoàn tiền sau khi nhận lại đôi giày được trả.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "prep-363d77b6be7df854",
+    "word": "Refund",
+    "meaning": "Đền bù",
+    "example": "The retailer agreed to refund the full purchase price.",
+    "translation": "Nhà bán lẻ đồng ý hoàn lại toàn bộ số tiền mua hàng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-3157dd948271bbb0",
+    "word": "Replacement",
+    "meaning": "Sự thay thế; vật hoặc người thay thế",
+    "example": "We need a replacement; can you suggest a suitable substitute?",
+    "translation": "Chúng tôi cần một sản phẩm thay thế; bạn có thể gợi ý một lựa chọn phù hợp không?",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-1173ef6ed7ff1b4a",
+    "word": "Retail",
+    "meaning": "Bán lẻ (n, adj); bán lẻ hàng hóa (v)",
+    "example": "The retailer sells kitchen equipment at retail prices.",
+    "translation": "Nhà bán lẻ bán thiết bị nhà bếp theo giá bán lẻ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-4884c4f476d44f04",
+    "word": "Satisfaction",
+    "meaning": "Sự hài lòng",
+    "example": "Consistent service helps improve customer satisfaction over time.",
+    "translation": "Dịch vụ ổn định giúp nâng cao sự hài lòng của khách hàng theo thời gian.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-0bd5fed1df31b6f6",
+    "word": "Service charge",
+    "meaning": "Phí dịch vụ",
+    "example": "The bill includes a service charge for the large group.",
+    "translation": "Hóa đơn bao gồm phí dịch vụ dành cho nhóm đông người.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-09cd8a5e93e3fa64",
+    "word": "Settle",
+    "meaning": "Thanh toán; giải quyết, dàn xếp",
+    "example": "We can settle the bill at the counter after lunch.",
+    "translation": "Chúng ta có thể thanh toán hóa đơn ở quầy sau bữa trưa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-23a3b3971598b6b0",
+    "word": "Settle the bill",
+    "meaning": "Thanh toán hóa đơn",
+    "example": "We can settle the bill at the counter after lunch.",
+    "translation": "Chúng ta có thể thanh toán hóa đơn ở quầy sau bữa trưa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-8dfbc32ac70e3586",
+    "word": "Shop assistant",
+    "meaning": "Nhân viên bán hàng tại cửa hàng",
+    "example": "A shop assistant showed us a map of the shopping mall.",
+    "translation": "Một nhân viên bán hàng đưa chúng tôi xem bản đồ trung tâm mua sắm.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-2f14e3948ab644cf",
+    "word": "Shopping mall",
+    "meaning": "Trung tâm mua sắm",
+    "example": "A shop assistant showed us a map of the shopping mall.",
+    "translation": "Một nhân viên bán hàng đưa chúng tôi xem bản đồ trung tâm mua sắm.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-55b6b92880c5a809",
+    "word": "Side dish",
+    "meaning": "Món ăn kèm",
+    "example": "We ordered chicken as the main course and rice as a side dish.",
+    "translation": "Chúng tôi gọi gà làm món chính và cơm làm món ăn kèm.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-f255a531b4768ff9",
+    "word": "Smooth",
+    "meaning": "Suôn sẻ, trơn tru, thuận lợi",
+    "example": "Prompt replies help ensure a smooth ordering process.",
+    "translation": "Những câu trả lời kịp thời giúp quá trình đặt hàng diễn ra suôn sẻ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-f7b90e705e069bc0",
+    "word": "Sold out",
+    "meaning": "Đã bán hết",
+    "example": "All tickets were sold out within an hour of release.",
+    "translation": "Tất cả vé đã bán hết trong vòng một giờ sau khi mở bán.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-afdfc312e8219643",
+    "word": "Special request",
+    "meaning": "Yêu cầu đặc biệt",
+    "example": "Please mention any dietary requirement as a special request when booking.",
+    "translation": "Vui lòng ghi mọi yêu cầu về chế độ ăn uống vào mục yêu cầu đặc biệt khi đặt chỗ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-33f8782171b6cc6a",
+    "word": "Strictly",
+    "meaning": "Nghiêm ngặt, nghiêm khắc",
+    "example": "The restaurant strictly prohibits smoking inside the dining area.",
+    "translation": "Nhà hàng nghiêm cấm hút thuốc bên trong khu vực ăn uống.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-2afaae7f28ecf018",
+    "word": "Substitute",
+    "meaning": "Sản phẩm thay thế; thay thế",
+    "example": "We need a replacement; can you suggest a suitable substitute?",
+    "translation": "Chúng tôi cần một sản phẩm thay thế; bạn có thể gợi ý một lựa chọn phù hợp không?",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-707c44b6f9a1b8b4",
+    "word": "Take responsibility for",
+    "meaning": "Chịu trách nhiệm về",
+    "example": "The supervisor will take responsibility for the error and be responsible for the correction.",
+    "translation": "Người giám sát sẽ nhận trách nhiệm về sai sót và chịu trách nhiệm sửa chữa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-755ed8a4aa204c87",
+    "word": "Tracking number",
+    "meaning": "Mã theo dõi đơn hàng",
+    "example": "Use the tracking number to check the location of your parcel.",
+    "translation": "Dùng mã theo dõi đơn hàng để kiểm tra vị trí bưu kiện.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-79c8c2224ec1df35",
+    "word": "A big mouth",
+    "meaning": "lắm chuyện, nhiều chuyện",
+    "example": "Don't tell him the surprise; he has a big mouth.",
+    "translation": "Đừng kể cho anh ấy về điều bất ngờ; anh ấy rất hay lộ chuyện.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-91d505ac239f15af",
+    "word": "A long face",
+    "meaning": "sự thất vọng, không hài lòng",
+    "example": "She arrived with a long face after her application was rejected.",
+    "translation": "Cô ấy đến với vẻ mặt thất vọng sau khi đơn bị từ chối.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-f6a1d4f2b6573729",
+    "word": "A pain in the neck",
+    "meaning": "Ai đó hoặc việc gì đó gây khó chịu",
+    "example": "Repeatedly entering the same details is a pain in the neck.",
+    "translation": "Phải nhập đi nhập lại cùng một thông tin thật phiền phức.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-831fdcaadf0b98ac",
+    "word": "Admission",
+    "meaning": "Việc nhập viện; sự tiếp nhận bệnh nhân",
+    "example": "The receptionist completed the admission paperwork before showing us the room.",
+    "translation": "Nhân viên lễ tân hoàn tất giấy tờ nhập viện trước khi chỉ phòng cho chúng tôi.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-188e687afcff70a0",
+    "word": "Admit",
+    "meaning": "Cho vào; tiếp nhận",
+    "example": "The hospital can admit the patient after the assessment.",
+    "translation": "Bệnh viện có thể tiếp nhận bệnh nhân sau khi đánh giá.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c73376b439741b9a",
+    "word": "Admit",
+    "meaning": "Tiếp nhận bệnh nhân vào viện; cho phép vào",
+    "example": "The hospital can admit the patient after the assessment.",
+    "translation": "Bệnh viện có thể tiếp nhận bệnh nhân sau khi đánh giá.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-85abfb607e17934c",
+    "word": "Beard",
+    "meaning": "Râu",
+    "example": "The actor grew a beard and a mustache for the role.",
+    "translation": "Diễn viên để râu và ria mép cho vai diễn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-2db578a0c952fbde",
+    "word": "Big toe",
+    "meaning": "Ngón cái",
+    "example": "The shoe pressed against my big toe and little toe.",
+    "translation": "Chiếc giày ép vào ngón chân cái và ngón chân út của tôi.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6f515c64314f7281",
+    "word": "Blood test",
+    "meaning": "Xét nghiệm máu",
+    "example": "The laboratory needs a small blood sample for the blood test.",
+    "translation": "Phòng xét nghiệm cần một mẫu máu nhỏ để làm xét nghiệm máu.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-8a3ae2f1bf37db79",
+    "word": "Blow your nose",
+    "meaning": "Hỉ mũi",
+    "example": "Please blow your nose into a tissue before the photograph.",
+    "translation": "Vui lòng hỉ mũi vào khăn giấy trước khi chụp ảnh.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-3a4d90ffadc5180f",
+    "word": "Brand name",
+    "meaning": "Tên thương hiệu",
+    "example": "The same product is sold under a different brand name overseas.",
+    "translation": "Cùng một sản phẩm được bán dưới tên thương hiệu khác ở nước ngoài.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-3349ec979e43ad73",
+    "word": "Breathe",
+    "meaning": "Thở",
+    "example": "The singer paused to breathe before beginning the next verse.",
+    "translation": "Ca sĩ dừng lại để thở trước khi bắt đầu đoạn hát tiếp theo.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-5e60f5dddf5b1f06",
+    "word": "By heart",
+    "meaning": "học thuộc lòng",
+    "example": "The receptionist knows every emergency extension by heart.",
+    "translation": "Nhân viên lễ tân thuộc lòng mọi số máy lẻ khẩn cấp.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-782c420d0ffd6f19",
+    "word": "Chest",
+    "meaning": "Ngực",
+    "example": "The diagram labels the breastbone in the center of the chest.",
+    "translation": "Sơ đồ ghi tên xương ức ở giữa ngực.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7790409ad6466a20",
+    "word": "Chin",
+    "meaning": "Cằm",
+    "example": "The makeup artist brushed powder across her cheek and chin.",
+    "translation": "Chuyên viên trang điểm phủ phấn lên má và cằm của cô ấy.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-9d9e134cdbd662a3",
+    "word": "Clear your throat",
+    "meaning": "Hắng giọng, tằng hắng",
+    "example": "You can clear your throat before speaking into the microphone.",
+    "translation": "Bạn có thể hắng giọng trước khi nói vào micro.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-d26c21c068b62f01",
+    "word": "Clinic",
+    "meaning": "Phòng khám; cơ sở khám chữa bệnh",
+    "example": "The clinic will move to a larger building next month.",
+    "translation": "Phòng khám sẽ chuyển đến một tòa nhà lớn hơn vào tháng tới.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7c19250337fc6636",
+    "word": "Cost an arm and a leg",
+    "meaning": "vô cùng đắt đỏ",
+    "example": "Those custom-made shoes could cost an arm and a leg.",
+    "translation": "Đôi giày làm theo yêu cầu đó có thể đắt khủng khiếp.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-83a929dd120ac41b",
+    "word": "Cream",
+    "meaning": "Kem bôi thuốc",
+    "example": "The pharmacist showed the customer a cream and an ointment.",
+    "translation": "Dược sĩ cho khách hàng xem một loại kem bôi và một loại thuốc mỡ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-ffb9de7caf87eadc",
+    "word": "Diagnosis",
+    "meaning": "Sự chẩn đoán; kết quả chẩn đoán",
+    "example": "The specialist explained the diagnosis in clear, simple language.",
+    "translation": "Bác sĩ chuyên khoa giải thích kết quả chẩn đoán bằng ngôn ngữ rõ ràng, dễ hiểu.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-0117284ae98dc766",
+    "word": "Dose",
+    "meaning": "Liều thuốc",
+    "example": "The nurse checked the prescribed dosage before preparing each dose.",
+    "translation": "Điều dưỡng kiểm tra liều lượng đã kê trước khi chuẩn bị từng liều thuốc.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-25c5988294b7fe45",
+    "word": "Drug interaction",
+    "meaning": "Tương tác thuốc",
+    "example": "The patient asked the pharmacist about a possible drug interaction.",
+    "translation": "Bệnh nhân hỏi dược sĩ về khả năng xảy ra tương tác thuốc.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-f418db0b73e0a909",
+    "word": "Ear",
+    "meaning": "Tai",
+    "example": "She tucked a loose strand of hair behind her ear.",
+    "translation": "Cô ấy vén một lọn tóc xõa ra sau tai.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-fa3df896612b9212",
+    "word": "Effective",
+    "meaning": "Hiệu quả, có hiệu lực",
+    "example": "The team wants to know whether the new training method is effective.",
+    "translation": "Nhóm muốn biết phương pháp đào tạo mới có hiệu quả hay không.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-3e7f7ea1aef8bef8",
+    "word": "Emergency room",
+    "meaning": "Phòng cấp cứu",
+    "example": "The ambulance stopped outside the hospital's emergency room.",
+    "translation": "Xe cứu thương dừng bên ngoài phòng cấp cứu của bệnh viện.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-db2e6a319c5f94ed",
+    "word": "Escort",
+    "meaning": "(n) Người hộ tống; (v) Hộ tống, đưa đi",
+    "example": "A nurse will escort the visitor to the correct ward.",
+    "translation": "Một điều dưỡng sẽ đưa người đến thăm tới đúng khoa bệnh.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-ab59ae774d0c3cea",
+    "word": "Flesh",
+    "meaning": "Thịt",
+    "example": "The illustration shows flesh covering the bones of the arm.",
+    "translation": "Hình minh họa cho thấy phần thịt bao phủ các xương của cánh tay.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-74f10aff150350d3",
+    "word": "Generic drug",
+    "meaning": "Thuốc generic; thuốc gốc tương đương về hoạt chất",
+    "example": "The leaflet lists both the brand-name medicine and its generic drug equivalent.",
+    "translation": "Tờ hướng dẫn liệt kê cả thuốc mang tên thương hiệu và thuốc generic tương đương.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-825468b02e8361ed",
+    "word": "Head over heels in love",
+    "meaning": "yêu nhau say đắm",
+    "example": "They were head over heels in love when they got engaged.",
+    "translation": "Họ yêu nhau say đắm khi đính hôn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e3c5bc4677682dd5",
+    "word": "Hip",
+    "meaning": "Hông",
+    "example": "The tailor measured from her hip to the middle of her thigh.",
+    "translation": "Thợ may đo từ hông đến giữa bắp đùi của cô ấy.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-06d124e2da7d1f46",
+    "word": "Hospital bed",
+    "meaning": "Giường bệnh",
+    "example": "The nurse adjusted the hospital bed before the patient returned.",
+    "translation": "Điều dưỡng điều chỉnh giường bệnh trước khi bệnh nhân quay lại.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-d4c7cc146a85923b",
+    "word": "Identify",
+    "meaning": "Nhận diện; xác định",
+    "example": "The badge helps visitors identify members of the nursing staff.",
+    "translation": "Thẻ tên giúp khách đến thăm nhận diện các thành viên trong đội ngũ điều dưỡng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-59885b7e1bfeec78",
+    "word": "Index finger",
+    "meaning": "Ngón trỏ",
+    "example": "He held the pencil between his thumb and index finger, resting it against his middle finger.",
+    "translation": "Anh ấy giữ bút chì giữa ngón cái và ngón trỏ, tựa bút vào ngón giữa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-eedcd52945d9493d",
+    "word": "Intensive care unit",
+    "meaning": "Khoa hồi sức tích cực",
+    "example": "Visitors must check with staff before entering the intensive care unit.",
+    "translation": "Khách đến thăm phải hỏi nhân viên trước khi vào khoa hồi sức tích cực.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-db9db184ebf3502f",
+    "word": "Knee",
+    "meaning": "Đầu gối",
+    "example": "The model shows how the bones meet at the knee joint.",
+    "translation": "Mô hình cho thấy cách các xương nối với nhau ở khớp gối.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-34bc7d4082749c9c",
+    "word": "Laboratory",
+    "meaning": "Phòng xét nghiệm; phòng thí nghiệm",
+    "example": "The laboratory sent the results directly to the clinic.",
+    "translation": "Phòng xét nghiệm gửi kết quả trực tiếp đến phòng khám.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e58ecb4d0b64c25d",
+    "word": "Leg",
+    "meaning": "Cẳng chân",
+    "example": "The runner wore a bandage around the lower part of her leg.",
+    "translation": "Vận động viên quấn một dải băng quanh phần cẳng chân.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6575769112f65d2a",
+    "word": "Lip",
+    "meaning": "Môi",
+    "example": "The child had a small chocolate stain above his lip.",
+    "translation": "Đứa trẻ có một vết sô-cô-la nhỏ phía trên môi.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c9966c05d44aa675",
+    "word": "Liquid medicine",
+    "meaning": "Thuốc dạng lỏng",
+    "example": "The bottle of liquid medicine has a clearly printed label.",
+    "translation": "Chai thuốc dạng lỏng có nhãn được in rõ ràng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-73dae1356c5cbce0",
+    "word": "Little finger",
+    "meaning": "Ngón út",
+    "example": "She wore a ring on her ring finger, not her little finger.",
+    "translation": "Cô ấy đeo nhẫn ở ngón đeo nhẫn chứ không phải ngón út.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-38299cb2e9f46a51",
+    "word": "Little toe",
+    "meaning": "Ngón út",
+    "example": "The shoe pressed against my big toe and little toe.",
+    "translation": "Chiếc giày ép vào ngón chân cái và ngón chân út của tôi.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-71d9fd31d250be09",
+    "word": "Medical record",
+    "meaning": "Hồ sơ bệnh án",
+    "example": "The doctor reviewed the medical record before the appointment.",
+    "translation": "Bác sĩ xem hồ sơ bệnh án trước buổi hẹn khám.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-baffdb4c753f9525",
+    "word": "Medication",
+    "meaning": "Thuốc; dược phẩm",
+    "example": "Please bring a list of your current medication to the appointment.",
+    "translation": "Vui lòng mang danh sách thuốc bạn đang dùng đến buổi hẹn khám.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-da587d48b8022959",
+    "word": "Medication",
+    "meaning": "Thuốc; việc dùng thuốc",
+    "example": "Please bring a list of your current medication to the appointment.",
+    "translation": "Vui lòng mang danh sách thuốc bạn đang dùng đến buổi hẹn khám.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-00e02983426556eb",
+    "word": "Middle finger",
+    "meaning": "Ngón giữa",
+    "example": "He held the pencil between his thumb and index finger, resting it against his middle finger.",
+    "translation": "Anh ấy giữ bút chì giữa ngón cái và ngón trỏ, tựa bút vào ngón giữa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-fafa92d639bfefe3",
+    "word": "Muscle",
+    "meaning": "Cơ bắp",
+    "example": "The anatomy model shows each major muscle in the leg.",
+    "translation": "Mô hình giải phẫu cho thấy từng cơ chính ở chân.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-668c766066e429f1",
+    "word": "Neck",
+    "meaning": "Cổ",
+    "example": "The chair supports your back and has an adjustable neck cushion.",
+    "translation": "Chiếc ghế đỡ lưng và có đệm cổ điều chỉnh được.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-71c2f66f5058199a",
+    "word": "Nerve",
+    "meaning": "Dây thần kinh",
+    "example": "The textbook shows how a nerve carries signals through the arm.",
+    "translation": "Sách giáo khoa cho thấy cách một dây thần kinh truyền tín hiệu qua cánh tay.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7b0dbe6e50991122",
+    "word": "Nurse",
+    "meaning": "Y tá; điều dưỡng",
+    "example": "The nurse introduced herself before checking the patient's details.",
+    "translation": "Điều dưỡng tự giới thiệu trước khi kiểm tra thông tin của bệnh nhân.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-a4f15a4cae79dbcd",
+    "word": "Over-the-counter medicine",
+    "meaning": "Thuốc không kê đơn",
+    "example": "The customer asked which shelf contained over-the-counter medicine.",
+    "translation": "Khách hàng hỏi kệ nào để thuốc không kê đơn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-1666a561681fdc65",
+    "word": "Palm",
+    "meaning": "Lòng bàn tay",
+    "example": "He opened his hand and placed the coin on his palm.",
+    "translation": "Anh ấy mở bàn tay và đặt đồng xu lên lòng bàn tay.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-72e697cf0c09849c",
+    "word": "Permission",
+    "meaning": "Sự cho phép; sự chấp thuận",
+    "example": "The photographer asked for permission before entering the ward.",
+    "translation": "Nhiếp ảnh gia xin phép trước khi vào phòng bệnh.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-afa83d89f4a80f64",
+    "word": "Prescription",
+    "meaning": "Đơn thuốc; sự kê đơn",
+    "example": "The pharmacist checked the prescription before supplying the prescription drug.",
+    "translation": "Dược sĩ kiểm tra đơn thuốc trước khi cấp thuốc kê đơn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-02130e1357d6523a",
+    "word": "Pull someone’s leg",
+    "meaning": "nói dối ai đó nhằm mục đích trêu ghẹo",
+    "example": "It's unkind to pull someone’s leg about a serious problem.",
+    "translation": "Trêu chọc ai đó về một vấn đề nghiêm trọng là thiếu tế nhị.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-70719e664766482c",
+    "word": "Recovery",
+    "meaning": "Sự hồi phục; quá trình phục hồi",
+    "example": "Her family visited regularly during the long recovery.",
+    "translation": "Gia đình thường xuyên đến thăm trong quá trình hồi phục dài ngày của cô ấy.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7f1e34f0e712a095",
+    "word": "Relaxation",
+    "meaning": "Sự thư giãn; trạng thái giảm căng thẳng",
+    "example": "The hotel has a quiet room designed for relaxation.",
+    "translation": "Khách sạn có một căn phòng yên tĩnh dành cho việc thư giãn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7e81ce660dfa9548",
+    "word": "Rescue",
+    "meaning": "Cứu; giải cứu",
+    "example": "Firefighters managed to rescue everyone trapped inside the building.",
+    "translation": "Lính cứu hỏa đã giải cứu được tất cả những người mắc kẹt trong tòa nhà.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-065eed82a3fd8acf",
+    "word": "Ring finger",
+    "meaning": "Ngón đeo nhẫn",
+    "example": "She wore a ring on her ring finger, not her little finger.",
+    "translation": "Cô ấy đeo nhẫn ở ngón đeo nhẫn chứ không phải ngón út.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6be71c373ca16ace",
+    "word": "Roll your eyes",
+    "meaning": "Đảo mắt",
+    "example": "Don't roll your eyes when a colleague asks a question.",
+    "translation": "Đừng đảo mắt khi đồng nghiệp đặt câu hỏi.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-a6cca0cf4e378896",
+    "word": "See eye to eye",
+    "meaning": "đồng thuận về mọi việc",
+    "example": "We don't always see eye to eye on the budget.",
+    "translation": "Chúng tôi không phải lúc nào cũng đồng thuận về ngân sách.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-f501d9e7935ff1a1",
+    "word": "Shake a leg",
+    "meaning": "giục ai đó nhanh lên",
+    "example": "Shake a leg, or we will miss the last bus.",
+    "translation": "Nhanh chân lên, nếu không chúng ta sẽ lỡ chuyến xe buýt cuối.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-f786fa4049fa2e01",
+    "word": "Shake your head",
+    "meaning": "Lắc đầu",
+    "example": "You can shake your head if the answer is no.",
+    "translation": "Bạn có thể lắc đầu nếu câu trả lời là không.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-a651d5d43e5cac3d",
+    "word": "Shoulder",
+    "meaning": "Vai",
+    "example": "The bag has a padded strap that rests on your shoulder.",
+    "translation": "Chiếc túi có dây đeo lót đệm đặt trên vai của bạn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-fead7e651388dd6a",
+    "word": "Side effect",
+    "meaning": "Tác dụng phụ",
+    "example": "She asked the doctor whether tiredness could be a side effect.",
+    "translation": "Cô ấy hỏi bác sĩ liệu sự mệt mỏi có thể là một tác dụng phụ hay không.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-22894b57abb9c8ee",
+    "word": "Skull",
+    "meaning": "Xương sọ",
+    "example": "The museum displays a model of a human skull.",
+    "translation": "Bảo tàng trưng bày một mô hình xương sọ người.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e72ca642636efb64",
+    "word": "Specialist",
+    "meaning": "Bác sĩ chuyên khoa; chuyên gia",
+    "example": "The clinic arranged an appointment with a heart specialist.",
+    "translation": "Phòng khám sắp xếp một buổi hẹn với bác sĩ chuyên khoa tim.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-8f7d2f7f563209a0",
+    "word": "Stick out your tongue",
+    "meaning": "Lè lưỡi",
+    "example": "The examiner asked, \"Could you stick out your tongue?\"",
+    "translation": "Người khám hỏi: “Bạn có thể lè lưỡi ra không?”",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e2774f92e694022e",
+    "word": "Surgery",
+    "meaning": "Phẫu thuật; khoa phẫu thuật",
+    "example": "The hospital scheduled the surgery for the following morning.",
+    "translation": "Bệnh viện lên lịch phẫu thuật vào sáng hôm sau.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-ceb0c2f43ef05f61",
+    "word": "Sweat",
+    "meaning": "Mồ hôi",
+    "example": "After carrying the boxes, he wiped sweat from his forehead.",
+    "translation": "Sau khi mang những chiếc hộp, anh ấy lau mồ hôi trên trán.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-8a775ba73f0414a8",
+    "word": "Tablet",
+    "meaning": "Viên thuốc nén",
+    "example": "The package describes the contents as a tablet rather than a capsule.",
+    "translation": "Bao bì mô tả sản phẩm bên trong là một viên nén thay vì viên nang.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-1fab0709a358fbde",
+    "word": "Tears",
+    "meaning": "Nước mắt",
+    "example": "Tears filled her eyes when she heard the good news.",
+    "translation": "Nước mắt tràn lên khi cô ấy nghe tin vui.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-520179dd0046b42a",
+    "word": "Thumb",
+    "meaning": "Ngón tay cái",
+    "example": "He held the pencil between his thumb and index finger, resting it against his middle finger.",
+    "translation": "Anh ấy giữ bút chì giữa ngón cái và ngón trỏ, tựa bút vào ngón giữa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-53dd30203707ff40",
+    "word": "To have a sweet tooth",
+    "meaning": "thích ăn ngọt",
+    "example": "I seem to have a sweet tooth whenever I visit this bakery.",
+    "translation": "Tôi dường như rất thích đồ ngọt mỗi khi ghé tiệm bánh này.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-4a89f56fe3ab22c0",
+    "word": "Toe",
+    "meaning": "Ngón chân",
+    "example": "The shoe pressed against my big toe and little toe.",
+    "translation": "Chiếc giày ép vào ngón chân cái và ngón chân út của tôi.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-d10c7d384966255f",
+    "word": "Tongue",
+    "meaning": "Lưỡi",
+    "example": "Open your mouth so the dentist can examine your tongue.",
+    "translation": "Hãy mở miệng để nha sĩ có thể kiểm tra lưỡi của bạn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-89c07bd36effd355",
+    "word": "Tooth",
+    "meaning": "Răng",
+    "example": "The dentist pointed to the damaged tooth in the photograph.",
+    "translation": "Nha sĩ chỉ vào chiếc răng bị hỏng trong bức ảnh.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-2d86b6e28632fb9d",
+    "word": "Turn your head",
+    "meaning": "quay đầu, ngoảnh mặt đi hướng khác, quay đầu",
+    "example": "Turn your head slightly so the photographer can see your profile.",
+    "translation": "Quay đầu nhẹ để nhiếp ảnh gia có thể thấy góc nghiêng của bạn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-b737812c95fa1083",
+    "word": "Upper arm",
+    "meaning": "Cánh tay phía trên",
+    "example": "She wore a small patch on her upper arm.",
+    "translation": "Cô ấy dán một miếng dán nhỏ ở phần trên cánh tay.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-813b747f275cdc6b",
+    "word": "Venture",
+    "meaning": "Dự án kinh doanh; hoạt động mạo hiểm",
+    "example": "The company invested in a new venture that supplies hospital equipment.",
+    "translation": "Công ty đầu tư vào một dự án kinh doanh mới cung cấp thiết bị bệnh viện.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c6c90d616b65ebc1",
+    "word": "Vital",
+    "meaning": "Thiết yếu; cực kỳ quan trọng",
+    "example": "Clear communication is vital when several teams work together.",
+    "translation": "Giao tiếp rõ ràng là điều cực kỳ quan trọng khi nhiều nhóm làm việc cùng nhau.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-cd68aaa1449c010e",
+    "word": "Waiting room",
+    "meaning": "Phòng chờ",
+    "example": "The waiting room has comfortable chairs and a water dispenser.",
+    "translation": "Phòng chờ có ghế thoải mái và một máy lấy nước.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-457c9c042aadf1ca",
+    "word": "Ward",
+    "meaning": "Khoa; phòng bệnh",
+    "example": "The visitor took the elevator to the children's ward.",
+    "translation": "Người đến thăm đi thang máy lên khoa nhi.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-fe151fd621848906",
+    "word": "Wrist",
+    "meaning": "Cổ tay",
+    "example": "The sleeve covered her forearm but stopped above her wrist.",
+    "translation": "Ống tay áo che cẳng tay nhưng dừng phía trên cổ tay của cô ấy.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6afe72594f57890f",
+    "word": "Backpack",
+    "meaning": "Ba lô",
+    "example": "The backpack has a separate compartment for a laptop.",
+    "translation": "Chiếc ba lô có một ngăn riêng để đựng máy tính xách tay.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-ad5c00ed5eb6e572",
+    "word": "Bargain",
+    "meaning": "Món hời (n); mặc cả, thương lượng giá (v)",
+    "example": "This second-hand desk was a bargain at half the usual price.",
+    "translation": "Chiếc bàn đã qua sử dụng này là một món hời với giá chỉ bằng nửa mức thông thường.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-753e723becb59868",
+    "word": "Bargain",
+    "meaning": "Món hời, cuộc thương lượng (n); mặc cả, thương lượng (v)",
+    "example": "This second-hand desk was a bargain at half the usual price.",
+    "translation": "Chiếc bàn đã qua sử dụng này là một món hời với giá chỉ bằng nửa mức thông thường.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-0b6c6e49a2a709c4",
+    "word": "Bargain",
+    "meaning": "Món hời, món rẻ",
+    "example": "This second-hand desk was a bargain at half the usual price.",
+    "translation": "Chiếc bàn đã qua sử dụng này là một món hời với giá chỉ bằng nửa mức thông thường.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-403d1b94f5958523",
+    "word": "Browse",
+    "meaning": "Xem, tìm xem hàng hóa hoặc thông tin",
+    "example": "We had time to browse the shop before our train arrived.",
+    "translation": "Chúng tôi có thời gian xem hàng trong cửa hàng trước khi tàu đến.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6a3803ce600d6219",
+    "word": "Cart",
+    "meaning": "Giỏ hàng",
+    "example": "She placed the bread and vegetables in her shopping cart.",
+    "translation": "Cô ấy cho bánh mì và rau vào giỏ hàng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-954465e9824c3095",
+    "word": "Classify",
+    "meaning": "Phân loại, xếp loại",
+    "example": "The warehouse staff classify products by size and storage requirements.",
+    "translation": "Nhân viên kho phân loại sản phẩm theo kích thước và yêu cầu bảo quản.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-ecad6b079f61c1d7",
+    "word": "Combo meal",
+    "meaning": "Suất ăn kết hợp",
+    "example": "The meal deal includes a combo meal and a free dessert.",
+    "translation": "Gói ưu đãi bao gồm một suất ăn kết hợp và một món tráng miệng miễn phí.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-1cf1b507912440e1",
+    "word": "Coupon",
+    "meaning": "Phiếu giảm giá",
+    "example": "Show this coupon at checkout to receive your discount.",
+    "translation": "Xuất trình phiếu giảm giá này ở quầy thanh toán để được giảm giá.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-ff8d1d10540d948e",
+    "word": "Dietary requirement",
+    "meaning": "Yêu cầu về chế độ ăn uống",
+    "example": "Please mention any dietary requirement as a special request when booking.",
+    "translation": "Vui lòng ghi mọi yêu cầu về chế độ ăn uống vào mục yêu cầu đặc biệt khi đặt chỗ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-040692abdc01bb06",
+    "word": "Distinguish",
+    "meaning": "Phân biệt, nhận diện",
+    "example": "The colored labels help us distinguish similar products.",
+    "translation": "Nhãn màu giúp chúng tôi phân biệt những sản phẩm tương tự nhau.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-4f0d03a050eb6768",
+    "word": "Distinguish",
+    "meaning": "Phân biệt, nhận ra sự khác biệt",
+    "example": "The colored labels help us distinguish similar products.",
+    "translation": "Nhãn màu giúp chúng tôi phân biệt những sản phẩm tương tự nhau.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-bb19ffd2a85e8469",
+    "word": "Elegance",
+    "meaning": "Sự thanh lịch, vẻ tao nhã",
+    "example": "The simple design adds elegance to the dining room.",
+    "translation": "Thiết kế đơn giản tăng vẻ thanh lịch cho phòng ăn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-0475c5be1c7c030b",
+    "word": "Ingredient",
+    "meaning": "Nguyên liệu, thành phần",
+    "example": "The chef buys fresh ingredients at the market every morning.",
+    "translation": "Bếp trưởng mua nguyên liệu tươi ở chợ mỗi sáng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-71e4740698df096a",
+    "word": "Multiply",
+    "meaning": "Nhân lên, làm tăng số lượng",
+    "example": "Multiply the unit price by the number of items ordered.",
+    "translation": "Nhân đơn giá với số lượng mặt hàng đã đặt.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-b109d69247c8bebc",
+    "word": "Negotiation",
+    "meaning": "Cuộc đàm phán, sự thương lượng",
+    "example": "The negotiation ended with an agreement on the delivery price.",
+    "translation": "Cuộc thương lượng kết thúc bằng một thỏa thuận về giá giao hàng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-3f7ca623a76c8727",
+    "word": "Prompt",
+    "meaning": "Nhanh chóng, kịp thời; thúc giục",
+    "example": "Prompt replies help ensure a smooth ordering process.",
+    "translation": "Những câu trả lời kịp thời giúp quá trình đặt hàng diễn ra suôn sẻ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-f027edad4021c9d1",
+    "word": "Promptly",
+    "meaning": "Nhanh chóng, kịp thời, ngay lập tức",
+    "example": "The manager promptly replied to my question about the missing parcel.",
+    "translation": "Quản lý trả lời ngay câu hỏi của tôi về bưu kiện bị mất.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-8bc85ca89bf89b84",
+    "word": "Receipt",
+    "meaning": "Biên lai",
+    "example": "Keep the receipt until you are sure the product works.",
+    "translation": "Giữ biên lai cho đến khi bạn chắc chắn sản phẩm hoạt động.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-d00f0b6bc264c6fb",
+    "word": "Receipt",
+    "meaning": "Biên lai, chứng từ thanh toán",
+    "example": "Keep the receipt until you are sure the product works.",
+    "translation": "Giữ biên lai cho đến khi bạn chắc chắn sản phẩm hoạt động.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-52cf06235ef527b8",
+    "word": "Retailer",
+    "meaning": "Người bán lẻ",
+    "example": "The retailer sells kitchen equipment at retail prices.",
+    "translation": "Nhà bán lẻ bán thiết bị nhà bếp theo giá bán lẻ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-591e213dc10e3ef0",
+    "word": "Shipment",
+    "meaning": "Lô hàng, việc vận chuyển hàng",
+    "example": "The shipment of office chairs arrived two days early.",
+    "translation": "Lô ghế văn phòng đến sớm hai ngày.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-3de64863b89b3252",
+    "word": "Specify",
+    "meaning": "Nêu rõ, chỉ định cụ thể",
+    "example": "Please specify an order by listing the size, color, and quantity.",
+    "translation": "Vui lòng nêu rõ yêu cầu của đơn hàng bằng cách liệt kê kích cỡ, màu sắc và số lượng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-5fd807051a14bfba",
+    "word": "Specify an order",
+    "meaning": "Nêu rõ yêu cầu đối với đơn hàng",
+    "example": "Please specify an order by listing the size, color, and quantity.",
+    "translation": "Vui lòng nêu rõ yêu cầu của đơn hàng bằng cách liệt kê kích cỡ, màu sắc và số lượng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c63a737a9278bb5e",
+    "word": "Vegetarian",
+    "meaning": "Người ăn chay; thuộc chế độ ăn chay",
+    "example": "The restaurant offers a separate menu for vegetarian customers.",
+    "translation": "Nhà hàng có một thực đơn riêng cho khách ăn chay.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-4fc794650c057779",
+    "word": "Vendor",
+    "meaning": "Người bán hàng",
+    "example": "We added the new fruit vendor to our vendor list.",
+    "translation": "Chúng tôi thêm người bán trái cây mới vào danh sách nhà cung cấp.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-3710475edc9fc2cd",
+    "word": "Vendor list",
+    "meaning": "Danh sách nhà cung cấp",
+    "example": "We added the new fruit vendor to our vendor list.",
+    "translation": "Chúng tôi thêm người bán trái cây mới vào danh sách nhà cung cấp.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e7e01ebf8a6549be",
+    "word": "Warranty",
+    "meaning": "Chế độ hoặc giấy bảo hành",
+    "example": "The warranty covers repairs for one year after purchase.",
+    "translation": "Chế độ bảo hành chi trả việc sửa chữa trong một năm sau khi mua.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-9b31b5f001e6bba7",
+    "word": "Wholesale",
+    "meaning": "Bán buôn, bán sỉ (n, v); thuộc bán buôn (adj)",
+    "example": "The wholesaler sells coffee wholesale to cafés across the region.",
+    "translation": "Nhà bán buôn bán sỉ cà phê cho các quán trong toàn khu vực.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-b730429dfec7fb88",
+    "word": "Abdomen",
+    "meaning": "Bụng",
+    "example": "The diagram divides the abdomen into several labeled regions.",
+    "translation": "Sơ đồ chia bụng thành vài vùng có ghi tên.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-19711cdfea722d6d",
+    "word": "Accompany",
+    "meaning": "Đi cùng; đi kèm",
+    "example": "A family member may accompany the patient to the appointment.",
+    "translation": "Một người trong gia đình có thể đi cùng bệnh nhân đến buổi hẹn khám.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-5734cec54096d313",
+    "word": "Allergic",
+    "meaning": "Bị dị ứng; thuộc về dị ứng",
+    "example": "She told the nurse about her allergy and said she was allergic to latex.",
+    "translation": "Cô ấy báo cho điều dưỡng về tình trạng dị ứng và nói mình bị dị ứng với cao su latex.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6aa04c71028596d1",
+    "word": "Allergy",
+    "meaning": "Dị ứng",
+    "example": "She told the nurse about her allergy and said she was allergic to latex.",
+    "translation": "Cô ấy báo cho điều dưỡng về tình trạng dị ứng và nói mình bị dị ứng với cao su latex.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-4a54019bb7212e63",
+    "word": "Ankle",
+    "meaning": "Mắt cá chân",
+    "example": "The boot supports the ankle and has a reinforced heel.",
+    "translation": "Chiếc ủng nâng đỡ mắt cá chân và có phần gót được gia cố.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-f8b2921fcc0bb48b",
+    "word": "Antibiotic",
+    "meaning": "Thuốc kháng sinh",
+    "example": "The pharmacist asked to see the prescription for the antibiotic.",
+    "translation": "Dược sĩ yêu cầu xem đơn thuốc kháng sinh.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6d75d4615124e5de",
+    "word": "Attending physician",
+    "meaning": "Bác sĩ điều trị chính",
+    "example": "The attending physician spoke with the patient's family after the examination.",
+    "translation": "Bác sĩ điều trị chính nói chuyện với gia đình bệnh nhân sau khi khám.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-b2b1f2025890d38f",
+    "word": "Authorize",
+    "meaning": "Ủy quyền; cho phép",
+    "example": "Only the department manager can authorize access to these records.",
+    "translation": "Chỉ trưởng bộ phận mới có thể cho phép truy cập những hồ sơ này.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-396a1ab74b2917cb",
+    "word": "Bile",
+    "meaning": "Dịch mật",
+    "example": "The biology chart shows the organs involved in producing and storing bile.",
+    "translation": "Biểu đồ sinh học cho thấy các cơ quan tham gia sản xuất và lưu trữ dịch mật.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7396757a4d99b457",
+    "word": "Blink your eyes",
+    "meaning": "Nháy mắt",
+    "example": "Blink your eyes a few times before the photographer tries again.",
+    "translation": "Nháy mắt vài lần trước khi nhiếp ảnh gia chụp lại.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-56da5b79619cc5e6",
+    "word": "Calf",
+    "meaning": "Bắp chân",
+    "example": "The runner pointed to a tight muscle in her calf.",
+    "translation": "Vận động viên chỉ vào một cơ bị căng ở bắp chân.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7760386e8626b5a9",
+    "word": "Capsule",
+    "meaning": "Viên nang",
+    "example": "The package describes the contents as a tablet rather than a capsule.",
+    "translation": "Bao bì mô tả sản phẩm bên trong là một viên nén thay vì viên nang.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-9b2b6ec1f5dce830",
+    "word": "Cheek",
+    "meaning": "Má",
+    "example": "The makeup artist brushed powder across her cheek and chin.",
+    "translation": "Chuyên viên trang điểm phủ phấn lên má và cằm của cô ấy.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7e7a2514f0c2cc1d",
+    "word": "Cough syrup",
+    "meaning": "Siro ho",
+    "example": "The customer asked the pharmacist to explain the cough syrup label.",
+    "translation": "Khách hàng nhờ dược sĩ giải thích nhãn chai siro ho.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-35fc822a3570fd09",
+    "word": "Designate",
+    "meaning": "Chỉ định; phân công",
+    "example": "The manager will designate a staff member to guide visitors.",
+    "translation": "Quản lý sẽ chỉ định một nhân viên hướng dẫn khách đến thăm.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-a58fb7b6460bf968",
+    "word": "Discharge",
+    "meaning": "(v) Cho xuất viện; (n) Việc xuất viện",
+    "example": "The hospital plans to discharge the patient after the final review.",
+    "translation": "Bệnh viện dự định cho bệnh nhân xuất viện sau lần kiểm tra cuối.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-65f89ace7883a486",
+    "word": "Dosage",
+    "meaning": "Liều lượng thuốc",
+    "example": "The nurse checked the prescribed dosage before preparing each dose.",
+    "translation": "Điều dưỡng kiểm tra liều lượng đã kê trước khi chuẩn bị từng liều thuốc.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-03771c6016a06ff5",
+    "word": "Elbow",
+    "meaning": "Khuỷu tay",
+    "example": "The illustration marks the elbow and each knuckle with a small arrow.",
+    "translation": "Hình minh họa đánh dấu khuỷu tay và từng khớp đốt ngón tay bằng một mũi tên nhỏ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-d81f8de9841ef05e",
+    "word": "Expiration date",
+    "meaning": "Hạn sử dụng",
+    "example": "The assistant checked the expiration date and removed the expired products.",
+    "translation": "Nhân viên kiểm tra hạn sử dụng và loại bỏ các sản phẩm đã hết hạn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-ae9043a1473bb320",
+    "word": "Expired",
+    "meaning": "Đã hết hạn sử dụng",
+    "example": "The assistant checked the expiration date and removed the expired products.",
+    "translation": "Nhân viên kiểm tra hạn sử dụng và loại bỏ các sản phẩm đã hết hạn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-9ff3238a9b57937a",
+    "word": "Eyebrow",
+    "meaning": "Lông mày",
+    "example": "The unexpected announcement made her raise an eyebrow in surprise.",
+    "translation": "Thông báo bất ngờ khiến cô ấy nhướn mày ngạc nhiên.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-336634055c6717e9",
+    "word": "Forearm",
+    "meaning": "Cẳng tay",
+    "example": "The sleeve covered her forearm but stopped above her wrist.",
+    "translation": "Ống tay áo che cẳng tay nhưng dừng phía trên cổ tay của cô ấy.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-65f13c415a74ca98",
+    "word": "Forehead",
+    "meaning": "Trán",
+    "example": "A few drops of rain landed on his forehead.",
+    "translation": "Vài giọt mưa rơi trên trán anh ấy.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6332bcc045d09196",
+    "word": "Gland",
+    "meaning": "Tuyến",
+    "example": "The model identifies a small gland near the base of the brain.",
+    "translation": "Mô hình xác định một tuyến nhỏ gần đáy não.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-74df1889335f0f3c",
+    "word": "Heel",
+    "meaning": "Gót chân",
+    "example": "The boot supports the ankle and has a reinforced heel.",
+    "translation": "Chiếc ủng nâng đỡ mắt cá chân và có phần gót được gia cố.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-33de92244f1e6234",
+    "word": "Iris",
+    "meaning": "Mống mắt",
+    "example": "The photograph clearly shows the blue iris surrounding the dark pupil.",
+    "translation": "Bức ảnh cho thấy rõ mống mắt xanh bao quanh con ngươi sẫm màu.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-1b8d973b4f9be345",
+    "word": "Jaw",
+    "meaning": "Hàm, quai hàm",
+    "example": "The student labeled the jawbone on a diagram of the jaw.",
+    "translation": "Sinh viên ghi tên xương hàm dưới trên sơ đồ vùng hàm.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-9534f18de7a99c5a",
+    "word": "Knuckle",
+    "meaning": "Khớp đốt ngón tay",
+    "example": "The illustration marks the elbow and each knuckle with a small arrow.",
+    "translation": "Hình minh họa đánh dấu khuỷu tay và từng khớp đốt ngón tay bằng một mũi tên nhỏ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-48f5f915797f967d",
+    "word": "Limb",
+    "meaning": "Chân tay",
+    "example": "The artist studied the position of each limb before drawing the figure.",
+    "translation": "Họa sĩ nghiên cứu vị trí của từng tay, chân trước khi vẽ nhân vật.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-a361845d4576de0a",
+    "word": "Mustache",
+    "meaning": "Ria mép",
+    "example": "The actor grew a beard and a mustache for the role.",
+    "translation": "Diễn viên để râu và ria mép cho vai diễn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-aa49972035132f28",
+    "word": "Nod your head",
+    "meaning": "Gật đầu",
+    "example": "Nod your head if you can hear the recording clearly.",
+    "translation": "Gật đầu nếu bạn nghe rõ bản ghi âm.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-dbb572a9c03861e7",
+    "word": "Outpatient",
+    "meaning": "(n) Bệnh nhân ngoại trú; (adj) Thuộc diện ngoại trú",
+    "example": "The receptionist directed the outpatient to the correct clinic.",
+    "translation": "Nhân viên lễ tân hướng dẫn bệnh nhân ngoại trú đến đúng phòng khám.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-ab3b545c830606e0",
+    "word": "Pertinent",
+    "meaning": "Có liên quan; thích đáng",
+    "example": "Please include only information pertinent to the current request.",
+    "translation": "Vui lòng chỉ đưa vào thông tin có liên quan đến yêu cầu hiện tại.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-1500d75492a319c6",
+    "word": "Pharmaceutical",
+    "meaning": "Thuộc về dược phẩm",
+    "example": "The pharmaceutical company opened a new research laboratory.",
+    "translation": "Công ty dược phẩm mở một phòng nghiên cứu mới.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-61ec0c0cc41a7332",
+    "word": "Pharmaceutical company",
+    "meaning": "Công ty dược phẩm",
+    "example": "The pharmaceutical company opened a new research laboratory.",
+    "translation": "Công ty dược phẩm mở một phòng nghiên cứu mới.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c060f76d6d8a6443",
+    "word": "Pharmacy",
+    "meaning": "Hiệu thuốc; nhà thuốc; ngành dược",
+    "example": "The pharmacy is on the ground floor beside the clinic.",
+    "translation": "Nhà thuốc ở tầng trệt, bên cạnh phòng khám.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-0fcae387bce3b28d",
+    "word": "Prescription drug",
+    "meaning": "Thuốc kê đơn",
+    "example": "The pharmacist checked the prescription before supplying the prescription drug.",
+    "translation": "Dược sĩ kiểm tra đơn thuốc trước khi cấp thuốc kê đơn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6a88559829805b84",
+    "word": "Pupil",
+    "meaning": "Con ngươi",
+    "example": "The photograph clearly shows the blue iris surrounding the dark pupil.",
+    "translation": "Bức ảnh cho thấy rõ mống mắt xanh bao quanh con ngươi sẫm màu.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-5ff1278874907d15",
+    "word": "Raise an eyebrow",
+    "meaning": "Nhướn mày",
+    "example": "The unexpected announcement made her raise an eyebrow in surprise.",
+    "translation": "Thông báo bất ngờ khiến cô ấy nhướn mày ngạc nhiên.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e7a3424d51fea343",
+    "word": "Referral",
+    "meaning": "Việc chuyển tuyến; giấy giới thiệu khám chuyên khoa",
+    "example": "The receptionist checked the referral before booking the specialist appointment.",
+    "translation": "Nhân viên lễ tân kiểm tra giấy giới thiệu trước khi đặt lịch khám chuyên khoa.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-96c026d750a8172a",
+    "word": "Refill",
+    "meaning": "(n) Lần cấp thuốc tiếp theo; (v) Cấp thêm thuốc theo đơn",
+    "example": "The patient called the pharmacy to ask about a refill.",
+    "translation": "Bệnh nhân gọi nhà thuốc để hỏi về lần cấp thuốc tiếp theo.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-522c191d8d88cfa6",
+    "word": "Reservation",
+    "meaning": "Sự đặt trước; việc giữ chỗ",
+    "example": "Please confirm your reservation before traveling to the hotel.",
+    "translation": "Vui lòng xác nhận việc đặt phòng trước khi đến khách sạn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e63793602a780f67",
+    "word": "Rib",
+    "meaning": "Xương sườn",
+    "example": "The anatomy teacher pointed to a rib on the model.",
+    "translation": "Giáo viên giải phẫu chỉ vào một xương sườn trên mô hình.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-ec7582efd6f3e4d4",
+    "word": "saliva",
+    "meaning": "Nước bọt",
+    "example": "The laboratory labeled the saliva sample before storing it.",
+    "translation": "Phòng xét nghiệm dán nhãn mẫu nước bọt trước khi bảo quản.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-d7ead5daae5c1846",
+    "word": "Salvage",
+    "meaning": "(v) Cứu vãn; cứu hộ; (n) Công tác cứu hộ; phần được cứu vãn",
+    "example": "Workers tried to salvage the undamaged equipment after the flood.",
+    "translation": "Công nhân cố cứu vãn các thiết bị chưa hỏng sau trận lũ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-2c9426b5dc3e34ed",
+    "word": "Semen",
+    "meaning": "Tinh dịch",
+    "example": "The laboratory recorded the arrival time of the semen sample.",
+    "translation": "Phòng xét nghiệm ghi lại thời gian tiếp nhận mẫu tinh dịch.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-4fe6d896fd240b1f",
+    "word": "Shin bone",
+    "meaning": "Xương chày",
+    "example": "The diagram labels the shin bone below the knee and the thigh bone above it.",
+    "translation": "Sơ đồ ghi tên xương chày phía dưới đầu gối và xương đùi phía trên.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-ba12b030170ac296",
+    "word": "Shrug your shoulders",
+    "meaning": "Nhướn vai",
+    "example": "You can shrug your shoulders if you do not know the answer.",
+    "translation": "Bạn có thể nhún vai nếu không biết câu trả lời.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-61c1a12a7ad02b0c",
+    "word": "Skeleton",
+    "meaning": "Bộ xương",
+    "example": "The skeleton model has a flexible spine and removable limbs.",
+    "translation": "Mô hình bộ xương có cột sống linh hoạt và tay chân tháo rời được.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-652b8fab09015ca5",
+    "word": "Spine",
+    "meaning": "Cột sống",
+    "example": "The skeleton model has a flexible spine and removable limbs.",
+    "translation": "Mô hình bộ xương có cột sống linh hoạt và tay chân tháo rời được.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-9a6f0bc609e92d04",
+    "word": "Symptom",
+    "meaning": "Triệu chứng",
+    "example": "The receptionist asked the patient to describe each symptom on the form.",
+    "translation": "Nhân viên lễ tân yêu cầu bệnh nhân mô tả từng triệu chứng trên biểu mẫu.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7cea64e98bb15de2",
+    "word": "Thigh",
+    "meaning": "Bắp đùi",
+    "example": "The tailor measured from her hip to the middle of her thigh.",
+    "translation": "Thợ may đo từ hông đến giữa bắp đùi của cô ấy.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-35505c77c965f7ff",
+    "word": "Thigh bone",
+    "meaning": "Xương đùi",
+    "example": "The diagram labels the shin bone below the knee and the thigh bone above it.",
+    "translation": "Sơ đồ ghi tên xương chày phía dưới đầu gối và xương đùi phía trên.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6061feed2b487532",
+    "word": "Urine",
+    "meaning": "Nước tiểu",
+    "example": "The nurse labeled the container for the urine sample.",
+    "translation": "Điều dưỡng dán nhãn lên hộp đựng mẫu nước tiểu.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-3d462d21bc843901",
+    "word": "Vaccination",
+    "meaning": "Sự tiêm chủng; việc tiêm vắc-xin",
+    "example": "The school sent parents a form about the vaccination appointment.",
+    "translation": "Nhà trường gửi phụ huynh một biểu mẫu về lịch hẹn tiêm chủng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-da2e7956de4b3ddc",
+    "word": "Vomit",
+    "meaning": "Chất nôn mửa",
+    "example": "The cleaner removed the vomit and disinfected the floor.",
+    "translation": "Nhân viên vệ sinh dọn chất nôn rồi khử trùng sàn nhà.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-f73a2c3a7d368532",
+    "word": "Waist",
+    "meaning": "Thắt lưng/ eo",
+    "example": "The tailor measured her waist and checked the fit around her buttocks.",
+    "translation": "Thợ may đo vòng eo và kiểm tra độ vừa của trang phục quanh phần mông.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-a3ff4517839c5307",
+    "word": "Wheelchair",
+    "meaning": "Xe lăn",
+    "example": "The entrance has a ramp for visitors using a wheelchair.",
+    "translation": "Lối vào có đường dốc dành cho khách sử dụng xe lăn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-226a0597fa1162d2",
+    "word": "Wholesale",
+    "meaning": "(n) Việc bán buôn; (adj, adv) Theo hình thức bán buôn",
+    "example": "The wholesaler sells coffee wholesale to cafés across the region.",
+    "translation": "Nhà bán buôn bán sỉ cà phê cho các quán trong toàn khu vực.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-4f0ced8c8342773a",
+    "word": "Cashless payment",
+    "meaning": "Thanh toán không dùng tiền mặt",
+    "example": "The café introduced cashless payment at all of its counters.",
+    "translation": "Quán cà phê triển khai thanh toán không dùng tiền mặt tại mọi quầy.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-994fdd6089506992",
+    "word": "Diversify",
+    "meaning": "Đa dạng hóa",
+    "example": "The store plans to diversify its range of locally made products.",
+    "translation": "Cửa hàng dự định đa dạng hóa danh mục sản phẩm được sản xuất tại địa phương.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-276ea66678a990e6",
+    "word": "Pick up (phr v)",
+    "meaning": "Đến lấy hàng; nhận đồ ăn mang đi",
+    "example": "You can pick up your order at the counter after six.",
+    "translation": "Bạn có thể đến lấy đơn hàng ở quầy sau sáu giờ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-feb94a9f06e2e71c",
+    "word": "Reorder",
+    "meaning": "Đặt hàng lại (v); đơn đặt hàng bổ sung (n)",
+    "example": "We need to reorder the paper before our supply runs out.",
+    "translation": "Chúng ta cần đặt mua lại giấy trước khi dùng hết lượng dự trữ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-5d779ff73842b475",
+    "word": "Subtotal",
+    "meaning": "Tổng phụ trước thuế hoặc phí",
+    "example": "The subtotal excludes tax, while the total includes all fees.",
+    "translation": "Tổng phụ chưa bao gồm thuế, còn tổng cộng bao gồm mọi khoản phí.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-21ea495cdf464cd6",
+    "word": "Takeout",
+    "meaning": "Đồ ăn mang đi; dành cho khách mua mang đi",
+    "example": "The restaurant has a separate counter for takeout orders.",
+    "translation": "Nhà hàng có một quầy riêng dành cho các đơn đồ ăn mang đi.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c15e85a12487c815",
+    "word": "Antihistamine",
+    "meaning": "Thuốc kháng histamine",
+    "example": "The pharmacist answered the customer's question about an antihistamine.",
+    "translation": "Dược sĩ trả lời câu hỏi của khách hàng về một loại thuốc kháng histamine.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-90ab638f2f6a6fe9",
+    "word": "Armpit",
+    "meaning": "Nách",
+    "example": "The shirt felt tight under his armpit when he raised his arm.",
+    "translation": "Chiếc áo bị chật ở vùng nách khi anh ấy giơ tay lên.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-2bfae94fada6ece2",
+    "word": "Breastbone",
+    "meaning": "Xương ức",
+    "example": "The diagram labels the breastbone in the center of the chest.",
+    "translation": "Sơ đồ ghi tên xương ức ở giữa ngực.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-9f0af357e84179c0",
+    "word": "Buttocks",
+    "meaning": "Mông",
+    "example": "The tailor measured her waist and checked the fit around her buttocks.",
+    "translation": "Thợ may đo vòng eo và kiểm tra độ vừa của trang phục quanh phần mông.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-719c60c2d238c8fc",
+    "word": "Checkup",
+    "meaning": "Buổi khám sức khỏe",
+    "example": "She scheduled her annual checkup at the neighborhood clinic.",
+    "translation": "Cô ấy đặt lịch khám sức khỏe hằng năm tại phòng khám trong khu phố.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-b494246777905209",
+    "word": "Collarbone",
+    "meaning": "Xương đòn",
+    "example": "The necklace rested just below her collarbone.",
+    "translation": "Sợi dây chuyền nằm ngay dưới xương đòn của cô ấy.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-98024ec599ea3e99",
+    "word": "Eyelashes",
+    "meaning": "Lông mi",
+    "example": "The portrait shows long eyelashes above a softly shaded eyelid.",
+    "translation": "Bức chân dung thể hiện hàng lông mi dài phía trên mí mắt được tô bóng nhẹ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-d98cea2436a9c5dc",
+    "word": "Eyelid",
+    "meaning": "Mí mắt",
+    "example": "The portrait shows long eyelashes above a softly shaded eyelid.",
+    "translation": "Bức chân dung thể hiện hàng lông mi dài phía trên mí mắt được tô bóng nhẹ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-e68b8d08ba9210ac",
+    "word": "Fingernail",
+    "meaning": "Móng tay",
+    "example": "He found a tiny spot of paint beneath his fingernail.",
+    "translation": "Anh ấy thấy một vệt sơn nhỏ bên dưới móng tay.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-0e7538bb6cf51f50",
+    "word": "Hospitalize",
+    "meaning": "Đưa vào viện; cho nhập viện",
+    "example": "Doctors decided to hospitalize the patient for further observation.",
+    "translation": "Các bác sĩ quyết định cho bệnh nhân nhập viện để theo dõi thêm.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-79925ae62c958ca4",
+    "word": "Inpatient",
+    "meaning": "(n) Bệnh nhân nội trú; (adj) Thuộc diện nội trú",
+    "example": "The hospital gave each inpatient a wristband with an identification number.",
+    "translation": "Bệnh viện cấp cho mỗi bệnh nhân nội trú một vòng tay có mã nhận dạng.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-73361e347c307329",
+    "word": "Instep",
+    "meaning": "Mu bàn chân",
+    "example": "The strap crosses the instep and fastens beside the ankle.",
+    "translation": "Dây quai vắt qua mu bàn chân và cài ở cạnh mắt cá chân.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-6a5a8de7049ee3c3",
+    "word": "Jawbone",
+    "meaning": "Xương hàm dưới",
+    "example": "The student labeled the jawbone on a diagram of the jaw.",
+    "translation": "Sinh viên ghi tên xương hàm dưới trên sơ đồ vùng hàm.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-381361d3fbc87724",
+    "word": "Kneecap",
+    "meaning": "Xương bánh chè",
+    "example": "The anatomy student identified the kneecap on the knee model.",
+    "translation": "Sinh viên giải phẫu xác định xương bánh chè trên mô hình đầu gối.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-59129529794a8a22",
+    "word": "Mucus",
+    "meaning": "Nước nhầy mũi",
+    "example": "The diagram shows mucus lining the inside of the nose.",
+    "translation": "Sơ đồ cho thấy chất nhầy phủ bên trong mũi.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-9af5517a420089ad",
+    "word": "Nosey",
+    "meaning": "tò mò, tọc mạch, hay hóng hớt",
+    "example": "Our nosey neighbor kept asking about the unopened parcel.",
+    "translation": "Người hàng xóm tọc mạch cứ hỏi về bưu kiện chưa mở.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-5d509457ab070fcb",
+    "word": "Nostril",
+    "meaning": "Lỗ mũi",
+    "example": "The illustrator added a small shadow beside each nostril.",
+    "translation": "Họa sĩ minh họa thêm một bóng nhỏ bên cạnh mỗi lỗ mũi.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-2ff8943b16357083",
+    "word": "Ointment",
+    "meaning": "Thuốc mỡ",
+    "example": "The pharmacist showed the customer a cream and an ointment.",
+    "translation": "Dược sĩ cho khách hàng xem một loại kem bôi và một loại thuốc mỡ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7339b537fde7514a",
+    "word": "Painkiller",
+    "meaning": "Thuốc giảm đau",
+    "example": "The patient asked the pharmacist to explain the painkiller label.",
+    "translation": "Bệnh nhân nhờ dược sĩ giải thích nhãn thuốc giảm đau.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-3a0f194872f170a6",
+    "word": "Pharmacist’s advice",
+    "meaning": "Lời khuyên của dược sĩ",
+    "example": "She wrote down the pharmacist’s advice before leaving the pharmacy.",
+    "translation": "Cô ấy ghi lại lời khuyên của dược sĩ trước khi rời nhà thuốc.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-4a03533c0bb29ba9",
+    "word": "Phlegm",
+    "meaning": "Đờm",
+    "example": "The laboratory received a phlegm sample in a labeled container.",
+    "translation": "Phòng xét nghiệm nhận một mẫu đờm trong hộp đã dán nhãn.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-961712fb02f26e93",
+    "word": "Refill a prescription (v phr)",
+    "meaning": "Lấy thêm thuốc theo đơn đã kê",
+    "example": "She called ahead to ask how to refill a prescription.",
+    "translation": "Cô ấy gọi trước để hỏi cách lấy thêm thuốc theo đơn đã kê.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-aff4110f3584c24b",
+    "word": "Sideburns",
+    "meaning": "Tóc mai dài",
+    "example": "The barber trimmed his sideburns to match his new haircut.",
+    "translation": "Thợ cắt tóc tỉa tóc mai để phù hợp với kiểu tóc mới của anh ấy.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-7e1d228321487ed2",
+    "word": "Sneeze",
+    "meaning": "Hắc xì",
+    "example": "The dust made her sneeze while she unpacked the old books.",
+    "translation": "Bụi khiến cô ấy hắt hơi khi dỡ những cuốn sách cũ.",
+    "batch": "health-shopping-codex"
+  },
+  {
+    "id": "topic-c2907e708059c8e7",
+    "word": "Toenail",
+    "meaning": "Móng chân",
+    "example": "The dancer noticed a small mark on her toenail.",
+    "translation": "Vũ công nhận thấy một vết nhỏ trên móng chân.",
+    "batch": "health-shopping-codex"
+  }
+]

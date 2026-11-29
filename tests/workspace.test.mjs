@@ -352,3 +352,81 @@ test('bổ sung ví dụ còn trống vào bộ đã nạp, giữ ví dụ riên
  await workspace.ensureCourseCatalogue(updated);
  assert.deepEqual(await workspace.listEntries(deck.id),after);
 });
+
+
+test('sửa lỗi từ nguồn khi thêm ví dụ, chỉ với mục còn nguyên nghĩa và chưa có câu riêng',async()=>{
+ const workspace=createWorkspace({storage:memoryStorage()});
+ await workspace.savePlan({track:'LR',current_score:0,target_score:350,daily_minutes:20,exam_date:'2027-03-01'});
+ const source=[{id:'source-fix-a',word:'Teacher',meaning:'pronunciation note',pos:'n',level:350},
+ {id:'source-fix-b',word:'On track ipa',meaning:'find',pos:'',level:350},
+ {id:'source-fix-c',word:'Risk',meaning:'risk',pos:'adj',level:350},{id:'source-fix-d',word:'predo',meaning:'làm trước',pos:'v',patterns:[{form:'predo → predid → predone',meaning:'Dạng động từ'}],level:350}];
+ const deck=await workspace.ensureCourseCatalogue(source);
+ const before=await workspace.listEntries(deck.id);
+ await workspace.saveEntry({...before[1],meaning:'Nghĩa tôi tự sửa'});
+ await workspace.saveEntry({...before[2],example:'My own risk example.',translation:'Câu riêng.'});
+ const corrected=source.map((row,i)=>({...row,word:i===1?'On track':i===3?'do in advance':row.word,meaning:i===0?'Giáo viên':i===1?'Đúng tiến độ':row.meaning,pos:i===2?'n':row.pos,source_correction:{word:row.word,meaning:row.meaning,pos:row.pos,ipa:'',patterns:row.patterns||[]},patterns:[],example:i===0?'The teacher explained the lesson.':i===3?'There are tasks we can do in advance.':'The project is on track.',translation:'Câu biên soạn mới.'}));
+ await workspace.ensureCourseCatalogue(corrected);
+ const after=await workspace.listEntries(deck.id);
+ assert.equal(after.length,4);
+ assert.equal(after[0].id,before[0].id);
+ assert.equal(after[0].meaning,'Giáo viên');
+ assert.equal(after[0].example,'The teacher explained the lesson.');
+ assert.equal(after[1].meaning,'Nghĩa tôi tự sửa');
+ assert.equal(after[1].example,'');
+ assert.equal(after[2].pos,'adj');
+ assert.equal(after[2].example,'My own risk example.');
+ assert.equal(after[3].word,'do in advance');
+ assert.deepEqual(after[3].patterns,[]);
+});
+
+
+test('sửa câu mẫu đã phát hành chỉ khi cặp câu nguồn chưa bị người học thay đổi',async()=>{
+ const workspace=createWorkspace({storage:memoryStorage()});
+ await workspace.savePlan({track:'LR',current_score:0,target_score:350,daily_minutes:20,exam_date:'2027-03-01'});
+ const source=[{id:'old-example-a',word:'quote',meaning:'báo giá',pos:'n',level:350,example:'Please quote a price.',translation:'Vui lòng báo giá.'},{id:'old-example-b',word:'characteristic',meaning:'đặc tính',pos:'n',level:350,example:'A characteristic greeting.',translation:'Một lời chào đặc trưng.'}];
+ const deck=await workspace.ensureCourseCatalogue(source);
+ const entries=await workspace.listEntries(deck.id);
+ await workspace.saveEntry({...entries[0],note:'Giữ ghi chú'});
+ await workspace.saveEntry({...entries[1],example:'Patience is a characteristic.',translation:'Sự kiên nhẫn là một đặc tính.'});
+ await workspace.review({entryId:entries[0].id,rating:'good'});
+ const updated=source.map(row=>({...row,example:row.word==='quote'?'The hotel sent a quote.':'Honesty is an important characteristic.',translation:'Câu đã sửa.',example_correction:{example:row.example,translation:row.translation}}));
+ await workspace.ensureCourseCatalogue(updated);
+ const after=await workspace.listEntries(deck.id);
+ assert.equal(after[0].id,entries[0].id);
+ assert.equal(after[0].example,'The hotel sent a quote.');
+ assert.equal(after[0].translation,'Câu đã sửa.');
+ assert.equal(after[0].note,'Giữ ghi chú');
+ assert.equal(after[1].example,'Patience is a characteristic.');
+ assert.equal(after[1].translation,'Sự kiên nhẫn là một đặc tính.');
+ assert.equal((await workspace.progress()).reviews,1);
+ await workspace.ensureCourseCatalogue(updated);
+ assert.deepEqual(await workspace.listEntries(deck.id),after);
+});
+
+
+test('chỉ báo lưu thành công sau khi nơi lưu dữ liệu dùng thử xác nhận',async()=>{
+ let acknowledge,finished=false;
+ const storage=memoryStorage({},()=>new Promise(resolve=>{acknowledge=resolve;}));
+ const workspace=createWorkspace({storage});
+ const saving=workspace.createDeck({name:'Bộ từ dung lượng lớn'}).then(()=>{finished=true;});
+ await new Promise(resolve=>setImmediate(resolve));
+ assert.equal(typeof acknowledge,'function');
+ assert.equal(finished,false);
+ acknowledge();
+ await saving;
+ assert.equal(finished,true);
+});
+
+
+test('không đổi mục nguồn thành từ đã tồn tại khi người học có bản riêng cùng nghĩa mới',async()=>{
+ const workspace=createWorkspace({storage:memoryStorage()});
+ await workspace.savePlan({track:'LR',current_score:0,target_score:350,daily_minutes:20,exam_date:'2027-03-01'});
+ const source={id:'conflicting-source',word:'Teacher',meaning:'pronunciation note',level:350};
+ const deck=await workspace.ensureCourseCatalogue([source]);
+ await workspace.saveEntry({deck_id:deck.id,word:'Teacher',meaning:'Giáo viên',example:'My teacher is helpful.',translation:'Giáo viên của tôi hay giúp đỡ.'});
+ await workspace.ensureCourseCatalogue([{...source,meaning:'Giáo viên',source_correction:{word:'Teacher',meaning:'pronunciation note'},example:'The teacher explained the lesson.',translation:'Giáo viên giải thích bài học.'}]);
+ const entries=await workspace.listEntries(deck.id);
+ assert.equal(entries.length,2);
+ assert.equal(entries.filter(row=>row.meaning==='Giáo viên').length,1);
+ assert.equal(entries.find(row=>row.meaning==='Giáo viên').example,'My teacher is helpful.');
+});

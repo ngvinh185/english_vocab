@@ -5,5 +5,842 @@
     "originalMeaning": "trọng âm của từ này rơi vào âm tiết thứ hai.",
     "meaning": "Đến, tới nơi",
     "reason": "Nguồn có ghi chú trọng âm ở vị trí nghĩa; thay bằng nghĩa của động từ."
+  },
+  {
+    "id": "prep-93312aa975817df7",
+    "word": "Overall",
+    "originalMeaning": "Tổng thể",
+    "meaning": "Nhìn chung, xét tổng thể",
+    "originalPos": "n",
+    "originalIpa": "/ˌoʊvəˈrɔːl/",
+    "originalPatterns": [],
+    "reason": "Tổng thể là nghĩa trạng từ trong ví dụ, không phải danh từ.",
+    "pos": "adv"
+  },
+  {
+    "id": "prep-2a12c1bf5118c013",
+    "word": "Risk",
+    "originalMeaning": "Sự rủi ro, sự nguy hiểm",
+    "meaning": "Sự rủi ro, nguy cơ",
+    "originalPos": "adj",
+    "originalIpa": "/rɪsk/",
+    "originalPatterns": [],
+    "reason": "Nghĩa là danh từ; POS nguồn ghi adj.",
+    "pos": "n"
+  },
+  {
+    "id": "topic-3988de5ed76d32ce",
+    "word": "Teacher",
+    "originalMeaning": ", trọng âm của từ này rơi vào âm tiết thứ nhất.",
+    "meaning": "Giáo viên, người giảng dạy",
+    "originalPos": "",
+    "originalIpa": "/ˈtiː.tʃɚ/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "n"
+  },
+  {
+    "id": "topic-71f1e9df19c40a6b",
+    "word": "Unique",
+    "originalMeaning": "– Distinctive /dɪˈstɪŋk.tɪv/: Nổi bật, dễ phân biệt",
+    "meaning": "Độc đáo, độc nhất",
+    "originalPos": "",
+    "originalIpa": "/juːˈniːk/",
+    "originalPatterns": [],
+    "reason": "Nghĩa nguồn lẫn mục từ Distinctive và phiên âm.",
+    "pos": "adj"
+  },
+  {
+    "id": "topic-fb984102fdda9c21",
+    "word": "You",
+    "originalMeaning": "They / Danh từ số nhiều (Students, Cats...) + were",
+    "meaning": "Bạn, các bạn",
+    "originalPos": "",
+    "originalIpa": "/ We /",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "pronoun",
+    "ipa": "/juː/"
+  },
+  {
+    "id": "prep-911d3b00565f21c6",
+    "word": "Practice ,",
+    "originalMeaning": "Thực hành (v), thói quen (n)",
+    "meaning": "Thực hành; sự thực hành; thói quen",
+    "originalPos": "v/n",
+    "originalIpa": "/ˈpræk.tɪs/",
+    "originalPatterns": [],
+    "reason": "Loại dấu phẩy thừa khỏi đầu mục.",
+    "correctedWord": "Practice",
+    "pos": "v/n"
+  },
+  {
+    "id": "prep-9fc34489c1a09ed1",
+    "word": "seat around the table",
+    "originalMeaning": "ngồi quanh cái bàn",
+    "meaning": "Ngồi quanh bàn",
+    "originalPos": "",
+    "originalIpa": "",
+    "originalPatterns": [],
+    "reason": "Seat cần tân ngữ; cụm chỉ ngồi quanh bàn dùng sit.",
+    "correctedWord": "sit around the table",
+    "pos": "phrase"
+  },
+  {
+    "id": "prep-5d15e17376eeecad",
+    "word": "Supply ,",
+    "originalMeaning": "Cung cấp (v), nguồn cung (n)",
+    "meaning": "Cung cấp; nguồn cung",
+    "originalPos": "v/n",
+    "originalIpa": "/səˈplaɪ/",
+    "originalPatterns": [],
+    "reason": "Loại dấu phẩy thừa khỏi đầu mục.",
+    "correctedWord": "Supply",
+    "pos": "v/n"
+  },
+  {
+    "id": "topic-26824a56fa0e559c",
+    "word": "override",
+    "originalMeaning": "lạm quyền",
+    "meaning": "Bác bỏ, gạt bỏ; ghi đè",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "override → overrode → overridden",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Override không có nghĩa cơ bản là lạm quyền.",
+    "pos": "v"
+  },
+  {
+    "id": "prep-287bd8c9df7ec6c2",
+    "word": "Pictorial",
+    "originalMeaning": "Sinh động",
+    "meaning": "Bằng hình ảnh; có tranh minh họa",
+    "originalPos": "adj",
+    "originalIpa": "/pɪkˈtɔːriəl/",
+    "originalPatterns": [],
+    "reason": "Pictorial không đồng nghĩa đơn thuần với sinh động.",
+    "pos": "adj"
+  },
+  {
+    "id": "topic-e6dfaf2373c4fc9d",
+    "word": "Pioneer",
+    "originalMeaning": "có hai trọng âm trong từ này, trọng âm chính rơi vào âm tiết thứ ba /nir/, trọng âm phụ rơi vào âm tiết thứ nhất /paɪ/",
+    "meaning": "Người tiên phong",
+    "originalPos": "",
+    "originalIpa": "/ˌpaɪəˈnɪr/",
+    "originalPatterns": [],
+    "reason": "Trường nghĩa bị thay bằng ghi chú trọng âm.",
+    "pos": "n"
+  },
+  {
+    "id": "prep-30149a8094eeafe8",
+    "word": "Proximity",
+    "originalMeaning": "Xấp xỉ, gần",
+    "meaning": "Vị trí ở gần; sự gần về khoảng cách",
+    "originalPos": "n",
+    "originalIpa": "/prɒkˈsɪmɪti/",
+    "originalPatterns": [],
+    "reason": "Nghĩa nguồn ghi xấp xỉ/gần không đúng danh từ.",
+    "pos": "n"
+  },
+  {
+    "id": "topic-9e060958368e8081",
+    "word": "relay",
+    "originalMeaning": "relaid",
+    "meaning": "Đặt lại; lát lại",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "relay → relaid → relaid",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "correctedWord": "re-lay",
+    "patterns": [
+      {
+        "form": "re-lay → re-laid → re-laid",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "Workers re-laid the tiles last week.",
+        "translation": "Công nhân đã lát lại gạch vào tuần trước."
+      }
+    ]
+  },
+  {
+    "id": "prep-eb5fc6ec5f8bf871",
+    "word": "Untouched",
+    "originalMeaning": "Còn nguyên, vô tình",
+    "meaning": "Còn nguyên; chưa bị chạm vào",
+    "originalPos": "adj",
+    "originalIpa": "/ʌnˈtʌʧt/",
+    "originalPatterns": [],
+    "reason": "Vô tình không phải nghĩa của untouched.",
+    "pos": "adj"
+  },
+  {
+    "id": "topic-f13a687a3b94a128",
+    "word": "outsell",
+    "originalMeaning": "bán nhanh hơn",
+    "meaning": "Bán được nhiều hơn",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "outsell → outsold → outsold",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "So sánh doanh số, không nhất thiết tốc độ bán.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-746ac8a02e69406d",
+    "word": "outsmell",
+    "originalMeaning": "khám phá, đánh hơi, sặc mùi",
+    "meaning": "Có mùi mạnh hơn; đánh hơi ra, phát hiện bằng mùi",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "outsmell → outsmelled outsmelt → outsmelled outsmelt",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Đã xác minh Collins: stronger smell / smell out or discover.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-bf71f0fcfd57b728",
+    "word": "outspeak",
+    "originalMeaning": "nói nhiềuto hơn",
+    "meaning": "Nói hay hơn, hùng hồn hơn; nói thẳng",
+    "originalPos": "v",
+    "originalIpa": "/dài/",
+    "originalPatterns": [
+      {
+        "form": "outspeak → outspoke → outspoken",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Đã xác minh Collins/Dictionary.com: surpass speaking, utter boldly.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-2b685ef186592281",
+    "word": "outthink",
+    "originalMeaning": "suy nghĩ nhanh hơn",
+    "meaning": "Suy nghĩ khôn ngoan hơn; mưu trí hơn",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "outthink → outthought → outthought",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "So sánh khả năng tư duy/chiến thuật, không chỉ tốc độ.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-c35a63a9a379d3a3",
+    "word": "outthrow",
+    "originalMeaning": "ném nhanh hơn",
+    "meaning": "Ném giỏi hơn; ném xa hơn hoặc chính xác hơn",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "outthrow → outthrew → outthrown",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Collins: surpass throwing, farther or more accurately, không phải nhanh hơn.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-af97a88b02ead6b5",
+    "word": "outwrite",
+    "originalMeaning": "viết nhanh hơn",
+    "meaning": "Viết nhiều hơn hoặc hay hơn",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "outwrite → outwrote → outwritten",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Collins: write more/better, không phải tốc độ viết.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-04565095cfe7820f",
+    "word": "overbreed",
+    "originalMeaning": "nuôi quá nhiều",
+    "meaning": "Cho sinh sản quá mức",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "overbreed → overbred → overbred",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Overbreed là sinh sản/nhân giống quá mức, không chỉ nuôi nhiều.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-757e234b9f59049b",
+    "word": "overhear",
+    "originalMeaning": "nghe trộm",
+    "meaning": "Vô tình nghe thấy",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "overhear → overheard → overheard",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Nghe trộm gợi ý hành vi cố ý, không đúng nghĩa thường dùng.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-49686c0169d67841",
+    "word": "oversell",
+    "originalMeaning": "bán quá mức",
+    "meaning": "Quảng bá quá mức, thổi phồng; bán vượt số lượng có sẵn",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "oversell → oversold → oversold",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Ví dụ minh họa nghĩa exaggerate benefits.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-8fdb57a7617a9b34",
+    "word": "rebroadcast",
+    "originalMeaning": "cự tuyệt, khước từ",
+    "meaning": "Phát lại",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "rebroadcast → rebroadcast rebroadcasted → rebroadcast rebroadcasted",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Nghĩa cự tuyệt/khước từ hoàn toàn không liên quan.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-c73a09306c041f0d",
+    "word": "redraw",
+    "originalMeaning": "kéo ngược lại",
+    "meaning": "Vẽ lại",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "redraw → redrew → redrawn",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Kéo ngược lại không phải nghĩa được minh họa/chuẩn ở đây.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-9cf060e59ee64658",
+    "word": "refit",
+    "originalMeaning": "luồn, xỏ",
+    "meaning": "Trang bị lại, sửa chữa và lắp lại",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "refit → refitted refit → refitted refit",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Luồn/xỏ không phải nghĩa refit.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-5133747389b76f22",
+    "word": "regrow",
+    "originalMeaning": "trồng lại",
+    "meaning": "Mọc lại; làm cho mọc lại",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "regrow → regrew → regrown",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Phân biệt mọc lại với trồng lại=replant.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-72f24ff09eeed3df",
+    "word": "retear",
+    "originalMeaning": "khóc lại",
+    "meaning": "Xé lại, làm rách lại",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "retear → retore → retorn",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Tear với quá khứ tore là xé, không phải khóc.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-39af56016923fc58",
+    "word": "unspin",
+    "originalMeaning": "quay ngược",
+    "meaning": "Tháo xoắn, gỡ sợi đã xe",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "unspin → unspun → unspun",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Webster/Wiktionary: untwist something spun; không chỉ quay ngược.",
+    "pos": "v"
+  },
+  {
+    "id": "topic-b40237587831fe15",
+    "word": "I",
+    "originalMeaning": "She / It / Danh từ số ít / Tên riêng (Lan, Tom...) + was",
+    "meaning": "Tôi (đại từ ngôi thứ nhất số ít)",
+    "originalPos": "",
+    "originalIpa": "/ He /",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "pronoun",
+    "ipa": "/aɪ/"
+  },
+  {
+    "id": "topic-74ffdb613c53b8ff",
+    "word": "lip-read",
+    "originalMeaning": "mấp máy môi",
+    "meaning": "Đọc khẩu hình, hiểu lời nói qua cử động môi",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "lip-read → lip-read → lip-read",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng."
+  },
+  {
+    "id": "prep-ec52131a0c6b577f",
+    "word": "Lock into",
+    "originalMeaning": "Khóa (cửa)",
+    "meaning": "Ràng buộc, gắn chặt vào một cam kết hoặc lựa chọn",
+    "originalPos": "phrasal verb",
+    "originalIpa": "/lɒk ˈɪntuː/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng."
+  },
+  {
+    "id": "topic-0b2ce10de5dfb746",
+    "word": "outdrink",
+    "originalMeaning": "uống quá chén",
+    "meaning": "Uống nhiều hơn người khác",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "outdrink → outdrank → outdrunk",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng."
+  },
+  {
+    "id": "prep-cadfe7ea4b49993d",
+    "word": "Mix-up",
+    "originalMeaning": "Nhầm lẫn, hiểu lầm",
+    "meaning": "Nhầm lẫn, hiểu lầm",
+    "originalPos": "phrasal verb",
+    "originalIpa": "/ˈmɪksʌp/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "noun"
+  },
+  {
+    "id": "prep-37213a76d295efa6",
+    "word": "Hidden",
+    "originalMeaning": "Bí ẩn",
+    "meaning": "Ẩn, bị che giấu, ẩn khuất",
+    "originalPos": "adj",
+    "originalIpa": "/ˈhɪdn/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng."
+  },
+  {
+    "id": "topic-d1ac708381484b6d",
+    "word": "Chicken",
+    "originalMeaning": "Con gà trống",
+    "meaning": "Con gà; thịt gà",
+    "originalPos": "",
+    "originalIpa": "/ˈtʃɪk.ɪn/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng."
+  },
+  {
+    "id": "topic-26a053a158629166",
+    "word": "Chipmunk",
+    "originalMeaning": "Con sóc",
+    "meaning": "Sóc chuột",
+    "originalPos": "",
+    "originalIpa": "/ˈtʃɪp.mʌŋk/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng."
+  },
+  {
+    "id": "topic-a4e07f8756054a32",
+    "word": "outgrow",
+    "originalMeaning": "lớn nhanh hơn",
+    "meaning": "Lớn vượt, phát triển vượt quá",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "outgrow → outgrew → outgrown",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng."
+  },
+  {
+    "id": "prep-c63da468c3a346fe",
+    "word": "Look forward",
+    "originalMeaning": "Mong đợi",
+    "meaning": "Mong đợi",
+    "originalPos": "phrasal verb",
+    "originalIpa": "/lʊk ˈfɔːrwərd/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "correctedWord": "Look forward to"
+  },
+  {
+    "id": "prep-516ce060093c54d6",
+    "word": "Irritate",
+    "originalMeaning": "Kích thích",
+    "meaning": "Làm khó chịu; gây kích ứng",
+    "originalPos": "v",
+    "originalIpa": "/ˈɪr.ɪ.teɪt/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng."
+  },
+  {
+    "id": "prep-81240b76d625fbb4",
+    "word": "Made of",
+    "originalMeaning": "Làm từ, chế tạo từ",
+    "meaning": "Làm từ, chế tạo từ",
+    "originalPos": "phrasal verb",
+    "originalIpa": "/meɪd əv/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "phrase"
+  },
+  {
+    "id": "prep-3c5480adde56e57d",
+    "word": "Open to",
+    "originalMeaning": "Mở cửa, mở cho",
+    "meaning": "Mở cửa, mở cho",
+    "originalPos": "phrasal verb",
+    "originalIpa": "/ˈoʊpən tuː/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "adjective phrase"
+  },
+  {
+    "id": "prep-c203c1b1d275d67f",
+    "word": "On track",
+    "originalMeaning": "Theo dõi, đi tìm",
+    "meaning": "Đi đúng hướng để đạt mục tiêu",
+    "originalPos": "",
+    "originalIpa": "/ɒn trak/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "phrase",
+    "ipa": "/ɒn træk/"
+  },
+  {
+    "id": "prep-e859031acb7baae2",
+    "word": "On track ɒn trak",
+    "originalMeaning": "Theo dõi, đi tìm",
+    "meaning": "Đúng kế hoạch, đúng tiến độ",
+    "originalPos": "",
+    "originalIpa": "",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "correctedWord": "On track",
+    "pos": "phrase",
+    "ipa": "/ɒn træk/"
+  },
+  {
+    "id": "prep-64a142d56ffcda98",
+    "word": "Time-consuming tʌɪm kənˈsjuːmɪŋ",
+    "originalMeaning": "Tốn thời gian",
+    "meaning": "Tiêu tốn nhiều thời gian",
+    "originalPos": "",
+    "originalIpa": "",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "correctedWord": "Time-consuming",
+    "pos": "adj",
+    "ipa": "/ˈtaɪm.kənˌsjuː.mɪŋ/"
+  },
+  {
+    "id": "topic-2a377a3f3e77e278",
+    "word": "Psychiatrist",
+    "originalMeaning": "Nhà tâm lý học",
+    "meaning": "Bác sĩ chuyên khoa tâm thần",
+    "originalPos": "n",
+    "originalIpa": "/saɪˈkaɪə.trɪst/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "n"
+  },
+  {
+    "id": "topic-918b51d1dbceb909",
+    "word": "Optician",
+    "originalMeaning": "Bác sĩ nhãn khoa",
+    "meaning": "Chuyên viên kính mắt; người tư vấn và lắp kính",
+    "originalPos": "n",
+    "originalIpa": "/ɑːpˈtɪʃ.ən/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "n"
+  },
+  {
+    "id": "topic-f3ef88a000cfb96c",
+    "word": "Medical Coder",
+    "originalMeaning": "Lập trình viên y tế",
+    "meaning": "Nhân viên mã hóa hồ sơ y tế",
+    "originalPos": "",
+    "originalIpa": "/ˌmɛd.ɪ.kəl ˈkoʊ.dər/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "n"
+  },
+  {
+    "id": "topic-68a33c2fca2a311d",
+    "word": "Master of Ceremonies (M C)",
+    "originalMeaning": "Dẫn chương trình truyền hình",
+    "meaning": "Người dẫn chương trình",
+    "originalPos": "",
+    "originalIpa": "/ˈmæstər əv ˈsɛrəˌmoʊniz/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "n"
+  },
+  {
+    "id": "topic-dd8a40d7133abb71",
+    "word": "Translator",
+    "originalMeaning": "Phiên dịch",
+    "meaning": "Biên dịch viên; người dịch văn bản",
+    "originalPos": "",
+    "originalIpa": "/trænsˈleɪtə/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "n"
+  },
+  {
+    "id": "topic-022b7643c01dde0c",
+    "word": "Paramedic",
+    "originalMeaning": "Trợ lý y tế",
+    "meaning": "Nhân viên cấp cứu ngoại viện",
+    "originalPos": "",
+    "originalIpa": "/ˌpærəˈmedɪk/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "n"
+  },
+  {
+    "id": "topic-bc811d449d5eb71e",
+    "word": "Due balance",
+    "originalMeaning": "Số dư phải thanh toán",
+    "meaning": "Số dư phải thanh toán",
+    "originalPos": "noun",
+    "originalIpa": "/duː ˈbæləns/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "correctedWord": "Balance due",
+    "ipa": "/ˈbæləns duː/"
+  },
+  {
+    "id": "prep-5e3ffa2e036dde16",
+    "word": "Geographical pricing",
+    "originalMeaning": "Định vị theo vị trí địa lý",
+    "meaning": "Định giá theo vị trí địa lý",
+    "originalPos": "",
+    "originalIpa": "",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng."
+  },
+  {
+    "id": "topic-45f59474cd861621",
+    "word": "Ball",
+    "originalMeaning": "Xương khớp ngón chân",
+    "meaning": "Phần đệm phía trước lòng bàn chân (ball of the foot)",
+    "originalPos": "",
+    "originalIpa": "/bɔːl/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "n"
+  },
+  {
+    "id": "prep-ee78b93779482d83",
+    "word": "Network",
+    "originalMeaning": "Kết nối, liên kết",
+    "meaning": "Mạng, mạng lưới",
+    "originalPos": "n",
+    "originalIpa": "/'netwə:k/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "n"
+  },
+  {
+    "id": "topic-ddfcd8859949f056",
+    "word": "Shipping Clerk",
+    "originalMeaning": "Nhân viên giao hàng",
+    "meaning": "Nhân viên phụ trách gửi hàng, xuất hàng",
+    "originalPos": "",
+    "originalIpa": "/ˈʃɪpɪŋ klɜrk/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "n"
+  },
+  {
+    "id": "topic-50c970b7d45419ba",
+    "word": "Radiologic Technologist",
+    "originalMeaning": "Chuyên gia công nghệ quang học/Kỹ thuật viên chụp X quang",
+    "meaning": "Kỹ thuật viên chẩn đoán hình ảnh; kỹ thuật viên chụp X-quang",
+    "originalPos": "",
+    "originalIpa": "/ˌreɪ.di.əˈlɒdʒ.ɪk tɛkˈnɒl.ə.dʒɪst/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "n"
+  },
+  {
+    "id": "topic-9302958cedf98dd8",
+    "word": "Job listing",
+    "originalMeaning": "Danh sách việc làm",
+    "meaning": "Tin tuyển dụng; thông báo tuyển dụng",
+    "originalPos": "noun",
+    "originalIpa": "/dʒɒb ˈlɪstɪŋ/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "n"
+  },
+  {
+    "id": "topic-76f20b43b07b8ea4",
+    "word": "Auditor",
+    "originalMeaning": "Kiểm toán",
+    "meaning": "Người thực hiện kiểm toán",
+    "originalPos": "",
+    "originalIpa": "/ˈɔːdɪtər/",
+    "originalPatterns": [],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng.",
+    "pos": "n"
+  },
+  {
+    "id": "topic-76cf66e862218488",
+    "word": "presell",
+    "originalMeaning": "bán trước thời gian rao báo",
+    "meaning": "Bán trước khi sản phẩm hoàn thành hoặc được cung cấp",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "presell → presold → presold",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Sửa nghĩa hoặc từ loại nguồn sau khi đối chiếu cách dùng."
+  },
+  {
+    "id": "topic-3ea75fca7e6d7f69",
+    "word": "predo",
+    "originalMeaning": "làm trước",
+    "meaning": "Làm trước, thực hiện trước",
+    "originalPos": "v",
+    "originalIpa": "",
+    "originalPatterns": [
+      {
+        "form": "predo → predid → predone",
+        "meaning": "Nguyên mẫu → quá khứ → quá khứ phân từ",
+        "example": "",
+        "translation": ""
+      }
+    ],
+    "reason": "Không đủ căn cứ dùng predo như động từ thông dụng; dùng cách diễn đạt chuẩn do in advance cùng nghĩa, giữ ID và dữ liệu gốc để đối chiếu.",
+    "correctedWord": "do in advance",
+    "pos": "phrase",
+    "ipa": "",
+    "patterns": []
   }
 ]

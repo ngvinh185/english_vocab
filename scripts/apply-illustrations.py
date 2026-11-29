@@ -11,25 +11,53 @@ ROOT=Path(__file__).resolve().parents[1]
 PATH=ROOT/'dist/data/catalogue.json'
 LEDGER=ROOT/'data/illustrations/examples.json'
 
+def example_rows():
+    rows=json.loads(LEDGER.read_text(encoding='utf-8')) if LEDGER.exists() else []
+    for path in sorted((ROOT/'data/illustrations/authored').glob('*.json')):
+        rows.extend(json.loads(path.read_text(encoding='utf-8')))
+    if len({row['id'] for row in rows})!=len(rows):raise ValueError('Duplicate illustration IDs')
+    by_id={row['id']:row for row in rows}
+    fixes=ROOT/'data/illustrations/review-fixes.json'
+    for fix in json.loads(fixes.read_text(encoding='utf-8')) if fixes.exists() else []:
+        row=by_id[fix['id']]
+        if fix.get('published'):
+            row['previousExample']=row['example'];row['previousTranslation']=row['translation']
+        row.update({k:v for k,v in fix.items() if k not in ['id','published']})
+    corrections=ROOT/'data/illustrations/corrections.json'
+    for correction in json.loads(corrections.read_text(encoding='utf-8')) if corrections.exists() else []:
+        row=by_id.get(correction['id'])
+        if row is None:continue
+        if row['word'] not in [correction['word'],correction.get('correctedWord',correction['word'])] or row['meaning'] not in [correction['originalMeaning'],correction['meaning']]:
+            raise ValueError('Illustration correction source changed: '+row['id'])
+        row.update(word=correction.get('correctedWord',correction['word']),meaning=correction['meaning'])
+    return rows
+
 def apply(data):
-    ledger=json.loads(LEDGER.read_text(encoding='utf-8')) if LEDGER.exists() else []
+    ledger=example_rows()
     by_id={e['id']:e for e in data['entries']}
     corrections=ROOT/'data/illustrations/corrections.json'
     for row in json.loads(corrections.read_text(encoding='utf-8')) if corrections.exists() else []:
         entry=by_id[row['id']]
-        if entry['word']!=row['word'] or entry['meaning'] not in [row['originalMeaning'],row['meaning']]:
+        if entry['word'] not in [row['word'],row.get('correctedWord',row['word'])] or entry['meaning'] not in [row['originalMeaning'],row['meaning']]:
             raise ValueError('Correction source changed: '+row['id'])
-        entry['meaning']=row['meaning']
+        entry['source_correction']={'word':row['word'],'meaning':row['originalMeaning'],'pos':row.get('originalPos',entry.get('pos','')),'ipa':row.get('originalIpa',entry.get('ipa','')),'patterns':row.get('originalPatterns',entry.get('patterns',[]))}
+        entry.update(word=row.get('correctedWord',row['word']),meaning=row['meaning'],pos=row.get('pos',entry.get('pos','')),ipa=row.get('ipa',entry.get('ipa','')))
+        if 'patterns' in row:entry['patterns']=row['patterns']
     for row in ledger:
         entry=by_id[row['id']]
         if (entry['word'],entry['meaning'])!=(row['word'],row['meaning']):
             raise ValueError('Illustration sense changed: '+row['id'])
-        if entry.get('example') and entry['example']!=row['example']:
+        old_pair=(entry.get('example'),entry.get('translation'))
+        previous_pair=(row.get('previousExample'),row.get('previousTranslation'))
+        if entry.get('example') and entry['example']!=row['example'] and old_pair!=previous_pair:
             raise ValueError('Refusing to replace an existing example: '+row['id'])
         entry.update(example=row['example'],translation=row['translation'],
                      authorship='Ví dụ và bản dịch do LexiLane biên soạn',reviewStatus='illustrated')
+        if row.get('previousExample') and row.get('previousTranslation'):
+            entry['example_correction']={'example':row['previousExample'],'translation':row['previousTranslation']}
     data['authoredContentCount']=sum(bool(e.get('example') and e.get('translation')) for e in data['entries'])
     data['sourceOnlyCount']=len(data['entries'])-data['authoredContentCount']
+    data['note']='Ví dụ và bản dịch do LexiLane biên soạn. Bậc học dùng để sắp xếp học liệu, không phải danh sách từ chính thức hoặc dự báo điểm của ETS; bậc tạm xếp theo tần suất và chủ đề có thể được điều chỉnh.'
     return data
 
 if __name__=='__main__':

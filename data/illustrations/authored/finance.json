@@ -1,0 +1,2523 @@
+[
+  {
+    "id": "topic-c723fb8dfddf7602",
+    "word": "Accept",
+    "meaning": "Chấp nhận",
+    "example": "We accept payment by credit card or bank transfer.",
+    "translation": "Chúng tôi chấp nhận thanh toán bằng thẻ tín dụng hoặc chuyển khoản ngân hàng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-5ee923b3f61b047b",
+    "word": "Account",
+    "meaning": "Tài khoản; bản kê khai",
+    "example": "Only the account holder can change the account details.",
+    "translation": "Chỉ chủ tài khoản mới có thể thay đổi thông tin tài khoản.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-b429f2e15b1dbb4f",
+    "word": "Account",
+    "meaning": "Tài khoản; sổ tài khoản",
+    "example": "Only the account holder can change the account details.",
+    "translation": "Chỉ chủ tài khoản mới có thể thay đổi thông tin tài khoản.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-b03364a991b3671d",
+    "word": "Amount",
+    "meaning": "Số tiền",
+    "example": "Please calculate the exact amount before confirming the payment.",
+    "translation": "Vui lòng tính chính xác số tiền trước khi xác nhận thanh toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-28e8fe0437401b1b",
+    "word": "Amount",
+    "meaning": "Số tiền, tổng số",
+    "example": "Please calculate the exact amount before confirming the payment.",
+    "translation": "Vui lòng tính chính xác số tiền trước khi xác nhận thanh toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-09c896f62766ddc8",
+    "word": "Analysis",
+    "meaning": "Sự phân tích, bản phân tích",
+    "example": "The analysis identified a financial risk in the proposed expansion.",
+    "translation": "Bản phân tích xác định một rủi ro tài chính trong kế hoạch mở rộng được đề xuất.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-db3fc4a346096f80",
+    "word": "Bill",
+    "meaning": "Hóa đơn (n); lập hóa đơn, tính tiền (v)",
+    "example": "Please pay the bill before the due date shown at the top.",
+    "translation": "Vui lòng thanh toán hóa đơn trước ngày đến hạn ghi ở phía trên.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a6782abfda218046",
+    "word": "Bill",
+    "meaning": "Hóa đơn thanh toán",
+    "example": "Please pay the bill before the due date shown at the top.",
+    "translation": "Vui lòng thanh toán hóa đơn trước ngày đến hạn ghi ở phía trên.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-38631f6e70087325",
+    "word": "Book",
+    "meaning": "Sổ kế toán (n); ghi sổ (v)",
+    "example": "The accountant recorded the cash payment in the cash book.",
+    "translation": "Kế toán viên ghi khoản thanh toán tiền mặt vào sổ tiền mặt.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-d03f236cd189755c",
+    "word": "Cash",
+    "meaning": "Tiền mặt",
+    "example": "The supplier accepts either cash or a check for this order.",
+    "translation": "Nhà cung cấp chấp nhận tiền mặt hoặc séc cho đơn hàng này.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-fc88f12c0c030cae",
+    "word": "Charge",
+    "meaning": "Khoản phí (n); tính phí, thu tiền (v)",
+    "example": "There is no additional charge, but your bank may apply a transaction fee.",
+    "translation": "Không có khoản phí bổ sung, nhưng ngân hàng của bạn có thể thu phí giao dịch.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a726979b92960773",
+    "word": "Charge",
+    "meaning": "Phí, khoản chi phí",
+    "example": "There is no additional charge, but your bank may apply a transaction fee.",
+    "translation": "Không có khoản phí bổ sung, nhưng ngân hàng của bạn có thể thu phí giao dịch.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-8805f762b00dd705",
+    "word": "Charge",
+    "meaning": "Sạc (v); điện tích, lần sạc (n)",
+    "example": "The hotel lets guests charge their phones beside the reception desk.",
+    "translation": "Khách sạn cho phép khách sạc điện thoại bên cạnh quầy lễ tân.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-c40292fe60fad687",
+    "word": "Charge",
+    "meaning": "Sạc điện",
+    "example": "The hotel lets guests charge their phones beside the reception desk.",
+    "translation": "Khách sạn cho phép khách sạc điện thoại bên cạnh quầy lễ tân.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-f90a7a9d4f72d5c4",
+    "word": "Check",
+    "meaning": "Séc",
+    "example": "The supplier accepts either cash or a check for this order.",
+    "translation": "Nhà cung cấp chấp nhận tiền mặt hoặc séc cho đơn hàng này.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-0f7f3d51b33781dc",
+    "word": "Cost",
+    "meaning": "Chi phí (n); có giá, tiêu tốn (v)",
+    "example": "The cost of repairs was recorded as a maintenance expense.",
+    "translation": "Chi phí sửa chữa được ghi nhận là một khoản chi bảo trì.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-01bdbe206ba4c022",
+    "word": "Credit",
+    "meaning": "Khoản ghi có, tín dụng (n); ghi có (v)",
+    "example": "The bank offers credit to businesses and charges interest on unpaid balances.",
+    "translation": "Ngân hàng cấp tín dụng cho doanh nghiệp và tính lãi trên số dư chưa thanh toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-5c49701b409173df",
+    "word": "Credit",
+    "meaning": "Tín dụng",
+    "example": "The bank offers credit to businesses and charges interest on unpaid balances.",
+    "translation": "Ngân hàng cấp tín dụng cho doanh nghiệp và tính lãi trên số dư chưa thanh toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-4f92c73e8d12eebf",
+    "word": "Credit",
+    "meaning": "Tín dụng, khoản tín dụng",
+    "example": "The bank offers credit to businesses and charges interest on unpaid balances.",
+    "translation": "Ngân hàng cấp tín dụng cho doanh nghiệp và tính lãi trên số dư chưa thanh toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-24594258e46bda87",
+    "word": "Credit",
+    "meaning": "Tín dụng; khoản ghi có",
+    "example": "The bank offers credit to businesses and charges interest on unpaid balances.",
+    "translation": "Ngân hàng cấp tín dụng cho doanh nghiệp và tính lãi trên số dư chưa thanh toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-95698b6947ae0276",
+    "word": "Double",
+    "meaning": "Gấp đôi (adj, adv); tăng gấp đôi (v); số lượng gấp đôi (n)",
+    "example": "We hope to double online sales over the next two years.",
+    "translation": "Chúng tôi hy vọng tăng gấp đôi doanh số trực tuyến trong hai năm tới.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-066de0de31589f71",
+    "word": "Due",
+    "meaning": "Đến hạn",
+    "example": "The due balance must be paid by Friday.",
+    "translation": "Số dư đến hạn phải được thanh toán trước hoặc trong ngày thứ Sáu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-d1a39cccdb207bbd",
+    "word": "Due",
+    "meaning": "Đến hạn phải trả; phải nộp",
+    "example": "The due balance must be paid by Friday.",
+    "translation": "Số dư đến hạn phải được thanh toán trước hoặc trong ngày thứ Sáu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-c431c9ff4da39bda",
+    "word": "Ensure",
+    "meaning": "Đảm bảo",
+    "example": "Please ensure that the form includes your signature before submitting it.",
+    "translation": "Vui lòng bảo đảm biểu mẫu có chữ ký của bạn trước khi nộp.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-4ffafa1319a2aed7",
+    "word": "Executive",
+    "meaning": "Người điều hành (n); thuộc về điều hành (adj)",
+    "example": "The executive has extensive managerial experience in the retail industry.",
+    "translation": "Người điều hành có nhiều kinh nghiệm quản lý trong ngành bán lẻ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-f0f3ff243700552c",
+    "word": "Fee",
+    "meaning": "Lệ phí, phí dịch vụ",
+    "example": "The annual fee is fixed, but a late fee applies after the deadline.",
+    "translation": "Phí hằng năm là cố định, nhưng sẽ có phí trả chậm sau thời hạn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-2e5d33da9708903e",
+    "word": "File",
+    "meaning": "Nộp, đệ trình hồ sơ; lưu hồ sơ",
+    "example": "You must file a tax return using the correct form.",
+    "translation": "Bạn phải nộp tờ khai thuế bằng đúng mẫu đơn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-248cd37090f7251d",
+    "word": "Fund",
+    "meaning": "Quỹ (n); tài trợ, cấp vốn (v)",
+    "example": "The research fund will support the new community project.",
+    "translation": "Quỹ nghiên cứu sẽ hỗ trợ dự án cộng đồng mới.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-8ab766111ccbe9e0",
+    "word": "Gain",
+    "meaning": "Khoản thu được, lợi ích (n); thu được, gia tăng (v)",
+    "example": "The investment produced a modest gain during its first year.",
+    "translation": "Khoản đầu tư tạo ra một khoản lợi nhuận nhỏ trong năm đầu tiên.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-8be2f3a9cfb9d060",
+    "word": "Health",
+    "meaning": "Sức khỏe",
+    "example": "The company offers health insurance to help employees protect their health.",
+    "translation": "Công ty cung cấp bảo hiểm y tế để giúp nhân viên bảo vệ sức khỏe.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-fbf875c0b5c0f588",
+    "word": "Insurance",
+    "meaning": "Bảo hiểm",
+    "example": "The insurance premium increased when the company added more vehicles to the policy.",
+    "translation": "Phí bảo hiểm tăng khi công ty bổ sung thêm xe vào hợp đồng bảo hiểm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a36b271228c971d8",
+    "word": "Interest",
+    "meaning": "Lãi suất",
+    "example": "The bank offers five percent interest on this savings account.",
+    "translation": "Ngân hàng áp dụng lãi suất năm phần trăm cho tài khoản tiết kiệm này.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-e2bcb6026d6110ec",
+    "word": "Interest",
+    "meaning": "Tiền lãi; lãi suất",
+    "example": "The bank offers five percent interest on this savings account.",
+    "translation": "Ngân hàng áp dụng lãi suất năm phần trăm cho tài khoản tiết kiệm này.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-46cd4c255bc1d5cd",
+    "word": "Investment",
+    "meaning": "Khoản đầu tư; sự đầu tư",
+    "example": "The investment produced a modest gain during its first year.",
+    "translation": "Khoản đầu tư tạo ra một khoản lợi nhuận nhỏ trong năm đầu tiên.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-ed8423afb69e9726",
+    "word": "Joint",
+    "meaning": "Chung, cùng thực hiện",
+    "example": "The partners signed a joint lease for their new office.",
+    "translation": "Các đối tác cùng ký một hợp đồng thuê cho văn phòng mới.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-337e828e75cd0eba",
+    "word": "Level",
+    "meaning": "Mức, cấp độ",
+    "example": "The manager reviewed the level of risk before approving the purchase.",
+    "translation": "Quản lý xem xét mức độ rủi ro trước khi phê duyệt việc mua sắm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-961f1ee96ec1b8c1",
+    "word": "List",
+    "meaning": "Danh sách, bảng kê (n); liệt kê (v)",
+    "example": "The list includes every vendor who supplied goods this month.",
+    "translation": "Danh sách bao gồm mọi nhà cung cấp đã giao hàng trong tháng này.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-34da24b1095d0a5a",
+    "word": "Loss",
+    "meaning": "Khoản lỗ, sự thua lỗ",
+    "example": "The business reported a loss last year but expects a profit this year.",
+    "translation": "Doanh nghiệp báo lỗ năm ngoái nhưng dự kiến có lợi nhuận trong năm nay.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-9525360b9c901c14",
+    "word": "Million",
+    "meaning": "Một triệu",
+    "example": "The project has a total budget of one million dollars.",
+    "translation": "Dự án có tổng ngân sách một triệu đô la.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-de6614a7c3edf1a4",
+    "word": "Notice",
+    "meaning": "Thông báo; thời hạn báo trước (n); thông báo, nhận thấy (v)",
+    "example": "The notice explains your obligation to report any billing errors.",
+    "translation": "Thông báo giải thích nghĩa vụ của bạn trong việc báo cáo các sai sót tính tiền.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a367599632836ec3",
+    "word": "Obviously",
+    "meaning": "Rõ ràng, hiển nhiên",
+    "example": "The invoice obviously contains a mistake because the same item appears twice.",
+    "translation": "Hóa đơn rõ ràng có sai sót vì cùng một mặt hàng xuất hiện hai lần.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-34cdb96f54876aeb",
+    "word": "Opportunity",
+    "meaning": "Cơ hội, dịp thuận lợi",
+    "example": "The new contract offers an opportunity to explore the market's potential.",
+    "translation": "Hợp đồng mới mang lại cơ hội khám phá tiềm năng của thị trường.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-740614c64fa88ccc",
+    "word": "Overall",
+    "meaning": "Tổng thể, toàn diện (adj); nhìn chung (adv)",
+    "example": "The report gives an overall picture of the company's financial position.",
+    "translation": "Báo cáo cung cấp bức tranh tổng thể về tình hình tài chính của công ty.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-543de2e74dd9e1f6",
+    "word": "Particularly",
+    "meaning": "Đặc biệt, nhất là",
+    "example": "This discount is particularly useful for small businesses with limited budgets.",
+    "translation": "Khoản giảm giá này đặc biệt hữu ích với các doanh nghiệp nhỏ có ngân sách hạn chế.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-aa13e8a7f8c8e367",
+    "word": "Personal",
+    "meaning": "Cá nhân, riêng tư",
+    "example": "Do not use the company credit card for personal purchases.",
+    "translation": "Không dùng thẻ tín dụng của công ty cho các khoản mua sắm cá nhân.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-1c3f35ebfbdff4fa",
+    "word": "Point",
+    "meaning": "Điểm; điểm số",
+    "example": "Our customer service score improved by one point this month.",
+    "translation": "Điểm dịch vụ khách hàng của chúng tôi tăng một điểm trong tháng này.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-9492b08c4972ee89",
+    "word": "Potential",
+    "meaning": "Tiềm năng (adj); tiềm năng, khả năng (n)",
+    "example": "The new contract offers an opportunity to explore the market's potential.",
+    "translation": "Hợp đồng mới mang lại cơ hội khám phá tiềm năng của thị trường.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-b00b84a8863d01f8",
+    "word": "Profit",
+    "meaning": "Lợi nhuận",
+    "example": "The business reported a loss last year but expects a profit this year.",
+    "translation": "Doanh nghiệp báo lỗ năm ngoái nhưng dự kiến có lợi nhuận trong năm nay.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-4143a09959041846",
+    "word": "Profit",
+    "meaning": "Lợi nhuận (n); thu lợi (v)",
+    "example": "The business reported a loss last year but expects a profit this year.",
+    "translation": "Doanh nghiệp báo lỗ năm ngoái nhưng dự kiến có lợi nhuận trong năm nay.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-4e006a72da20f07e",
+    "word": "Project",
+    "meaning": "Dự án (n); dự báo, ước tính (v)",
+    "example": "The research fund will support the new community project.",
+    "translation": "Quỹ nghiên cứu sẽ hỗ trợ dự án cộng đồng mới.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-df622e8f0e2e4fa3",
+    "word": "Property",
+    "meaning": "Tài sản; bất động sản",
+    "example": "An independent surveyor estimated the market value of the property.",
+    "translation": "Một chuyên viên định giá độc lập ước tính giá trị thị trường của bất động sản.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-aaa97c6c75685f27",
+    "word": "Quality",
+    "meaning": "Chất lượng",
+    "example": "The sample meets our quality standard and falls within the permitted tolerance.",
+    "translation": "Mẫu đáp ứng tiêu chuẩn chất lượng của chúng tôi và nằm trong giới hạn dung sai cho phép.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "prep-aa3fa7c15c9f30de",
+    "word": "Raise",
+    "meaning": "Sự tăng lương; tăng lương",
+    "example": "She received a pay raise after taking on additional responsibilities.",
+    "translation": "Cô ấy được tăng lương sau khi đảm nhận thêm trách nhiệm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-b002f530ab812219",
+    "word": "Raise",
+    "meaning": "Tăng lương",
+    "example": "She received a pay raise after taking on additional responsibilities.",
+    "translation": "Cô ấy được tăng lương sau khi đảm nhận thêm trách nhiệm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "prep-a31c66786982a3eb",
+    "word": "Raise",
+    "meaning": "nâng lên, đưa lên",
+    "example": "Please raise your hand if you have a question about the budget.",
+    "translation": "Vui lòng giơ tay nếu bạn có câu hỏi về ngân sách.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-6be40ba4145cbd5f",
+    "word": "Report",
+    "meaning": "Báo cáo",
+    "example": "The report gives an overall picture of the company's financial position.",
+    "translation": "Báo cáo cung cấp bức tranh tổng thể về tình hình tài chính của công ty.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a3dc9a86e0104237",
+    "word": "Risk",
+    "meaning": "Rủi ro (n); mạo hiểm (v)",
+    "example": "The manager reviewed the level of risk before approving the purchase.",
+    "translation": "Quản lý xem xét mức độ rủi ro trước khi phê duyệt việc mua sắm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-0797defc48e37b8b",
+    "word": "Share",
+    "meaning": "Cổ phiếu; cổ phần",
+    "example": "The investor bought one share of the company's stock.",
+    "translation": "Nhà đầu tư mua một cổ phiếu của công ty.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-37d957c54164f2ec",
+    "word": "Short-term",
+    "meaning": "Ngắn hạn",
+    "example": "The short-term loan will cover expenses until the customer pays.",
+    "translation": "Khoản vay ngắn hạn sẽ trang trải chi phí cho đến khi khách hàng thanh toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-e6148d9b4b493348",
+    "word": "Standard",
+    "meaning": "Tiêu chuẩn",
+    "example": "The sample meets our quality standard and falls within the permitted tolerance.",
+    "translation": "Mẫu đáp ứng tiêu chuẩn chất lượng của chúng tôi và nằm trong giới hạn dung sai cho phép.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-49bab2219186fcbf",
+    "word": "Statement",
+    "meaning": "Bản báo cáo",
+    "example": "Check your bank statement for any transactions you do not recognize.",
+    "translation": "Kiểm tra sao kê ngân hàng để tìm những giao dịch bạn không nhận ra.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-bbb9d2a5122fd2c5",
+    "word": "Statement",
+    "meaning": "Bản kê, báo cáo",
+    "example": "Check your bank statement for any transactions you do not recognize.",
+    "translation": "Kiểm tra sao kê ngân hàng để tìm những giao dịch bạn không nhận ra.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-1ce3083d7479d60d",
+    "word": "Statement",
+    "meaning": "Bản kê, sao kê tài khoản",
+    "example": "Check your bank statement for any transactions you do not recognize.",
+    "translation": "Kiểm tra sao kê ngân hàng để tìm những giao dịch bạn không nhận ra.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-7490e288f7de3028",
+    "word": "Statement",
+    "meaning": "Bản sao kê; bản kê khai",
+    "example": "Check your bank statement for any transactions you do not recognize.",
+    "translation": "Kiểm tra sao kê ngân hàng để tìm những giao dịch bạn không nhận ra.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-4fb601c9ed87e07c",
+    "word": "Stock",
+    "meaning": "Cổ phiếu; hàng tồn kho, tùy ngữ cảnh",
+    "example": "The investor bought one share of the company's stock.",
+    "translation": "Nhà đầu tư mua một cổ phiếu của công ty.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-4e43b93e94244287",
+    "word": "Target",
+    "meaning": "Mục tiêu (n); đặt mục tiêu, nhắm đến (v)",
+    "example": "Our sales target for the quarter is clearly stated in the plan.",
+    "translation": "Mục tiêu doanh số của quý được nêu rõ trong kế hoạch.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a862a70cc734541a",
+    "word": "Tax",
+    "meaning": "Thuế",
+    "example": "The invoice shows the tax rate and the resulting tax amount.",
+    "translation": "Hóa đơn ghi thuế suất và số tiền thuế tương ứng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-5e90189d9913602a",
+    "word": "Tax",
+    "meaning": "Thuế (n); đánh thuế (v)",
+    "example": "The invoice shows the tax rate and the resulting tax amount.",
+    "translation": "Hóa đơn ghi thuế suất và số tiền thuế tương ứng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-2ec30636988650d0",
+    "word": "Terms",
+    "meaning": "Điều khoản",
+    "example": "We need to negotiate the payment terms before signing the contract.",
+    "translation": "Chúng ta cần đàm phán các điều khoản thanh toán trước khi ký hợp đồng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-bad45337e98d8a95",
+    "word": "Terms",
+    "meaning": "Điều khoản, điều kiện giao dịch",
+    "example": "We need to negotiate the payment terms before signing the contract.",
+    "translation": "Chúng ta cần đàm phán các điều khoản thanh toán trước khi ký hợp đồng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-20def66830152c3d",
+    "word": "Total",
+    "meaning": "Tổng cộng",
+    "example": "The total includes sales tax added to the subtotal.",
+    "translation": "Tổng tiền bao gồm thuế bán hàng được cộng vào tổng phụ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-91d7e0bde7f52914",
+    "word": "Transfer",
+    "meaning": "Việc chuyển tiền (n); chuyển tiền (v)",
+    "example": "Online banking allows her to make a transfer without visiting a branch.",
+    "translation": "Dịch vụ ngân hàng trực tuyến cho phép cô ấy chuyển tiền mà không cần đến chi nhánh.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-b7857976cc8d5fc4",
+    "word": "Year-end",
+    "meaning": "Cuối năm; thuộc thời điểm cuối năm",
+    "example": "The year-end report shows the yield on the company's investments.",
+    "translation": "Báo cáo cuối năm cho biết lợi suất từ các khoản đầu tư của công ty.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-044d9b80210bebce",
+    "word": "Account holder",
+    "meaning": "Chủ tài khoản",
+    "example": "Only the account holder can change the account details.",
+    "translation": "Chỉ chủ tài khoản mới có thể thay đổi thông tin tài khoản.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-1e6196959dc67d1c",
+    "word": "Accountant",
+    "meaning": "Kế toán viên",
+    "example": "The accountant sent the receipts to the accounting department.",
+    "translation": "Kế toán viên gửi các biên lai đến phòng kế toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-cec74b12a356b08e",
+    "word": "Accounting",
+    "meaning": "Công tác kế toán",
+    "example": "Accurate bookkeeping provides the records needed for reliable accounting.",
+    "translation": "Việc ghi chép sổ sách chính xác cung cấp hồ sơ cần thiết cho công tác kế toán đáng tin cậy.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-86ff22026c7c4c62",
+    "word": "Accounting",
+    "meaning": "Công tác kế toán, nghiệp vụ kế toán",
+    "example": "Accurate bookkeeping provides the records needed for reliable accounting.",
+    "translation": "Việc ghi chép sổ sách chính xác cung cấp hồ sơ cần thiết cho công tác kế toán đáng tin cậy.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-86bb819b95a12330",
+    "word": "Accounting",
+    "meaning": "Kế toán; việc ghi chép, xử lý các khoản thu chi",
+    "example": "Accurate bookkeeping provides the records needed for reliable accounting.",
+    "translation": "Việc ghi chép sổ sách chính xác cung cấp hồ sơ cần thiết cho công tác kế toán đáng tin cậy.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-09a07b86571b750a",
+    "word": "Accounting department",
+    "meaning": "Phòng kế toán",
+    "example": "The accountant sent the receipts to the accounting department.",
+    "translation": "Kế toán viên gửi các biên lai đến phòng kế toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-990a72ace4a8cadb",
+    "word": "Annual salary",
+    "meaning": "Lương hằng năm",
+    "example": "Her contract states the annual salary and the performance bonus.",
+    "translation": "Hợp đồng của cô ấy ghi rõ mức lương hằng năm và tiền thưởng theo hiệu suất.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-aa6946321ffe121e",
+    "word": "Balance sheet",
+    "meaning": "Bảng cân đối kế toán",
+    "example": "The balance sheet is one financial statement included in the annual report.",
+    "translation": "Bảng cân đối kế toán là một báo cáo tài chính có trong báo cáo hằng năm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-894002895cad8a3b",
+    "word": "Bank statement",
+    "meaning": "Bảng sao kê ngân hàng",
+    "example": "Check your bank statement for any transactions you do not recognize.",
+    "translation": "Kiểm tra sao kê ngân hàng để tìm những giao dịch bạn không nhận ra.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-f3196858e67a1db1",
+    "word": "Bank statement",
+    "meaning": "Sao kê ngân hàng",
+    "example": "Check your bank statement for any transactions you do not recognize.",
+    "translation": "Kiểm tra sao kê ngân hàng để tìm những giao dịch bạn không nhận ra.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-bb1356015002680f",
+    "word": "Basis",
+    "meaning": "Cơ sở, căn cứ",
+    "example": "Last year's figures formed the basis of our estimate.",
+    "translation": "Số liệu năm ngoái là cơ sở cho bản ước tính của chúng tôi.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-f31fa17f89932542",
+    "word": "Bonus",
+    "meaning": "Thưởng",
+    "example": "Her contract states the annual salary and the performance bonus.",
+    "translation": "Hợp đồng của cô ấy ghi rõ mức lương hằng năm và tiền thưởng theo hiệu suất.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-7daba08b17356bfe",
+    "word": "Bonus",
+    "meaning": "Tiền thưởng",
+    "example": "Her contract states the annual salary and the performance bonus.",
+    "translation": "Hợp đồng của cô ấy ghi rõ mức lương hằng năm và tiền thưởng theo hiệu suất.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-21b13deb28348ecf",
+    "word": "Budget",
+    "meaning": "Ngân sách (n); lập ngân sách (v)",
+    "example": "Our budget limits total expenditure on office equipment this year.",
+    "translation": "Ngân sách giới hạn tổng chi tiêu cho thiết bị văn phòng trong năm nay.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-1c98a6b04ce7ffab",
+    "word": "Budget",
+    "meaning": "Ngân sách; lập ngân sách",
+    "example": "Our budget limits total expenditure on office equipment this year.",
+    "translation": "Ngân sách giới hạn tổng chi tiêu cho thiết bị văn phòng trong năm nay.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-8fde86a84370821b",
+    "word": "Calculate",
+    "meaning": "Tính toán",
+    "example": "Please calculate the exact amount before confirming the payment.",
+    "translation": "Vui lòng tính chính xác số tiền trước khi xác nhận thanh toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-1ad6f5614156a417",
+    "word": "Capital gain",
+    "meaning": "Lãi vốn",
+    "example": "She reported a capital gain after selling the shares.",
+    "translation": "Cô ấy kê khai một khoản lãi vốn sau khi bán cổ phiếu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-3945b224787a80e3",
+    "word": "Checking account",
+    "meaning": "Tài khoản thanh toán",
+    "example": "She uses a checking account for bills and a savings account for emergencies.",
+    "translation": "Cô ấy dùng tài khoản thanh toán để trả hóa đơn và tài khoản tiết kiệm cho các trường hợp khẩn cấp.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-2fcaf337c96879ba",
+    "word": "Commit",
+    "meaning": "Cam kết",
+    "example": "The company will commit additional funds to staff training.",
+    "translation": "Công ty sẽ cam kết dành thêm kinh phí cho việc đào tạo nhân viên.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-291272ebf2172e0f",
+    "word": "Complexity",
+    "meaning": "Sự phức tạp",
+    "example": "The complexity of the contract required advice from a specialist.",
+    "translation": "Sự phức tạp của hợp đồng đòi hỏi ý kiến từ một chuyên gia.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-72dd289455673e62",
+    "word": "Consistent",
+    "meaning": "Nhất quán, đồng đều",
+    "example": "Consistent recording methods improve consistency across monthly reports.",
+    "translation": "Các phương pháp ghi chép nhất quán giúp nâng cao tính thống nhất giữa các báo cáo hằng tháng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-8e3cee1df0a0f845",
+    "word": "Credit card",
+    "meaning": "Thẻ tín dụng",
+    "example": "Would you prefer to pay with a credit card or a debit card?",
+    "translation": "Bạn muốn thanh toán bằng thẻ tín dụng hay thẻ ghi nợ?",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-b8f53a705cf95af4",
+    "word": "Customer satisfaction",
+    "meaning": "Sự hài lòng của khách hàng",
+    "example": "Customer satisfaction is an important criterion when we evaluate service quality.",
+    "translation": "Sự hài lòng của khách hàng là một tiêu chí quan trọng khi chúng tôi đánh giá chất lượng dịch vụ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-97b42361245f9168",
+    "word": "Debt",
+    "meaning": "Khoản nợ",
+    "example": "We still owe the supplier money, but the debt will be paid tomorrow.",
+    "translation": "Chúng tôi vẫn nợ nhà cung cấp tiền, nhưng khoản nợ sẽ được thanh toán ngày mai.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-37003ea9881c23e0",
+    "word": "Declaration",
+    "meaning": "Bản khai, sự kê khai",
+    "example": "Please declare all relevant income on the declaration form.",
+    "translation": "Vui lòng kê khai tất cả thu nhập liên quan trên mẫu bản khai.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-039686306b8e3e42",
+    "word": "Declare",
+    "meaning": "Khai báo, kê khai",
+    "example": "Please declare all relevant income on the declaration form.",
+    "translation": "Vui lòng kê khai tất cả thu nhập liên quan trên mẫu bản khai.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-b97d4ce3af67d03f",
+    "word": "Deposit",
+    "meaning": "Khoản tiền gửi",
+    "example": "Complete a deposit slip before making a cash deposit at the counter.",
+    "translation": "Điền phiếu gửi tiền trước khi gửi tiền mặt tại quầy.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-b33a6a142566b107",
+    "word": "Deposit",
+    "meaning": "Khoản tiền gửi (n); gửi tiền (v)",
+    "example": "Complete a deposit slip before making a cash deposit at the counter.",
+    "translation": "Điền phiếu gửi tiền trước khi gửi tiền mặt tại quầy.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-8dc063d2aab62614",
+    "word": "Deposit",
+    "meaning": "Khoản tiền gửi, tiền đặt cọc (n); gửi tiền, đặt cọc (v)",
+    "example": "Complete a deposit slip before making a cash deposit at the counter.",
+    "translation": "Điền phiếu gửi tiền trước khi gửi tiền mặt tại quầy.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-9529a5bf5b80b5dc",
+    "word": "Desire",
+    "meaning": "Mong muốn, khao khát",
+    "example": "Her desire to improve the service led to several useful changes.",
+    "translation": "Mong muốn cải thiện dịch vụ của cô ấy đã dẫn đến vài thay đổi hữu ích.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-2aa49ec059929f05",
+    "word": "Dispute",
+    "meaning": "Tranh chấp, sự bất đồng (n); tranh chấp, phản đối (v)",
+    "example": "The supplier and customer resolved their dispute over the delivery charge.",
+    "translation": "Nhà cung cấp và khách hàng giải quyết tranh chấp về phí giao hàng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-240b3775375a43c6",
+    "word": "Distinctive",
+    "meaning": "Đặc trưng, khác biệt",
+    "example": "The garment has a distinctive blue label inside the collar.",
+    "translation": "Món trang phục có một nhãn màu xanh đặc trưng bên trong cổ áo.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-ce805db8f2f005c0",
+    "word": "Dragon",
+    "meaning": "Con rồng",
+    "example": "A golden dragon decorates the entrance to the exhibition hall.",
+    "translation": "Một con rồng màu vàng trang trí lối vào phòng triển lãm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-bc811d449d5eb71e",
+    "word": "Due balance",
+    "meaning": "Số dư phải thanh toán",
+    "example": "Please pay the balance due before collecting your order.",
+    "translation": "Vui lòng thanh toán số dư còn phải trả trước khi nhận đơn hàng.",
+    "batch": "finance-codex",
+    "targetForm": "balance due"
+  },
+  {
+    "id": "topic-a66efe3c0940131e",
+    "word": "Due date",
+    "meaning": "Ngày đáo hạn",
+    "example": "Please pay the bill before the due date shown at the top.",
+    "translation": "Vui lòng thanh toán hóa đơn trước ngày đến hạn ghi ở phía trên.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-d5c9ef4cd5de0a18",
+    "word": "Due date",
+    "meaning": "Ngày đến hạn thanh toán",
+    "example": "Please pay the bill before the due date shown at the top.",
+    "translation": "Vui lòng thanh toán hóa đơn trước ngày đến hạn ghi ở phía trên.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-1ea8fa169d14ae26",
+    "word": "Duty-free",
+    "meaning": "Miễn thuế; theo cách miễn thuế",
+    "example": "She bought perfume at the duty-free shop in the airport.",
+    "translation": "Cô ấy mua nước hoa tại cửa hàng miễn thuế ở sân bay.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-2ec9a8def81dd255",
+    "word": "Estimate",
+    "meaning": "Bản ước tính (n); ước tính (v)",
+    "example": "Last year's figures formed the basis of our estimate.",
+    "translation": "Số liệu năm ngoái là cơ sở cho bản ước tính của chúng tôi.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-b44f0abad321fd7e",
+    "word": "Estimate",
+    "meaning": "Bản ước tính; ước tính",
+    "example": "Last year's figures formed the basis of our estimate.",
+    "translation": "Số liệu năm ngoái là cơ sở cho bản ước tính của chúng tôi.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-8f2505095a16fdd8",
+    "word": "Estimate",
+    "meaning": "Ước tính; bản ước tính",
+    "example": "Last year's figures formed the basis of our estimate.",
+    "translation": "Số liệu năm ngoái là cơ sở cho bản ước tính của chúng tôi.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-c35a87c16de56970",
+    "word": "Exchange rate",
+    "meaning": "Tỷ giá hối đoái",
+    "example": "The exchange rate changed before we converted the payment into dollars.",
+    "translation": "Tỷ giá hối đoái thay đổi trước khi chúng tôi đổi khoản thanh toán sang đô la.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-96e25c7930fe4f2e",
+    "word": "Expense",
+    "meaning": "Chi phí",
+    "example": "The cost of repairs was recorded as a maintenance expense.",
+    "translation": "Chi phí sửa chữa được ghi nhận là một khoản chi bảo trì.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-b9071e48ec0bbe68",
+    "word": "Expense",
+    "meaning": "Chi phí, khoản chi",
+    "example": "The cost of repairs was recorded as a maintenance expense.",
+    "translation": "Chi phí sửa chữa được ghi nhận là một khoản chi bảo trì.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-ba1a2332c4635c8d",
+    "word": "Expense report",
+    "meaning": "Báo cáo chi phí",
+    "example": "Attach each receipt to your expense report before sending it to accounting.",
+    "translation": "Đính kèm từng biên lai vào báo cáo chi phí trước khi gửi cho bộ phận kế toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-d68814345d49b79e",
+    "word": "Financial risk",
+    "meaning": "Rủi ro tài chính",
+    "example": "The analysis identified a financial risk in the proposed expansion.",
+    "translation": "Bản phân tích xác định một rủi ro tài chính trong kế hoạch mở rộng được đề xuất.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-f36eff24f108812c",
+    "word": "Financial statement",
+    "meaning": "Báo cáo tài chính",
+    "example": "The balance sheet is one financial statement included in the annual report.",
+    "translation": "Bảng cân đối kế toán là một báo cáo tài chính có trong báo cáo hằng năm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-01928385ce1ae447",
+    "word": "Forecast",
+    "meaning": "Dự báo; bản dự báo",
+    "example": "Our sales forecast is based on realistic assumptions about demand.",
+    "translation": "Dự báo doanh số của chúng tôi dựa trên những giả định thực tế về nhu cầu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-893336d49f829868",
+    "word": "Gross salary",
+    "meaning": "Lương trước khi khấu trừ thuế và các khoản đóng góp",
+    "example": "Her gross salary is higher than her net salary because several deductions apply.",
+    "translation": "Lương trước khấu trừ của cô ấy cao hơn lương thực nhận vì có một số khoản khấu trừ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-c8c526ff04df9cda",
+    "word": "Health insurance",
+    "meaning": "Bảo hiểm y tế",
+    "example": "The company offers health insurance to help employees protect their health.",
+    "translation": "Công ty cung cấp bảo hiểm y tế để giúp nhân viên bảo vệ sức khỏe.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-77ece228bbddcf47",
+    "word": "Income statement",
+    "meaning": "Báo cáo kết quả hoạt động kinh doanh",
+    "example": "The income statement shows how expenses affected the company's net income.",
+    "translation": "Báo cáo kết quả kinh doanh cho thấy chi phí ảnh hưởng thế nào đến lợi nhuận ròng của công ty.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-ddd4d1edfd389b20",
+    "word": "Income tax",
+    "meaning": "Thuế thu nhập",
+    "example": "The accountant calculated income tax based on the employee's taxable income.",
+    "translation": "Kế toán viên tính thuế thu nhập dựa trên thu nhập chịu thuế của nhân viên.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-6a1e9433bad2035d",
+    "word": "Inspection",
+    "meaning": "Sự kiểm tra, kiểm định",
+    "example": "The audit revealed errors that the earlier inspection had missed.",
+    "translation": "Cuộc kiểm toán phát hiện những sai sót mà đợt kiểm tra trước đã bỏ sót.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-fa3e101b28947e0a",
+    "word": "Insurance premium",
+    "meaning": "Phí bảo hiểm",
+    "example": "The insurance premium increased when the company added more vehicles to the policy.",
+    "translation": "Phí bảo hiểm tăng khi công ty bổ sung thêm xe vào hợp đồng bảo hiểm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-20e912b861033d8c",
+    "word": "Interest rate",
+    "meaning": "Lãi suất",
+    "example": "A higher interest rate increased the financial risk of the expansion.",
+    "translation": "Lãi suất cao hơn làm tăng rủi ro tài chính của việc mở rộng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-7704191cd991c19d",
+    "word": "Invoice",
+    "meaning": "Hóa đơn (n); lập hóa đơn (v)",
+    "example": "The invoice shows the payment amount and the supplier's bank details.",
+    "translation": "Hóa đơn ghi số tiền thanh toán và thông tin ngân hàng của nhà cung cấp.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-8944e037f93c676d",
+    "word": "Label",
+    "meaning": "Nhãn, nhãn dán (n); dán nhãn, ghi nhãn (v)",
+    "example": "The garment has a distinctive blue label inside the collar.",
+    "translation": "Món trang phục có một nhãn màu xanh đặc trưng bên trong cổ áo.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-363234747cc9df70",
+    "word": "Late fee",
+    "meaning": "Phí trễ",
+    "example": "The annual fee is fixed, but a late fee applies after the deadline.",
+    "translation": "Phí hằng năm là cố định, nhưng sẽ có phí trả chậm sau thời hạn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-7524dc6b1809742e",
+    "word": "Lease",
+    "meaning": "Hợp đồng thuê (n); thuê hoặc cho thuê (v)",
+    "example": "The partners signed a joint lease for their new office.",
+    "translation": "Các đối tác cùng ký một hợp đồng thuê cho văn phòng mới.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-cd224b0aadb15644",
+    "word": "Liability",
+    "meaning": "Khoản nợ phải trả, nghĩa vụ tài chính",
+    "example": "The unpaid supplier invoice remains a liability on the balance sheet.",
+    "translation": "Hóa đơn chưa trả cho nhà cung cấp vẫn là một khoản nợ phải trả trên bảng cân đối kế toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-b0c0776aedec41ea",
+    "word": "Liability",
+    "meaning": "Nghĩa vụ, khoản nợ",
+    "example": "The unpaid supplier invoice remains a liability on the balance sheet.",
+    "translation": "Hóa đơn chưa trả cho nhà cung cấp vẫn là một khoản nợ phải trả trên bảng cân đối kế toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-24ca5f77cb09a240",
+    "word": "Liability",
+    "meaning": "Nợ phải trả, nghĩa vụ tài chính",
+    "example": "The unpaid supplier invoice remains a liability on the balance sheet.",
+    "translation": "Hóa đơn chưa trả cho nhà cung cấp vẫn là một khoản nợ phải trả trên bảng cân đối kế toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "prep-6ba981b3717c6b3c",
+    "word": "Liability",
+    "meaning": "Nợ/Nghĩa vụ tài chính",
+    "example": "The unpaid supplier invoice remains a liability on the balance sheet.",
+    "translation": "Hóa đơn chưa trả cho nhà cung cấp vẫn là một khoản nợ phải trả trên bảng cân đối kế toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-f5521de92889bbf9",
+    "word": "Liability",
+    "meaning": "Trách nhiệm pháp lý; khoản nợ phải trả",
+    "example": "The unpaid supplier invoice remains a liability on the balance sheet.",
+    "translation": "Hóa đơn chưa trả cho nhà cung cấp vẫn là một khoản nợ phải trả trên bảng cân đối kế toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-8328984aa3882874",
+    "word": "Loan",
+    "meaning": "Khoản vay",
+    "example": "Each loan payment reduces the principal as well as covering interest.",
+    "translation": "Mỗi khoản thanh toán khoản vay vừa trả lãi vừa làm giảm tiền gốc.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-9004c04f95fdc6c8",
+    "word": "Loan",
+    "meaning": "Khoản vay (n); cho vay (v)",
+    "example": "Each loan payment reduces the principal as well as covering interest.",
+    "translation": "Mỗi khoản thanh toán khoản vay vừa trả lãi vừa làm giảm tiền gốc.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-8fc66ca3f54151d2",
+    "word": "Market value",
+    "meaning": "Giá trị thị trường",
+    "example": "An independent surveyor estimated the market value of the property.",
+    "translation": "Một chuyên viên định giá độc lập ước tính giá trị thị trường của bất động sản.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-cbc116f07b61c871",
+    "word": "Mistake",
+    "meaning": "Lỗi, sự nhầm lẫn (n); nhầm lẫn (v)",
+    "example": "We will rectify the mistake and send a corrected invoice today.",
+    "translation": "Chúng tôi sẽ khắc phục sai sót và gửi hóa đơn đã sửa trong hôm nay.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-b00bc84f2ad6bb57",
+    "word": "Mortgage",
+    "meaning": "Khoản vay thế chấp (n); thế chấp (v)",
+    "example": "They made a down payment and arranged a mortgage for the remaining cost.",
+    "translation": "Họ trả trước một khoản tiền và thu xếp khoản vay thế chấp cho phần chi phí còn lại.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-ae38480f75223744",
+    "word": "Mortgage",
+    "meaning": "Vay thế chấp",
+    "example": "They made a down payment and arranged a mortgage for the remaining cost.",
+    "translation": "Họ trả trước một khoản tiền và thu xếp khoản vay thế chấp cho phần chi phí còn lại.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-ae8b7265c4fcd8db",
+    "word": "Mutual fund",
+    "meaning": "Quỹ tương hỗ",
+    "example": "The brochure explains which assets the mutual fund invests in.",
+    "translation": "Tờ giới thiệu giải thích quỹ tương hỗ đầu tư vào những loại tài sản nào.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-f49a909085bfa97d",
+    "word": "Net income",
+    "meaning": "Thu nhập ròng, lợi nhuận sau thuế tùy ngữ cảnh",
+    "example": "The income statement shows how expenses affected the company's net income.",
+    "translation": "Báo cáo kết quả kinh doanh cho thấy chi phí ảnh hưởng thế nào đến lợi nhuận ròng của công ty.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-3cdcbd1e44ab7da9",
+    "word": "Net salary",
+    "meaning": "Lương thực nhận sau các khoản khấu trừ",
+    "example": "Her gross salary is higher than her net salary because several deductions apply.",
+    "translation": "Lương trước khấu trừ của cô ấy cao hơn lương thực nhận vì có một số khoản khấu trừ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-08bcd9ad9328861a",
+    "word": "Obligation",
+    "meaning": "Nghĩa vụ, bổn phận",
+    "example": "The notice explains your obligation to report any billing errors.",
+    "translation": "Thông báo giải thích nghĩa vụ của bạn trong việc báo cáo các sai sót tính tiền.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a26ef9e0afcd6653",
+    "word": "Online banking",
+    "meaning": "Dịch vụ ngân hàng trực tuyến",
+    "example": "Online banking allows her to make a transfer without visiting a branch.",
+    "translation": "Dịch vụ ngân hàng trực tuyến cho phép cô ấy chuyển tiền mà không cần đến chi nhánh.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-fa3bd3e01470b72a",
+    "word": "Owe",
+    "meaning": "Nợ tiền, mắc nợ",
+    "example": "We still owe the supplier money, but the debt will be paid tomorrow.",
+    "translation": "Chúng tôi vẫn nợ nhà cung cấp tiền, nhưng khoản nợ sẽ được thanh toán ngày mai.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a00479dfa4b6c0c2",
+    "word": "Paid leave",
+    "meaning": "Nghỉ phép có hưởng lương",
+    "example": "Her employer approved paid leave before the start of her maternity leave.",
+    "translation": "Người sử dụng lao động phê duyệt nghỉ phép có lương trước khi cô ấy bắt đầu nghỉ thai sản.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-024254bc6ed18c6b",
+    "word": "Paid leave",
+    "meaning": "Nghỉ phép có lương",
+    "example": "Her employer approved paid leave before the start of her maternity leave.",
+    "translation": "Người sử dụng lao động phê duyệt nghỉ phép có lương trước khi cô ấy bắt đầu nghỉ thai sản.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-679999a52d26fd3d",
+    "word": "Pay raise",
+    "meaning": "Việc tăng lương",
+    "example": "She received a pay raise after taking on additional responsibilities.",
+    "translation": "Cô ấy được tăng lương sau khi đảm nhận thêm trách nhiệm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-bcc85a134863cc0a",
+    "word": "Payment",
+    "meaning": "Khoản thanh toán",
+    "example": "The invoice shows the payment amount and the supplier's bank details.",
+    "translation": "Hóa đơn ghi số tiền thanh toán và thông tin ngân hàng của nhà cung cấp.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-36b4c8d559fe3431",
+    "word": "Payment",
+    "meaning": "Khoản thanh toán, việc thanh toán",
+    "example": "The invoice shows the payment amount and the supplier's bank details.",
+    "translation": "Hóa đơn ghi số tiền thanh toán và thông tin ngân hàng của nhà cung cấp.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-76ec224c5b4c5b1e",
+    "word": "Payment",
+    "meaning": "Sự thanh toán; khoản tiền được trả",
+    "example": "The invoice shows the payment amount and the supplier's bank details.",
+    "translation": "Hóa đơn ghi số tiền thanh toán và thông tin ngân hàng của nhà cung cấp.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-bd54e7335f11e551",
+    "word": "Payment",
+    "meaning": "Thanh toán",
+    "example": "The invoice shows the payment amount and the supplier's bank details.",
+    "translation": "Hóa đơn ghi số tiền thanh toán và thông tin ngân hàng của nhà cung cấp.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-2ba2472fc2767998",
+    "word": "Payroll",
+    "meaning": "Bảng lương; quỹ lương",
+    "example": "The payroll team checks each employee's salary before making payments.",
+    "translation": "Nhóm tính lương kiểm tra tiền lương của từng nhân viên trước khi thanh toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-5809c97a46028da2",
+    "word": "Payroll",
+    "meaning": "Bảng lương; quỹ lương; công tác tính lương",
+    "example": "The payroll team checks each employee's salary before making payments.",
+    "translation": "Nhóm tính lương kiểm tra tiền lương của từng nhân viên trước khi thanh toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-e451d8e474e6ea71",
+    "word": "Penalty",
+    "meaning": "Khoản phạt, hình phạt",
+    "example": "The contract allows the buyer to impose a penalty for late delivery.",
+    "translation": "Hợp đồng cho phép bên mua áp dụng khoản phạt khi giao hàng chậm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-e0fe4f51926ec185",
+    "word": "Pension",
+    "meaning": "Lương hưu",
+    "example": "The brochure describes the pension plan and each additional retirement benefit.",
+    "translation": "Tờ giới thiệu mô tả chương trình lương hưu và từng phúc lợi hưu trí bổ sung.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-76059c8455271b85",
+    "word": "Permission",
+    "meaning": "Sự cho phép, quyền được phép",
+    "example": "Access to the payment system is restricted to staff with written permission.",
+    "translation": "Quyền truy cập hệ thống thanh toán được giới hạn cho nhân viên có sự cho phép bằng văn bản.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-89c08e0aa92bea1f",
+    "word": "Perspective",
+    "meaning": "Góc nhìn, quan điểm",
+    "example": "Her perceptive questions helped us see the problem from a different perspective.",
+    "translation": "Những câu hỏi tinh tường của cô ấy giúp chúng tôi nhìn vấn đề từ một góc nhìn khác.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-8a80d072adcfbbb7",
+    "word": "Principal",
+    "meaning": "Tiền gốc của khoản vay",
+    "example": "Each loan payment reduces the principal as well as covering interest.",
+    "translation": "Mỗi khoản thanh toán khoản vay vừa trả lãi vừa làm giảm tiền gốc.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "prep-74a038c8807f7e63",
+    "word": "Profit Margin",
+    "meaning": "Tỷ suất lợi nhuận",
+    "example": "Higher material costs reduced the profit margin on each product.",
+    "translation": "Chi phí nguyên liệu cao hơn làm giảm tỷ suất lợi nhuận trên mỗi sản phẩm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-f6c7215eda6b6aa2",
+    "word": "Property tax",
+    "meaning": "Thuế tài sản",
+    "example": "The owner included property tax in the building's annual operating costs.",
+    "translation": "Chủ sở hữu đưa thuế tài sản vào chi phí vận hành hằng năm của tòa nhà.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a3646b81b159e708",
+    "word": "Realistic",
+    "meaning": "Thực tế, có tính khả thi",
+    "example": "Our sales forecast is based on realistic assumptions about demand.",
+    "translation": "Dự báo doanh số của chúng tôi dựa trên những giả định thực tế về nhu cầu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-2a19c5da683cb914",
+    "word": "Reject",
+    "meaning": "Từ chối, loại bỏ sản phẩm không đạt",
+    "example": "Inspectors will reject any defective product before shipment.",
+    "translation": "Nhân viên kiểm định sẽ loại bỏ mọi sản phẩm bị lỗi trước khi giao hàng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-ded437967994771b",
+    "word": "Reliable",
+    "meaning": "Đáng tin cậy",
+    "example": "We chose a reliable supplier because delivery reliability is essential.",
+    "translation": "Chúng tôi chọn nhà cung cấp đáng tin cậy vì độ tin cậy trong giao hàng là điều thiết yếu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-2173b840caf4746d",
+    "word": "Restricted",
+    "meaning": "Bị hạn chế",
+    "example": "Access to the payment system is restricted to staff with written permission.",
+    "translation": "Quyền truy cập hệ thống thanh toán được giới hạn cho nhân viên có sự cho phép bằng văn bản.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-412585fdc43f04ef",
+    "word": "Retirement benefit",
+    "meaning": "Phúc lợi hưu trí",
+    "example": "The brochure describes the pension plan and each additional retirement benefit.",
+    "translation": "Tờ giới thiệu mô tả chương trình lương hưu và từng phúc lợi hưu trí bổ sung.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-6c5306674bde4979",
+    "word": "Revenue",
+    "meaning": "Doanh thu",
+    "example": "Annual turnover increased, with online sales contributing most of the revenue.",
+    "translation": "Doanh thu hằng năm tăng, trong đó bán hàng trực tuyến đóng góp phần lớn nguồn thu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "prep-7298248f3d4ab5fb",
+    "word": "Revenue",
+    "meaning": "Doanh thu (Tổng số tiền thu được)",
+    "example": "Annual turnover increased, with online sales contributing most of the revenue.",
+    "translation": "Doanh thu hằng năm tăng, trong đó bán hàng trực tuyến đóng góp phần lớn nguồn thu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-bfc36b987351fb4f",
+    "word": "Revenue",
+    "meaning": "Doanh thu; nguồn thu ngân sách",
+    "example": "Annual turnover increased, with online sales contributing most of the revenue.",
+    "translation": "Doanh thu hằng năm tăng, trong đó bán hàng trực tuyến đóng góp phần lớn nguồn thu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a11c65b30c3f4cd0",
+    "word": "Salary",
+    "meaning": "Tiền lương",
+    "example": "The payroll team checks each employee's salary before making payments.",
+    "translation": "Nhóm tính lương kiểm tra tiền lương của từng nhân viên trước khi thanh toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a05ce37834e33bb6",
+    "word": "Salary scale",
+    "meaning": "Thang lương",
+    "example": "Her promotion moved her higher on the salary scale and included a pay raise.",
+    "translation": "Việc thăng chức đưa cô ấy lên bậc cao hơn trong thang lương và kèm theo tăng lương.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-d405f1e513c5b3d8",
+    "word": "Sales tax",
+    "meaning": "Thuế bán hàng",
+    "example": "The total includes sales tax added to the subtotal.",
+    "translation": "Tổng tiền bao gồm thuế bán hàng được cộng vào tổng phụ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a9e1cc9ba1eb31ae",
+    "word": "Sample",
+    "meaning": "Mẫu (n); lấy mẫu (v)",
+    "example": "The technician tested a sample before approving the full production batch.",
+    "translation": "Kỹ thuật viên kiểm tra một mẫu trước khi phê duyệt toàn bộ lô sản xuất.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a0ea84d99981180f",
+    "word": "Savings account",
+    "meaning": "Tài khoản tiết kiệm",
+    "example": "She uses a checking account for bills and a savings account for emergencies.",
+    "translation": "Cô ấy dùng tài khoản thanh toán để trả hóa đơn và tài khoản tiết kiệm cho các trường hợp khẩn cấp.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-87dfd10165c1537e",
+    "word": "Shell",
+    "meaning": "Mai rùa",
+    "example": "The turtle pulled its head back inside its shell.",
+    "translation": "Con rùa rụt đầu vào bên trong mai.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-5b7b347370771ef6",
+    "word": "Sick leave",
+    "meaning": "Nghỉ ốm có phép",
+    "example": "She returned from vacation and later took sick leave to recover from flu.",
+    "translation": "Cô ấy trở về sau kỳ nghỉ phép rồi sau đó nghỉ ốm để hồi phục sau cúm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-bb3c0077a79376d7",
+    "word": "Signature",
+    "meaning": "Chữ ký",
+    "example": "Please ensure that the form includes your signature before submitting it.",
+    "translation": "Vui lòng bảo đảm biểu mẫu có chữ ký của bạn trước khi nộp.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-831ada55724f0eb6",
+    "word": "Statement of cash flows",
+    "meaning": "Báo cáo lưu chuyển tiền tệ",
+    "example": "The statement of cash flows explains how cash moved through the business.",
+    "translation": "Báo cáo lưu chuyển tiền tệ giải thích dòng tiền ra vào doanh nghiệp như thế nào.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-dd3329384e3ee561",
+    "word": "Subtract",
+    "meaning": "Trừ đi, khấu trừ",
+    "example": "Subtract the deposit from the total to find the remaining payment.",
+    "translation": "Trừ khoản đặt cọc khỏi tổng tiền để tìm số tiền còn phải thanh toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-2a91b82e6134d5ff",
+    "word": "Tax liability",
+    "meaning": "Nghĩa vụ thuế, số thuế phải nộp",
+    "example": "The final calculation shows the company's tax liability for the year.",
+    "translation": "Phép tính cuối cùng cho biết nghĩa vụ thuế của công ty trong năm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-c239e36bad9ef21c",
+    "word": "Tax rate",
+    "meaning": "Thuế suất",
+    "example": "The invoice shows the tax rate and the resulting tax amount.",
+    "translation": "Hóa đơn ghi thuế suất và số tiền thuế tương ứng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-934a70b9d4c4d5a0",
+    "word": "Tax return",
+    "meaning": "Tờ khai thuế",
+    "example": "You must file a tax return using the correct form.",
+    "translation": "Bạn phải nộp tờ khai thuế bằng đúng mẫu đơn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-3bf2adebdba701cc",
+    "word": "Tolerance",
+    "meaning": "Mức dung sai, giới hạn sai lệch cho phép",
+    "example": "The sample meets our quality standard and falls within the permitted tolerance.",
+    "translation": "Mẫu đáp ứng tiêu chuẩn chất lượng của chúng tôi và nằm trong giới hạn dung sai cho phép.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-28748efe2468031f",
+    "word": "Transaction fee",
+    "meaning": "Phí giao dịch",
+    "example": "There is no additional charge, but your bank may apply a transaction fee.",
+    "translation": "Không có khoản phí bổ sung, nhưng ngân hàng của bạn có thể thu phí giao dịch.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-3bca0bf48f2315ee",
+    "word": "Translation",
+    "meaning": "Sự chuyển đổi; bản dịch",
+    "example": "Please check the translation before sending the contract to the overseas supplier.",
+    "translation": "Vui lòng kiểm tra bản dịch trước khi gửi hợp đồng cho nhà cung cấp ở nước ngoài.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-de1b7ac792da3566",
+    "word": "Typically",
+    "meaning": "Thông thường, điển hình là",
+    "example": "The finance team typically sends payment reminders on Monday.",
+    "translation": "Nhóm tài chính thường gửi thông báo nhắc thanh toán vào thứ Hai.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-c971c719578eb496",
+    "word": "Vacation",
+    "meaning": "Nghỉ phép",
+    "example": "She returned from vacation and later took sick leave to recover from flu.",
+    "translation": "Cô ấy trở về sau kỳ nghỉ phép rồi sau đó nghỉ ốm để hồi phục sau cúm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-18235fe829ab25cc",
+    "word": "Wage",
+    "meaning": "Tiền công",
+    "example": "Her hourly wage is listed separately from her overtime pay.",
+    "translation": "Tiền công theo giờ của cô ấy được liệt kê riêng với tiền làm thêm giờ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "prep-bf27fee6ecf120fd",
+    "word": "Wage",
+    "meaning": "tiền công, tiền lương (được thường trả theo giờ)",
+    "example": "Her hourly wage is listed separately from her overtime pay.",
+    "translation": "Tiền công theo giờ của cô ấy được liệt kê riêng với tiền làm thêm giờ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-d1cbc9c54c3946f0",
+    "word": "Welfare",
+    "meaning": "Phúc lợi, chế độ an sinh",
+    "example": "The new policy aims to improve employee welfare through better support services.",
+    "translation": "Chính sách mới nhằm cải thiện phúc lợi nhân viên thông qua các dịch vụ hỗ trợ tốt hơn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-140b052f6de628a2",
+    "word": "Withdraw",
+    "meaning": "Rút tiền",
+    "example": "You can withdraw cash from the ATM beside the entrance.",
+    "translation": "Bạn có thể rút tiền mặt tại máy ATM bên cạnh lối vào.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a8ff942df883284c",
+    "word": "Withdrawal",
+    "meaning": "Việc rút tiền",
+    "example": "The teller asked for identification before processing the cash withdrawal.",
+    "translation": "Giao dịch viên yêu cầu giấy tờ tùy thân trước khi xử lý việc rút tiền mặt.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-dd698c2283db9416",
+    "word": "Work-life balance",
+    "meaning": "Sự cân bằng giữa công việc và cuộc sống",
+    "example": "She requested unpaid leave to improve her work-life balance.",
+    "translation": "Cô ấy xin nghỉ không hưởng lương để cải thiện sự cân bằng giữa công việc và cuộc sống.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-e8b987e6cd3a6e2b",
+    "word": "Yield",
+    "meaning": "Lợi suất (n); mang lại lợi nhuận (v)",
+    "example": "The year-end report shows the yield on the company's investments.",
+    "translation": "Báo cáo cuối năm cho biết lợi suất từ các khoản đầu tư của công ty.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-4452e0b702abadf4",
+    "word": "Yield",
+    "meaning": "Lợi suất, sản lượng (n); mang lại, tạo ra (v)",
+    "example": "The year-end report shows the yield on the company's investments.",
+    "translation": "Báo cáo cuối năm cho biết lợi suất từ các khoản đầu tư của công ty.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-18f585a89dea835d",
+    "word": "Accounts payable",
+    "meaning": "Các khoản phải trả",
+    "example": "The report lists accounts payable separately from accounts receivable.",
+    "translation": "Báo cáo liệt kê các khoản phải trả tách biệt với các khoản phải thu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-45f127a082f01140",
+    "word": "Adjustment",
+    "meaning": "Sự điều chỉnh, bút toán điều chỉnh",
+    "example": "An adjustment to the ledger corrected the duplicated payment.",
+    "translation": "Một bút toán điều chỉnh trong sổ cái đã sửa khoản thanh toán bị ghi trùng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-3764f9913c0e1ddd",
+    "word": "Alligator",
+    "meaning": "Con cá sấu Mỹ",
+    "example": "An alligator rested beside the river while visitors watched from a safe distance.",
+    "translation": "Một con cá sấu Mỹ nằm nghỉ bên bờ sông trong khi du khách quan sát từ khoảng cách an toàn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-ddc847f5c52ec382",
+    "word": "Allowance",
+    "meaning": "Tiền trợ cấp",
+    "example": "The company provides a monthly transport allowance to each employee.",
+    "translation": "Công ty cấp một khoản trợ cấp đi lại hằng tháng cho mỗi nhân viên.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-6e22415d87b352ea",
+    "word": "ATM",
+    "meaning": "Máy rút tiền tự động",
+    "example": "You can withdraw cash from the ATM beside the entrance.",
+    "translation": "Bạn có thể rút tiền mặt tại máy ATM bên cạnh lối vào.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-262a191637280a87",
+    "word": "Audit",
+    "meaning": "(n) Cuộc kiểm toán; (v) Kiểm toán",
+    "example": "The audit revealed errors that the earlier inspection had missed.",
+    "translation": "Cuộc kiểm toán phát hiện những sai sót mà đợt kiểm tra trước đã bỏ sót.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-5603bab988324f20",
+    "word": "Audit",
+    "meaning": "Cuộc kiểm toán (n); kiểm toán (v)",
+    "example": "The audit revealed errors that the earlier inspection had missed.",
+    "translation": "Cuộc kiểm toán phát hiện những sai sót mà đợt kiểm tra trước đã bỏ sót.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-caaf785dd47647cf",
+    "word": "Audit",
+    "meaning": "Kiểm toán (v); cuộc kiểm toán (n)",
+    "example": "The audit revealed errors that the earlier inspection had missed.",
+    "translation": "Cuộc kiểm toán phát hiện những sai sót mà đợt kiểm tra trước đã bỏ sót.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-26df9da7495b3d06",
+    "word": "Billing",
+    "meaning": "Việc lập hóa đơn, tính tiền",
+    "example": "Contact the billing team if the invoice contains an error.",
+    "translation": "Liên hệ với bộ phận lập hóa đơn nếu hóa đơn có sai sót.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-f7e6a15077982198",
+    "word": "Borrower",
+    "meaning": "Người vay",
+    "example": "The borrower asked the lender to explain the repayment schedule.",
+    "translation": "Người vay yêu cầu bên cho vay giải thích lịch trả nợ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-471d41bb6b9a6dfe",
+    "word": "Calculation",
+    "meaning": "Sự tính toán",
+    "example": "A small error in the calculation caused the discrepancy.",
+    "translation": "Một lỗi nhỏ trong phép tính đã gây ra sự chênh lệch.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-c4f22e2b6803433c",
+    "word": "Cautiously",
+    "meaning": "Một cách thận trọng",
+    "example": "The board cautiously reviewed the proposal before deciding how to invest wisely.",
+    "translation": "Ban quản trị thận trọng xem xét đề xuất trước khi quyết định cách đầu tư khôn ngoan.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-4fcf38b30ab0f82a",
+    "word": "Comparative statement",
+    "meaning": "Báo cáo so sánh",
+    "example": "The comparative statement shows this year's results beside last year's figures.",
+    "translation": "Báo cáo so sánh trình bày kết quả năm nay bên cạnh số liệu năm trước.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-6f9cf8173f957406",
+    "word": "Consistency",
+    "meaning": "Tính nhất quán, độ đồng đều",
+    "example": "Consistent recording methods improve consistency across monthly reports.",
+    "translation": "Các phương pháp ghi chép nhất quán giúp nâng cao tính thống nhất giữa các báo cáo hằng tháng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-9752c0d907426967",
+    "word": "Consolidated financial statements",
+    "meaning": "Báo cáo tài chính hợp nhất",
+    "example": "The group published consolidated financial statements for its parent company and subsidiaries.",
+    "translation": "Tập đoàn công bố báo cáo tài chính hợp nhất cho công ty mẹ và các công ty con.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-43243237a055aba8",
+    "word": "Criterion",
+    "meaning": "Tiêu chí",
+    "example": "Customer satisfaction is an important criterion when we evaluate service quality.",
+    "translation": "Sự hài lòng của khách hàng là một tiêu chí quan trọng khi chúng tôi đánh giá chất lượng dịch vụ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-9f5523542f8efa39",
+    "word": "Debit",
+    "meaning": "Ghi nợ",
+    "example": "A debit for office supplies appears on the account statement.",
+    "translation": "Một khoản ghi nợ cho văn phòng phẩm xuất hiện trên bản sao kê tài khoản.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-4cf09f65ccdbf3e8",
+    "word": "Debit",
+    "meaning": "Khoản ghi nợ (n); ghi nợ (v)",
+    "example": "A debit for office supplies appears on the account statement.",
+    "translation": "Một khoản ghi nợ cho văn phòng phẩm xuất hiện trên bản sao kê tài khoản.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-9d573ae41185d0b4",
+    "word": "Debit card",
+    "meaning": "Thẻ ghi nợ",
+    "example": "Would you prefer to pay with a credit card or a debit card?",
+    "translation": "Bạn muốn thanh toán bằng thẻ tín dụng hay thẻ ghi nợ?",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-cbb3e68136d73995",
+    "word": "Deduct",
+    "meaning": "Khấu trừ",
+    "example": "Payroll staff will deduct the agreed amount and explain each deduction.",
+    "translation": "Nhân viên tính lương sẽ khấu trừ số tiền đã thỏa thuận và giải thích từng khoản khấu trừ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-19af99426342a98a",
+    "word": "Deduction",
+    "meaning": "Khấu trừ",
+    "example": "Payroll staff will deduct the agreed amount and explain each deduction.",
+    "translation": "Nhân viên tính lương sẽ khấu trừ số tiền đã thỏa thuận và giải thích từng khoản khấu trừ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-3ea0cef5868a1105",
+    "word": "Defective",
+    "meaning": "Bị lỗi, có khiếm khuyết",
+    "example": "Inspectors will reject any defective product before shipment.",
+    "translation": "Nhân viên kiểm định sẽ loại bỏ mọi sản phẩm bị lỗi trước khi giao hàng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-49f36a1734677036",
+    "word": "Definite",
+    "meaning": "Rõ ràng, xác định",
+    "example": "We need a definite payment date before approving the order.",
+    "translation": "Chúng tôi cần một ngày thanh toán xác định trước khi phê duyệt đơn hàng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-cc902b0ba770e9cb",
+    "word": "Deposit slip",
+    "meaning": "Phiếu gửi tiền",
+    "example": "Complete a deposit slip before making a cash deposit at the counter.",
+    "translation": "Điền phiếu gửi tiền trước khi gửi tiền mặt tại quầy.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-1aa2e62d3f00b09f",
+    "word": "Differential",
+    "meaning": "Khác biệt, chênh lệch (adj); mức chênh lệch (n)",
+    "example": "The pay differential reflects the additional responsibilities of the role.",
+    "translation": "Mức chênh lệch tiền lương phản ánh những trách nhiệm bổ sung của vị trí này.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-f110528dc821e211",
+    "word": "Dinosaurs",
+    "meaning": "Con khủng long",
+    "example": "The museum displays models of dinosaurs beside ancient fossils.",
+    "translation": "Bảo tàng trưng bày mô hình khủng long bên cạnh các hóa thạch cổ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-d5019fd484044bcc",
+    "word": "Discrepancy",
+    "meaning": "Sự chênh lệch, điểm không nhất quán",
+    "example": "A small error in the calculation caused the discrepancy.",
+    "translation": "Một lỗi nhỏ trong phép tính đã gây ra sự chênh lệch.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-05626b16db874c9d",
+    "word": "Dispose",
+    "meaning": "Xử lý, loại bỏ",
+    "example": "The office hired a licensed firm to dispose of damaged batteries safely.",
+    "translation": "Văn phòng thuê một công ty được cấp phép để xử lý pin hỏng một cách an toàn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-e26e4f70b217a8c9",
+    "word": "Down payment",
+    "meaning": "Khoản tiền trả trước",
+    "example": "They made a down payment and arranged a mortgage for the remaining cost.",
+    "translation": "Họ trả trước một khoản tiền và thu xếp khoản vay thế chấp cho phần chi phí còn lại.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-7bef6ed8ffe0aad9",
+    "word": "Entitlement",
+    "meaning": "Quyền được hưởng một khoản trợ cấp hoặc phúc lợi",
+    "example": "Her contract confirms her entitlement to a transport allowance.",
+    "translation": "Hợp đồng xác nhận quyền được hưởng trợ cấp đi lại của cô ấy.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-01500e4a1bc8a1e6",
+    "word": "Exemption",
+    "meaning": "Sự miễn trừ, trường hợp được miễn",
+    "example": "The charity applied for a tax exemption and provided documents supporting the exemption.",
+    "translation": "Tổ chức từ thiện xin miễn thuế và cung cấp tài liệu chứng minh trường hợp được miễn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-0bc7ac32e7437fe8",
+    "word": "Expenditure",
+    "meaning": "Khoản chi tiêu, chi phí",
+    "example": "Our budget limits total expenditure on office equipment this year.",
+    "translation": "Ngân sách giới hạn tổng chi tiêu cho thiết bị văn phòng trong năm nay.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-295cb74f0c84de2c",
+    "word": "Frog",
+    "meaning": "Con ếch",
+    "example": "A small frog jumped from the grass into the pond.",
+    "translation": "Một con ếch nhỏ nhảy từ bãi cỏ xuống ao.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-4f24de131a6dd720",
+    "word": "Garment",
+    "meaning": "Quần áo, món đồ may mặc",
+    "example": "Fold the garment carefully to avoid leaving a wrinkle in the fabric.",
+    "translation": "Gấp món trang phục cẩn thận để tránh tạo nếp nhăn trên vải.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-5ba47fbf491afed4",
+    "word": "Impose",
+    "meaning": "Áp đặt; áp dụng một khoản phí, thuế hoặc hình phạt",
+    "example": "The contract allows the buyer to impose a penalty for late delivery.",
+    "translation": "Hợp đồng cho phép bên mua áp dụng khoản phạt khi giao hàng chậm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a79a7f3785c75d26",
+    "word": "Incentive",
+    "meaning": "Khoản khuyến khích, tiền thưởng tạo động lực",
+    "example": "The bonus scheme provides an incentive that can motivate the sales team.",
+    "translation": "Chương trình tiền thưởng tạo ra một khoản khuyến khích có thể thúc đẩy đội ngũ bán hàng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-af07e2ba88a0a9e5",
+    "word": "Inspect",
+    "meaning": "Kiểm tra, kiểm định",
+    "example": "Quality assurance staff inspect a sample from every production batch.",
+    "translation": "Nhân viên đảm bảo chất lượng kiểm tra một mẫu từ mỗi lô sản xuất.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-5b3c0f1e6cffd89b",
+    "word": "Investor",
+    "meaning": "Nhà đầu tư",
+    "example": "The investor became a shareholder after buying stock in the company.",
+    "translation": "Nhà đầu tư trở thành cổ đông sau khi mua cổ phiếu của công ty.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-dff577b4fc7ca134",
+    "word": "Leave allowance",
+    "meaning": "Khoản trợ cấp liên quan đến nghỉ phép, tùy chính sách",
+    "example": "Her contract provides a leave allowance during an approved period of leave.",
+    "translation": "Hợp đồng của cô ấy quy định một khoản trợ cấp trong thời gian nghỉ phép được phê duyệt.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-f06dd9aba9128da7",
+    "word": "Ledger",
+    "meaning": "Sổ cái",
+    "example": "An adjustment to the ledger corrected the duplicated payment.",
+    "translation": "Một bút toán điều chỉnh trong sổ cái đã sửa khoản thanh toán bị ghi trùng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-f72d50c6ed552bf3",
+    "word": "Lend",
+    "meaning": "Cho vay, cho mượn",
+    "example": "The bank agreed to lend the business money for new equipment.",
+    "translation": "Ngân hàng đồng ý cho doanh nghiệp vay tiền mua thiết bị mới.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-6b63cd9a699d2c33",
+    "word": "Lender",
+    "meaning": "Bên cho vay",
+    "example": "The borrower asked the lender to explain the repayment schedule.",
+    "translation": "Người vay yêu cầu bên cho vay giải thích lịch trả nợ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-443fe0628602f3d6",
+    "word": "Lizard",
+    "meaning": "Con thằn lằn",
+    "example": "A lizard rested on the warm wall outside the office.",
+    "translation": "Một con thằn lằn nằm trên bức tường ấm bên ngoài văn phòng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-dc78a05815a87a9d",
+    "word": "Managerial",
+    "meaning": "Thuộc về quản lý, quản trị",
+    "example": "The executive has extensive managerial experience in the retail industry.",
+    "translation": "Người điều hành có nhiều kinh nghiệm quản lý trong ngành bán lẻ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-4902b8c528bb3286",
+    "word": "Maternity leave",
+    "meaning": "Nghỉ thai sản",
+    "example": "Her employer approved paid leave before the start of her maternity leave.",
+    "translation": "Người sử dụng lao động phê duyệt nghỉ phép có lương trước khi cô ấy bắt đầu nghỉ thai sản.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-d173df32f77a5fa4",
+    "word": "Motivate",
+    "meaning": "Thúc đẩy, tạo động lực",
+    "example": "The bonus scheme provides an incentive that can motivate the sales team.",
+    "translation": "Chương trình tiền thưởng tạo ra một khoản khuyến khích có thể thúc đẩy đội ngũ bán hàng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "prep-1cbe36fc85135d85",
+    "word": "Negotiate",
+    "meaning": "thương lượng, đàm phán, hoặc điều đình",
+    "example": "We need to negotiate the payment terms before signing the contract.",
+    "translation": "Chúng ta cần đàm phán các điều khoản thanh toán trước khi ký hợp đồng.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-2e970021d67ed19c",
+    "word": "Overdue",
+    "meaning": "Quá hạn",
+    "example": "Your prompt response helped us collect the overdue payment.",
+    "translation": "Phản hồi kịp thời của bạn đã giúp chúng tôi thu khoản thanh toán quá hạn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-20f95102eb229b4d",
+    "word": "Overtime",
+    "meaning": "Giờ làm thêm (n); ngoài giờ làm việc (adv/adj)",
+    "example": "Her hourly wage is listed separately from her overtime pay.",
+    "translation": "Tiền công theo giờ của cô ấy được liệt kê riêng với tiền làm thêm giờ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a66d39a3d8648d07",
+    "word": "Overtime",
+    "meaning": "Làm thêm giờ",
+    "example": "Her hourly wage is listed separately from her overtime pay.",
+    "translation": "Tiền công theo giờ của cô ấy được liệt kê riêng với tiền làm thêm giờ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "prep-5b8a54fc219711b9",
+    "word": "Overtime",
+    "meaning": "Quá giờ",
+    "example": "Her hourly wage is listed separately from her overtime pay.",
+    "translation": "Tiền công theo giờ của cô ấy được liệt kê riêng với tiền làm thêm giờ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-63d37d81bc75676a",
+    "word": "Payable",
+    "meaning": "Có thể thanh toán",
+    "example": "The invoice is payable by bank transfer within thirty days.",
+    "translation": "Hóa đơn có thể được thanh toán bằng chuyển khoản trong vòng ba mươi ngày.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-5cc3fd2e814e624f",
+    "word": "Postpone",
+    "meaning": "Trì hoãn",
+    "example": "We must postpone the launch, and the postponement will affect the budget.",
+    "translation": "Chúng ta phải hoãn việc ra mắt, và sự trì hoãn sẽ ảnh hưởng đến ngân sách.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-e25fdba572b4c374",
+    "word": "Predictable",
+    "meaning": "Có thể dự đoán",
+    "example": "The subscription provides a predictable source of monthly revenue.",
+    "translation": "Gói đăng ký tạo ra một nguồn doanh thu hằng tháng có thể dự đoán được.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-0a07e877eb2f2649",
+    "word": "Prompt",
+    "meaning": "Nhanh chóng, kịp thời",
+    "example": "Your prompt response helped us collect the overdue payment.",
+    "translation": "Phản hồi kịp thời của bạn đã giúp chúng tôi thu khoản thanh toán quá hạn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-3a58c6eccd6e171a",
+    "word": "Quality assurance",
+    "meaning": "Đảm bảo chất lượng",
+    "example": "Quality assurance staff inspect a sample from every production batch.",
+    "translation": "Nhân viên đảm bảo chất lượng kiểm tra một mẫu từ mỗi lô sản xuất.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-38590b9803ed9ad5",
+    "word": "Receipt",
+    "meaning": "Biên lai, giấy biên nhận",
+    "example": "Attach each receipt to your expense report before sending it to accounting.",
+    "translation": "Đính kèm từng biên lai vào báo cáo chi phí trước khi gửi cho bộ phận kế toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-aee4e22afd2893b5",
+    "word": "Receipt",
+    "meaning": "Biên lai, hóa đơn nhận",
+    "example": "Attach each receipt to your expense report before sending it to accounting.",
+    "translation": "Đính kèm từng biên lai vào báo cáo chi phí trước khi gửi cho bộ phận kế toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-e3d548eb57a85aab",
+    "word": "Receipt",
+    "meaning": "Biên lai, hóa đơn xác nhận thanh toán",
+    "example": "Attach each receipt to your expense report before sending it to accounting.",
+    "translation": "Đính kèm từng biên lai vào báo cáo chi phí trước khi gửi cho bộ phận kế toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-e2bc6855e548ce63",
+    "word": "Receipt",
+    "meaning": "Hóa đơn biên nhận",
+    "example": "Attach each receipt to your expense report before sending it to accounting.",
+    "translation": "Đính kèm từng biên lai vào báo cáo chi phí trước khi gửi cho bộ phận kế toán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-32aaada69da80664",
+    "word": "Reconcile",
+    "meaning": "Đối chiếu và làm khớp số liệu",
+    "example": "We reconcile the accounts each month and document the reconciliation.",
+    "translation": "Chúng tôi đối chiếu để làm khớp các tài khoản mỗi tháng và lập hồ sơ việc đối soát.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-6a3ff8e86bdcf946",
+    "word": "Reconciliation",
+    "meaning": "Việc đối chiếu, đối soát số liệu",
+    "example": "We reconcile the accounts each month and document the reconciliation.",
+    "translation": "Chúng tôi đối chiếu để làm khớp các tài khoản mỗi tháng và lập hồ sơ việc đối soát.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-5731615f174abcc4",
+    "word": "Reimbursement",
+    "meaning": "Khoản hoàn trả chi phí",
+    "example": "The company will reimburse the travel costs after approving the reimbursement request.",
+    "translation": "Công ty sẽ hoàn trả chi phí đi lại sau khi phê duyệt yêu cầu hoàn trả.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-50859bb1989711eb",
+    "word": "Rejection",
+    "meaning": "Sự từ chối; việc loại bỏ sản phẩm",
+    "example": "Repeated defects led to the rejection of the entire shipment.",
+    "translation": "Những lỗi lặp lại khiến toàn bộ lô hàng bị loại bỏ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-45f0b0920ef610de",
+    "word": "Reliability",
+    "meaning": "Độ tin cậy",
+    "example": "We chose a reliable supplier because delivery reliability is essential.",
+    "translation": "Chúng tôi chọn nhà cung cấp đáng tin cậy vì độ tin cậy trong giao hàng là điều thiết yếu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-ef91c66e538eb6a2",
+    "word": "Remuneration",
+    "meaning": "Thù lao, tiền công và đãi ngộ",
+    "example": "The contract specifies the remuneration for each completed assignment.",
+    "translation": "Hợp đồng quy định thù lao cho mỗi nhiệm vụ được hoàn thành.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-8c6eeef8d7ef5c39",
+    "word": "Repel",
+    "meaning": "Đẩy lùi, khiến không muốn tiếp cận",
+    "example": "Poor service can repel customers even when prices are low.",
+    "translation": "Dịch vụ kém có thể khiến khách hàng không muốn đến dù giá thấp.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a3d696bbc079a064",
+    "word": "Shareholder",
+    "meaning": "Cổ đông",
+    "example": "The investor became a shareholder after buying stock in the company.",
+    "translation": "Nhà đầu tư trở thành cổ đông sau khi mua cổ phiếu của công ty.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-dfbc3936d0c609e2",
+    "word": "Tax deduction",
+    "meaning": "Khoản khấu trừ thuế",
+    "example": "The accountant explained which expense might qualify for a tax deduction.",
+    "translation": "Kế toán viên giải thích khoản chi nào có thể đủ điều kiện để được khấu trừ thuế.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-80b717762c3388d4",
+    "word": "Tax exemption",
+    "meaning": "Sự miễn thuế",
+    "example": "The charity applied for a tax exemption and provided documents supporting the exemption.",
+    "translation": "Tổ chức từ thiện xin miễn thuế và cung cấp tài liệu chứng minh trường hợp được miễn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-f3141f51ca8b04ee",
+    "word": "Taxable",
+    "meaning": "Chịu thuế",
+    "example": "The taxpayer asked whether the additional payment was taxable.",
+    "translation": "Người nộp thuế hỏi liệu khoản thanh toán bổ sung có phải chịu thuế hay không.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-4843c2144c1a5a6d",
+    "word": "Taxable income",
+    "meaning": "Thu nhập chịu thuế",
+    "example": "The accountant calculated income tax based on the employee's taxable income.",
+    "translation": "Kế toán viên tính thuế thu nhập dựa trên thu nhập chịu thuế của nhân viên.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-5f19cd075eaa3ca2",
+    "word": "Taxpayer",
+    "meaning": "Người nộp thuế",
+    "example": "The taxpayer asked whether the additional payment was taxable.",
+    "translation": "Người nộp thuế hỏi liệu khoản thanh toán bổ sung có phải chịu thuế hay không.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-1639beb3b58e0c17",
+    "word": "Teller",
+    "meaning": "Giao dịch viên ngân hàng",
+    "example": "The teller asked for identification before processing the cash withdrawal.",
+    "translation": "Giao dịch viên yêu cầu giấy tờ tùy thân trước khi xử lý việc rút tiền mặt.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-1e2779c8f11c6f05",
+    "word": "Toad",
+    "meaning": "Con cóc",
+    "example": "A toad hid beneath a flowerpot in the garden.",
+    "translation": "Một con cóc trốn dưới chậu hoa trong vườn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "prep-4e52ee0157b8fa1e",
+    "word": "Tuition Reimbursement",
+    "meaning": "hoàn trả học phí",
+    "example": "The company offers tuition reimbursement for approved professional courses.",
+    "translation": "Công ty hoàn trả học phí cho các khóa học chuyên môn được phê duyệt.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-010fc5a79aaff97c",
+    "word": "Turnover",
+    "meaning": "Doanh thu; tỷ lệ luân chuyển, tùy ngữ cảnh",
+    "example": "Annual turnover increased, with online sales contributing most of the revenue.",
+    "translation": "Doanh thu hằng năm tăng, trong đó bán hàng trực tuyến đóng góp phần lớn nguồn thu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a229895a59926063",
+    "word": "Unpaid leave",
+    "meaning": "Nghỉ không hưởng lương",
+    "example": "She requested unpaid leave to improve her work-life balance.",
+    "translation": "Cô ấy xin nghỉ không hưởng lương để cải thiện sự cân bằng giữa công việc và cuộc sống.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-6559bcd74c72b957",
+    "word": "Variance",
+    "meaning": "Mức chênh lệch giữa số liệu thực tế và dự kiến",
+    "example": "The report explains the variance between actual spending and the budget.",
+    "translation": "Báo cáo giải thích mức chênh lệch giữa chi tiêu thực tế và ngân sách.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-ca4d305b4153a79c",
+    "word": "Vendor",
+    "meaning": "Người bán, nhà cung cấp",
+    "example": "The list includes every vendor who supplied goods this month.",
+    "translation": "Danh sách bao gồm mọi nhà cung cấp đã giao hàng trong tháng này.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-e97fb66c78f41cae",
+    "word": "Warranty",
+    "meaning": "Bảo hành",
+    "example": "The supplier repaired the faulty printer under its warranty.",
+    "translation": "Nhà cung cấp sửa máy in bị lỗi theo chế độ bảo hành.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-d6dd939a08c596e8",
+    "word": "Wisely",
+    "meaning": "Một cách khôn ngoan",
+    "example": "The board cautiously reviewed the proposal before deciding how to invest wisely.",
+    "translation": "Ban quản trị thận trọng xem xét đề xuất trước khi quyết định cách đầu tư khôn ngoan.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-4574d9f61fa58254",
+    "word": "Withhold",
+    "meaning": "Khấu trừ, giữ lại một khoản tiền",
+    "example": "The payroll team will withhold the amount shown as withholding tax.",
+    "translation": "Nhóm tính lương sẽ giữ lại số tiền được ghi là thuế khấu trừ tại nguồn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-e96f374ee8b645ee",
+    "word": "Withholding tax",
+    "meaning": "Thuế khấu trừ tại nguồn",
+    "example": "The payroll team will withhold the amount shown as withholding tax.",
+    "translation": "Nhóm tính lương sẽ giữ lại số tiền được ghi là thuế khấu trừ tại nguồn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-2a0a4fe3776765fe",
+    "word": "Accounts receivable",
+    "meaning": "Các khoản phải thu",
+    "example": "The report lists accounts payable separately from accounts receivable.",
+    "translation": "Báo cáo liệt kê các khoản phải trả tách biệt với các khoản phải thu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-398509960b0f452f",
+    "word": "Amphibians",
+    "meaning": "Các loài động vật lưỡng cư",
+    "example": "Frogs and other amphibians live near the pond behind the school.",
+    "translation": "Ếch và những loài lưỡng cư khác sống gần ao phía sau trường.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-efdef9f481a186b1",
+    "word": "Bookkeeping",
+    "meaning": "Công việc ghi chép sổ sách kế toán",
+    "example": "Accurate bookkeeping provides the records needed for reliable accounting.",
+    "translation": "Việc ghi chép sổ sách chính xác cung cấp hồ sơ cần thiết cho công tác kế toán đáng tin cậy.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-eef0d20d68ee62ab",
+    "word": "Build up (phr v)",
+    "meaning": "Tích lũy, tăng dần",
+    "example": "We plan to build up a reserve for unexpected expenses.",
+    "translation": "Chúng tôi dự định tích lũy một khoản dự phòng cho các chi phí bất ngờ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-1ce081d13765c109",
+    "word": "Comply with (phr v)",
+    "meaning": "Tuân thủ, chấp hành",
+    "example": "All reports must comply with the rules and conform to the required format.",
+    "translation": "Tất cả báo cáo phải tuân thủ quy định và phù hợp với định dạng bắt buộc.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a4b09a6cb72bdacf",
+    "word": "Conform to (phr v)",
+    "meaning": "Tuân thủ, phù hợp với",
+    "example": "All reports must comply with the rules and conform to the required format.",
+    "translation": "Tất cả báo cáo phải tuân thủ quy định và phù hợp với định dạng bắt buộc.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-16f82eb8ce973952",
+    "word": "Depreciation",
+    "meaning": "Khấu hao",
+    "example": "The accountant included equipment depreciation in the annual accounts.",
+    "translation": "Kế toán viên đưa khoản khấu hao thiết bị vào báo cáo kế toán hằng năm.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-e54b4662db1d1f19",
+    "word": "Downsize",
+    "meaning": "Cắt giảm quy mô, nhân sự",
+    "example": "The company decided to downsize its offices after more staff began working remotely.",
+    "translation": "Công ty quyết định thu hẹp quy mô văn phòng sau khi nhiều nhân viên bắt đầu làm việc từ xa.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-120e4ad531a1ac11",
+    "word": "File a tax return (phr)",
+    "meaning": "Nộp tờ khai thuế",
+    "example": "You must file a tax return using the correct form.",
+    "translation": "Bạn phải nộp tờ khai thuế bằng đúng mẫu đơn.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-ddcdaef11eefd1cc",
+    "word": "Fill out (phr v)",
+    "meaning": "Điền vào biểu mẫu, giấy tờ",
+    "example": "Please fill out the reimbursement form and attach your receipts.",
+    "translation": "Vui lòng điền vào mẫu hoàn trả chi phí và đính kèm các biên lai.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-015b320c6848bee3",
+    "word": "Flexibly",
+    "meaning": "Một cách linh hoạt",
+    "example": "The department allocates funds flexibly when project requirements change.",
+    "translation": "Phòng ban phân bổ kinh phí một cách linh hoạt khi yêu cầu dự án thay đổi.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "prep-6095cb2261f1e112",
+    "word": "Flexibly",
+    "meaning": "linh hoạt, linh động",
+    "example": "The department allocates funds flexibly when project requirements change.",
+    "translation": "Phòng ban phân bổ kinh phí một cách linh hoạt khi yêu cầu dự án thay đổi.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-54cfa8d1dd7c2735",
+    "word": "Give up (phr v)",
+    "meaning": "Từ bỏ",
+    "example": "We should not give up our search for a reliable supplier.",
+    "translation": "Chúng ta không nên từ bỏ việc tìm kiếm một nhà cung cấp đáng tin cậy.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-56bfce37fe93b72f",
+    "word": "Overcharge",
+    "meaning": "Khoản thu quá mức (n); tính phí quá cao (v)",
+    "example": "Please contact us if you believe there is an overcharge on your bill.",
+    "translation": "Vui lòng liên hệ với chúng tôi nếu bạn cho rằng hóa đơn có khoản thu quá mức.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-ff9bee65839d8cb1",
+    "word": "Overdraft",
+    "meaning": "Khoản thấu chi",
+    "example": "The bank notified him that his account had an overdraft.",
+    "translation": "Ngân hàng thông báo rằng tài khoản của anh ấy có khoản thấu chi.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-9af224f43e0ebc20",
+    "word": "Overdraft",
+    "meaning": "Thấu chi",
+    "example": "The bank notified him that his account had an overdraft.",
+    "translation": "Ngân hàng thông báo rằng tài khoản của anh ấy có khoản thấu chi.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-1fc3e0ce74ec6c94",
+    "word": "Perceptive",
+    "meaning": "Tinh tường, nhạy bén",
+    "example": "Her perceptive questions helped us see the problem from a different perspective.",
+    "translation": "Những câu hỏi tinh tường của cô ấy giúp chúng tôi nhìn vấn đề từ một góc nhìn khác.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-4e9debaedde887b3",
+    "word": "Postponement",
+    "meaning": "Sự trì hoãn",
+    "example": "We must postpone the launch, and the postponement will affect the budget.",
+    "translation": "Chúng ta phải hoãn việc ra mắt, và sự trì hoãn sẽ ảnh hưởng đến ngân sách.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-42445c40ad938bf8",
+    "word": "Pull out (phr v)",
+    "meaning": "Rút khỏi một khoản đầu tư hoặc dự án",
+    "example": "The investors decided to pull out of the project before construction began.",
+    "translation": "Các nhà đầu tư quyết định rút khỏi dự án trước khi việc xây dựng bắt đầu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-2f369706cd4d41ad",
+    "word": "Rectify",
+    "meaning": "Sửa chữa, khắc phục sai sót",
+    "example": "We will rectify the mistake and send a corrected invoice today.",
+    "translation": "Chúng tôi sẽ khắc phục sai sót và gửi hóa đơn đã sửa trong hôm nay.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-c9ca80a05162ab3f",
+    "word": "Refinance",
+    "meaning": "Tái cấp vốn; vay khoản mới để thay thế khoản vay hiện tại",
+    "example": "They plan to refinance the existing loan through another bank.",
+    "translation": "Họ dự định vay khoản mới từ ngân hàng khác để thay thế khoản vay hiện tại.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-54134ec1731b89c2",
+    "word": "Reimburse",
+    "meaning": "Hoàn trả chi phí",
+    "example": "The company will reimburse the travel costs after approving the reimbursement request.",
+    "translation": "Công ty sẽ hoàn trả chi phí đi lại sau khi phê duyệt yêu cầu hoàn trả.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-41b26aff078176f6",
+    "word": "Remit",
+    "meaning": "Chuyển tiền thanh toán, gửi tiền",
+    "example": "Please remit the outstanding amount to the account shown below.",
+    "translation": "Vui lòng chuyển khoản thanh toán số tiền còn nợ vào tài khoản ghi bên dưới.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-100dae711ba17933",
+    "word": "Rework",
+    "meaning": "Công việc sửa lỗi, làm lại (n); sửa chữa, làm lại (v)",
+    "example": "The damaged parts require rework before they can be shipped.",
+    "translation": "Những bộ phận bị hỏng cần được sửa lại trước khi có thể giao đi.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-e4d381a812a3fea3",
+    "word": "Severance pay",
+    "meaning": "Trợ cấp thôi việc",
+    "example": "The employee received severance pay when the company closed the branch.",
+    "translation": "Nhân viên nhận trợ cấp thôi việc khi công ty đóng cửa chi nhánh.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "prep-79f0808249161c79",
+    "word": "Stakeholder",
+    "meaning": "Các bên liên quan (Người có lợi ích)",
+    "example": "Each stakeholder will receive an update about the project's financial results.",
+    "translation": "Mỗi bên liên quan sẽ nhận thông tin cập nhật về kết quả tài chính của dự án.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-a8aa4bd24fa26903",
+    "word": "Standardize",
+    "meaning": "Tiêu chuẩn hóa",
+    "example": "We will standardize the process so that every branch applies it uniformly.",
+    "translation": "Chúng tôi sẽ tiêu chuẩn hóa quy trình để mọi chi nhánh áp dụng một cách nhất quán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-30f38d1412066d29",
+    "word": "Subtotal",
+    "meaning": "Tổng phụ, tổng tiền trước khi cộng thuế hoặc phí",
+    "example": "The total includes sales tax added to the subtotal.",
+    "translation": "Tổng tiền bao gồm thuế bán hàng được cộng vào tổng phụ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-5176a7f3e573196c",
+    "word": "Take back (phr v)",
+    "meaning": "Nhận lại, thu hồi; nhận lại hàng bị trả",
+    "example": "The store will take back unused products within the stated return period.",
+    "translation": "Cửa hàng sẽ nhận lại sản phẩm chưa sử dụng trong thời hạn trả hàng đã nêu.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-88f52e87c539e4db",
+    "word": "Take out (phr v)",
+    "meaning": "Vay, ký hợp đồng vay; rút tiền, tùy ngữ cảnh",
+    "example": "They decided to take out a loan to buy new equipment.",
+    "translation": "Họ quyết định vay một khoản tiền để mua thiết bị mới.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-9bbc02a2aea592b0",
+    "word": "Throw out (phr v)",
+    "meaning": "Loại bỏ, vứt bỏ",
+    "example": "Do not throw out financial records before checking the retention policy.",
+    "translation": "Đừng vứt bỏ hồ sơ tài chính trước khi kiểm tra chính sách lưu trữ.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-6a6529ec5e18bf7b",
+    "word": "Uniformly",
+    "meaning": "Đồng đều, nhất quán",
+    "example": "We will standardize the process so that every branch applies it uniformly.",
+    "translation": "Chúng tôi sẽ tiêu chuẩn hóa quy trình để mọi chi nhánh áp dụng một cách nhất quán.",
+    "batch": "finance-codex"
+  },
+  {
+    "id": "topic-01ef79a30a15ee2d",
+    "word": "Wrinkle",
+    "meaning": "Nếp nhăn (n); làm nhăn, bị nhăn (v)",
+    "example": "Fold the garment carefully to avoid leaving a wrinkle in the fabric.",
+    "translation": "Gấp món trang phục cẩn thận để tránh tạo nếp nhăn trên vải.",
+    "batch": "finance-codex"
+  }
+]

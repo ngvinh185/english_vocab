@@ -5,10 +5,11 @@ import { e,icon,button,empty,label,speak,download,safeCell,videoExamples } from 
 import { shell,wordForm,patternRow,patternList,richText,formatTime } from './views.js';
 import { VOCABULARY,PATTERNS,LESSONS,QUESTIONS,PRODUCTION } from './content.js';
 import { CONFIG } from './config.js';
+import { loadGuest,saveGuest } from './lib/guest-store.js';
 
 const root=document.querySelector('#app');
-function readGuest(){try{return JSON.parse(localStorage.getItem('lexilane-guest-v1')||'{}');}catch{return {};}}
-const guestStore=memoryStorage(readGuest(),data=>{try{localStorage.setItem('lexilane-guest-v1',JSON.stringify(data));}catch{toast('Trình duyệt không còn chỗ lưu. Hãy xuất bộ từ hoặc đăng nhập.','error');}});
+const guestState=await loadGuest().catch(error=>{root.innerHTML=`<div class='boot'><p>Chưa mở được dữ liệu dùng thử. Dữ liệu đã lưu chưa bị xóa. Hãy đóng các tab LexiLane cũ rồi thử tải lại.</p><a href=''>Tải lại trang</a></div>`;throw error;});
+const guestStore=memoryStorage(guestState,saveGuest);
 let workspace=createWorkspace({storage:guestStore});
 const s={catalogue:null,catalogueProgress:null,catalogueError:'',catalogueLevel:550,catalogueQuery:'',catalogueTopic:'',cataloguePart:'',cataloguePage:0,route:location.hash.slice(1)||'home',user:null,profile:null,isAdmin:false,theme:localStorage.getItem('lexilane-theme')||'light',menu:false,error:'',query:'',deckId:'',masteryFilter:'all',decks:[],entries:[],due:[],mistakes:[],progress:{reviews:0,todayReviews:0,todayMinutes:0,known:0,correct:0,events:[],states:[]},plan:null,today:{minutes:20,reviewCount:0,newWords:0,days:null,warning:''},submissions:[],drafts:[],lessons:[...LESSONS],questions:[...QUESTIONS],customContent:[],sharedDecks:[],importRows:[],importRaw:null,importStatus:'',importColumns:{word:0,meaning:1},importColumnsTouched:false,sheetIndex:0,lessonId:null,lessonFilter:'all',transcript:false,translation:false,audioRate:.8,dictation:null,study:null,practiceId:null,recording:false,recordingBlob:null,recordingUrl:null,writingDraft:'',exam:null,aiResult:'',aiPrompt:'',aiAction:'explain',googleEnabled:false};
 let client,toastTimer,searchTimer,recorder,recordingStream,recordingChunks=[],questionStarted=Date.now(),lessonStarted=Date.now(),practiceStarted=Date.now(),identityEpoch=0,activeSdkRequest=null,importEpoch=0;

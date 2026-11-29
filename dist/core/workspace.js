@@ -9,10 +9,10 @@ export function memoryStorage(seed = {}, onChange = () => {}) {
       const index = data[table].findIndex(item => item.id === row.id);
       if (index < 0) data[table].push(structuredClone(row));
       else data[table][index] = structuredClone(row);
-      onChange(structuredClone(data));
+      await onChange(structuredClone(data));
       return structuredClone(row);
     },
-    async remove(table, id) { data[table] = (data[table] || []).filter(row => row.id !== id); onChange(structuredClone(data)); },
+    async remove(table, id) { data[table] = (data[table] || []).filter(row => row.id !== id); await onChange(structuredClone(data)); },
     async seedCourse(level,items,at){
       data.decks||=[];data.entries||=[];
       const name='TOEIC · Mục tiêu '+levelLabel(level);
@@ -23,19 +23,35 @@ export function memoryStorage(seed = {}, onChange = () => {}) {
       for(const item of items){
         const key=normalize(item.word)+'|'+normalize(item.meaning);
         const saved=sourceIds.get(item.catalogue_id);
-        if(saved&&!saved.example?.trim()&&!saved.translation?.trim()&&item.example?.trim()&&item.translation?.trim()&&normalize(saved.word)+'|'+normalize(saved.meaning)===key){saved.example=item.example;saved.translation=item.translation;}
+        const correction=item.source_correction,oldKey=correction?normalize(correction.word)+'|'+normalize(correction.meaning):null;
+        const previous=item.example_correction;
+        const untouchedExample=previous?.example&&previous?.translation&&saved?.example===previous.example&&saved?.translation===previous.translation;
+        if(saved&&(!saved.example?.trim()&&!saved.translation?.trim()||untouchedExample)&&item.example?.trim()&&item.translation?.trim()){
+          const savedKey=normalize(saved.word)+'|'+normalize(saved.meaning);
+          if(savedKey===key||savedKey===oldKey){
+            if(savedKey!==key&&pairs.has(key))continue;
+            if(savedKey===oldKey){
+              pairs.delete(savedKey);saved.word=item.word;saved.meaning=item.meaning;pairs.add(key);
+              if(normalize(saved.pos)===normalize(correction.pos))saved.pos=item.pos;
+              if(normalize(saved.ipa)===normalize(correction.ipa))saved.ipa=item.ipa;
+              if(JSON.stringify(saved.patterns||[])===JSON.stringify(correction.patterns))saved.patterns=structuredClone(item.patterns||[]);
+            }
+            saved.example=item.example;saved.translation=item.translation;
+          }
+        }
         if(sourceIds.has(item.catalogue_id)||pairs.has(key))continue;
-        const added={...structuredClone(item),id:crypto.randomUUID(),deck_id:deck.id,created_at:at};sourceIds.set(item.catalogue_id,added);pairs.add(key);
+        const {source_correction,example_correction,...content}=structuredClone(item);
+        const added={...content,id:crypto.randomUUID(),deck_id:deck.id,created_at:at};sourceIds.set(item.catalogue_id,added);pairs.add(key);
         data.entries.push(added);
       }
-      onChange(structuredClone(data));return structuredClone(deck);
+      await onChange(structuredClone(data));return structuredClone(deck);
     },
     async recordReview(event, state) {
       data.review_events ||= []; data.review_states ||= [];
       if (!data.review_events.some(row => row.id === event.id)) {
         data.review_events.push(structuredClone(event));
         data.review_states = data.review_states.filter(row => row.id !== state.id).concat(structuredClone(state));
-        onChange(structuredClone(data));
+        await onChange(structuredClone(data));
       }
       return structuredClone(data.review_states.find(row => row.id === state.id));
     }
@@ -74,7 +90,7 @@ export function createWorkspace({ storage, now = () => new Date() }) {
     async ensureCourseCatalogue(catalogue,onProgress=()=>{}){
       const goal=await workspace.getPlan();if(!goal)return null;
       const level=targetLevel(goal.target_score),items=courseEntries(catalogue,level).map(item=>({
-        catalogue_id:item.id,word:item.word,meaning:item.meaning,pos:item.pos||'',ipa:item.ipa||'',example:item.example||'',translation:item.translation||'',
+        catalogue_id:item.id,word:item.word,meaning:item.meaning,pos:item.pos||'',ipa:item.ipa||'',example:item.example||'',translation:item.translation||'',source_correction:item.source_correction||null,example_correction:item.example_correction||null,
         patterns:item.patterns||[],collocations:item.collocations||[],topic:item.topic||'',note:'',
         tags:[...new Set([...(item.tags||[]),'TOEIC '+levelLabel(item.level),item.topic,...(item.parts||[]).map(part=>'Part '+part)].filter(Boolean))],
         context:(item.sources||[]).map(source=>typeof source==='string'?source:source.source).filter(Boolean).join('\n')

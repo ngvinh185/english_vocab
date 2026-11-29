@@ -1,0 +1,4790 @@
+[
+  {
+    "id": "topic-582d90dad8235a98",
+    "word": "Act",
+    "meaning": "(n) Đạo luật; hành động; (v) Hành động; thực hiện",
+    "batch": "life-a-codex",
+    "example": "An act of kindness can provide aid when someone feels alone.",
+    "translation": "Một hành động tử tế có thể mang lại sự giúp đỡ khi ai đó cảm thấy cô độc."
+  },
+  {
+    "id": "topic-0e109881ad0fd656",
+    "word": "Aid",
+    "meaning": "(n) Sự trợ giúp; viện trợ; (v) Giúp đỡ; viện trợ",
+    "batch": "life-a-codex",
+    "example": "An act of kindness can provide aid when someone feels alone.",
+    "translation": "Một hành động tử tế có thể mang lại sự giúp đỡ khi ai đó cảm thấy cô độc."
+  },
+  {
+    "id": "topic-74b7e480baff392c",
+    "word": "Album",
+    "meaning": "Album, tuyển tập các bản nhạc",
+    "batch": "life-a-codex",
+    "example": "The band will release its second album at the end of June.",
+    "translation": "Ban nhạc sẽ phát hành album thứ hai vào cuối tháng Sáu."
+  },
+  {
+    "id": "topic-42acb5fbb1618793",
+    "word": "Area",
+    "meaning": "Khu vực, lĩnh vực",
+    "batch": "life-a-codex",
+    "example": "The picnic area is accessible by a paved path from the car park.",
+    "translation": "Có thể đến khu vực dã ngoại bằng một lối đi lát đá từ bãi đỗ xe."
+  },
+  {
+    "id": "topic-fe6fbf2ffec90421",
+    "word": "Band",
+    "meaning": "Ban nhạc",
+    "batch": "life-a-codex",
+    "example": "The band will release its second album at the end of June.",
+    "translation": "Ban nhạc sẽ phát hành album thứ hai vào cuối tháng Sáu."
+  },
+  {
+    "id": "topic-bf2092db862d4fde",
+    "word": "be",
+    "meaning": "là, thì, bị, ở",
+    "batch": "life-a-codex",
+    "example": "This garden will be beautiful when the roses open in spring.",
+    "translation": "Khu vườn này sẽ xinh đẹp khi hoa hồng nở vào mùa xuân."
+  },
+  {
+    "id": "topic-6d2bf6923bf96830",
+    "word": "beat",
+    "meaning": "đập/đánh",
+    "batch": "life-a-codex",
+    "example": "Rain began to beat against the windows during the storm.",
+    "translation": "Mưa bắt đầu đập vào cửa sổ trong cơn bão."
+  },
+  {
+    "id": "topic-b73f0ebd5694c4a5",
+    "word": "Beautiful",
+    "meaning": "Xinh đẹp",
+    "batch": "life-a-codex",
+    "example": "This garden will be beautiful when the roses open in spring.",
+    "translation": "Khu vườn này sẽ xinh đẹp khi hoa hồng nở vào mùa xuân."
+  },
+  {
+    "id": "topic-a1319d949b428f36",
+    "word": "become",
+    "meaning": "trở thành",
+    "batch": "life-a-codex",
+    "example": "She hopes to become a teacher and begin work next September.",
+    "translation": "Cô ấy hy vọng trở thành giáo viên và bắt đầu làm việc vào tháng Chín tới."
+  },
+  {
+    "id": "topic-c514e73cac50fd7c",
+    "word": "begin",
+    "meaning": "bắt đầu",
+    "batch": "life-a-codex",
+    "example": "She hopes to become a teacher and begin work next September.",
+    "translation": "Cô ấy hy vọng trở thành giáo viên và bắt đầu làm việc vào tháng Chín tới."
+  },
+  {
+    "id": "topic-14a55c3483a69648",
+    "word": "bet",
+    "meaning": "cá cược",
+    "batch": "life-a-codex",
+    "example": "He refused to bet money on a race he knew nothing about.",
+    "translation": "Anh ấy từ chối đặt cược tiền vào một cuộc đua mà mình không biết gì."
+  },
+  {
+    "id": "topic-7f5e4fb73dbd6fcf",
+    "word": "bring",
+    "meaning": "mang tới",
+    "batch": "life-a-codex",
+    "example": "Please bring a brochure so we can compare the tour options.",
+    "translation": "Vui lòng mang một tờ gấp giới thiệu để chúng ta so sánh các lựa chọn tham quan."
+  },
+  {
+    "id": "topic-eedfa19ef5401a53",
+    "word": "build",
+    "meaning": "xây dựng",
+    "batch": "life-a-codex",
+    "example": "Volunteers will build a small shelter beside the village school.",
+    "translation": "Các tình nguyện viên sẽ xây một mái che nhỏ bên cạnh trường làng."
+  },
+  {
+    "id": "topic-ad77fa25cc7d02b4",
+    "word": "Cast",
+    "meaning": "Dàn diễn viên; tuyển chọn diễn viên",
+    "batch": "life-a-codex",
+    "example": "The cast gathered on stage to thank the audience after the final scene.",
+    "translation": "Dàn diễn viên tập trung trên sân khấu để cảm ơn khán giả sau cảnh cuối."
+  },
+  {
+    "id": "topic-2219a407725a27cd",
+    "word": "cast",
+    "meaning": "tung/ném",
+    "batch": "life-a-codex",
+    "example": "The fisherman will cast his line into the deeper part of the river.",
+    "translation": "Người đánh cá sẽ quăng dây câu vào phần sâu hơn của dòng sông."
+  },
+  {
+    "id": "topic-7da3887f0ad439f4",
+    "word": "Cat",
+    "meaning": "Con mèo",
+    "batch": "life-a-codex",
+    "example": "The agile cat jumped over the fence without touching it.",
+    "translation": "Con mèo nhanh nhẹn nhảy qua hàng rào mà không chạm vào nó."
+  },
+  {
+    "id": "topic-1c26747d78a80e16",
+    "word": "catch",
+    "meaning": "bắtchụp lấy",
+    "batch": "life-a-codex",
+    "example": "Can you catch the ball before it reaches the flower beds?",
+    "translation": "Bạn có thể bắt quả bóng trước khi nó rơi vào những luống hoa không?"
+  },
+  {
+    "id": "topic-214328be59cf47d0",
+    "word": "choose",
+    "meaning": "chọn",
+    "batch": "life-a-codex",
+    "example": "My sister is choosy about shoes and takes time to choose a pair.",
+    "translation": "Chị tôi kén chọn giày và mất nhiều thời gian để chọn một đôi."
+  },
+  {
+    "id": "topic-e98ed5e0c2efd9d5",
+    "word": "Collection",
+    "meaning": "Bộ sưu tập",
+    "batch": "life-a-codex",
+    "example": "The volunteers categorize each item before adding it to the collection.",
+    "translation": "Các tình nguyện viên phân loại từng món trước khi thêm vào bộ sưu tập."
+  },
+  {
+    "id": "topic-d891df7c399e5497",
+    "word": "come",
+    "meaning": "tớiđi đến",
+    "batch": "life-a-codex",
+    "example": "Please come to the reception desk when your name is called.",
+    "translation": "Vui lòng đến quầy lễ tân khi tên bạn được gọi."
+  },
+  {
+    "id": "topic-cb81b72a74599f69",
+    "word": "Congress",
+    "meaning": "Quốc hội; đại hội",
+    "batch": "life-a-codex",
+    "example": "Congress debated whether the proposed change was constitutional under the country's constitution.",
+    "translation": "Quốc hội tranh luận liệu thay đổi được đề xuất có hợp hiến theo hiến pháp của đất nước hay không."
+  },
+  {
+    "id": "topic-f25982b3a3bd7843",
+    "word": "Content",
+    "meaning": "Nội dung",
+    "batch": "life-a-codex",
+    "example": "The content creator produces educational content for several digital media channels.",
+    "translation": "Người sáng tạo nội dung sản xuất nội dung giáo dục cho vài kênh truyền thông số."
+  },
+  {
+    "id": "topic-883c17090db46972",
+    "word": "cost",
+    "meaning": "có giá là bao nhiêu",
+    "batch": "life-a-codex",
+    "example": "How much will it cost to repair the broken window?",
+    "translation": "Sửa chiếc cửa sổ bị vỡ sẽ tốn bao nhiêu tiền?"
+  },
+  {
+    "id": "topic-b55877caaa090e9e",
+    "word": "cut",
+    "meaning": "cắt",
+    "batch": "life-a-codex",
+    "example": "Use clean scissors to cut the paper into equal strips.",
+    "translation": "Dùng kéo sạch để cắt giấy thành những dải bằng nhau."
+  },
+  {
+    "id": "topic-27e4d41205ed3906",
+    "word": "deal",
+    "meaning": "chia bài/deal with sth: giải quyết cái gì",
+    "batch": "life-a-codex",
+    "example": "Please deal five cards to each player before the game starts.",
+    "translation": "Vui lòng chia năm lá bài cho mỗi người chơi trước khi trò chơi bắt đầu."
+  },
+  {
+    "id": "topic-ae6d21aca5163535",
+    "word": "Democratic",
+    "meaning": "Thuộc dân chủ; có tính dân chủ",
+    "batch": "life-a-codex",
+    "example": "In a democracy, citizens elect representatives through democratic elections.",
+    "translation": "Trong một nền dân chủ, công dân bầu người đại diện thông qua những cuộc bầu cử dân chủ."
+  },
+  {
+    "id": "topic-fab8928db2e212f6",
+    "word": "Direct",
+    "meaning": "Hướng dẫn, chỉ đạo; trực tiếp",
+    "batch": "life-a-codex",
+    "example": "A volunteer will direct visitors in the direction of the main entrance.",
+    "translation": "Một tình nguyện viên sẽ hướng dẫn du khách đi về phía lối vào chính."
+  },
+  {
+    "id": "topic-ad7fb926f60739eb",
+    "word": "Direction",
+    "meaning": "Phương hướng, chỉ dẫn",
+    "batch": "life-a-codex",
+    "example": "A volunteer will direct visitors in the direction of the main entrance.",
+    "translation": "Một tình nguyện viên sẽ hướng dẫn du khách đi về phía lối vào chính."
+  },
+  {
+    "id": "topic-ca674fe1686756bd",
+    "word": "Director",
+    "meaning": "Đạo diễn",
+    "batch": "life-a-codex",
+    "example": "The director attended the casting session to choose the supporting actors.",
+    "translation": "Đạo diễn tham dự buổi tuyển chọn diễn viên để chọn các vai phụ."
+  },
+  {
+    "id": "topic-22ba8c2a8664291c",
+    "word": "do",
+    "meaning": "làm",
+    "batch": "life-a-codex",
+    "example": "Please do the dishes before you start watching television.",
+    "translation": "Vui lòng rửa bát trước khi bắt đầu xem tivi."
+  },
+  {
+    "id": "topic-ec72d6cd05ac35d1",
+    "word": "Dog",
+    "meaning": "Con chó",
+    "batch": "life-a-codex",
+    "example": "The nervous dog may bite if a stranger corners it.",
+    "translation": "Con chó đang lo lắng có thể cắn nếu người lạ dồn nó vào góc."
+  },
+  {
+    "id": "topic-02508d35d5275df6",
+    "word": "dream",
+    "meaning": "mơ ngủ/mơ ước",
+    "batch": "life-a-codex",
+    "example": "I often dream about traveling by train across the country.",
+    "translation": "Tôi thường mơ về việc đi tàu xuyên đất nước."
+  },
+  {
+    "id": "topic-76ac7b35c7a74eda",
+    "word": "drink",
+    "meaning": "uống",
+    "batch": "life-a-codex",
+    "example": "I like to drink a glass of water with my lunch.",
+    "translation": "Tôi thích uống một cốc nước trong bữa trưa."
+  },
+  {
+    "id": "topic-202759c53436ba8a",
+    "word": "Drink",
+    "meaning": "Đồ uống",
+    "batch": "life-a-codex",
+    "example": "The café serves a cold fruit drink with every lunch special.",
+    "translation": "Quán cà phê phục vụ một đồ uống trái cây lạnh kèm mỗi suất trưa đặc biệt."
+  },
+  {
+    "id": "topic-ac39d6cab81b35da",
+    "word": "drive",
+    "meaning": "lái xe (bốn bánh)",
+    "batch": "life-a-codex",
+    "example": "She will drive us to the beach early tomorrow morning.",
+    "translation": "Cô ấy sẽ lái xe đưa chúng tôi đến bãi biển vào sáng sớm mai."
+  },
+  {
+    "id": "topic-1ba68fe3aed11da1",
+    "word": "eat",
+    "meaning": "ăn",
+    "batch": "life-a-codex",
+    "example": "We usually eat at home, but we eat out on special occasions.",
+    "translation": "Chúng tôi thường ăn ở nhà nhưng đi ăn ngoài vào những dịp đặc biệt."
+  },
+  {
+    "id": "topic-74b9fd2b20148f38",
+    "word": "Election",
+    "meaning": "Cuộc bầu cử",
+    "batch": "life-a-codex",
+    "example": "In a democracy, citizens elect representatives through democratic elections.",
+    "translation": "Trong một nền dân chủ, công dân bầu người đại diện thông qua những cuộc bầu cử dân chủ."
+  },
+  {
+    "id": "topic-33d1cd5c8fb893b0",
+    "word": "Event",
+    "meaning": "Sự kiện",
+    "batch": "life-a-codex",
+    "example": "The event organizer handles event planning and confirms every detail before the event.",
+    "translation": "Người tổ chức sự kiện phụ trách việc lên kế hoạch và xác nhận từng chi tiết trước sự kiện."
+  },
+  {
+    "id": "topic-90feb8aa495f160b",
+    "word": "Excited",
+    "meaning": "Phấn khích; hào hứng",
+    "batch": "life-a-codex",
+    "example": "The young filmmaker was excited to attend her first film festival.",
+    "translation": "Nhà làm phim trẻ hào hứng tham dự liên hoan phim đầu tiên của mình."
+  },
+  {
+    "id": "topic-c12e5a71ddf6ab57",
+    "word": "Fact-check",
+    "meaning": "Kiểm chứng thông tin; việc kiểm chứng thông tin",
+    "batch": "life-a-codex",
+    "example": "Reporters should fact-check important details before publishing a news story.",
+    "translation": "Phóng viên nên kiểm chứng những chi tiết quan trọng trước khi đăng một bản tin."
+  },
+  {
+    "id": "topic-4172001a3b12957b",
+    "word": "fall",
+    "meaning": "ngã/rơi xuống",
+    "batch": "life-a-codex",
+    "example": "Be careful not to fall on the wet steps outside.",
+    "translation": "Hãy cẩn thận để không ngã trên những bậc thềm ướt bên ngoài."
+  },
+  {
+    "id": "topic-e816c3f998cf07ae",
+    "word": "Fashion",
+    "meaning": "Thời trang, phong cách",
+    "batch": "life-a-codex",
+    "example": "The unusual fashion fad disappeared after just one summer.",
+    "translation": "Trào lưu thời trang khác thường ấy biến mất chỉ sau một mùa hè."
+  },
+  {
+    "id": "prep-a66837eed7ef1dcd",
+    "word": "Favorite",
+    "meaning": "Yêu thích",
+    "batch": "life-a-codex",
+    "example": "The familiar melody of my favorite song played on the radio.",
+    "translation": "Giai điệu quen thuộc của bài hát tôi yêu thích phát trên đài."
+  },
+  {
+    "id": "topic-856f2440138958ae",
+    "word": "feel",
+    "meaning": "cảm thấy",
+    "batch": "life-a-codex",
+    "example": "I feel more confident after practicing the speech several times.",
+    "translation": "Tôi cảm thấy tự tin hơn sau khi tập bài phát biểu vài lần."
+  },
+  {
+    "id": "topic-c8b720836982b529",
+    "word": "fight",
+    "meaning": "chiến đấu/đấu tranh",
+    "batch": "life-a-codex",
+    "example": "The villagers had to fight to protect the forest from destruction.",
+    "translation": "Người dân làng phải đấu tranh để bảo vệ khu rừng khỏi bị phá hủy."
+  },
+  {
+    "id": "prep-b821c74aba8f8b68",
+    "word": "File",
+    "meaning": "Tài liệu",
+    "batch": "life-a-codex",
+    "example": "We need to figure out why this file will not open.",
+    "translation": "Chúng ta cần tìm hiểu tại sao tài liệu này không mở được."
+  },
+  {
+    "id": "topic-52854a57a1e2eb4a",
+    "word": "find",
+    "meaning": "tìm kiếm/tìm thấy",
+    "batch": "life-a-codex",
+    "example": "I cannot find the key that I left on the kitchen table.",
+    "translation": "Tôi không tìm thấy chiếc chìa khóa đã để trên bàn bếp."
+  },
+  {
+    "id": "topic-0b698ce3d24d35c3",
+    "word": "fit",
+    "meaning": "(quần áo) vừa với ai",
+    "batch": "life-a-codex",
+    "example": "These shoes fit me well, but the larger pair feels loose.",
+    "translation": "Đôi giày này vừa chân tôi, nhưng đôi lớn hơn có vẻ rộng."
+  },
+  {
+    "id": "topic-acc1da3c2bb85219",
+    "word": "Fly",
+    "meaning": "Con ruồi",
+    "batch": "life-a-codex",
+    "example": "A fly landed on the window beside our breakfast table.",
+    "translation": "Một con ruồi đậu trên cửa sổ cạnh bàn ăn sáng của chúng tôi."
+  },
+  {
+    "id": "topic-befe9e9af7db08b0",
+    "word": "fly",
+    "meaning": "bay",
+    "batch": "life-a-codex",
+    "example": "These birds fly south when the weather begins to turn cold.",
+    "translation": "Những con chim này bay về phía nam khi thời tiết bắt đầu trở lạnh."
+  },
+  {
+    "id": "topic-c777edf74279c59f",
+    "word": "Force",
+    "meaning": "(n) Sức mạnh; lực lượng; vũ lực; (v) Ép buộc",
+    "batch": "life-a-codex",
+    "example": "Do not force the door open if the lock is stuck.",
+    "translation": "Đừng dùng sức ép cửa mở ra nếu khóa bị kẹt."
+  },
+  {
+    "id": "topic-8cbaf906f5c4a6c7",
+    "word": "Foreign",
+    "meaning": "Nước ngoài, thuộc nước ngoài",
+    "batch": "life-a-codex",
+    "example": "Students compared how foreign policy affects trade with foreign countries.",
+    "translation": "Sinh viên so sánh cách chính sách đối ngoại ảnh hưởng đến thương mại với các nước khác."
+  },
+  {
+    "id": "prep-e496297381a4553b",
+    "word": "Forget",
+    "meaning": "Quên",
+    "batch": "life-a-codex",
+    "example": "Do not forget to turn off the lights before leaving.",
+    "translation": "Đừng quên tắt đèn trước khi rời đi."
+  },
+  {
+    "id": "prep-52523fa8c8d8977c",
+    "word": "Function",
+    "meaning": "Chức năng, nhiệm vụ",
+    "batch": "life-a-codex",
+    "example": "The main function of this button is to stop the machine.",
+    "translation": "Chức năng chính của nút này là dừng máy."
+  },
+  {
+    "id": "prep-e9c1c22f0dbe7d25",
+    "word": "Fund",
+    "meaning": "Quỹ, nguồn kinh phí",
+    "batch": "life-a-codex",
+    "example": "The school started a fund to repair the damaged playground.",
+    "translation": "Nhà trường lập một quỹ để sửa sân chơi bị hư hỏng."
+  },
+  {
+    "id": "topic-38519e36c669ab56",
+    "word": "Funny",
+    "meaning": "Hài hước",
+    "batch": "life-a-codex",
+    "example": "His funny story made everyone at the dinner table laugh.",
+    "translation": "Câu chuyện hài hước của anh ấy khiến mọi người ở bàn ăn bật cười."
+  },
+  {
+    "id": "topic-6b95270447b5b635",
+    "word": "General",
+    "meaning": "Chung, tổng quát; vị tướng",
+    "batch": "life-a-codex",
+    "example": "The guide gives a general overview before explaining each section in detail.",
+    "translation": "Hướng dẫn viên đưa ra cái nhìn tổng quan trước khi giải thích chi tiết từng phần."
+  },
+  {
+    "id": "prep-4c6f4a6d4cc17d06",
+    "word": "General",
+    "meaning": "Tổng quan, bao quát, chung",
+    "batch": "life-a-codex",
+    "example": "The guide gives a general overview before explaining each section in detail.",
+    "translation": "Hướng dẫn viên đưa ra cái nhìn tổng quan trước khi giải thích chi tiết từng phần."
+  },
+  {
+    "id": "topic-a81fb758949c66e5",
+    "word": "get",
+    "meaning": "có được ai/cái gì",
+    "batch": "life-a-codex",
+    "example": "You can get a free map at the information desk.",
+    "translation": "Bạn có thể nhận một bản đồ miễn phí ở quầy thông tin."
+  },
+  {
+    "id": "topic-ff53c299e4e53e3f",
+    "word": "give",
+    "meaning": "đưa cho/cho",
+    "batch": "life-a-codex",
+    "example": "Please give the spare key to the housekeeper before you leave.",
+    "translation": "Vui lòng đưa chìa khóa dự phòng cho quản gia trước khi bạn đi."
+  },
+  {
+    "id": "topic-08be7ab099aaa9b8",
+    "word": "go",
+    "meaning": "đi",
+    "batch": "life-a-codex",
+    "example": "You can go ahead with the booking; we all want to go.",
+    "translation": "Bạn có thể tiến hành đặt chỗ; tất cả chúng tôi đều muốn đi."
+  },
+  {
+    "id": "prep-d556c36c769c36d4",
+    "word": "Goal",
+    "meaning": "Mục tiêu, mục đích",
+    "batch": "life-a-codex",
+    "example": "Do not give up on your goal after one disappointing result.",
+    "translation": "Đừng từ bỏ mục tiêu sau một kết quả đáng thất vọng."
+  },
+  {
+    "id": "topic-fa106fc8727334ac",
+    "word": "Government",
+    "meaning": "Chính phủ; chính quyền",
+    "batch": "life-a-codex",
+    "example": "The government promised to govern transparently and improve local governance.",
+    "translation": "Chính phủ hứa điều hành minh bạch và cải thiện hoạt động quản trị địa phương."
+  },
+  {
+    "id": "topic-84006c327c2fbcf3",
+    "word": "grow",
+    "meaning": "mọc lêntrồng",
+    "batch": "life-a-codex",
+    "example": "We grow vegetables in raised beds behind the kitchen.",
+    "translation": "Chúng tôi trồng rau trong những luống cao phía sau bếp."
+  },
+  {
+    "id": "prep-a78680cadfb2b232",
+    "word": "Guide",
+    "meaning": "Hướng dẫn",
+    "batch": "life-a-codex",
+    "example": "A volunteer will guide you through the old railway station.",
+    "translation": "Một tình nguyện viên sẽ hướng dẫn bạn tham quan nhà ga cũ."
+  },
+  {
+    "id": "topic-3ef513d0c2609b09",
+    "word": "have",
+    "meaning": "có/ăn cái gì",
+    "batch": "life-a-codex",
+    "example": "We usually have breakfast together before everyone leaves for work.",
+    "translation": "Chúng tôi thường ăn sáng cùng nhau trước khi mọi người đi làm."
+  },
+  {
+    "id": "topic-536e26bbaff6baf8",
+    "word": "hear",
+    "meaning": "nghe",
+    "batch": "life-a-codex",
+    "example": "I could hear the children laughing in the garden.",
+    "translation": "Tôi có thể nghe thấy lũ trẻ cười trong vườn."
+  },
+  {
+    "id": "topic-b89f7d7cd1f0fddb",
+    "word": "Hit",
+    "meaning": "Bản hit, ca khúc ăn khách; nổi tiếng",
+    "batch": "life-a-codex",
+    "example": "Her first single became a hit after a popular radio station played it.",
+    "translation": "Đĩa đơn đầu tiên của cô ấy trở thành ca khúc ăn khách sau khi một đài phát thanh nổi tiếng phát bài đó."
+  },
+  {
+    "id": "topic-4f7aa498679547e6",
+    "word": "hit",
+    "meaning": "đụng",
+    "batch": "life-a-codex",
+    "example": "The loose branch may hit the window if the wind gets stronger.",
+    "translation": "Cành cây lỏng có thể đụng vào cửa sổ nếu gió mạnh hơn."
+  },
+  {
+    "id": "prep-2b68e32bdeb93658",
+    "word": "Hold",
+    "meaning": "Giữ",
+    "batch": "life-a-codex",
+    "example": "Hold the ladder steady while I hang the picture.",
+    "translation": "Giữ thang chắc trong khi tôi treo bức tranh."
+  },
+  {
+    "id": "topic-e4bb47eff5d61ed8",
+    "word": "Horse",
+    "meaning": "Con ngựa",
+    "batch": "life-a-codex",
+    "example": "The gentle horse stood quietly while the child brushed its mane.",
+    "translation": "Con ngựa hiền lành đứng yên khi đứa trẻ chải bờm cho nó."
+  },
+  {
+    "id": "topic-9c0851eaee21b48f",
+    "word": "hurt",
+    "meaning": "làm đau",
+    "batch": "life-a-codex",
+    "example": "These tight shoes hurt my feet after a long walk.",
+    "translation": "Đôi giày chật này làm chân tôi đau sau một quãng đi bộ dài."
+  },
+  {
+    "id": "topic-b40237587831fe15",
+    "word": "I",
+    "meaning": "She / It / Danh từ số ít / Tên riêng (Lan, Tom...) + was",
+    "batch": "life-a-codex",
+    "example": "I usually take the bus to work on rainy days.",
+    "translation": "Tôi thường đi xe buýt đến chỗ làm vào những ngày mưa."
+  },
+  {
+    "id": "topic-a004352a758f1564",
+    "word": "Impact",
+    "meaning": "Sự tác động, ảnh hưởng; tác động đến",
+    "batch": "life-a-codex",
+    "example": "The new bus route has a positive impact on village life.",
+    "translation": "Tuyến xe buýt mới có ảnh hưởng tích cực đến cuộc sống của ngôi làng."
+  },
+  {
+    "id": "prep-c5c5144567b6033d",
+    "word": "Individual",
+    "meaning": "Cá nhân",
+    "batch": "life-a-codex",
+    "example": "Each individual received a ticket with a different seat number.",
+    "translation": "Mỗi cá nhân nhận một vé có số ghế khác nhau."
+  },
+  {
+    "id": "topic-9a002a30fac9f593",
+    "word": "Influence",
+    "meaning": "Sự ảnh hưởng; ảnh hưởng",
+    "batch": "life-a-codex",
+    "example": "Her interest in music may influence her choice of university courses.",
+    "translation": "Niềm yêu thích âm nhạc có thể ảnh hưởng đến lựa chọn khóa học đại học của cô ấy."
+  },
+  {
+    "id": "prep-5cc5ea9165d490be",
+    "word": "Influence",
+    "meaning": "Ảnh hưởng",
+    "batch": "life-a-codex",
+    "example": "Her interest in music may influence her choice of university courses.",
+    "translation": "Niềm yêu thích âm nhạc có thể ảnh hưởng đến lựa chọn khóa học đại học của cô ấy."
+  },
+  {
+    "id": "prep-a7ad06eea5e298fd",
+    "word": "Join",
+    "meaning": "Tham gia",
+    "batch": "life-a-codex",
+    "example": "Please join the meeting online if you cannot travel to the office.",
+    "translation": "Vui lòng tham gia cuộc họp trực tuyến nếu bạn không thể đến văn phòng."
+  },
+  {
+    "id": "prep-d21331dfa1017da5",
+    "word": "Judge",
+    "meaning": "Phán xét, đánh giá",
+    "batch": "life-a-codex",
+    "example": "Do not judge the entire restaurant by one disappointing dish.",
+    "translation": "Đừng đánh giá cả nhà hàng chỉ qua một món ăn đáng thất vọng."
+  },
+  {
+    "id": "topic-3ba712a1e0dc41a5",
+    "word": "Judge",
+    "meaning": "Thẩm phán; đánh giá, phán xét",
+    "batch": "life-a-codex",
+    "example": "Do not judge the entire restaurant by one disappointing dish.",
+    "translation": "Đừng đánh giá cả nhà hàng chỉ qua một món ăn đáng thất vọng."
+  },
+  {
+    "id": "topic-33da2f192cacaf34",
+    "word": "keep",
+    "meaning": "giữ",
+    "batch": "life-a-codex",
+    "example": "Keep your ticket until you have left the station.",
+    "translation": "Giữ vé cho đến khi bạn đã rời ga."
+  },
+  {
+    "id": "topic-fde23561cad2517c",
+    "word": "know",
+    "meaning": "biết, quen biết",
+    "batch": "life-a-codex",
+    "example": "Do you know which bus goes to the central market?",
+    "translation": "Bạn có biết xe buýt nào đến chợ trung tâm không?"
+  },
+  {
+    "id": "prep-9a0c855956a3013d",
+    "word": "Lead",
+    "meaning": "Khách hàng tiềm năng",
+    "batch": "life-a-codex",
+    "example": "The sales team contacted a promising lead after the trade fair.",
+    "translation": "Nhóm bán hàng liên hệ một khách hàng tiềm năng đầy triển vọng sau hội chợ thương mại."
+  },
+  {
+    "id": "prep-a3023c350f3f8ecc",
+    "word": "Lead",
+    "meaning": "Lãnh đạo, dẫn dắt",
+    "batch": "life-a-codex",
+    "example": "An experienced volunteer will lead the group through the nature reserve.",
+    "translation": "Một tình nguyện viên giàu kinh nghiệm sẽ dẫn nhóm đi qua khu bảo tồn thiên nhiên."
+  },
+  {
+    "id": "topic-a8a93ca8d155422a",
+    "word": "lead",
+    "meaning": "dẫn dắt, lãnh đạo",
+    "batch": "life-a-codex",
+    "example": "An experienced volunteer will lead the group through the nature reserve.",
+    "translation": "Một tình nguyện viên giàu kinh nghiệm sẽ dẫn nhóm đi qua khu bảo tồn thiên nhiên."
+  },
+  {
+    "id": "topic-21be673471500161",
+    "word": "Leadership",
+    "meaning": "Khả năng lãnh đạo; ban lãnh đạo",
+    "batch": "life-a-codex",
+    "example": "Her calm leadership helped the volunteers respond to the sudden change.",
+    "translation": "Khả năng lãnh đạo bình tĩnh của cô ấy giúp các tình nguyện viên ứng phó với thay đổi đột ngột."
+  },
+  {
+    "id": "topic-dc0e42827eb2e5c2",
+    "word": "learn",
+    "meaning": "học, được biết",
+    "batch": "life-a-codex",
+    "example": "You can learn basic cooking skills at the community center.",
+    "translation": "Bạn có thể học những kỹ năng nấu ăn cơ bản tại trung tâm cộng đồng."
+  },
+  {
+    "id": "topic-f1517ed9ac59d1f6",
+    "word": "leave",
+    "meaning": "ra đi, để lại",
+    "batch": "life-a-codex",
+    "example": "We must leave early to catch the first ferry tomorrow.",
+    "translation": "Chúng ta phải rời đi sớm để kịp chuyến phà đầu tiên vào ngày mai."
+  },
+  {
+    "id": "topic-1098c14afcf718e5",
+    "word": "let",
+    "meaning": "cho phép, để cho",
+    "batch": "life-a-codex",
+    "example": "Please let the paint dry before touching the wooden frame.",
+    "translation": "Vui lòng để sơn khô trước khi chạm vào khung gỗ."
+  },
+  {
+    "id": "prep-a3151292d64eba60",
+    "word": "Level",
+    "meaning": "Mức độ",
+    "batch": "life-a-codex",
+    "example": "The river's water level rose quickly after several days of rain.",
+    "translation": "Mực nước sông dâng nhanh sau vài ngày mưa."
+  },
+  {
+    "id": "topic-c7f13061c0383bd3",
+    "word": "lie",
+    "meaning": "nằm",
+    "batch": "life-a-codex",
+    "example": "I like to lie on the grass and watch the clouds.",
+    "translation": "Tôi thích nằm trên cỏ và ngắm những đám mây."
+  },
+  {
+    "id": "topic-3d060e23bf658a32",
+    "word": "light",
+    "meaning": "thắp sáng",
+    "batch": "life-a-codex",
+    "example": "They will light the lanterns when the evening guests arrive.",
+    "translation": "Họ sẽ thắp sáng những chiếc đèn lồng khi khách buổi tối đến."
+  },
+  {
+    "id": "topic-3588cc00c1e52f72",
+    "word": "Link",
+    "meaning": "Mối liên hệ, đường dẫn; liên kết",
+    "batch": "life-a-codex",
+    "example": "There is a link to the registration form at the bottom of the email.",
+    "translation": "Có một đường dẫn đến mẫu đăng ký ở cuối email."
+  },
+  {
+    "id": "prep-2d67bca568936beb",
+    "word": "List",
+    "meaning": "Danh sách",
+    "batch": "life-a-codex",
+    "example": "Please check the list before buying supplies for the event.",
+    "translation": "Vui lòng kiểm tra danh sách trước khi mua vật tư cho sự kiện."
+  },
+  {
+    "id": "topic-18123c02a35a9e9e",
+    "word": "Live",
+    "meaning": "Trực tiếp (biểu diễn, phát sóng)",
+    "batch": "life-a-codex",
+    "example": "The live performance will be shown on a large screen outside the theater.",
+    "translation": "Buổi biểu diễn trực tiếp sẽ được chiếu trên một màn hình lớn bên ngoài nhà hát."
+  },
+  {
+    "id": "prep-639db7015bdfe5c8",
+    "word": "Location",
+    "meaning": "Vị trí",
+    "batch": "life-a-codex",
+    "example": "Check the room layout to confirm the location of every emergency exit.",
+    "translation": "Kiểm tra sơ đồ bố trí phòng để xác nhận vị trí của từng lối thoát hiểm."
+  },
+  {
+    "id": "prep-76ff6fa045e7861c",
+    "word": "Long-term",
+    "meaning": "Dài hạn",
+    "batch": "life-a-codex",
+    "example": "The village needs a long-term plan for protecting its water supply.",
+    "translation": "Ngôi làng cần một kế hoạch dài hạn để bảo vệ nguồn cung nước."
+  },
+  {
+    "id": "prep-94dc24cf5e112b3e",
+    "word": "Look",
+    "meaning": "Nhìn",
+    "batch": "life-a-codex",
+    "example": "Please look at the map before choosing which path to follow.",
+    "translation": "Vui lòng nhìn bản đồ trước khi chọn lối đi."
+  },
+  {
+    "id": "topic-ec20252f4356268f",
+    "word": "lose",
+    "meaning": "làm mất, mất",
+    "batch": "life-a-codex",
+    "example": "Be careful not to lose your keys during the boat trip.",
+    "translation": "Hãy cẩn thận để không làm mất chìa khóa trong chuyến đi thuyền."
+  },
+  {
+    "id": "prep-b3acf47bb7e10274",
+    "word": "Majority",
+    "meaning": "Đa số, phần lớn",
+    "batch": "life-a-codex",
+    "example": "The majority of visitors chose the morning tour rather than the afternoon one.",
+    "translation": "Đa số du khách chọn chuyến tham quan buổi sáng thay vì buổi chiều."
+  },
+  {
+    "id": "topic-030c7d4c29fc1a43",
+    "word": "make",
+    "meaning": "chế tạo, sản xuất",
+    "batch": "life-a-codex",
+    "example": "The children will make simple decorations from recycled paper.",
+    "translation": "Những đứa trẻ sẽ làm các món đồ trang trí đơn giản từ giấy tái chế."
+  },
+  {
+    "id": "prep-83c5de9ca7cf6cb5",
+    "word": "Market",
+    "meaning": "Thị trường",
+    "batch": "life-a-codex",
+    "example": "The company hopes to enter the market for reusable food containers.",
+    "translation": "Công ty hy vọng gia nhập thị trường hộp đựng thực phẩm tái sử dụng."
+  },
+  {
+    "id": "prep-6e050a3211431b00",
+    "word": "Match",
+    "meaning": "Phù hợp, kết hợp",
+    "batch": "life-a-codex",
+    "example": "Choose curtains that match the colors of the room.",
+    "translation": "Chọn rèm cửa phù hợp với màu sắc của căn phòng."
+  },
+  {
+    "id": "prep-6f79e4eb31f75e07",
+    "word": "Matter",
+    "meaning": "Vấn đề, sự việc",
+    "batch": "life-a-codex",
+    "example": "We need to discuss one important matter before ending the meeting.",
+    "translation": "Chúng ta cần thảo luận một vấn đề quan trọng trước khi kết thúc cuộc họp."
+  },
+  {
+    "id": "topic-21e8f6a6d5c2795e",
+    "word": "mean",
+    "meaning": "có nghĩa là",
+    "batch": "life-a-codex",
+    "example": "What does this symbol mean on the washing instructions?",
+    "translation": "Ký hiệu này có nghĩa là gì trong hướng dẫn giặt?"
+  },
+  {
+    "id": "topic-c4f30eedb4e2467e",
+    "word": "Media",
+    "meaning": "Truyền thông; các phương tiện truyền thông",
+    "batch": "life-a-codex",
+    "example": "Several media outlets provided media coverage of the town's anniversary celebration.",
+    "translation": "Vài cơ quan truyền thông đưa tin về lễ kỷ niệm ngày thành lập thị trấn."
+  },
+  {
+    "id": "topic-ee2194b348724e79",
+    "word": "meet",
+    "meaning": "gặp mặt",
+    "batch": "life-a-codex",
+    "example": "We will meet outside the library at half past eight.",
+    "translation": "Chúng ta sẽ gặp nhau bên ngoài thư viện lúc tám giờ rưỡi."
+  },
+  {
+    "id": "topic-806597f84243ec40",
+    "word": "Meeting",
+    "meaning": "Cuộc họp; buổi gặp mặt; cuộc mít tinh",
+    "batch": "life-a-codex",
+    "example": "Please join the meeting online if you cannot travel to the office.",
+    "translation": "Vui lòng tham gia cuộc họp trực tuyến nếu bạn không thể đến văn phòng."
+  },
+  {
+    "id": "prep-cf0deaf1688d99c1",
+    "word": "Mention",
+    "meaning": "Đề cập, nhắc đến",
+    "batch": "life-a-codex",
+    "example": "Please mention your preferred date when you send the booking request.",
+    "translation": "Vui lòng nhắc đến ngày bạn muốn khi gửi yêu cầu đặt chỗ."
+  },
+  {
+    "id": "prep-a92713242865d768",
+    "word": "Method",
+    "meaning": "Phương pháp",
+    "batch": "life-a-codex",
+    "example": "This simple method keeps the plants watered while we are away.",
+    "translation": "Phương pháp đơn giản này giúp cây được tưới khi chúng tôi vắng nhà."
+  },
+  {
+    "id": "topic-7c03dc08510f39f5",
+    "word": "Minister",
+    "meaning": "Bộ trưởng",
+    "batch": "life-a-codex",
+    "example": "The minister visited the new office of the education ministry.",
+    "translation": "Bộ trưởng đến thăm văn phòng mới của bộ giáo dục."
+  },
+  {
+    "id": "prep-e3584bd6c8bb36c9",
+    "word": "Mix",
+    "meaning": "Pha trộn",
+    "batch": "life-a-codex",
+    "example": "Mix the flour and water until the dough becomes smooth.",
+    "translation": "Trộn bột và nước cho đến khi khối bột mịn."
+  },
+  {
+    "id": "prep-cadfe7ea4b49993d",
+    "word": "Mix-up",
+    "meaning": "Nhầm lẫn, hiểu lầm",
+    "batch": "life-a-codex",
+    "example": "A mix-up with the tickets put us in the wrong seats.",
+    "translation": "Một sự nhầm lẫn về vé khiến chúng tôi ngồi sai chỗ."
+  },
+  {
+    "id": "topic-59774c8610855f8d",
+    "word": "Mix-up",
+    "meaning": "Sự nhầm lẫn, sự nhầm lộn",
+    "batch": "life-a-codex",
+    "example": "A mix-up with the tickets put us in the wrong seats.",
+    "translation": "Một sự nhầm lẫn về vé khiến chúng tôi ngồi sai chỗ."
+  },
+  {
+    "id": "prep-9b3d85b67e323fed",
+    "word": "Multiple",
+    "meaning": "Nhiều, đa dạng",
+    "batch": "life-a-codex",
+    "example": "The museum offers multiple activities for visitors of different ages.",
+    "translation": "Bảo tàng cung cấp nhiều hoạt động cho du khách ở các độ tuổi khác nhau."
+  },
+  {
+    "id": "prep-e6bee220b2cac9c9",
+    "word": "Network",
+    "meaning": "Kết nối",
+    "batch": "life-a-codex",
+    "example": "The reception gives new volunteers a chance to network with local organizers.",
+    "translation": "Buổi tiếp đón tạo cơ hội cho những tình nguyện viên mới kết nối với người tổ chức địa phương."
+  },
+  {
+    "id": "topic-c047872df21e52df",
+    "word": "Notice",
+    "meaning": "Thông báo, thông cáo; chú ý, nhận thấy",
+    "batch": "life-a-codex",
+    "example": "A notice by the entrance will notify visitors of any schedule changes.",
+    "translation": "Một thông báo cạnh lối vào sẽ báo cho du khách về mọi thay đổi lịch trình."
+  },
+  {
+    "id": "prep-543251693787a983",
+    "word": "Offer",
+    "meaning": "Đề nghị, cung cấp.",
+    "batch": "life-a-codex",
+    "example": "The library will offer free lessons on using its digital catalogue.",
+    "translation": "Thư viện sẽ cung cấp những buổi học miễn phí về cách dùng danh mục số."
+  },
+  {
+    "id": "topic-637a64faa275844d",
+    "word": "Official",
+    "meaning": "(n) Quan chức; viên chức; (adj) Chính thức; thuộc cơ quan chức trách",
+    "batch": "life-a-codex",
+    "example": "A local official answered questions about the planned bridge repairs.",
+    "translation": "Một viên chức địa phương trả lời các câu hỏi về kế hoạch sửa cầu."
+  },
+  {
+    "id": "prep-528b1995177f3462",
+    "word": "Option",
+    "meaning": "Sự lựa chọn",
+    "batch": "life-a-codex",
+    "example": "You can opt for a shorter tour if that option suits your schedule.",
+    "translation": "Bạn có thể chọn chuyến tham quan ngắn hơn nếu lựa chọn đó phù hợp với lịch trình của bạn."
+  },
+  {
+    "id": "topic-78397e63c601c8bd",
+    "word": "Order",
+    "meaning": "Gọi món",
+    "batch": "life-a-codex",
+    "example": "We will order grilled fish and vegetables when the waiter returns.",
+    "translation": "Chúng tôi sẽ gọi cá nướng và rau khi người phục vụ quay lại."
+  },
+  {
+    "id": "topic-30f6cc5ad1abcb85",
+    "word": "Order",
+    "meaning": "Đơn gọi món; gọi món",
+    "batch": "life-a-codex",
+    "example": "The waiter repeated our order to check that nothing was missing.",
+    "translation": "Người phục vụ nhắc lại đơn gọi món của chúng tôi để kiểm tra rằng không thiếu món nào."
+  },
+  {
+    "id": "prep-6cd894ed6ff11b18",
+    "word": "Order",
+    "meaning": "Đặt hàng",
+    "batch": "life-a-codex",
+    "example": "Please order more paper before the office supply cupboard becomes empty.",
+    "translation": "Vui lòng đặt thêm giấy trước khi tủ vật tư văn phòng hết sạch."
+  },
+  {
+    "id": "topic-2a9bfa346f8ad475",
+    "word": "Organization",
+    "meaning": "Tổ chức; sự tổ chức, sắp xếp",
+    "batch": "life-a-codex",
+    "example": "The organizer thanked every organization that supported the community festival.",
+    "translation": "Người tổ chức cảm ơn mọi tổ chức đã hỗ trợ lễ hội cộng đồng."
+  },
+  {
+    "id": "topic-ea9c54e8acbaa1fc",
+    "word": "Abroad",
+    "meaning": "Ở nước ngoài",
+    "batch": "life-a-codex",
+    "example": "Working abroad helped her acquire useful skills and a second language.",
+    "translation": "Làm việc ở nước ngoài giúp cô ấy tiếp thu những kỹ năng hữu ích và một ngôn ngữ thứ hai."
+  },
+  {
+    "id": "topic-18927fbbdbfe60ed",
+    "word": "Accessible",
+    "meaning": "Có thể tiếp cận được",
+    "batch": "life-a-codex",
+    "example": "The picnic area is accessible by a paved path from the car park.",
+    "translation": "Có thể đến khu vực dã ngoại bằng một lối đi lát đá từ bãi đỗ xe."
+  },
+  {
+    "id": "topic-ab9999c2a4639804",
+    "word": "Acquire",
+    "meaning": "Có được, mua được; tiếp thu kiến thức",
+    "batch": "life-a-codex",
+    "example": "Working abroad helped her acquire useful skills and a second language.",
+    "translation": "Làm việc ở nước ngoài giúp cô ấy tiếp thu những kỹ năng hữu ích và một ngôn ngữ thứ hai."
+  },
+  {
+    "id": "topic-84cf5cb3d4fc37fe",
+    "word": "Actor",
+    "meaning": "Diễn viên nam; diễn viên",
+    "batch": "life-a-codex",
+    "example": "The actor plays a detective in this adaptation of a famous novel.",
+    "translation": "Diễn viên đóng vai thám tử trong tác phẩm chuyển thể từ một tiểu thuyết nổi tiếng này."
+  },
+  {
+    "id": "topic-1f854cb00f4025ca",
+    "word": "Adaptation",
+    "meaning": "Tác phẩm chuyển thể",
+    "batch": "life-a-codex",
+    "example": "The actor plays a detective in this adaptation of a famous novel.",
+    "translation": "Diễn viên đóng vai thám tử trong tác phẩm chuyển thể từ một tiểu thuyết nổi tiếng này."
+  },
+  {
+    "id": "topic-3b1b69063ebecf9d",
+    "word": "Admission",
+    "meaning": "Vé vào cửa; việc cho phép vào",
+    "batch": "life-a-codex",
+    "example": "Your admission ticket covers the admission fee, so no extra payment is needed.",
+    "translation": "Vé vào cửa của bạn đã bao gồm phí tham quan nên không cần trả thêm."
+  },
+  {
+    "id": "topic-af225475067c45d8",
+    "word": "Admission ticket",
+    "meaning": "Vé vào cửa",
+    "batch": "life-a-codex",
+    "example": "Your admission ticket covers the admission fee, so no extra payment is needed.",
+    "translation": "Vé vào cửa của bạn đã bao gồm phí tham quan nên không cần trả thêm."
+  },
+  {
+    "id": "topic-d558c2d62a60914a",
+    "word": "Adorable",
+    "meaning": "Đáng yêu",
+    "batch": "life-a-codex",
+    "example": "The adorable kitten curled up in a cute little basket.",
+    "translation": "Chú mèo con đáng yêu cuộn mình trong một chiếc giỏ nhỏ dễ thương."
+  },
+  {
+    "id": "topic-4188f7f5720a486e",
+    "word": "Assignment",
+    "meaning": "Bài tập, nhiệm vụ được giao",
+    "batch": "life-a-codex",
+    "example": "My first assignment was to photograph the neighborhood's oldest buildings.",
+    "translation": "Nhiệm vụ đầu tiên của tôi là chụp ảnh những tòa nhà lâu đời nhất trong khu phố."
+  },
+  {
+    "id": "topic-2448785b3f248b85",
+    "word": "Assignment",
+    "meaning": "Nhiệm vụ được giao, sự phân công",
+    "batch": "life-a-codex",
+    "example": "My first assignment was to photograph the neighborhood's oldest buildings.",
+    "translation": "Nhiệm vụ đầu tiên của tôi là chụp ảnh những tòa nhà lâu đời nhất trong khu phố."
+  },
+  {
+    "id": "topic-69b012721459ff76",
+    "word": "Audio guide",
+    "meaning": "Thiết bị hoặc hướng dẫn thuyết minh bằng âm thanh",
+    "batch": "life-a-codex",
+    "example": "The audio guide explains the history of the museum's artifact collection.",
+    "translation": "Thiết bị thuyết minh âm thanh giải thích lịch sử bộ sưu tập hiện vật của bảo tàng."
+  },
+  {
+    "id": "topic-43426ca6d284e549",
+    "word": "Audio-visual equipment",
+    "meaning": "Thiết bị nghe nhìn",
+    "batch": "life-a-codex",
+    "example": "Please test the audio-visual equipment before the guest speaker arrives.",
+    "translation": "Vui lòng kiểm tra thiết bị nghe nhìn trước khi diễn giả khách mời đến."
+  },
+  {
+    "id": "topic-16eda8a468a40485",
+    "word": "awake",
+    "meaning": "thức dậy/đánh thức ai",
+    "batch": "life-a-codex",
+    "example": "I usually awake early when sunlight enters my bedroom.",
+    "translation": "Tôi thường thức dậy sớm khi ánh nắng chiếu vào phòng ngủ."
+  },
+  {
+    "id": "topic-4116d69d02d892be",
+    "word": "Award-winning",
+    "meaning": "Đạt giải thưởng",
+    "batch": "life-a-codex",
+    "example": "The award-winning dancer received warm applause after her final performance.",
+    "translation": "Vũ công từng đoạt giải nhận được những tràng vỗ tay nồng nhiệt sau phần biểu diễn cuối."
+  },
+  {
+    "id": "topic-76d125952db8d250",
+    "word": "bend",
+    "meaning": "bẻ cong",
+    "batch": "life-a-codex",
+    "example": "Bend the wire gently to make a small hook.",
+    "translation": "Nhẹ nhàng bẻ cong sợi dây kim loại để tạo thành một chiếc móc nhỏ."
+  },
+  {
+    "id": "topic-f6b83d6ee126eecf",
+    "word": "Bias",
+    "meaning": "Sự thiên vị, thành kiến",
+    "batch": "life-a-codex",
+    "example": "The editor checked for bias because a biased report could mislead readers.",
+    "translation": "Biên tập viên kiểm tra sự thiên vị vì một bản tin thiếu khách quan có thể gây hiểu lầm cho độc giả."
+  },
+  {
+    "id": "topic-32f2467d8c93cab5",
+    "word": "bid",
+    "meaning": "ra giá/đề xuất giá",
+    "batch": "life-a-codex",
+    "example": "Several buyers plan to bid for the old painting at the auction.",
+    "translation": "Vài người mua dự định trả giá cho bức tranh cũ tại cuộc đấu giá."
+  },
+  {
+    "id": "topic-1d412ba1451d0822",
+    "word": "bite",
+    "meaning": "cắn",
+    "batch": "life-a-codex",
+    "example": "The nervous dog may bite if a stranger corners it.",
+    "translation": "Con chó đang lo lắng có thể cắn nếu người lạ dồn nó vào góc."
+  },
+  {
+    "id": "topic-c7415fad63c1a12a",
+    "word": "blow",
+    "meaning": "thổi",
+    "batch": "life-a-codex",
+    "example": "A gentle breeze can blow a light feather across the garden.",
+    "translation": "Một làn gió nhẹ có thể thổi một chiếc lông vũ qua khu vườn."
+  },
+  {
+    "id": "topic-d41c70b15153c368",
+    "word": "Box office",
+    "meaning": "Doanh thu phòng vé; quầy bán vé",
+    "batch": "life-a-codex",
+    "example": "You can collect your reserved tickets at the box office after six.",
+    "translation": "Bạn có thể nhận vé đã đặt tại quầy bán vé sau sáu giờ."
+  },
+  {
+    "id": "topic-5fa2d013962d09ac",
+    "word": "Breaking news",
+    "meaning": "Tin nóng, tin mới xảy ra",
+    "batch": "life-a-codex",
+    "example": "The broadcasting team interrupted the program to announce breaking news.",
+    "translation": "Nhóm phát thanh truyền hình ngắt chương trình để thông báo tin nóng."
+  },
+  {
+    "id": "topic-453b1e6baa0f8e20",
+    "word": "breed",
+    "meaning": "giao phối và sinh con/nhân giống",
+    "batch": "life-a-codex",
+    "example": "These farmers breed cattle that can tolerate the region's hot summers.",
+    "translation": "Những người nông dân này nhân giống gia súc có khả năng chịu mùa hè nóng của vùng."
+  },
+  {
+    "id": "topic-8d052054101a34fe",
+    "word": "Broadcast",
+    "meaning": "Chương trình phát sóng; phát sóng",
+    "batch": "life-a-codex",
+    "example": "The station will broadcast the school concert live on Saturday.",
+    "translation": "Đài sẽ phát trực tiếp buổi hòa nhạc của trường vào thứ Bảy."
+  },
+  {
+    "id": "topic-c4b10edd4c96685c",
+    "word": "broadcast",
+    "meaning": "chiếu, phát chương trình",
+    "batch": "life-a-codex",
+    "example": "The station will broadcast the school concert live on Saturday.",
+    "translation": "Đài sẽ phát trực tiếp buổi hòa nhạc của trường vào thứ Bảy."
+  },
+  {
+    "id": "topic-5d4f90ecedeeead9",
+    "word": "Broadcasting",
+    "meaning": "Hoạt động phát thanh, truyền hình",
+    "batch": "life-a-codex",
+    "example": "The broadcasting team interrupted the program to announce breaking news.",
+    "translation": "Nhóm phát thanh truyền hình ngắt chương trình để thông báo tin nóng."
+  },
+  {
+    "id": "topic-392811478031fe09",
+    "word": "Bull",
+    "meaning": "Con bò đực",
+    "batch": "life-a-codex",
+    "example": "The farmer keeps the bull in a separate field from the cows.",
+    "translation": "Người nông dân nuôi bò đực ở một cánh đồng riêng với những con bò cái."
+  },
+  {
+    "id": "topic-981f159a3b995fa9",
+    "word": "burn",
+    "meaning": "đốt/làm cháy",
+    "batch": "life-a-codex",
+    "example": "Do not burn the fallen leaves when the wind is strong.",
+    "translation": "Không đốt lá rụng khi gió mạnh."
+  },
+  {
+    "id": "topic-0074fc3807494c13",
+    "word": "burst",
+    "meaning": "nổ tung/vỡ òa (khóc)",
+    "batch": "life-a-codex",
+    "example": "The balloon may burst if you fill it with too much air.",
+    "translation": "Quả bóng có thể nổ nếu bạn bơm quá nhiều không khí vào."
+  },
+  {
+    "id": "topic-38aa7cac976971fa",
+    "word": "bust",
+    "meaning": "làm vỡ/bể",
+    "batch": "life-a-codex",
+    "example": "The boys accidentally bust a window while playing baseball outside.",
+    "translation": "Những cậu bé vô tình làm vỡ cửa sổ khi chơi bóng chày bên ngoài."
+  },
+  {
+    "id": "topic-32b1c1d44c7a0d4a",
+    "word": "Casting",
+    "meaning": "Việc tuyển chọn diễn viên",
+    "batch": "life-a-codex",
+    "example": "The director attended the casting session to choose the supporting actors.",
+    "translation": "Đạo diễn tham dự buổi tuyển chọn diễn viên để chọn các vai phụ."
+  },
+  {
+    "id": "topic-bbb3fadc3a9f2024",
+    "word": "Cattle",
+    "meaning": "Gia súc",
+    "batch": "life-a-codex",
+    "example": "These farmers breed cattle that can tolerate the region's hot summers.",
+    "translation": "Những người nông dân này nhân giống gia súc có khả năng chịu mùa hè nóng của vùng."
+  },
+  {
+    "id": "topic-3666f43ea1e14aa0",
+    "word": "Ceremony",
+    "meaning": "Buổi lễ, nghi thức",
+    "batch": "life-a-codex",
+    "example": "The charity held a ceremony to thank its volunteers.",
+    "translation": "Tổ chức từ thiện tổ chức một buổi lễ để cảm ơn các tình nguyện viên."
+  },
+  {
+    "id": "topic-dec90db755a4f8e2",
+    "word": "Charity",
+    "meaning": "Tổ chức từ thiện; hoạt động từ thiện; lòng nhân ái",
+    "batch": "life-a-codex",
+    "example": "The charity held a ceremony to thank its volunteers.",
+    "translation": "Tổ chức từ thiện tổ chức một buổi lễ để cảm ơn các tình nguyện viên."
+  },
+  {
+    "id": "topic-ed2ea920e82c9320",
+    "word": "Chef",
+    "meaning": "Bếp trưởng",
+    "batch": "life-a-codex",
+    "example": "The chef prepared a special menu for the wedding banquet.",
+    "translation": "Bếp trưởng chuẩn bị một thực đơn đặc biệt cho tiệc cưới."
+  },
+  {
+    "id": "topic-d1ac708381484b6d",
+    "word": "Chicken",
+    "meaning": "Con gà trống",
+    "batch": "life-a-codex",
+    "example": "A male chicken crowed loudly beside the farm gate this morning.",
+    "translation": "Một con gà trống gáy to cạnh cổng trang trại sáng nay."
+  },
+  {
+    "id": "topic-64699e0205a18d94",
+    "word": "Chicken out",
+    "meaning": "Quyết định không làm một điều gì đó vì quá sợ hãi",
+    "batch": "life-a-codex",
+    "example": "I wanted to perform, but I was afraid I would chicken out on stage.",
+    "translation": "Tôi muốn biểu diễn nhưng sợ mình sẽ chùn bước vì sợ hãi khi lên sân khấu."
+  },
+  {
+    "id": "topic-f1025d4862da1d45",
+    "word": "Cinema",
+    "meaning": "Rạp chiếu phim; điện ảnh",
+    "batch": "life-a-codex",
+    "example": "We went to the cinema to see a comedy after dinner.",
+    "translation": "Chúng tôi đến rạp chiếu phim xem một bộ phim hài sau bữa tối."
+  },
+  {
+    "id": "topic-f03df983cd044e7e",
+    "word": "Comedy",
+    "meaning": "Phim hài; hài kịch",
+    "batch": "life-a-codex",
+    "example": "We went to the cinema to see a comedy after dinner.",
+    "translation": "Chúng tôi đến rạp chiếu phim xem một bộ phim hài sau bữa tối."
+  },
+  {
+    "id": "topic-123c4073cd928f10",
+    "word": "Composition",
+    "meaning": "Tác phẩm âm nhạc; việc sáng tác",
+    "batch": "life-a-codex",
+    "example": "She will compose a new piece, and the orchestra will perform her composition.",
+    "translation": "Cô ấy sẽ sáng tác một bản nhạc mới và dàn nhạc sẽ biểu diễn tác phẩm đó."
+  },
+  {
+    "id": "topic-24a2fdf3fe09714c",
+    "word": "Concert",
+    "meaning": "Buổi hòa nhạc",
+    "batch": "life-a-codex",
+    "example": "The conductor thanked the orchestra at the end of the concert.",
+    "translation": "Nhạc trưởng cảm ơn dàn nhạc khi buổi hòa nhạc kết thúc."
+  },
+  {
+    "id": "topic-6386b4bb5a9f1819",
+    "word": "Constitution",
+    "meaning": "Hiến pháp",
+    "batch": "life-a-codex",
+    "example": "Congress debated whether the proposed change was constitutional under the country's constitution.",
+    "translation": "Quốc hội tranh luận liệu thay đổi được đề xuất có hợp hiến theo hiến pháp của đất nước hay không."
+  },
+  {
+    "id": "topic-c9fb9646be847ead",
+    "word": "Constitutional",
+    "meaning": "Thuộc hiến pháp; hợp hiến",
+    "batch": "life-a-codex",
+    "example": "Congress debated whether the proposed change was constitutional under the country's constitution.",
+    "translation": "Quốc hội tranh luận liệu thay đổi được đề xuất có hợp hiến theo hiến pháp của đất nước hay không."
+  },
+  {
+    "id": "topic-52e860141daf1d46",
+    "word": "Content creator",
+    "meaning": "Người sáng tạo nội dung",
+    "batch": "life-a-codex",
+    "example": "The content creator produces educational content for several digital media channels.",
+    "translation": "Người sáng tạo nội dung sản xuất nội dung giáo dục cho vài kênh truyền thông số."
+  },
+  {
+    "id": "topic-6ac0ac5d19e2ca00",
+    "word": "Convention center",
+    "meaning": "Trung tâm hội nghị",
+    "batch": "life-a-codex",
+    "example": "The gardening fair will take place at the convention center next weekend.",
+    "translation": "Hội chợ làm vườn sẽ diễn ra tại trung tâm hội nghị vào cuối tuần tới."
+  },
+  {
+    "id": "topic-8ac8f3d085619522",
+    "word": "Cow",
+    "meaning": "Con bò",
+    "batch": "life-a-codex",
+    "example": "The farmer keeps the bull in a separate field from the cows.",
+    "translation": "Người nông dân nuôi bò đực ở một cánh đồng riêng với những con bò cái."
+  },
+  {
+    "id": "topic-96833981a060f8cc",
+    "word": "Criticism",
+    "meaning": "Sự phê bình, lời chỉ trích",
+    "batch": "life-a-codex",
+    "example": "She accepted the criticism calmly and revised the weaker parts of her essay.",
+    "translation": "Cô ấy bình tĩnh tiếp nhận lời phê bình và sửa những phần còn yếu trong bài luận."
+  },
+  {
+    "id": "topic-16b70bc9dbde864f",
+    "word": "Cultural heritage",
+    "meaning": "Di sản văn hóa",
+    "batch": "life-a-codex",
+    "example": "The cultural institution protects the region's cultural heritage through exhibitions and workshops.",
+    "translation": "Tổ chức văn hóa bảo vệ di sản văn hóa của vùng thông qua triển lãm và hội thảo."
+  },
+  {
+    "id": "topic-0d1a5b61d1ec57db",
+    "word": "Cultural institution",
+    "meaning": "Tổ chức văn hóa",
+    "batch": "life-a-codex",
+    "example": "The cultural institution protects the region's cultural heritage through exhibitions and workshops.",
+    "translation": "Tổ chức văn hóa bảo vệ di sản văn hóa của vùng thông qua triển lãm và hội thảo."
+  },
+  {
+    "id": "topic-8341b70717188b69",
+    "word": "Cute",
+    "meaning": "Dễ thương",
+    "batch": "life-a-codex",
+    "example": "The adorable kitten curled up in a cute little basket.",
+    "translation": "Chú mèo con đáng yêu cuộn mình trong một chiếc giỏ nhỏ dễ thương."
+  },
+  {
+    "id": "topic-545aa626ab39f56d",
+    "word": "Debut",
+    "meaning": "Màn ra mắt; ra mắt lần đầu",
+    "batch": "life-a-codex",
+    "example": "The young singer will make her debut at the summer festival.",
+    "translation": "Nữ ca sĩ trẻ sẽ ra mắt tại lễ hội mùa hè."
+  },
+  {
+    "id": "topic-8087548187d467e4",
+    "word": "Democracy",
+    "meaning": "Nền dân chủ; chế độ dân chủ",
+    "batch": "life-a-codex",
+    "example": "In a democracy, citizens elect representatives through democratic elections.",
+    "translation": "Trong một nền dân chủ, công dân bầu người đại diện thông qua những cuộc bầu cử dân chủ."
+  },
+  {
+    "id": "topic-c49a022bc00f6542",
+    "word": "dig",
+    "meaning": "đào",
+    "batch": "life-a-codex",
+    "example": "The workers will dig a trench before laying the water pipe.",
+    "translation": "Công nhân sẽ đào một rãnh trước khi đặt đường ống nước."
+  },
+  {
+    "id": "topic-3256236b8643b01a",
+    "word": "Digital media",
+    "meaning": "Truyền thông số",
+    "batch": "life-a-codex",
+    "example": "The content creator produces educational content for several digital media channels.",
+    "translation": "Người sáng tạo nội dung sản xuất nội dung giáo dục cho vài kênh truyền thông số."
+  },
+  {
+    "id": "topic-a7ebf983e6edfbe2",
+    "word": "Dimension",
+    "meaning": "Kích thước, chiều; khía cạnh",
+    "batch": "life-a-codex",
+    "example": "Measure each dimension of the table before ordering a new cover.",
+    "translation": "Đo từng kích thước của chiếc bàn trước khi đặt một tấm phủ mới."
+  },
+  {
+    "id": "topic-b5607a4e27da02e2",
+    "word": "Dining",
+    "meaning": "Việc dùng bữa, ăn uống",
+    "batch": "life-a-codex",
+    "example": "We dine in the main dining room. Outdoor dining is also available.",
+    "translation": "Chúng tôi dùng bữa trong phòng ăn chính. Cũng có khu vực ăn ngoài trời."
+  },
+  {
+    "id": "topic-1d5a49b28d4136e6",
+    "word": "Dining room",
+    "meaning": "Phòng ăn",
+    "batch": "life-a-codex",
+    "example": "We dine in the main dining room. Outdoor dining is also available.",
+    "translation": "Chúng tôi dùng bữa trong phòng ăn chính. Cũng có khu vực ăn ngoài trời."
+  },
+  {
+    "id": "topic-e201097eca41a8ed",
+    "word": "Diplomatic",
+    "meaning": "Thuộc ngoại giao; khéo léo trong ứng xử",
+    "batch": "life-a-codex",
+    "example": "Her diplomatic response showed the diplomacy needed to resolve the disagreement.",
+    "translation": "Câu trả lời khéo léo của cô ấy thể hiện nghệ thuật thương lượng cần thiết để giải quyết bất đồng."
+  },
+  {
+    "id": "topic-c151ebfa7e1de89b",
+    "word": "Disappointing",
+    "meaning": "Đáng thất vọng",
+    "batch": "life-a-codex",
+    "example": "The disappointing ending failed to explain what happened to the main character.",
+    "translation": "Cái kết đáng thất vọng không giải thích chuyện gì đã xảy ra với nhân vật chính."
+  },
+  {
+    "id": "topic-96e2bfa1a9e23981",
+    "word": "Dish",
+    "meaning": "Món ăn",
+    "batch": "life-a-codex",
+    "example": "For dessert, we shared a dish of fruit and coconut ice cream.",
+    "translation": "Để tráng miệng, chúng tôi cùng ăn một món gồm trái cây và kem dừa."
+  },
+  {
+    "id": "topic-3cea6f594d4e119a",
+    "word": "Dish",
+    "meaning": "Món ăn; đĩa",
+    "batch": "life-a-codex",
+    "example": "For dessert, we shared a dish of fruit and coconut ice cream.",
+    "translation": "Để tráng miệng, chúng tôi cùng ăn một món gồm trái cây và kem dừa."
+  },
+  {
+    "id": "topic-959d180c6927ccf7",
+    "word": "dive",
+    "meaning": "lặn",
+    "batch": "life-a-codex",
+    "example": "We watched a dolphin dive beneath the surface of the clear water.",
+    "translation": "Chúng tôi nhìn một con cá heo lặn xuống dưới mặt nước trong xanh."
+  },
+  {
+    "id": "topic-57433440ce27a78e",
+    "word": "Documentary",
+    "meaning": "Phim tài liệu",
+    "batch": "life-a-codex",
+    "example": "The documentary follows a fishing community through one challenging winter.",
+    "translation": "Bộ phim tài liệu theo chân một cộng đồng ngư dân qua một mùa đông khó khăn."
+  },
+  {
+    "id": "topic-f2ed6d23eaaae94b",
+    "word": "Donate",
+    "meaning": "Quyên góp; hiến tặng",
+    "batch": "life-a-codex",
+    "example": "Residents can donate warm clothing at the community center this weekend.",
+    "translation": "Người dân có thể quyên góp quần áo ấm tại trung tâm cộng đồng vào cuối tuần này."
+  },
+  {
+    "id": "topic-dfa3cfebda54259f",
+    "word": "Drama",
+    "meaning": "Phim chính kịch; kịch",
+    "batch": "life-a-codex",
+    "example": "The historical drama explores the relationship between two sisters during a war.",
+    "translation": "Bộ phim chính kịch lịch sử khám phá mối quan hệ giữa hai chị em trong một cuộc chiến."
+  },
+  {
+    "id": "topic-2ff3a2ddcd40ffc6",
+    "word": "Duck",
+    "meaning": "Con vịt",
+    "batch": "life-a-codex",
+    "example": "A duck paddled across the pond with its young behind it.",
+    "translation": "Một con vịt bơi qua ao với đàn con theo sau."
+  },
+  {
+    "id": "topic-13ae6bd654d31fb8",
+    "word": "Duck out",
+    "meaning": "Trốn tránh điều gì đó",
+    "batch": "life-a-codex",
+    "example": "He tried to duck out of cleaning up after the party.",
+    "translation": "Anh ấy cố trốn tránh việc dọn dẹp sau bữa tiệc."
+  },
+  {
+    "id": "topic-537b56226fcd8b60",
+    "word": "Eagle",
+    "meaning": "Chim đại bàng",
+    "batch": "life-a-codex",
+    "example": "An eagle circled high above the cliffs before flying west.",
+    "translation": "Một con đại bàng bay vòng cao trên những vách đá trước khi bay về hướng tây."
+  },
+  {
+    "id": "topic-302b131c3946e300",
+    "word": "Eat out",
+    "meaning": "Ăn ngoài, ăn tại nhà hàng",
+    "batch": "life-a-codex",
+    "example": "We usually eat at home, but we eat out on special occasions.",
+    "translation": "Chúng tôi thường ăn ở nhà nhưng đi ăn ngoài vào những dịp đặc biệt."
+  },
+  {
+    "id": "topic-df59dbb85537acbe",
+    "word": "Editing",
+    "meaning": "Công việc biên tập, dựng phim",
+    "batch": "life-a-codex",
+    "example": "The film crew spent several weeks on editing after filming ended.",
+    "translation": "Đoàn làm phim dành vài tuần cho việc dựng phim sau khi quay xong."
+  },
+  {
+    "id": "topic-2f0dcc8e7faf68d4",
+    "word": "Editorial",
+    "meaning": "Bài xã luận; thuộc về biên tập",
+    "batch": "life-a-codex",
+    "example": "The newspaper published an editorial about protecting the city's old trees.",
+    "translation": "Tờ báo đăng một bài xã luận về việc bảo vệ những cây cổ thụ của thành phố."
+  },
+  {
+    "id": "topic-b6c7d23f501e288b",
+    "word": "Elect",
+    "meaning": "Bầu chọn; bầu cử",
+    "batch": "life-a-codex",
+    "example": "In a democracy, citizens elect representatives through democratic elections.",
+    "translation": "Trong một nền dân chủ, công dân bầu người đại diện thông qua những cuộc bầu cử dân chủ."
+  },
+  {
+    "id": "topic-dc394ee25ac380fe",
+    "word": "Engaging",
+    "meaning": "Hấp dẫn, thu hút",
+    "batch": "life-a-codex",
+    "example": "An engaging story can entertain children during a long journey.",
+    "translation": "Một câu chuyện hấp dẫn có thể giúp trẻ giải trí trong một chuyến đi dài."
+  },
+  {
+    "id": "topic-cddafd73dbdba21b",
+    "word": "Event planning",
+    "meaning": "Việc lên kế hoạch tổ chức sự kiện",
+    "batch": "life-a-codex",
+    "example": "The event organizer handles event planning and confirms every detail before the event.",
+    "translation": "Người tổ chức sự kiện phụ trách việc lên kế hoạch và xác nhận từng chi tiết trước sự kiện."
+  },
+  {
+    "id": "topic-c1653da35cf27500",
+    "word": "Exhibit",
+    "meaning": "Hiện vật, vật trưng bày; trưng bày",
+    "batch": "life-a-codex",
+    "example": "Each exhibit in the exhibit hall has a label explaining its history.",
+    "translation": "Mỗi hiện vật trong phòng trưng bày đều có nhãn giải thích lịch sử của nó."
+  },
+  {
+    "id": "topic-33dcd76e1668d82f",
+    "word": "Exhibit hall",
+    "meaning": "Phòng trưng bày",
+    "batch": "life-a-codex",
+    "example": "Each exhibit in the exhibit hall has a label explaining its history.",
+    "translation": "Mỗi hiện vật trong phòng trưng bày đều có nhãn giải thích lịch sử của nó."
+  },
+  {
+    "id": "topic-227be5c6ad4129bd",
+    "word": "Express",
+    "meaning": "Biểu lộ, bày tỏ",
+    "batch": "life-a-codex",
+    "example": "The children used bright colors to express their feelings in the painting.",
+    "translation": "Những đứa trẻ dùng màu sắc tươi sáng để diễn đạt cảm xúc trong bức tranh."
+  },
+  {
+    "id": "prep-3d017e5116bbf4a1",
+    "word": "Express",
+    "meaning": "Bày tỏ, diễn đạt",
+    "batch": "life-a-codex",
+    "example": "The children used bright colors to express their feelings in the painting.",
+    "translation": "Những đứa trẻ dùng màu sắc tươi sáng để diễn đạt cảm xúc trong bức tranh."
+  },
+  {
+    "id": "prep-281a4cad71821034",
+    "word": "Extend",
+    "meaning": "Mở rộng, gia hạn",
+    "batch": "life-a-codex",
+    "example": "My library card will expire soon, so I need to extend its validity.",
+    "translation": "Thẻ thư viện của tôi sắp hết hạn nên tôi cần gia hạn hiệu lực."
+  },
+  {
+    "id": "topic-9790323481c10c3a",
+    "word": "Facility",
+    "meaning": "Cơ sở vật chất, công trình",
+    "batch": "life-a-codex",
+    "example": "The factory opened a new recycling facility beside its main building.",
+    "translation": "Nhà máy mở một cơ sở tái chế mới bên cạnh tòa nhà chính."
+  },
+  {
+    "id": "topic-ae16205300f286ae",
+    "word": "Factory",
+    "meaning": "Nhà máy, xí nghiệp",
+    "batch": "life-a-codex",
+    "example": "The factory opened a new recycling facility beside its main building.",
+    "translation": "Nhà máy mở một cơ sở tái chế mới bên cạnh tòa nhà chính."
+  },
+  {
+    "id": "prep-7d621e4f2e93dc12",
+    "word": "Fail",
+    "meaning": "Thất bại, trượt",
+    "batch": "life-a-codex",
+    "example": "You may fail the test if you skip the written instructions.",
+    "translation": "Bạn có thể trượt bài kiểm tra nếu bỏ qua hướng dẫn bằng văn bản."
+  },
+  {
+    "id": "prep-e2afa2000a060450",
+    "word": "Fall to",
+    "meaning": "Bắt đầu một công việc",
+    "batch": "life-a-codex",
+    "example": "After a short break, the workers fall to repairing the damaged fence.",
+    "translation": "Sau một giờ nghỉ ngắn, công nhân bắt tay vào sửa hàng rào bị hỏng."
+  },
+  {
+    "id": "prep-5d5f8df2179184f0",
+    "word": "Familiar",
+    "meaning": "Thân thuộc",
+    "batch": "life-a-codex",
+    "example": "The familiar melody of my favorite song played on the radio.",
+    "translation": "Giai điệu quen thuộc của bài hát tôi yêu thích phát trên đài."
+  },
+  {
+    "id": "topic-258ce06e847f863b",
+    "word": "Favor",
+    "meaning": "Thích hơn, ưu tiên",
+    "batch": "life-a-codex",
+    "example": "Most committee members favor the simpler design for the new playground.",
+    "translation": "Hầu hết thành viên ủy ban ưu tiên thiết kế đơn giản hơn cho sân chơi mới."
+  },
+  {
+    "id": "topic-f4af21f33321f0bb",
+    "word": "Feature film",
+    "meaning": "Phim truyện dài",
+    "batch": "life-a-codex",
+    "example": "The critically acclaimed feature film will open the festival on Friday.",
+    "translation": "Bộ phim truyện dài được giới phê bình đánh giá cao sẽ mở màn liên hoan vào thứ Sáu."
+  },
+  {
+    "id": "topic-80e04d0c6a14dd80",
+    "word": "feed",
+    "meaning": "cho ănnuôi ăn",
+    "batch": "life-a-codex",
+    "example": "Please feed the rabbits before you leave for school.",
+    "translation": "Vui lòng cho thỏ ăn trước khi bạn đi học."
+  },
+  {
+    "id": "topic-34999a656f8c039e",
+    "word": "Feedback",
+    "meaning": "Phản hồi, góp ý",
+    "batch": "life-a-codex",
+    "example": "Customer feedback creates a feedback loop that helps us improve the service.",
+    "translation": "Phản hồi của khách hàng tạo thành một vòng phản hồi giúp chúng tôi cải thiện dịch vụ."
+  },
+  {
+    "id": "prep-db8c89f622608ec6",
+    "word": "Feedback Loop",
+    "meaning": "Vòng phản hồi",
+    "batch": "life-a-codex",
+    "example": "Customer feedback creates a feedback loop that helps us improve the service.",
+    "translation": "Phản hồi của khách hàng tạo thành một vòng phản hồi giúp chúng tôi cải thiện dịch vụ."
+  },
+  {
+    "id": "prep-791a04177e767b2d",
+    "word": "Figure out",
+    "meaning": "Hiểu rõ, giải quyết",
+    "batch": "life-a-codex",
+    "example": "We need to figure out why this file will not open.",
+    "translation": "Chúng ta cần tìm hiểu tại sao tài liệu này không mở được."
+  },
+  {
+    "id": "prep-77e11ddfe81a7c4f",
+    "word": "Fill out",
+    "meaning": "Điền",
+    "batch": "life-a-codex",
+    "example": "Please fill out the form using clear capital letters.",
+    "translation": "Vui lòng điền mẫu đơn bằng chữ in hoa rõ ràng."
+  },
+  {
+    "id": "topic-36ad113b476d8fa4",
+    "word": "Film crew",
+    "meaning": "Đoàn làm phim",
+    "batch": "life-a-codex",
+    "example": "The film crew spent several weeks on editing after filming ended.",
+    "translation": "Đoàn làm phim dành vài tuần cho việc dựng phim sau khi quay xong."
+  },
+  {
+    "id": "topic-156073bf43fc2ed3",
+    "word": "Film festival",
+    "meaning": "Liên hoan phim",
+    "batch": "life-a-codex",
+    "example": "The young filmmaker was excited to attend her first film festival.",
+    "translation": "Nhà làm phim trẻ hào hứng tham dự liên hoan phim đầu tiên của mình."
+  },
+  {
+    "id": "topic-549858aca5d151e4",
+    "word": "Film industry",
+    "meaning": "Ngành công nghiệp điện ảnh",
+    "batch": "life-a-codex",
+    "example": "The film screening attracted students hoping to work in the film industry.",
+    "translation": "Buổi chiếu phim thu hút những sinh viên mong muốn làm việc trong ngành điện ảnh."
+  },
+  {
+    "id": "topic-164716932e7ae1d0",
+    "word": "Film screening",
+    "meaning": "Buổi chiếu phim",
+    "batch": "life-a-codex",
+    "example": "The film screening attracted students hoping to work in the film industry.",
+    "translation": "Buổi chiếu phim thu hút những sinh viên mong muốn làm việc trong ngành điện ảnh."
+  },
+  {
+    "id": "topic-9edf9c8ef604ee35",
+    "word": "Fish for",
+    "meaning": "Thu thập thông tin hoặc khiến ai đó nói gì",
+    "batch": "life-a-codex",
+    "example": "She did not want to fish for compliments after her presentation.",
+    "translation": "Cô ấy không muốn gợi người khác khen mình sau bài thuyết trình."
+  },
+  {
+    "id": "topic-d46963e938a68e25",
+    "word": "Fish out",
+    "meaning": "Lấy cái gì ra khỏi túi",
+    "batch": "life-a-codex",
+    "example": "He reached into his pocket to fish out a small coin.",
+    "translation": "Anh ấy thò tay vào túi để lấy ra một đồng xu nhỏ."
+  },
+  {
+    "id": "prep-1491889b13378bef",
+    "word": "Flavor",
+    "meaning": "Hương vị",
+    "batch": "life-a-codex",
+    "example": "Fresh herbs give the soup a bright, delicate flavor.",
+    "translation": "Rau thơm tươi mang đến cho món súp hương vị thanh nhẹ, tinh tế."
+  },
+  {
+    "id": "prep-1465cb95e86b059c",
+    "word": "Flexible",
+    "meaning": "Linh hoạt, mềm dẻo",
+    "batch": "life-a-codex",
+    "example": "A flexible schedule allows her to collect her children from school.",
+    "translation": "Lịch trình linh hoạt cho phép cô ấy đón con ở trường."
+  },
+  {
+    "id": "prep-159a630e40c533ac",
+    "word": "Fold",
+    "meaning": "Gập lại, xếp lại",
+    "batch": "life-a-codex",
+    "example": "Fold the blanket neatly and place it at the foot of the bed.",
+    "translation": "Gấp chăn gọn gàng và đặt ở cuối giường."
+  },
+  {
+    "id": "prep-5351c117eb45c97f",
+    "word": "Follow up",
+    "meaning": "Theo dõi, kiểm tra tiến độ",
+    "batch": "life-a-codex",
+    "example": "I will follow up with the supplier about the missing package tomorrow.",
+    "translation": "Ngày mai tôi sẽ liên hệ lại nhà cung cấp để kiểm tra tình hình kiện hàng bị thất lạc."
+  },
+  {
+    "id": "prep-fe6e826371b7f97c",
+    "word": "Forecast",
+    "meaning": "Dự báo",
+    "batch": "life-a-codex",
+    "example": "The weather forecast suggests clear skies for our picnic on Saturday.",
+    "translation": "Dự báo thời tiết cho thấy trời có thể quang đãng cho buổi dã ngoại thứ Bảy của chúng tôi."
+  },
+  {
+    "id": "topic-aecc1a9ac4ec815f",
+    "word": "forecast",
+    "meaning": "dự đoán",
+    "batch": "life-a-codex",
+    "example": "It is difficult to forecast visitor numbers before the festival program is announced.",
+    "translation": "Khó dự đoán số lượng khách trước khi chương trình lễ hội được công bố."
+  },
+  {
+    "id": "topic-992d35aa47a68662",
+    "word": "Foreign policy",
+    "meaning": "Chính sách đối ngoại",
+    "batch": "life-a-codex",
+    "example": "Students compared how foreign policy affects trade with foreign countries.",
+    "translation": "Sinh viên so sánh cách chính sách đối ngoại ảnh hưởng đến thương mại với các nước khác."
+  },
+  {
+    "id": "prep-aff6518f1fdbf2d6",
+    "word": "Foster",
+    "meaning": "Nuôi dưỡng",
+    "batch": "life-a-codex",
+    "example": "Group projects can foster cooperation between students from different backgrounds.",
+    "translation": "Các dự án nhóm có thể nuôi dưỡng tinh thần hợp tác giữa những sinh viên có xuất thân khác nhau."
+  },
+  {
+    "id": "prep-c6b7df888380c189",
+    "word": "founder",
+    "meaning": "người sáng lập",
+    "batch": "life-a-codex",
+    "example": "The founder of the club still volunteers at its weekly events.",
+    "translation": "Người sáng lập câu lạc bộ vẫn tình nguyện tham gia các sự kiện hằng tuần."
+  },
+  {
+    "id": "topic-a5b40d4c8073d275",
+    "word": "Fox",
+    "meaning": "Con cáo",
+    "batch": "life-a-codex",
+    "example": "In the story, a cunning fox tricks the other animals.",
+    "translation": "Trong câu chuyện, một con cáo xảo quyệt lừa những con vật khác."
+  },
+  {
+    "id": "topic-402d69ac25a0a82b",
+    "word": "freeze",
+    "meaning": "đông lạicái gì",
+    "batch": "life-a-codex",
+    "example": "The pond may freeze if the cold weather continues overnight.",
+    "translation": "Mặt ao có thể đóng băng nếu thời tiết lạnh tiếp tục suốt đêm."
+  },
+  {
+    "id": "prep-24984b3bd8d94947",
+    "word": "Frequently",
+    "meaning": "Thường xuyên",
+    "batch": "life-a-codex",
+    "example": "She frequently visits the library to borrow books for her children.",
+    "translation": "Cô ấy thường xuyên đến thư viện mượn sách cho các con."
+  },
+  {
+    "id": "topic-1186837cc97062a1",
+    "word": "Gallery",
+    "meaning": "Phòng trưng bày, phòng triển lãm",
+    "batch": "life-a-codex",
+    "example": "The gallery displays a historical artifact beside photographs of the excavation.",
+    "translation": "Phòng trưng bày đặt một hiện vật lịch sử bên cạnh những bức ảnh khai quật."
+  },
+  {
+    "id": "prep-fc71d6c4da82e234",
+    "word": "Gather",
+    "meaning": "Tụ họp lại, thu thập",
+    "batch": "life-a-codex",
+    "example": "Visitors gather around the fountain to hear the guide's introduction.",
+    "translation": "Du khách tụ tập quanh đài phun nước để nghe phần giới thiệu của hướng dẫn viên."
+  },
+  {
+    "id": "topic-26e194343f5b5c94",
+    "word": "Genre",
+    "meaning": "Thể loại phim",
+    "batch": "life-a-codex",
+    "example": "Science fiction is the film genre she enjoys most.",
+    "translation": "Khoa học viễn tưởng là thể loại phim mà cô ấy thích nhất."
+  },
+  {
+    "id": "topic-aa4a7d92b223e0df",
+    "word": "Genre",
+    "meaning": "Thể loại âm nhạc",
+    "batch": "life-a-codex",
+    "example": "The radio show introduces listeners to a different musical genre each week.",
+    "translation": "Chương trình phát thanh giới thiệu cho người nghe một thể loại âm nhạc khác nhau mỗi tuần."
+  },
+  {
+    "id": "topic-15fdae18a402e164",
+    "word": "Gentle",
+    "meaning": "Hiền lành",
+    "batch": "life-a-codex",
+    "example": "The gentle horse stood quietly while the child brushed its mane.",
+    "translation": "Con ngựa hiền lành đứng yên khi đứa trẻ chải bờm cho nó."
+  },
+  {
+    "id": "prep-86e5f4025c0b1316",
+    "word": "get a high evaluation",
+    "meaning": "được đánh giá cao",
+    "batch": "life-a-codex",
+    "example": "Careful preparation helped our team get a high evaluation from the judges.",
+    "translation": "Sự chuẩn bị kỹ lưỡng giúp nhóm chúng tôi được ban giám khảo đánh giá cao."
+  },
+  {
+    "id": "prep-add8def8c14d271a",
+    "word": "Get in touch",
+    "meaning": "Liên lạc",
+    "batch": "life-a-codex",
+    "example": "Please get in touch if you need to change your reservation.",
+    "translation": "Vui lòng liên lạc nếu bạn cần thay đổi đặt chỗ."
+  },
+  {
+    "id": "prep-569c33206b1248dd",
+    "word": "Get out of",
+    "meaning": "Thoát khỏi",
+    "batch": "life-a-codex",
+    "example": "The passengers used the emergency door to get out of the damaged bus.",
+    "translation": "Hành khách dùng cửa khẩn cấp để thoát khỏi chiếc xe buýt bị hỏng."
+  },
+  {
+    "id": "prep-c88e287f62ab7e00",
+    "word": "Give up",
+    "meaning": "Bỏ cuộc",
+    "batch": "life-a-codex",
+    "example": "Do not give up on your goal after one disappointing result.",
+    "translation": "Đừng từ bỏ mục tiêu sau một kết quả đáng thất vọng."
+  },
+  {
+    "id": "prep-66aceb4c6489b729",
+    "word": "Glorious",
+    "meaning": "Huy hoàng",
+    "batch": "life-a-codex",
+    "example": "The team celebrated its glorious victory with the whole town.",
+    "translation": "Cả đội ăn mừng chiến thắng huy hoàng cùng toàn thị trấn."
+  },
+  {
+    "id": "prep-d91369a0ee518588",
+    "word": "Go ahead",
+    "meaning": "Tiến lên, làm đi",
+    "batch": "life-a-codex",
+    "example": "You can go ahead with the booking; we all want to go.",
+    "translation": "Bạn có thể tiến hành đặt chỗ; tất cả chúng tôi đều muốn đi."
+  },
+  {
+    "id": "topic-f0df947265d3b253",
+    "word": "Goat",
+    "meaning": "Con dê",
+    "batch": "life-a-codex",
+    "example": "The goat climbed onto a rock to reach fresh leaves.",
+    "translation": "Con dê trèo lên một tảng đá để với tới những chiếc lá tươi."
+  },
+  {
+    "id": "topic-2e6e53b1e16c975a",
+    "word": "Governance",
+    "meaning": "Sự quản trị; hoạt động điều hành",
+    "batch": "life-a-codex",
+    "example": "The government promised to govern transparently and improve local governance.",
+    "translation": "Chính phủ hứa điều hành minh bạch và cải thiện hoạt động quản trị địa phương."
+  },
+  {
+    "id": "topic-7d1a23a27044a14f",
+    "word": "Guest speaker",
+    "meaning": "Diễn giả khách mời",
+    "batch": "life-a-codex",
+    "example": "The guest speaker will answer questions after her talk on photography.",
+    "translation": "Diễn giả khách mời sẽ trả lời câu hỏi sau bài nói chuyện về nhiếp ảnh."
+  },
+  {
+    "id": "prep-1530907d0b51e99f",
+    "word": "Habit",
+    "meaning": "Thói quen",
+    "batch": "life-a-codex",
+    "example": "Reading before bed has become a relaxing daily habit for him.",
+    "translation": "Đọc sách trước khi ngủ đã trở thành một thói quen thư giãn hằng ngày của anh ấy."
+  },
+  {
+    "id": "topic-1aa0b7e3c0d4ffa5",
+    "word": "hand-feed",
+    "meaning": "cho ăn bằng tay",
+    "batch": "life-a-codex",
+    "example": "The keeper will hand-feed the young birds until they can eat independently.",
+    "translation": "Người chăm sóc sẽ cho chim non ăn bằng tay đến khi chúng có thể tự ăn."
+  },
+  {
+    "id": "topic-29285de7d78f8535",
+    "word": "hang",
+    "meaning": "treo lên/máng lên",
+    "batch": "life-a-codex",
+    "example": "You can hang your coat on the hook beside the door.",
+    "translation": "Bạn có thể treo áo khoác lên chiếc móc bên cạnh cửa."
+  },
+  {
+    "id": "topic-ad1fe3a6b2ea79a9",
+    "word": "Harmony",
+    "meaning": "Sự hòa âm; sự hòa hợp",
+    "batch": "life-a-codex",
+    "example": "The singers practiced until their voices blended in perfect harmony.",
+    "translation": "Các ca sĩ luyện tập đến khi giọng hát của họ hòa âm hoàn hảo."
+  },
+  {
+    "id": "topic-23b0c75788a99e32",
+    "word": "Headline",
+    "meaning": "Tiêu đề chính, dòng tít",
+    "batch": "life-a-codex",
+    "example": "The newspaper headline announced the opening of the new community library.",
+    "translation": "Dòng tít trên báo thông báo việc khai trương thư viện cộng đồng mới."
+  },
+  {
+    "id": "topic-0ba919afd6490f85",
+    "word": "Headquarters",
+    "meaning": "Trụ sở chính",
+    "batch": "life-a-codex",
+    "example": "The charity moved its headquarters to a larger building near the station.",
+    "translation": "Tổ chức từ thiện chuyển trụ sở chính đến một tòa nhà lớn hơn gần ga."
+  },
+  {
+    "id": "topic-7061b305299c4bf7",
+    "word": "Heritage site",
+    "meaning": "Di tích di sản",
+    "batch": "life-a-codex",
+    "example": "The heritage site contains several historical buildings from the nineteenth century.",
+    "translation": "Di tích di sản này có vài tòa nhà lịch sử từ thế kỷ mười chín."
+  },
+  {
+    "id": "prep-37213a76d295efa6",
+    "word": "Hidden",
+    "meaning": "Bí ẩn",
+    "batch": "life-a-codex",
+    "example": "The hikers discovered a hidden cave behind the waterfall.",
+    "translation": "Những người đi bộ đường dài phát hiện một hang động ẩn khuất sau thác nước."
+  },
+  {
+    "id": "topic-26753484d5edf217",
+    "word": "hide",
+    "meaning": "giấu, trốn, nấp",
+    "batch": "life-a-codex",
+    "example": "The children like to hide behind the large tree during games.",
+    "translation": "Những đứa trẻ thích nấp sau cây lớn khi chơi trò chơi."
+  },
+  {
+    "id": "prep-76cccb68631ab6d4",
+    "word": "Hire",
+    "meaning": "Tuyển dụng",
+    "batch": "life-a-codex",
+    "example": "The café plans to hire two additional assistants for the summer.",
+    "translation": "Quán cà phê dự định tuyển thêm hai phụ tá cho mùa hè."
+  },
+  {
+    "id": "topic-b94330e23f648f03",
+    "word": "Historical",
+    "meaning": "Thuộc về lịch sử",
+    "batch": "life-a-codex",
+    "example": "The heritage site contains several historical buildings from the nineteenth century.",
+    "translation": "Di tích di sản này có vài tòa nhà lịch sử từ thế kỷ mười chín."
+  },
+  {
+    "id": "topic-20066ae394db5130",
+    "word": "Horror film",
+    "meaning": "Phim kinh dị",
+    "batch": "life-a-codex",
+    "example": "We decided to watch a comedy instead of a horror film.",
+    "translation": "Chúng tôi quyết định xem phim hài thay vì phim kinh dị."
+  },
+  {
+    "id": "topic-d6e86e041eddc1bd",
+    "word": "Horse around",
+    "meaning": "Đùa giỡn hoặc gây ồn ào",
+    "batch": "life-a-codex",
+    "example": "Please do not horse around near the glass display cases.",
+    "translation": "Vui lòng đừng đùa giỡn gần những tủ trưng bày bằng kính."
+  },
+  {
+    "id": "prep-92e32bab0bd6d464",
+    "word": "Ideal",
+    "meaning": "Lý tưởng",
+    "batch": "life-a-codex",
+    "example": "This quiet room is an ideal place to study in the afternoon.",
+    "translation": "Căn phòng yên tĩnh này là một nơi lý tưởng để học vào buổi chiều."
+  },
+  {
+    "id": "topic-f4716b0c48458425",
+    "word": "Ideal",
+    "meaning": "Lý tưởng; hình mẫu lý tưởng",
+    "batch": "life-a-codex",
+    "example": "This quiet room is an ideal place to study in the afternoon.",
+    "translation": "Căn phòng yên tĩnh này là một nơi lý tưởng để học vào buổi chiều."
+  },
+  {
+    "id": "prep-f08dbb870f854721",
+    "word": "Ignore",
+    "meaning": "Bỏ qua, phớt lờ",
+    "batch": "life-a-codex",
+    "example": "Do not ignore the warning sign beside the damaged steps.",
+    "translation": "Đừng phớt lờ biển cảnh báo cạnh những bậc thềm bị hỏng."
+  },
+  {
+    "id": "topic-ab7e60b6c17c66ff",
+    "word": "Impression",
+    "meaning": "Ấn tượng",
+    "batch": "life-a-codex",
+    "example": "His careful preparation helped impress the judges and create a strong first impression.",
+    "translation": "Sự chuẩn bị cẩn thận giúp anh ấy gây ấn tượng với giám khảo và tạo ấn tượng đầu tiên tốt."
+  },
+  {
+    "id": "prep-3162b4aeb787a9c2",
+    "word": "in the corner",
+    "meaning": "trong góc",
+    "batch": "life-a-codex",
+    "example": "There is a comfortable reading chair in the corner of the room.",
+    "translation": "Có một chiếc ghế đọc sách thoải mái trong góc phòng."
+  },
+  {
+    "id": "topic-1f40a34bc7cd311b",
+    "word": "In-depth",
+    "meaning": "Chuyên sâu, kỹ lưỡng",
+    "batch": "life-a-codex",
+    "example": "The journalist wrote an in-depth report about the town's water supply.",
+    "translation": "Nhà báo viết một bài tường thuật chuyên sâu về nguồn cung nước của thị trấn."
+  },
+  {
+    "id": "prep-49fe543f18118ddc",
+    "word": "Inclusion",
+    "meaning": "Sự hòa nhập (Cảm giác được thuộc về)",
+    "batch": "life-a-codex",
+    "example": "The club promotes inclusion by making its activities welcoming to every student.",
+    "translation": "Câu lạc bộ thúc đẩy sự hòa nhập bằng cách tổ chức những hoạt động chào đón mọi học sinh."
+  },
+  {
+    "id": "prep-e8a79c4812af77d0",
+    "word": "Initiative",
+    "meaning": "Sáng kiến, sự chủ động",
+    "batch": "life-a-codex",
+    "example": "Her initiative to organize a book exchange quickly gained support.",
+    "translation": "Sáng kiến tổ chức trao đổi sách của cô ấy nhanh chóng nhận được sự ủng hộ."
+  },
+  {
+    "id": "topic-28e538445bc65c79",
+    "word": "input",
+    "meaning": "đưa vào",
+    "batch": "life-a-codex",
+    "example": "Please input the delivery address before confirming your order.",
+    "translation": "Vui lòng nhập địa chỉ giao hàng trước khi xác nhận đơn hàng."
+  },
+  {
+    "id": "prep-7047b56577bf8547",
+    "word": "Inspire",
+    "meaning": "Truyền cảm hứng",
+    "batch": "life-a-codex",
+    "example": "The coach hopes to inspire every player to keep improving.",
+    "translation": "Huấn luyện viên hy vọng truyền cảm hứng để mọi cầu thủ tiếp tục tiến bộ."
+  },
+  {
+    "id": "topic-db04f0ea35961f86",
+    "word": "Installation",
+    "meaning": "Việc lắp đặt",
+    "batch": "life-a-codex",
+    "example": "Installation of the new kitchen equipment will take two days.",
+    "translation": "Việc lắp đặt thiết bị bếp mới sẽ mất hai ngày."
+  },
+  {
+    "id": "prep-7d1327a7c2e8f5ec",
+    "word": "Instrument",
+    "meaning": "Nhạc cụ",
+    "batch": "life-a-codex",
+    "example": "The musician demonstrated a traditional musical instrument during the school concert.",
+    "translation": "Nhạc công giới thiệu cách chơi một nhạc cụ truyền thống trong buổi hòa nhạc của trường."
+  },
+  {
+    "id": "topic-be2a08842c81b163",
+    "word": "Intelligent",
+    "meaning": "Thông minh",
+    "batch": "life-a-codex",
+    "example": "The intelligent student found a simpler way to solve the puzzle.",
+    "translation": "Người học sinh thông minh tìm ra một cách đơn giản hơn để giải câu đố."
+  },
+  {
+    "id": "topic-b027a1b03bf8c838",
+    "word": "International relations",
+    "meaning": "Quan hệ quốc tế",
+    "batch": "life-a-codex",
+    "example": "She studies international relations to understand cooperation between different countries.",
+    "translation": "Cô ấy học quan hệ quốc tế để hiểu sự hợp tác giữa các quốc gia khác nhau."
+  },
+  {
+    "id": "prep-868d23df546d53c2",
+    "word": "Inventory",
+    "meaning": "Hàng tồn kho",
+    "batch": "life-a-codex",
+    "example": "The shop's inventory includes books, postcards, and handmade gifts.",
+    "translation": "Hàng tồn kho của cửa hàng bao gồm sách, bưu thiếp và quà thủ công."
+  },
+  {
+    "id": "topic-e005837cbbdfa964",
+    "word": "Inventory",
+    "meaning": "Hàng tồn kho; danh mục tài sản hoặc hàng hóa",
+    "batch": "life-a-codex",
+    "example": "The shop's inventory includes books, postcards, and handmade gifts.",
+    "translation": "Hàng tồn kho của cửa hàng bao gồm sách, bưu thiếp và quà thủ công."
+  },
+  {
+    "id": "prep-ea793ba61c048ba3",
+    "word": "Invest",
+    "meaning": "Đầu tư",
+    "batch": "life-a-codex",
+    "example": "The school plans to invest in better equipment for its science rooms.",
+    "translation": "Nhà trường dự định đầu tư vào thiết bị tốt hơn cho các phòng khoa học."
+  },
+  {
+    "id": "topic-e1a6916b2e5ac453",
+    "word": "Investigate",
+    "meaning": "Điều tra, tìm hiểu kỹ",
+    "batch": "life-a-codex",
+    "example": "Investigative journalism helps reporters investigate problems that ordinary daily reports overlook.",
+    "translation": "Báo chí điều tra giúp phóng viên tìm hiểu những vấn đề mà các bản tin hằng ngày thông thường bỏ qua."
+  },
+  {
+    "id": "topic-b214b67f6fea5875",
+    "word": "Invite",
+    "meaning": "Mời, gửi lời mời",
+    "batch": "life-a-codex",
+    "example": "We would like to invite you to our community garden opening.",
+    "translation": "Chúng tôi muốn mời bạn đến buổi khai trương khu vườn cộng đồng."
+  },
+  {
+    "id": "prep-fa2b87a797fa7181",
+    "word": "is holding documents",
+    "meaning": "cầm, giữ tài liệu",
+    "batch": "life-a-codex",
+    "example": "The woman is holding documents while she waits beside the reception desk.",
+    "translation": "Người phụ nữ đang cầm tài liệu trong lúc đợi cạnh quầy lễ tân."
+  },
+  {
+    "id": "prep-a79941a7870baa41",
+    "word": "is moving some furniture",
+    "meaning": "di chuyển đồ nội thất",
+    "batch": "life-a-codex",
+    "example": "The caretaker is moving some furniture to prepare the room for visitors.",
+    "translation": "Người trông coi đang di chuyển một số đồ nội thất để chuẩn bị phòng đón khách."
+  },
+  {
+    "id": "prep-579ee50daf444816",
+    "word": "is set on the table",
+    "meaning": "được bố trí trên bàn",
+    "batch": "life-a-codex",
+    "example": "A bowl of fresh fruit is set on the table near the window.",
+    "translation": "Một bát trái cây tươi được đặt trên bàn gần cửa sổ."
+  },
+  {
+    "id": "prep-a8564d61d7586510",
+    "word": "is wearing glasses",
+    "meaning": "đeo kính",
+    "batch": "life-a-codex",
+    "example": "The man who is wearing glasses is our new librarian.",
+    "translation": "Người đàn ông đang đeo kính là thủ thư mới của chúng tôi."
+  },
+  {
+    "id": "topic-2e582ce5fae4d572",
+    "word": "Item",
+    "meaning": "Món đồ, mặt hàng",
+    "batch": "life-a-codex",
+    "example": "Each item in the display has a small price label.",
+    "translation": "Mỗi món đồ trong khu trưng bày đều có một nhãn giá nhỏ."
+  },
+  {
+    "id": "prep-68e50527aa33413a",
+    "word": "Item",
+    "meaning": "Mục, sản phẩm",
+    "batch": "life-a-codex",
+    "example": "Each item in the display has a small price label.",
+    "translation": "Mỗi món đồ trong khu trưng bày đều có một nhãn giá nhỏ."
+  },
+  {
+    "id": "topic-4dd76529a32ae2d7",
+    "word": "jerry-build",
+    "meaning": "xây dựng cẩu thả",
+    "batch": "life-a-codex",
+    "example": "Some contractors jerry-build houses by using cheap materials and skipping essential checks.",
+    "translation": "Một số nhà thầu xây nhà cẩu thả bằng vật liệu rẻ và bỏ qua những kiểm tra thiết yếu."
+  },
+  {
+    "id": "topic-edbc2846b29a1f1d",
+    "word": "Journalism",
+    "meaning": "Nghề báo, hoạt động báo chí",
+    "batch": "life-a-codex",
+    "example": "Her interest in local issues led her to study journalism.",
+    "translation": "Sự quan tâm đến các vấn đề địa phương khiến cô ấy theo học nghề báo."
+  },
+  {
+    "id": "prep-e7aec80f8f251657",
+    "word": "Jurisdiction",
+    "meaning": "Quyền hạn/Phạm vi pháp lý",
+    "batch": "life-a-codex",
+    "example": "The river forms the boundary of the local council's jurisdiction.",
+    "translation": "Dòng sông tạo thành ranh giới phạm vi quyền hạn của hội đồng địa phương."
+  },
+  {
+    "id": "prep-ac3502bda696f274",
+    "word": "Keep up with",
+    "meaning": "Đuổi kịp, theo kịp",
+    "batch": "life-a-codex",
+    "example": "She reads daily reports to keep up with changes in her field.",
+    "translation": "Cô ấy đọc báo cáo hằng ngày để theo kịp những thay đổi trong lĩnh vực của mình."
+  },
+  {
+    "id": "prep-fbe058645adae1d1",
+    "word": "Launch",
+    "meaning": "Ra mắt (sản phẩm)",
+    "batch": "life-a-codex",
+    "example": "The company will launch its new reusable bottle at the fair.",
+    "translation": "Công ty sẽ ra mắt mẫu chai tái sử dụng mới tại hội chợ."
+  },
+  {
+    "id": "topic-29c7a5840cb4f925",
+    "word": "Lay",
+    "meaning": "Bài thơ hoặc bài hát kể chuyện ngắn",
+    "batch": "life-a-codex",
+    "example": "The bard sang a lay about a voyage across the sea.",
+    "translation": "Người hát rong hát một bài ca kể chuyện về chuyến hải trình vượt biển."
+  },
+  {
+    "id": "topic-687c487ccfef0e61",
+    "word": "lay",
+    "meaning": "đặt, để",
+    "batch": "life-a-codex",
+    "example": "Please lay the clean towels on the chair beside the bed.",
+    "translation": "Vui lòng đặt những chiếc khăn sạch lên ghế cạnh giường."
+  },
+  {
+    "id": "prep-9f08b1c390dc4b36",
+    "word": "Layout",
+    "meaning": "Bố cục, sơ đồ",
+    "batch": "life-a-codex",
+    "example": "Check the room layout to confirm the location of every emergency exit.",
+    "translation": "Kiểm tra sơ đồ bố trí phòng để xác nhận vị trí của từng lối thoát hiểm."
+  },
+  {
+    "id": "topic-17fb8adf837b8b27",
+    "word": "Lead role",
+    "meaning": "Vai chính",
+    "batch": "life-a-codex",
+    "example": "She accepted the lead role in the school's new musical.",
+    "translation": "Cô ấy nhận vai chính trong vở nhạc kịch mới của trường."
+  },
+  {
+    "id": "topic-85fc25ee23d3c7c2",
+    "word": "Lead time",
+    "meaning": "Khoảng thời gian cần để chuẩn bị hoặc hoàn thành công việc",
+    "batch": "life-a-codex",
+    "example": "The supplier needs a lead time of two weeks for custom orders.",
+    "translation": "Nhà cung cấp cần thời gian thực hiện hai tuần cho các đơn hàng đặt riêng."
+  },
+  {
+    "id": "prep-db634e0527c4cc33",
+    "word": "Lead Time",
+    "meaning": "Thời gian thực hiện (Từ đặt hàng đến giao hàng)",
+    "batch": "life-a-codex",
+    "example": "The supplier needs a lead time of two weeks for custom orders.",
+    "translation": "Nhà cung cấp cần thời gian thực hiện hai tuần cho các đơn hàng đặt riêng."
+  },
+  {
+    "id": "topic-34c8cdb417c51ea6",
+    "word": "lean",
+    "meaning": "dựa, tựa",
+    "batch": "life-a-codex",
+    "example": "Please do not lean against the freshly painted wall.",
+    "translation": "Vui lòng không tựa vào bức tường vừa sơn."
+  },
+  {
+    "id": "prep-8afe94f57e913a5d",
+    "word": "Lease",
+    "meaning": "Cho thuê",
+    "batch": "life-a-codex",
+    "example": "The owners will lease the empty building to a local charity.",
+    "translation": "Chủ sở hữu sẽ cho một tổ chức từ thiện địa phương thuê tòa nhà trống."
+  },
+  {
+    "id": "topic-1731f7ef537b1d9a",
+    "word": "Legislation",
+    "meaning": "Pháp luật; hệ thống luật; hoạt động lập pháp",
+    "batch": "life-a-codex",
+    "example": "The legislature used its legislative powers to pass new environmental legislation.",
+    "translation": "Cơ quan lập pháp sử dụng quyền lập pháp để thông qua những quy định pháp luật mới về môi trường."
+  },
+  {
+    "id": "topic-e2c0b0abf98dccd8",
+    "word": "Legislative",
+    "meaning": "Thuộc lập pháp",
+    "batch": "life-a-codex",
+    "example": "The legislature used its legislative powers to pass new environmental legislation.",
+    "translation": "Cơ quan lập pháp sử dụng quyền lập pháp để thông qua những quy định pháp luật mới về môi trường."
+  },
+  {
+    "id": "topic-f542212156ba4899",
+    "word": "Legislature",
+    "meaning": "Cơ quan lập pháp",
+    "batch": "life-a-codex",
+    "example": "The legislature used its legislative powers to pass new environmental legislation.",
+    "translation": "Cơ quan lập pháp sử dụng quyền lập pháp để thông qua những quy định pháp luật mới về môi trường."
+  },
+  {
+    "id": "prep-d3794fd8b07f938c",
+    "word": "Liability",
+    "meaning": "Trách nhiệm pháp lý",
+    "batch": "life-a-codex",
+    "example": "The agreement explains each party's liability for damage to the rented equipment.",
+    "translation": "Thỏa thuận giải thích trách nhiệm pháp lý của mỗi bên đối với thiệt hại cho thiết bị thuê."
+  },
+  {
+    "id": "topic-a4c2c9ad177ffc47",
+    "word": "Lion",
+    "meaning": "Con sư tử",
+    "batch": "life-a-codex",
+    "example": "A lion rested in the shade while its cubs played nearby.",
+    "translation": "Một con sư tử nghỉ trong bóng râm khi đàn con chơi gần đó."
+  },
+  {
+    "id": "topic-74ffdb613c53b8ff",
+    "word": "lip-read",
+    "meaning": "mấp máy môi",
+    "batch": "life-a-codex",
+    "example": "She can lip-read well enough to follow a conversation through the window.",
+    "translation": "Cô ấy có thể đọc khẩu hình đủ tốt để theo dõi một cuộc trò chuyện qua cửa sổ."
+  },
+  {
+    "id": "topic-da2d6156c7fe0f03",
+    "word": "Live performance",
+    "meaning": "Buổi biểu diễn trực tiếp",
+    "batch": "life-a-codex",
+    "example": "The live performance will be shown on a large screen outside the theater.",
+    "translation": "Buổi biểu diễn trực tiếp sẽ được chiếu trên một màn hình lớn bên ngoài nhà hát."
+  },
+  {
+    "id": "prep-ec52131a0c6b577f",
+    "word": "Lock into",
+    "meaning": "Khóa (cửa)",
+    "batch": "life-a-codex",
+    "example": "We should not lock into a long contract before comparing all the options.",
+    "translation": "Chúng ta không nên tự ràng buộc vào một hợp đồng dài hạn trước khi so sánh mọi lựa chọn."
+  },
+  {
+    "id": "prep-ac443d1de0dae10f",
+    "word": "Logical",
+    "meaning": "Hợp lý, có tính logic",
+    "batch": "life-a-codex",
+    "example": "Her explanation was clear and logical, so everyone understood the decision.",
+    "translation": "Lời giải thích của cô ấy rõ ràng và hợp lý nên mọi người đều hiểu quyết định."
+  },
+  {
+    "id": "prep-c63da468c3a346fe",
+    "word": "Look forward",
+    "meaning": "Mong đợi",
+    "batch": "life-a-codex",
+    "example": "We look forward to welcoming you at the community festival.",
+    "translation": "Chúng tôi mong được chào đón bạn tại lễ hội cộng đồng."
+  },
+  {
+    "id": "prep-7336cb2377450f33",
+    "word": "Look to",
+    "meaning": "Trông cậy vào",
+    "batch": "life-a-codex",
+    "example": "The younger volunteers look to their coordinator for advice.",
+    "translation": "Những tình nguyện viên trẻ trông cậy vào người điều phối để nhận lời khuyên."
+  },
+  {
+    "id": "prep-a47b3c5c49ac787a",
+    "word": "Look up to",
+    "meaning": "Ngưỡng mộ, kính trọng",
+    "batch": "life-a-codex",
+    "example": "Many students look up to the teacher who encouraged them.",
+    "translation": "Nhiều học sinh kính trọng người giáo viên đã động viên họ."
+  },
+  {
+    "id": "prep-d86a1a8443fd96d7",
+    "word": "Loyal",
+    "meaning": "Trung thành",
+    "batch": "life-a-codex",
+    "example": "The shop's loyalty program offers small rewards to loyal customers.",
+    "translation": "Chương trình khách hàng thân thiết của cửa hàng tặng những phần thưởng nhỏ cho khách hàng trung thành."
+  },
+  {
+    "id": "prep-f702bff7696ba686",
+    "word": "Loyalty Program",
+    "meaning": "Chương trình khách hàng thân thiết",
+    "batch": "life-a-codex",
+    "example": "The shop's loyalty program offers small rewards to loyal customers.",
+    "translation": "Chương trình khách hàng thân thiết của cửa hàng tặng những phần thưởng nhỏ cho khách hàng trung thành."
+  },
+  {
+    "id": "topic-35ee2771ac2cc7ad",
+    "word": "Lyrics",
+    "meaning": "Lời bài hát",
+    "batch": "life-a-codex",
+    "example": "I remember the melody, but I have forgotten some of the lyrics.",
+    "translation": "Tôi nhớ giai điệu nhưng đã quên một phần lời bài hát."
+  },
+  {
+    "id": "prep-81240b76d625fbb4",
+    "word": "Made of",
+    "meaning": "Làm từ, chế tạo từ",
+    "batch": "life-a-codex",
+    "example": "This basket is made of thin strips of bamboo.",
+    "translation": "Chiếc giỏ này được làm từ những dải tre mảnh."
+  },
+  {
+    "id": "prep-c408a78e22197a18",
+    "word": "Maintain",
+    "meaning": "Bảo quản, duy trì",
+    "batch": "life-a-codex",
+    "example": "Regular cleaning helps maintain the condition of the old wooden furniture.",
+    "translation": "Vệ sinh thường xuyên giúp bảo quản tình trạng của những món đồ gỗ cũ."
+  },
+  {
+    "id": "prep-2d23633928960a25",
+    "word": "making a copy",
+    "meaning": "tạo một bản sao",
+    "batch": "life-a-codex",
+    "example": "She is making a copy of the schedule for each volunteer.",
+    "translation": "Cô ấy đang tạo một bản sao lịch trình cho mỗi tình nguyện viên."
+  },
+  {
+    "id": "prep-26c00c27ed65e5e8",
+    "word": "Manage",
+    "meaning": "Quản lý",
+    "batch": "life-a-codex",
+    "example": "Two volunteers manage the small reading room on weekday afternoons.",
+    "translation": "Hai tình nguyện viên quản lý phòng đọc nhỏ vào các buổi chiều trong tuần."
+  },
+  {
+    "id": "topic-d09f81ea80236c0c",
+    "word": "Mass media",
+    "meaning": "Truyền thông đại chúng",
+    "batch": "life-a-codex",
+    "example": "The campaign used mass media to reach people across the country.",
+    "translation": "Chiến dịch sử dụng truyền thông đại chúng để tiếp cận người dân khắp đất nước."
+  },
+  {
+    "id": "topic-b58d418f986ff8dc",
+    "word": "Meal",
+    "meaning": "Bữa ăn",
+    "batch": "life-a-codex",
+    "example": "The volunteers shared a warm meal after finishing the cleanup.",
+    "translation": "Các tình nguyện viên cùng ăn một bữa ấm nóng sau khi dọn dẹp xong."
+  },
+  {
+    "id": "topic-41ceb701786ec22c",
+    "word": "Media coverage",
+    "meaning": "Sự đưa tin của truyền thông",
+    "batch": "life-a-codex",
+    "example": "Several media outlets provided media coverage of the town's anniversary celebration.",
+    "translation": "Vài cơ quan truyền thông đưa tin về lễ kỷ niệm ngày thành lập thị trấn."
+  },
+  {
+    "id": "topic-79f7e9b10ff7794d",
+    "word": "Media platform",
+    "meaning": "Nền tảng truyền thông",
+    "batch": "life-a-codex",
+    "example": "The museum uses a video-sharing media platform to introduce its exhibitions.",
+    "translation": "Bảo tàng sử dụng một nền tảng truyền thông chia sẻ video để giới thiệu triển lãm."
+  },
+  {
+    "id": "topic-e7560d24bfdfb6a0",
+    "word": "Memorial",
+    "meaning": "Đài tưởng niệm; thuộc về việc tưởng niệm",
+    "batch": "life-a-codex",
+    "example": "The memorial is a stone monument dedicated to local rescue workers.",
+    "translation": "Đài tưởng niệm là một công trình bằng đá dành cho những nhân viên cứu hộ địa phương."
+  },
+  {
+    "id": "prep-f7e969a576533b0d",
+    "word": "Merit",
+    "meaning": "Công lao",
+    "batch": "life-a-codex",
+    "example": "The award recognizes the merit of volunteers who have served for many years.",
+    "translation": "Giải thưởng ghi nhận công lao của những tình nguyện viên đã phục vụ nhiều năm."
+  },
+  {
+    "id": "prep-c305d68eedef8051",
+    "word": "Merit",
+    "meaning": "Công lao, công trạng",
+    "batch": "life-a-codex",
+    "example": "The award recognizes the merit of volunteers who have served for many years.",
+    "translation": "Giải thưởng ghi nhận công lao của những tình nguyện viên đã phục vụ nhiều năm."
+  },
+  {
+    "id": "topic-d191a58b3776ca81",
+    "word": "Ministry",
+    "meaning": "Bộ; cơ quan cấp bộ",
+    "batch": "life-a-codex",
+    "example": "The minister visited the new office of the education ministry.",
+    "translation": "Bộ trưởng đến thăm văn phòng mới của bộ giáo dục."
+  },
+  {
+    "id": "prep-18fb0061c531ad67",
+    "word": "Mistake",
+    "meaning": "Lỗi sai",
+    "batch": "life-a-codex",
+    "example": "A small mistake in the address sent the parcel to another street.",
+    "translation": "Một lỗi nhỏ trong địa chỉ khiến bưu kiện được gửi đến một con phố khác."
+  },
+  {
+    "id": "topic-36059550af971e08",
+    "word": "mistake",
+    "meaning": "phạm lỗi, lầm lẫn",
+    "batch": "life-a-codex",
+    "example": "Do not mistake the old entrance for the new visitor reception.",
+    "translation": "Đừng nhầm lối vào cũ với khu tiếp đón du khách mới."
+  },
+  {
+    "id": "topic-fe1d30ee3a8be197",
+    "word": "Moral",
+    "meaning": "Thuộc về đạo đức; bài học đạo đức",
+    "batch": "life-a-codex",
+    "example": "The story ends with a moral about the value of honesty.",
+    "translation": "Câu chuyện kết thúc bằng một bài học đạo đức về giá trị của sự trung thực."
+  },
+  {
+    "id": "prep-4356a49b24d44d69",
+    "word": "Mortgage",
+    "meaning": "Khoản vay thế chấp",
+    "batch": "life-a-codex",
+    "example": "They plan to pay off their mortgage before they retire.",
+    "translation": "Họ dự định trả hết khoản vay thế chấp trước khi nghỉ hưu."
+  },
+  {
+    "id": "topic-11104d3c58231b85",
+    "word": "Mouse",
+    "meaning": "Con chuột",
+    "batch": "life-a-codex",
+    "example": "A mouse slipped through a small hole beneath the garden shed.",
+    "translation": "Một con chuột chui qua chiếc lỗ nhỏ dưới nhà kho trong vườn."
+  },
+  {
+    "id": "prep-a8550f188822b3bf",
+    "word": "Move up",
+    "meaning": "Tiến lên, thăng tiến",
+    "batch": "life-a-codex",
+    "example": "She hopes to move up to a leadership role after completing her training.",
+    "translation": "Cô ấy hy vọng thăng tiến lên vai trò lãnh đạo sau khi hoàn thành đào tạo."
+  },
+  {
+    "id": "topic-f174e74c96f37ae0",
+    "word": "Movie theater",
+    "meaning": "Rạp chiếu phim",
+    "batch": "life-a-codex",
+    "example": "Each moviegoer received a program when entering the movie theater.",
+    "translation": "Mỗi người đi xem phim nhận một tờ chương trình khi bước vào rạp chiếu phim."
+  },
+  {
+    "id": "topic-e41f467e15b44d10",
+    "word": "Musical",
+    "meaning": "Thuộc về âm nhạc; vở nhạc kịch",
+    "batch": "life-a-codex",
+    "example": "The students performed a musical about life in a small village.",
+    "translation": "Các học sinh biểu diễn một vở nhạc kịch về cuộc sống ở một ngôi làng nhỏ."
+  },
+  {
+    "id": "topic-d4c56ba4a80d1b66",
+    "word": "Musical instrument",
+    "meaning": "Nhạc cụ",
+    "batch": "life-a-codex",
+    "example": "The musician demonstrated a traditional musical instrument during the school concert.",
+    "translation": "Nhạc công giới thiệu cách chơi một nhạc cụ truyền thống trong buổi hòa nhạc của trường."
+  },
+  {
+    "id": "topic-99498e293258614a",
+    "word": "Musician",
+    "meaning": "Nhạc sĩ, nhạc công",
+    "batch": "life-a-codex",
+    "example": "The musician demonstrated a traditional musical instrument during the school concert.",
+    "translation": "Nhạc công giới thiệu cách chơi một nhạc cụ truyền thống trong buổi hòa nhạc của trường."
+  },
+  {
+    "id": "prep-5d30fd27c43527b7",
+    "word": "Narrow",
+    "meaning": "Chật hẹp",
+    "batch": "life-a-codex",
+    "example": "The narrow doorway made it difficult to move the sofa inside.",
+    "translation": "Lối cửa chật hẹp khiến việc chuyển ghế sofa vào trong trở nên khó khăn."
+  },
+  {
+    "id": "topic-c18aa40f37c95539",
+    "word": "Nest",
+    "meaning": "Cái tổ",
+    "batch": "life-a-codex",
+    "example": "The bird built its nest in a sheltered corner of the roof.",
+    "translation": "Con chim làm tổ ở một góc mái nhà kín gió."
+  },
+  {
+    "id": "topic-0637ca43d65e26d8",
+    "word": "News report",
+    "meaning": "Bản tin, bài tường thuật",
+    "batch": "life-a-codex",
+    "example": "The news report described several newsworthy changes to the city's bus system.",
+    "translation": "Bản tin mô tả vài thay đổi đáng đưa tin của hệ thống xe buýt thành phố."
+  },
+  {
+    "id": "topic-78149bbbbe4bd4d2",
+    "word": "Objective reporting",
+    "meaning": "Hoạt động đưa tin khách quan",
+    "batch": "life-a-codex",
+    "example": "An editor praised the team's objective reporting of the local election.",
+    "translation": "Một biên tập viên khen ngợi việc đưa tin khách quan của nhóm về cuộc bầu cử địa phương."
+  },
+  {
+    "id": "prep-f315c0e0ca106f1b",
+    "word": "Occur",
+    "meaning": "Xảy ra",
+    "batch": "life-a-codex",
+    "example": "Unexpected delays can occur when heavy rain damages the road.",
+    "translation": "Những sự chậm trễ bất ngờ có thể xảy ra khi mưa lớn làm hỏng đường."
+  },
+  {
+    "id": "topic-bd8c8b62889a5122",
+    "word": "Office space",
+    "meaning": "Không gian văn phòng",
+    "batch": "life-a-codex",
+    "example": "The organization needs more office space for its growing team.",
+    "translation": "Tổ chức cần thêm không gian văn phòng cho đội ngũ đang mở rộng."
+  },
+  {
+    "id": "prep-d13e82038a632298",
+    "word": "On hand",
+    "meaning": "Sẵn có, có sẵn",
+    "batch": "life-a-codex",
+    "example": "We keep spare batteries on hand for the museum's audio guides.",
+    "translation": "Chúng tôi giữ sẵn pin dự phòng cho thiết bị thuyết minh của bảo tàng."
+  },
+  {
+    "id": "prep-2bd014f832c1aa50",
+    "word": "On track",
+    "meaning": "Theo đúng kế hoạch, định hướng",
+    "batch": "life-a-codex",
+    "example": "Regular progress checks keep the renovation on track for completion in June.",
+    "translation": "Kiểm tra tiến độ thường xuyên giúp việc cải tạo theo đúng kế hoạch hoàn thành vào tháng Sáu."
+  },
+  {
+    "id": "prep-3c5480adde56e57d",
+    "word": "Open to",
+    "meaning": "Mở cửa, mở cho",
+    "batch": "life-a-codex",
+    "example": "The garden is open to visitors from nine until five.",
+    "translation": "Khu vườn mở cửa đón du khách từ chín giờ đến năm giờ."
+  },
+  {
+    "id": "topic-2735cea9bfcab5f5",
+    "word": "Open to",
+    "meaning": "Sẵn sàng tiếp nhận, cởi mở với",
+    "batch": "life-a-codex",
+    "example": "Our team is open to suggestions about improving the monthly newsletter.",
+    "translation": "Nhóm chúng tôi sẵn sàng tiếp nhận các đề xuất cải thiện bản tin hằng tháng."
+  },
+  {
+    "id": "topic-b4e8269715541611",
+    "word": "Opening hours",
+    "meaning": "Giờ mở cửa",
+    "batch": "life-a-codex",
+    "example": "The library has extended its opening hours during the examination period.",
+    "translation": "Thư viện kéo dài giờ mở cửa trong thời gian thi."
+  },
+  {
+    "id": "topic-dbd92e903f4ec468",
+    "word": "Operate",
+    "meaning": "Hoạt động, vận hành",
+    "batch": "life-a-codex",
+    "example": "Only trained volunteers may operate the equipment in this workshop.",
+    "translation": "Chỉ những tình nguyện viên được đào tạo mới được vận hành thiết bị trong xưởng này."
+  },
+  {
+    "id": "prep-8c2a4f59c2826d8b",
+    "word": "Operate",
+    "meaning": "Vận hành",
+    "batch": "life-a-codex",
+    "example": "Only trained volunteers may operate the equipment in this workshop.",
+    "translation": "Chỉ những tình nguyện viên được đào tạo mới được vận hành thiết bị trong xưởng này."
+  },
+  {
+    "id": "topic-09aa33e4ee5104b0",
+    "word": "Opposition",
+    "meaning": "Phe đối lập; sự phản đối",
+    "batch": "life-a-codex",
+    "example": "The opposition party plans to oppose the proposal, despite growing opposition to its position.",
+    "translation": "Đảng đối lập dự định phản đối đề xuất mặc dù lập trường của đảng đang bị phản đối ngày càng nhiều."
+  },
+  {
+    "id": "topic-eecdb07e1880f02f",
+    "word": "Opposition party",
+    "meaning": "Đảng đối lập",
+    "batch": "life-a-codex",
+    "example": "The opposition party plans to oppose the proposal, despite growing opposition to its position.",
+    "translation": "Đảng đối lập dự định phản đối đề xuất mặc dù lập trường của đảng đang bị phản đối ngày càng nhiều."
+  },
+  {
+    "id": "topic-dbd81cf3e00b5d65",
+    "word": "Orchestra",
+    "meaning": "Dàn nhạc giao hưởng",
+    "batch": "life-a-codex",
+    "example": "The orchestra rehearsed the final movement before the audience arrived.",
+    "translation": "Dàn nhạc giao hưởng tập lại chương cuối trước khi khán giả đến."
+  },
+  {
+    "id": "topic-42b2b1c66b1f83e0",
+    "word": "Order in",
+    "meaning": "Đặt đồ ăn mang về",
+    "batch": "life-a-codex",
+    "example": "We can order in tonight instead of cooking after the long journey.",
+    "translation": "Tối nay chúng ta có thể đặt đồ ăn giao đến thay vì nấu sau chuyến đi dài."
+  },
+  {
+    "id": "prep-bae9fd9888530574",
+    "word": "Out of",
+    "meaning": "Hết",
+    "batch": "life-a-codex",
+    "example": "We are out of envelopes, so I need to visit the stationery shop.",
+    "translation": "Chúng ta hết phong bì nên tôi cần đến cửa hàng văn phòng phẩm."
+  },
+  {
+    "id": "prep-fb70d5a9d4c5375b",
+    "word": "Outlet",
+    "meaning": "Chỗ thoát ra",
+    "batch": "life-a-codex",
+    "example": "Rainwater flows through a small outlet at the bottom of the tank.",
+    "translation": "Nước mưa chảy qua một lỗ thoát nhỏ ở đáy bồn."
+  },
+  {
+    "id": "topic-36c38f50102b7a61",
+    "word": "abide",
+    "meaning": "lưu trú tại đâu",
+    "batch": "life-a-codex",
+    "example": "In the old story, the travelers abide in a small mountain village.",
+    "translation": "Trong câu chuyện cổ, những người lữ hành trú tại một ngôi làng nhỏ trên núi."
+  },
+  {
+    "id": "topic-339c2eaf3f92c946",
+    "word": "Accompany",
+    "meaning": "Đệm nhạc; đi cùng",
+    "batch": "life-a-codex",
+    "example": "A pianist will accompany the singer during tonight's performance.",
+    "translation": "Một nghệ sĩ piano sẽ đệm nhạc cho ca sĩ trong buổi biểu diễn tối nay."
+  },
+  {
+    "id": "topic-9435f36add6e6ded",
+    "word": "Admission fee",
+    "meaning": "Phí vào cửa",
+    "batch": "life-a-codex",
+    "example": "Your admission ticket covers the admission fee, so no extra payment is needed.",
+    "translation": "Vé vào cửa của bạn đã bao gồm phí tham quan nên không cần trả thêm."
+  },
+  {
+    "id": "topic-14efecadd6a1e77a",
+    "word": "Agile",
+    "meaning": "Nhanh nhẹn",
+    "batch": "life-a-codex",
+    "example": "The agile cat jumped over the fence without touching it.",
+    "translation": "Con mèo nhanh nhẹn nhảy qua hàng rào mà không chạm vào nó."
+  },
+  {
+    "id": "topic-c60bae38ba22cc0b",
+    "word": "Ambitious",
+    "meaning": "Có tham vọng; đầy khát vọng",
+    "batch": "life-a-codex",
+    "example": "Her ambitious plan is to open three cafés within five years.",
+    "translation": "Kế hoạch đầy tham vọng của cô ấy là mở ba quán cà phê trong vòng năm năm."
+  },
+  {
+    "id": "topic-07095ac58f482e1c",
+    "word": "Ant",
+    "meaning": "Con kiến",
+    "batch": "life-a-codex",
+    "example": "An ant carried a tiny piece of bread across the path.",
+    "translation": "Một con kiến mang một mẩu bánh mì nhỏ qua lối đi."
+  },
+  {
+    "id": "topic-1e6aa4f2924bfd6c",
+    "word": "Appetite",
+    "meaning": "Sự thèm ăn, cảm giác ngon miệng",
+    "batch": "life-a-codex",
+    "example": "The small appetizer improved my appetite before the main course arrived.",
+    "translation": "Món khai vị nhỏ khiến tôi ngon miệng hơn trước khi món chính được mang ra."
+  },
+  {
+    "id": "topic-ffa8faa77a4fd719",
+    "word": "Applause",
+    "meaning": "Tiếng vỗ tay",
+    "batch": "life-a-codex",
+    "example": "The award-winning dancer received warm applause after her final performance.",
+    "translation": "Vũ công từng đoạt giải nhận được những tràng vỗ tay nồng nhiệt sau phần biểu diễn cuối."
+  },
+  {
+    "id": "topic-ed5babc3acb5d92f",
+    "word": "Archaeology",
+    "meaning": "Khảo cổ học",
+    "batch": "life-a-codex",
+    "example": "She studies archaeology and carefully records where each ancient artifact was found.",
+    "translation": "Cô ấy học khảo cổ học và cẩn thận ghi lại nơi tìm thấy từng hiện vật cổ."
+  },
+  {
+    "id": "topic-2b21f35daf8cd50c",
+    "word": "Archive",
+    "meaning": "Kho lưu trữ; lưu trữ tài liệu",
+    "batch": "life-a-codex",
+    "example": "The city keeps historic photographs in a climate-controlled archive.",
+    "translation": "Thành phố lưu giữ những bức ảnh lịch sử trong một kho lưu trữ được kiểm soát khí hậu."
+  },
+  {
+    "id": "topic-ce1b57151f4b1420",
+    "word": "arise",
+    "meaning": "phát sinh",
+    "batch": "life-a-codex",
+    "example": "Questions may arise when you start using the new booking system.",
+    "translation": "Những câu hỏi có thể phát sinh khi bạn bắt đầu dùng hệ thống đặt chỗ mới."
+  },
+  {
+    "id": "topic-c89bdce05f8d904b",
+    "word": "Artifact",
+    "meaning": "Hiện vật, đồ tạo tác",
+    "batch": "life-a-codex",
+    "example": "She studies archaeology and carefully records where each ancient artifact was found.",
+    "translation": "Cô ấy học khảo cổ học và cẩn thận ghi lại nơi tìm thấy từng hiện vật cổ."
+  },
+  {
+    "id": "topic-406517d6237f147c",
+    "word": "Artifact collection",
+    "meaning": "Bộ sưu tập hiện vật",
+    "batch": "life-a-codex",
+    "example": "The audio guide explains the history of the museum's artifact collection.",
+    "translation": "Thiết bị thuyết minh âm thanh giải thích lịch sử bộ sưu tập hiện vật của bảo tàng."
+  },
+  {
+    "id": "topic-d38c2d8cc620ea15",
+    "word": "Banquet",
+    "meaning": "Tiệc lớn, yến tiệc",
+    "batch": "life-a-codex",
+    "example": "The chef prepared a special menu for the wedding banquet.",
+    "translation": "Bếp trưởng chuẩn bị một thực đơn đặc biệt cho tiệc cưới."
+  },
+  {
+    "id": "topic-366be80fe8ce2b7a",
+    "word": "Beaver away",
+    "meaning": "Chăm chỉ trong một thời gian dài",
+    "batch": "life-a-codex",
+    "example": "The students beaver away at their projects long after the library closes.",
+    "translation": "Các sinh viên vẫn miệt mài làm dự án rất lâu sau khi thư viện đóng cửa."
+  },
+  {
+    "id": "topic-648609c5aaa7a38c",
+    "word": "behold",
+    "meaning": "nhìn ngắm",
+    "batch": "life-a-codex",
+    "example": "Visitors paused to behold the sunrise above the ancient temple.",
+    "translation": "Du khách dừng lại ngắm bình minh trên ngôi đền cổ."
+  },
+  {
+    "id": "topic-568f628369d16265",
+    "word": "Biased",
+    "meaning": "Thiên vị, không khách quan",
+    "batch": "life-a-codex",
+    "example": "The editor checked for bias because a biased report could mislead readers.",
+    "translation": "Biên tập viên kiểm tra sự thiên vị vì một bản tin thiếu khách quan có thể gây hiểu lầm cho độc giả."
+  },
+  {
+    "id": "topic-46c861b09de9a3c1",
+    "word": "bind",
+    "meaning": "trói, buộc",
+    "batch": "life-a-codex",
+    "example": "Use strong string to bind the newspapers into a neat bundle.",
+    "translation": "Dùng dây chắc để buộc những tờ báo thành một bó gọn gàng."
+  },
+  {
+    "id": "topic-a1cdab8523987336",
+    "word": "bleed",
+    "meaning": "chảy máu",
+    "batch": "life-a-codex",
+    "example": "The small cut began to bleed after he removed the glove.",
+    "translation": "Vết cắt nhỏ bắt đầu chảy máu sau khi anh ấy tháo găng tay."
+  },
+  {
+    "id": "topic-661c1d76d0620d1d",
+    "word": "Boar",
+    "meaning": "Con lợn rừng",
+    "batch": "life-a-codex",
+    "example": "We spotted a wild boar searching for food near the forest.",
+    "translation": "Chúng tôi nhìn thấy một con lợn rừng tìm thức ăn gần khu rừng."
+  },
+  {
+    "id": "topic-bc2192a1b4e60ce4",
+    "word": "Broaden",
+    "meaning": "Mở rộng",
+    "batch": "life-a-codex",
+    "example": "Reading stories from other countries can broaden your understanding of different cultures.",
+    "translation": "Đọc truyện từ các quốc gia khác có thể mở rộng hiểu biết của bạn về những nền văn hóa khác nhau."
+  },
+  {
+    "id": "topic-3f743d79d0334a03",
+    "word": "Brochure",
+    "meaning": "Tờ gấp giới thiệu, tài liệu quảng bá",
+    "batch": "life-a-codex",
+    "example": "Please bring a brochure so we can compare the tour options.",
+    "translation": "Vui lòng mang một tờ gấp giới thiệu để chúng ta so sánh các lựa chọn tham quan."
+  },
+  {
+    "id": "topic-c7b01bfa0ad0c044",
+    "word": "Candidacy",
+    "meaning": "Việc ứng cử; tư cách ứng cử viên",
+    "batch": "life-a-codex",
+    "example": "She announced her candidacy for the position of student council president.",
+    "translation": "Cô ấy tuyên bố ứng cử vào vị trí chủ tịch hội học sinh."
+  },
+  {
+    "id": "topic-0c397a7670854c30",
+    "word": "Chorus",
+    "meaning": "Điệp khúc; dàn hợp xướng",
+    "batch": "life-a-codex",
+    "example": "The children sang the chorus together after the solo ended.",
+    "translation": "Những đứa trẻ cùng hát điệp khúc sau khi phần đơn ca kết thúc."
+  },
+  {
+    "id": "topic-b634c76c8046c51c",
+    "word": "Cinematography",
+    "meaning": "Nghệ thuật quay phim",
+    "batch": "life-a-codex",
+    "example": "The film's captivating story and beautiful cinematography held our attention throughout.",
+    "translation": "Câu chuyện lôi cuốn và nghệ thuật quay phim đẹp mắt giữ sự chú ý của chúng tôi suốt bộ phim."
+  },
+  {
+    "id": "topic-e407785a15af6e49",
+    "word": "Circulation",
+    "meaning": "Số lượng phát hành; sự lưu thông",
+    "batch": "life-a-codex",
+    "example": "The local newspaper's circulation increased after it introduced a weekend edition.",
+    "translation": "Số lượng phát hành của tờ báo địa phương tăng sau khi báo có thêm ấn bản cuối tuần."
+  },
+  {
+    "id": "topic-e40204b33b9626f9",
+    "word": "cling",
+    "meaning": "bám/dính vào",
+    "batch": "life-a-codex",
+    "example": "Young monkeys cling to their mothers as they move through the trees.",
+    "translation": "Những con khỉ con bám vào mẹ khi chúng di chuyển qua các tán cây."
+  },
+  {
+    "id": "topic-c70a0040aa7336b7",
+    "word": "Cobra",
+    "meaning": "Con rắn hổ mang",
+    "batch": "life-a-codex",
+    "example": "The cobra raised its head when it sensed movement nearby.",
+    "translation": "Con rắn hổ mang ngẩng đầu khi cảm nhận được chuyển động gần đó."
+  },
+  {
+    "id": "topic-257cb61a7f1b8d16",
+    "word": "Cold-blooded",
+    "meaning": "Máu lạnh",
+    "batch": "life-a-codex",
+    "example": "The chameleon is a cold-blooded animal that rests on branches in the sun.",
+    "translation": "Tắc kè hoa là động vật máu lạnh thường nghỉ trên cành cây dưới nắng."
+  },
+  {
+    "id": "topic-9735dc6f0798f4fb",
+    "word": "Compose",
+    "meaning": "Sáng tác nhạc",
+    "batch": "life-a-codex",
+    "example": "She will compose a new piece, and the orchestra will perform her composition.",
+    "translation": "Cô ấy sẽ sáng tác một bản nhạc mới và dàn nhạc sẽ biểu diễn tác phẩm đó."
+  },
+  {
+    "id": "topic-373749b18ab340b2",
+    "word": "Conductor",
+    "meaning": "Nhạc trưởng",
+    "batch": "life-a-codex",
+    "example": "The conductor thanked the orchestra at the end of the concert.",
+    "translation": "Nhạc trưởng cảm ơn dàn nhạc khi buổi hòa nhạc kết thúc."
+  },
+  {
+    "id": "topic-cb5c77feff37396b",
+    "word": "Constitute",
+    "meaning": "Cấu thành, tạo thành",
+    "batch": "life-a-codex",
+    "example": "These historic buildings constitute an important part of the town's identity.",
+    "translation": "Những tòa nhà lịch sử này tạo thành một phần quan trọng trong bản sắc của thị trấn."
+  },
+  {
+    "id": "topic-7b26b148db5f67cc",
+    "word": "Coral",
+    "meaning": "San hô",
+    "batch": "life-a-codex",
+    "example": "A clownfish swam beside a bright patch of coral.",
+    "translation": "Một con cá hề bơi cạnh một mảng san hô rực rỡ."
+  },
+  {
+    "id": "topic-d4093471993ed1f1",
+    "word": "Crane",
+    "meaning": "Con sếu",
+    "batch": "life-a-codex",
+    "example": "A tall crane stood motionless in the shallow water.",
+    "translation": "Một con sếu cao đứng bất động trong vùng nước nông."
+  },
+  {
+    "id": "topic-9f0919f8d6eb4b64",
+    "word": "creep",
+    "meaning": "di chuyển một cách lén lút",
+    "batch": "life-a-codex",
+    "example": "The cat began to creep toward the bird without making a sound.",
+    "translation": "Con mèo bắt đầu rón rén tiến về phía con chim mà không gây tiếng động."
+  },
+  {
+    "id": "topic-a550b24dcfb4f0cf",
+    "word": "Critically acclaimed",
+    "meaning": "Được giới phê bình đánh giá cao",
+    "batch": "life-a-codex",
+    "example": "The critically acclaimed feature film will open the festival on Friday.",
+    "translation": "Bộ phim truyện dài được giới phê bình đánh giá cao sẽ mở màn liên hoan vào thứ Sáu."
+  },
+  {
+    "id": "topic-4ccfad561ce9e68d",
+    "word": "Crocodile",
+    "meaning": "Con cá sấu",
+    "batch": "life-a-codex",
+    "example": "A crocodile rested on the riverbank while birds gathered nearby.",
+    "translation": "Một con cá sấu nghỉ bên bờ sông trong khi chim tụ tập gần đó."
+  },
+  {
+    "id": "topic-521c61ab723ed880",
+    "word": "crow",
+    "meaning": "gáy (gà)",
+    "batch": "life-a-codex",
+    "example": "The rooster will crow before sunrise, waking the family.",
+    "translation": "Con gà trống sẽ gáy trước bình minh và đánh thức cả gia đình."
+  },
+  {
+    "id": "topic-261f197d683dd23a",
+    "word": "Cuisine",
+    "meaning": "Ẩm thực, phong cách nấu ăn",
+    "batch": "life-a-codex",
+    "example": "This restaurant serves traditional cuisine from the northern provinces.",
+    "translation": "Nhà hàng này phục vụ ẩm thực truyền thống từ các tỉnh miền Bắc."
+  },
+  {
+    "id": "topic-80ce3da3f64676eb",
+    "word": "Cunning",
+    "meaning": "Xảo quyệt",
+    "batch": "life-a-codex",
+    "example": "In the story, a cunning fox tricks the other animals.",
+    "translation": "Trong câu chuyện, một con cáo xảo quyệt lừa những con vật khác."
+  },
+  {
+    "id": "topic-5ba831b022d859fd",
+    "word": "Curator",
+    "meaning": "Người phụ trách, giám tuyển bảo tàng",
+    "batch": "life-a-codex",
+    "example": "The curator will curate an exhibition of photographs from local families.",
+    "translation": "Giám tuyển sẽ tuyển chọn và sắp xếp một triển lãm ảnh từ các gia đình địa phương."
+  },
+  {
+    "id": "topic-844f4307cfa1c2e8",
+    "word": "Decisive",
+    "meaning": "Quyết đoán; mang tính quyết định",
+    "batch": "life-a-codex",
+    "example": "A decisive captain helped the team reorganize after the early setback.",
+    "translation": "Một đội trưởng quyết đoán giúp đội sắp xếp lại sau thất bại ban đầu."
+  },
+  {
+    "id": "topic-420c5533f79eaf2c",
+    "word": "Delicate",
+    "meaning": "Tế nhị, nhạy cảm; tinh vi, dễ hỏng",
+    "batch": "life-a-codex",
+    "example": "Handle the delicate vase carefully; its exquisite decoration is painted by hand.",
+    "translation": "Cầm chiếc bình dễ vỡ cẩn thận; phần trang trí tinh tế của nó được vẽ bằng tay."
+  },
+  {
+    "id": "topic-7a830695a3d3a585",
+    "word": "Designate",
+    "meaning": "Chỉ định; bổ nhiệm; xác định",
+    "batch": "life-a-codex",
+    "example": "The committee will designate a quiet room for guests who need to rest.",
+    "translation": "Ủy ban sẽ chỉ định một phòng yên tĩnh cho những khách cần nghỉ ngơi."
+  },
+  {
+    "id": "topic-26a61fa1c0ee8315",
+    "word": "Dessert",
+    "meaning": "Món tráng miệng",
+    "batch": "life-a-codex",
+    "example": "For dessert, we shared a dish of fruit and coconut ice cream.",
+    "translation": "Để tráng miệng, chúng tôi cùng ăn một món gồm trái cây và kem dừa."
+  },
+  {
+    "id": "topic-3da103ca072a2f47",
+    "word": "Dine",
+    "meaning": "Ăn tối; dùng bữa",
+    "batch": "life-a-codex",
+    "example": "We dine in the main dining room. Outdoor dining is also available.",
+    "translation": "Chúng tôi dùng bữa trong phòng ăn chính. Cũng có khu vực ăn ngoài trời."
+  },
+  {
+    "id": "topic-8b4cfdb61be1c307",
+    "word": "Diplomacy",
+    "meaning": "Ngoại giao; nghệ thuật đàm phán",
+    "batch": "life-a-codex",
+    "example": "Her diplomatic response showed the diplomacy needed to resolve the disagreement.",
+    "translation": "Câu trả lời khéo léo của cô ấy thể hiện nghệ thuật thương lượng cần thiết để giải quyết bất đồng."
+  },
+  {
+    "id": "topic-ac4423c0e1db4602",
+    "word": "Disperse",
+    "meaning": "Giải tán, phân tán",
+    "batch": "life-a-codex",
+    "example": "The crowd began to disperse after a brief disruption to the concert.",
+    "translation": "Đám đông bắt đầu giải tán sau một sự gián đoạn ngắn của buổi hòa nhạc."
+  },
+  {
+    "id": "topic-46db16880ef8c885",
+    "word": "Disruption",
+    "meaning": "Sự gián đoạn, sự xáo trộn",
+    "batch": "life-a-codex",
+    "example": "The crowd began to disperse after a brief disruption to the concert.",
+    "translation": "Đám đông bắt đầu giải tán sau một sự gián đoạn ngắn của buổi hòa nhạc."
+  },
+  {
+    "id": "topic-654ae33c6aac84b6",
+    "word": "Dolphin",
+    "meaning": "Con cá heo",
+    "batch": "life-a-codex",
+    "example": "We watched a dolphin dive beneath the surface of the clear water.",
+    "translation": "Chúng tôi nhìn một con cá heo lặn xuống dưới mặt nước trong xanh."
+  },
+  {
+    "id": "topic-67e72920d86733df",
+    "word": "Donkey",
+    "meaning": "Con lừa",
+    "batch": "life-a-codex",
+    "example": "The docile, domesticated donkey carried baskets along the mountain path.",
+    "translation": "Con lừa được thuần hóa, dễ bảo chở những chiếc giỏ dọc con đường núi."
+  },
+  {
+    "id": "topic-e28520379c8d6caf",
+    "word": "Dove",
+    "meaning": "Con bồ câu",
+    "batch": "life-a-codex",
+    "example": "A white dove landed on the roof of the old house.",
+    "translation": "Một con bồ câu trắng đậu trên mái ngôi nhà cũ."
+  },
+  {
+    "id": "topic-58d6a215b723452f",
+    "word": "Dub",
+    "meaning": "Lồng tiếng",
+    "batch": "life-a-codex",
+    "example": "The studio will dub the animated film into Vietnamese for local audiences.",
+    "translation": "Hãng phim sẽ lồng tiếng Việt cho bộ phim hoạt hình để phục vụ khán giả trong nước."
+  },
+  {
+    "id": "topic-663927e069abc8b2",
+    "word": "dwell",
+    "meaning": "ở/trú ngụ (tại đâu)",
+    "batch": "life-a-codex",
+    "example": "In the legend, mountain spirits dwell in caves above the village.",
+    "translation": "Trong truyền thuyết, những linh hồn núi trú ngụ trong các hang động phía trên ngôi làng."
+  },
+  {
+    "id": "topic-046f04d31cd38e33",
+    "word": "Energetic",
+    "meaning": "Hoạt bát",
+    "batch": "life-a-codex",
+    "example": "The energetic children played outside until it was time for dinner.",
+    "translation": "Những đứa trẻ hoạt bát chơi bên ngoài cho đến giờ ăn tối."
+  },
+  {
+    "id": "topic-782932bfbe7c4dd5",
+    "word": "Enhance",
+    "meaning": "Nâng cao, cải thiện",
+    "batch": "life-a-codex",
+    "example": "Soft lighting can enhance the atmosphere of a small restaurant.",
+    "translation": "Ánh sáng dịu có thể cải thiện bầu không khí của một nhà hàng nhỏ."
+  },
+  {
+    "id": "topic-22c6e93f7939b631",
+    "word": "Entertain",
+    "meaning": "Giải trí; chiêu đãi",
+    "batch": "life-a-codex",
+    "example": "An engaging story can entertain children during a long journey.",
+    "translation": "Một câu chuyện hấp dẫn có thể giúp trẻ giải trí trong một chuyến đi dài."
+  },
+  {
+    "id": "topic-2486ed2845140282",
+    "word": "Event organizer",
+    "meaning": "Người tổ chức sự kiện",
+    "batch": "life-a-codex",
+    "example": "The event organizer handles event planning and confirms every detail before the event.",
+    "translation": "Người tổ chức sự kiện phụ trách việc lên kế hoạch và xác nhận từng chi tiết trước sự kiện."
+  },
+  {
+    "id": "prep-cd2782ee4f5e7551",
+    "word": "Expire",
+    "meaning": "Hết hạn",
+    "batch": "life-a-codex",
+    "example": "My library card will expire soon, so I need to extend its validity.",
+    "translation": "Thẻ thư viện của tôi sắp hết hạn nên tôi cần gia hạn hiệu lực."
+  },
+  {
+    "id": "prep-61a8b24f553b2d29",
+    "word": "Exquisite",
+    "meaning": "Tinh tế",
+    "batch": "life-a-codex",
+    "example": "Handle the delicate vase carefully; its exquisite decoration is painted by hand.",
+    "translation": "Cầm chiếc bình dễ vỡ cẩn thận; phần trang trí tinh tế của nó được vẽ bằng tay."
+  },
+  {
+    "id": "prep-353a8e822dd2c29b",
+    "word": "Fad",
+    "meaning": "Môt nhất thời, sở thích kỳ cục",
+    "batch": "life-a-codex",
+    "example": "The unusual fashion fad disappeared after just one summer.",
+    "translation": "Trào lưu thời trang khác thường ấy biến mất chỉ sau một mùa hè."
+  },
+  {
+    "id": "topic-578cae9122300f43",
+    "word": "Feather",
+    "meaning": "Lông vũ",
+    "batch": "life-a-codex",
+    "example": "A gentle breeze can blow a light feather across the garden.",
+    "translation": "Một làn gió nhẹ có thể thổi một chiếc lông vũ qua khu vườn."
+  },
+  {
+    "id": "topic-a5e1769a8b9bb951",
+    "word": "Ferocious",
+    "meaning": "Hung dữ",
+    "batch": "life-a-codex",
+    "example": "The ferocious animal gave a fierce growl when approached.",
+    "translation": "Con vật hung dữ gầm lên dữ tợn khi bị tiến lại gần."
+  },
+  {
+    "id": "topic-26784442a607216e",
+    "word": "Fictional",
+    "meaning": "Hư cấu",
+    "batch": "life-a-codex",
+    "example": "The novel takes place in a fictional town beside a great river.",
+    "translation": "Cuốn tiểu thuyết diễn ra ở một thị trấn hư cấu bên cạnh một dòng sông lớn."
+  },
+  {
+    "id": "topic-efa31b3c37787c4a",
+    "word": "Fierce",
+    "meaning": "Dữ tợn",
+    "batch": "life-a-codex",
+    "example": "The ferocious animal gave a fierce growl when approached.",
+    "translation": "Con vật hung dữ gầm lên dữ tợn khi bị tiến lại gần."
+  },
+  {
+    "id": "topic-5c4ab9711c6db319",
+    "word": "Filmmaker",
+    "meaning": "Nhà làm phim",
+    "batch": "life-a-codex",
+    "example": "The young filmmaker was excited to attend her first film festival.",
+    "translation": "Nhà làm phim trẻ hào hứng tham dự liên hoan phim đầu tiên của mình."
+  },
+  {
+    "id": "prep-8f97d26bf9cdc932",
+    "word": "Firewall",
+    "meaning": "Tường lửa (Hệ thống bảo vệ mạng)",
+    "batch": "life-a-codex",
+    "example": "The firewall blocks network traffic that does not meet the security rules.",
+    "translation": "Tường lửa chặn lưu lượng mạng không đáp ứng các quy tắc bảo mật."
+  },
+  {
+    "id": "topic-11611d158158b0c7",
+    "word": "flee",
+    "meaning": "chạy trốn/chạy thoát",
+    "batch": "life-a-codex",
+    "example": "The family had to flee their home when the river flooded.",
+    "translation": "Gia đình phải chạy khỏi nhà khi nước sông dâng gây ngập lụt."
+  },
+  {
+    "id": "topic-192be381b87231bf",
+    "word": "fling",
+    "meaning": "quăng/tung",
+    "batch": "life-a-codex",
+    "example": "Do not fling your muddy boots onto the clean floor.",
+    "translation": "Đừng quăng đôi ủng đầy bùn lên sàn sạch."
+  },
+  {
+    "id": "topic-5e8d0b84c8054e90",
+    "word": "forbid",
+    "meaning": "cấm",
+    "batch": "life-a-codex",
+    "example": "The museum rules forbid visitors from touching the paintings.",
+    "translation": "Nội quy bảo tàng cấm du khách chạm vào tranh."
+  },
+  {
+    "id": "prep-40850492b6720013",
+    "word": "Fulfill",
+    "meaning": "Hoàn thiện, đáp ứng",
+    "batch": "life-a-codex",
+    "example": "We need to fulfill every order accurately to improve order fulfillment.",
+    "translation": "Chúng tôi cần đáp ứng chính xác mọi đơn hàng để cải thiện việc thực hiện đơn hàng."
+  },
+  {
+    "id": "prep-583b78dc9c37b097",
+    "word": "Fulfillment",
+    "meaning": "Thực hiện đơn hàng",
+    "batch": "life-a-codex",
+    "example": "We need to fulfill every order accurately to improve order fulfillment.",
+    "translation": "Chúng tôi cần đáp ứng chính xác mọi đơn hàng để cải thiện việc thực hiện đơn hàng."
+  },
+  {
+    "id": "prep-5b61fd4a91f22bd6",
+    "word": "Garment",
+    "meaning": "Quần áo, trang phục",
+    "batch": "life-a-codex",
+    "example": "Each garment is checked for loose threads before being packed.",
+    "translation": "Mỗi bộ trang phục được kiểm tra chỉ thừa trước khi đóng gói."
+  },
+  {
+    "id": "prep-41f09daffc4edf5b",
+    "word": "gather around the fountain",
+    "meaning": "tụ tập quanh đài phun nước",
+    "batch": "life-a-codex",
+    "example": "Visitors gather around the fountain to hear the guide's introduction.",
+    "translation": "Du khách tụ tập quanh đài phun nước để nghe phần giới thiệu của hướng dẫn viên."
+  },
+  {
+    "id": "prep-fbc05ed8df2f7ad3",
+    "word": "Geographical",
+    "meaning": "Thuộc về địa lý",
+    "batch": "life-a-codex",
+    "example": "The geographical location of the island makes travel difficult during storms.",
+    "translation": "Vị trí địa lý của hòn đảo khiến việc đi lại khó khăn khi có bão."
+  },
+  {
+    "id": "topic-6fab3cf04decea92",
+    "word": "Giraffe",
+    "meaning": "Con hươu cao cổ",
+    "batch": "life-a-codex",
+    "example": "A giraffe stretched its neck to reach the highest leaves.",
+    "translation": "Một con hươu cao cổ vươn cổ để với tới những chiếc lá cao nhất."
+  },
+  {
+    "id": "prep-28863df0a36db689",
+    "word": "Glimpse",
+    "meaning": "Cái nhìn thoáng qua",
+    "batch": "life-a-codex",
+    "example": "We caught a glimpse of the sea between the tall buildings.",
+    "translation": "Chúng tôi thoáng nhìn thấy biển qua khoảng trống giữa những tòa nhà cao."
+  },
+  {
+    "id": "topic-b1095cbc523788be",
+    "word": "Goldfish",
+    "meaning": "Con cá vàng",
+    "batch": "life-a-codex",
+    "example": "The child watched a goldfish swim around the small pond.",
+    "translation": "Đứa trẻ nhìn một con cá vàng bơi quanh chiếc ao nhỏ."
+  },
+  {
+    "id": "topic-73d0840ea5bb425f",
+    "word": "Govern",
+    "meaning": "Cai trị; điều hành; quản lý nhà nước",
+    "batch": "life-a-codex",
+    "example": "The government promised to govern transparently and improve local governance.",
+    "translation": "Chính phủ hứa điều hành minh bạch và cải thiện hoạt động quản trị địa phương."
+  },
+  {
+    "id": "prep-cef8e679e35ea178",
+    "word": "Hamper",
+    "meaning": "Cản trở, làm chậm trễ",
+    "batch": "life-a-codex",
+    "example": "Heavy rain could hamper efforts to repair the damaged bridge.",
+    "translation": "Mưa lớn có thể cản trở nỗ lực sửa cây cầu bị hư hỏng."
+  },
+  {
+    "id": "topic-71884b46c4ee36fb",
+    "word": "Hamper",
+    "meaning": "Gây cản trở, làm trở ngại",
+    "batch": "life-a-codex",
+    "example": "Heavy rain could hamper efforts to repair the damaged bridge.",
+    "translation": "Mưa lớn có thể cản trở nỗ lực sửa cây cầu bị hư hỏng."
+  },
+  {
+    "id": "topic-a1522e9994be7414",
+    "word": "Hamster",
+    "meaning": "Con chuột đồng",
+    "batch": "life-a-codex",
+    "example": "The hamster gathered bits of paper to make a soft nest.",
+    "translation": "Con chuột đồng gom những mẩu giấy để làm một chiếc tổ mềm."
+  },
+  {
+    "id": "topic-539af09372aaefc8",
+    "word": "Hen",
+    "meaning": "Con gà mái",
+    "batch": "life-a-codex",
+    "example": "The hen led her chicks into the shade beside the barn.",
+    "translation": "Con gà mái dẫn đàn con vào bóng râm cạnh chuồng."
+  },
+  {
+    "id": "topic-4c95dddac8bef39c",
+    "word": "Historical artifact",
+    "meaning": "Hiện vật lịch sử",
+    "batch": "life-a-codex",
+    "example": "The gallery displays a historical artifact beside photographs of the excavation.",
+    "translation": "Phòng trưng bày đặt một hiện vật lịch sử bên cạnh những bức ảnh khai quật."
+  },
+  {
+    "id": "prep-3cbdd35dd5b044cd",
+    "word": "Housekeeper",
+    "meaning": "Quản gia, người nội trợ",
+    "batch": "life-a-codex",
+    "example": "The housekeeper checks each guest room before new visitors arrive.",
+    "translation": "Người quản gia kiểm tra từng phòng khách trước khi khách mới đến."
+  },
+  {
+    "id": "prep-2985588bcddeaaec",
+    "word": "Illuminate",
+    "meaning": "Chiếu sáng",
+    "batch": "life-a-codex",
+    "example": "Small lanterns illuminate the garden path after sunset.",
+    "translation": "Những chiếc đèn lồng nhỏ chiếu sáng lối đi trong vườn sau hoàng hôn."
+  },
+  {
+    "id": "prep-2d9b30db8b228d05",
+    "word": "Imply",
+    "meaning": "Ngụ ý",
+    "batch": "life-a-codex",
+    "example": "Her smile seemed to imply that she already knew the surprise.",
+    "translation": "Nụ cười của cô ấy dường như ngụ ý rằng cô đã biết điều bất ngờ."
+  },
+  {
+    "id": "topic-16a67590df68292c",
+    "word": "Imply",
+    "meaning": "Ngụ ý, hàm ý",
+    "batch": "life-a-codex",
+    "example": "Her smile seemed to imply that she already knew the surprise.",
+    "translation": "Nụ cười của cô ấy dường như ngụ ý rằng cô đã biết điều bất ngờ."
+  },
+  {
+    "id": "prep-8fef09317ab4b449",
+    "word": "Impose",
+    "meaning": "Áp đặt",
+    "batch": "life-a-codex",
+    "example": "The venue may impose a limit on the number of visitors.",
+    "translation": "Địa điểm tổ chức có thể áp đặt giới hạn về số lượng khách tham quan."
+  },
+  {
+    "id": "prep-1fabcf86713ca7b8",
+    "word": "Impress",
+    "meaning": "Gây ấn tượng",
+    "batch": "life-a-codex",
+    "example": "His careful preparation helped impress the judges and create a strong first impression.",
+    "translation": "Sự chuẩn bị cẩn thận giúp anh ấy gây ấn tượng với giám khảo và tạo ấn tượng đầu tiên tốt."
+  },
+  {
+    "id": "topic-9dc0345fe257a607",
+    "word": "Improper",
+    "meaning": "Không thích hợp, không phù hợp",
+    "batch": "life-a-codex",
+    "example": "Playing loud music at midnight is improper and inconsiderate of your neighbors.",
+    "translation": "Mở nhạc lớn lúc nửa đêm là không phù hợp và thiếu ý tứ với hàng xóm."
+  },
+  {
+    "id": "topic-4b50f00d551e2d0e",
+    "word": "Inclined",
+    "meaning": "Có thiên hướng, có khuynh hướng",
+    "batch": "life-a-codex",
+    "example": "She is inclined to choose quiet holidays rather than crowded tours.",
+    "translation": "Cô ấy có xu hướng chọn những kỳ nghỉ yên tĩnh thay vì các chuyến tham quan đông đúc."
+  },
+  {
+    "id": "prep-645bb69532cbf8ac",
+    "word": "inconvenience",
+    "meaning": "sự bất tiện",
+    "batch": "life-a-codex",
+    "example": "We apologize for the inconvenience caused by the temporary entrance closure.",
+    "translation": "Chúng tôi xin lỗi vì sự bất tiện do lối vào tạm thời đóng cửa."
+  },
+  {
+    "id": "prep-25cb5530a2d5c294",
+    "word": "Incorporate",
+    "meaning": "Kết hợp",
+    "batch": "life-a-codex",
+    "example": "The architect will incorporate the original doorway into the new design.",
+    "translation": "Kiến trúc sư sẽ kết hợp khung cửa nguyên bản vào thiết kế mới."
+  },
+  {
+    "id": "prep-2f7a2e57dbe71700",
+    "word": "Incur",
+    "meaning": "Gánh chịu.",
+    "batch": "life-a-codex",
+    "example": "Returning the rented equipment late may incur an additional charge.",
+    "translation": "Trả thiết bị thuê muộn có thể khiến bạn phải chịu thêm phí."
+  },
+  {
+    "id": "prep-5928d8140a0f8ffb",
+    "word": "Indicator",
+    "meaning": "Dấu hiệu chỉ ra",
+    "batch": "life-a-codex",
+    "example": "The rising water level is an indicator that heavy rain has reached the valley.",
+    "translation": "Mực nước dâng là một dấu hiệu cho thấy mưa lớn đã đến thung lũng."
+  },
+  {
+    "id": "prep-3db177f2434fbd82",
+    "word": "Influx",
+    "meaning": "Dòng chảy, sự tràn vào",
+    "batch": "life-a-codex",
+    "example": "The summer festival brought an influx of visitors to the small town.",
+    "translation": "Lễ hội mùa hè khiến một lượng lớn du khách đổ về thị trấn nhỏ."
+  },
+  {
+    "id": "prep-6d8d19bf8a34dc61",
+    "word": "Ingredient",
+    "meaning": "Nguyên liệu",
+    "batch": "life-a-codex",
+    "example": "Fresh ginger is the key ingredient in this warming soup.",
+    "translation": "Gừng tươi là nguyên liệu chủ chốt trong món súp nóng này."
+  },
+  {
+    "id": "prep-80085b28d5ac0185",
+    "word": "ingredient",
+    "meaning": "thành phần",
+    "batch": "life-a-codex",
+    "example": "Fresh ginger is the key ingredient in this warming soup.",
+    "translation": "Gừng tươi là nguyên liệu chủ chốt trong món súp nóng này."
+  },
+  {
+    "id": "prep-e9f6c89432c47893",
+    "word": "Inspect",
+    "meaning": "Kiểm tra, xem xét",
+    "batch": "life-a-codex",
+    "example": "A technician will inspect the lift before the building opens tomorrow.",
+    "translation": "Một kỹ thuật viên sẽ kiểm tra thang máy trước khi tòa nhà mở cửa vào ngày mai."
+  },
+  {
+    "id": "prep-6fbdb27980e0b79b",
+    "word": "Instinct",
+    "meaning": "Bản năng",
+    "batch": "life-a-codex",
+    "example": "The bird's instinct led it back to the same nesting place.",
+    "translation": "Bản năng dẫn con chim trở lại cùng một nơi làm tổ."
+  },
+  {
+    "id": "topic-5656cc0615c3aa72",
+    "word": "Instrumental",
+    "meaning": "Thuộc về nhạc cụ; bản nhạc không lời",
+    "batch": "life-a-codex",
+    "example": "Soft instrumental music played while the guests waited for dinner.",
+    "translation": "Nhạc không lời nhẹ nhàng vang lên trong khi khách chờ bữa tối."
+  },
+  {
+    "id": "prep-75bfa4113813c9f8",
+    "word": "Integral",
+    "meaning": "Cần thiết, không thể thiếu",
+    "batch": "life-a-codex",
+    "example": "Reliable lighting is integral to the safe operation of the theater.",
+    "translation": "Ánh sáng đáng tin cậy là yếu tố không thể thiếu để nhà hát hoạt động an toàn."
+  },
+  {
+    "id": "prep-943796473c3898a9",
+    "word": "Intellectual Property (IP)",
+    "meaning": "Tài sản trí tuệ",
+    "batch": "life-a-codex",
+    "example": "The designer asked the company to protect her intellectual property (IP).",
+    "translation": "Nhà thiết kế yêu cầu công ty bảo vệ tài sản trí tuệ của mình."
+  },
+  {
+    "id": "topic-18b2fb626832cfec",
+    "word": "Investigative journalism",
+    "meaning": "Báo chí điều tra",
+    "batch": "life-a-codex",
+    "example": "Investigative journalism helps reporters investigate problems that ordinary daily reports overlook.",
+    "translation": "Báo chí điều tra giúp phóng viên tìm hiểu những vấn đề mà các bản tin hằng ngày thông thường bỏ qua."
+  },
+  {
+    "id": "topic-f15b0a3968edc79a",
+    "word": "Itinerary",
+    "meaning": "Lịch trình, kế hoạch hoạt động",
+    "batch": "life-a-codex",
+    "example": "Our itinerary includes a morning walk and an afternoon museum visit.",
+    "translation": "Lịch trình của chúng tôi bao gồm đi bộ buổi sáng và tham quan bảo tàng buổi chiều."
+  },
+  {
+    "id": "topic-4976f7f39616dc91",
+    "word": "Killer whale",
+    "meaning": "Con cá voi sát thủ",
+    "batch": "life-a-codex",
+    "example": "A killer whale surfaced near the boat before diving again.",
+    "translation": "Một con cá voi sát thủ nổi lên gần thuyền trước khi lặn xuống lần nữa."
+  },
+  {
+    "id": "topic-9c7764db31d7b2d6",
+    "word": "Kitten",
+    "meaning": "Con mèo con",
+    "batch": "life-a-codex",
+    "example": "The adorable kitten curled up in a cute little basket.",
+    "translation": "Chú mèo con đáng yêu cuộn mình trong một chiếc giỏ nhỏ dễ thương."
+  },
+  {
+    "id": "topic-3cd9f99051e1160d",
+    "word": "kneel",
+    "meaning": "quỳ",
+    "batch": "life-a-codex",
+    "example": "He had to kneel to look for the coin beneath the sofa.",
+    "translation": "Anh ấy phải quỳ xuống để tìm đồng xu dưới ghế sofa."
+  },
+  {
+    "id": "topic-d9de4ff4ebd9f670",
+    "word": "knit",
+    "meaning": "đan",
+    "batch": "life-a-codex",
+    "example": "My grandmother likes to knit warm scarves for the children.",
+    "translation": "Bà tôi thích đan khăn ấm cho những đứa trẻ."
+  },
+  {
+    "id": "topic-311b50ddc982cc86",
+    "word": "leap",
+    "meaning": "nhảy, nhảy qua",
+    "batch": "life-a-codex",
+    "example": "The children watched a frog leap from the bank into the pond.",
+    "translation": "Những đứa trẻ nhìn một con ếch nhảy từ bờ xuống ao."
+  },
+  {
+    "id": "topic-1db63cbdf4a818ff",
+    "word": "Leisure",
+    "meaning": "Thời gian rảnh",
+    "batch": "life-a-codex",
+    "example": "She enjoys painting and gardening during her leisure time.",
+    "translation": "Cô ấy thích vẽ và làm vườn trong thời gian rảnh."
+  },
+  {
+    "id": "topic-a86eb8ea648981fe",
+    "word": "lend",
+    "meaning": "cho mượn",
+    "batch": "life-a-codex",
+    "example": "Could you lend me a pen to complete this form?",
+    "translation": "Bạn có thể cho tôi mượn một cây bút để điền mẫu đơn này không?"
+  },
+  {
+    "id": "prep-ab2377d0dbe816a7",
+    "word": "Lengthy",
+    "meaning": "Dài dòng, kéo dài",
+    "batch": "life-a-codex",
+    "example": "The lengthy discussion ended without a decision on the new design.",
+    "translation": "Cuộc thảo luận kéo dài kết thúc mà chưa có quyết định về thiết kế mới."
+  },
+  {
+    "id": "topic-79326916dfc58d71",
+    "word": "Leopard",
+    "meaning": "Con báo",
+    "batch": "life-a-codex",
+    "example": "A leopard rested on a branch above the grassy plain.",
+    "translation": "Một con báo nghỉ trên cành cây phía trên đồng cỏ."
+  },
+  {
+    "id": "topic-af82ce5ccb7cc5f8",
+    "word": "Licensing",
+    "meaning": "Việc cấp phép",
+    "batch": "life-a-codex",
+    "example": "The licensing process must be completed before the new restaurant opens.",
+    "translation": "Quy trình cấp phép phải được hoàn thành trước khi nhà hàng mới mở cửa."
+  },
+  {
+    "id": "prep-298d07e4d3cf5ea8",
+    "word": "Litigation",
+    "meaning": "Kiện tụng/Tranh chấp pháp lý",
+    "batch": "life-a-codex",
+    "example": "Both neighbors preferred discussion to lengthy and expensive litigation.",
+    "translation": "Cả hai người hàng xóm đều chọn thảo luận thay vì kiện tụng kéo dài và tốn kém."
+  },
+  {
+    "id": "topic-965c9d450a7f903a",
+    "word": "Lobster",
+    "meaning": "Con tôm hùm",
+    "batch": "life-a-codex",
+    "example": "The restaurant serves grilled lobster with fresh vegetables and rice.",
+    "translation": "Nhà hàng phục vụ tôm hùm nướng với rau tươi và cơm."
+  },
+  {
+    "id": "topic-af1af2a7c025a0ec",
+    "word": "Logistics",
+    "meaning": "Công tác hậu cần, logistics",
+    "batch": "life-a-codex",
+    "example": "The logistics team arranged transport and storage for all the exhibition materials.",
+    "translation": "Nhóm hậu cần sắp xếp việc vận chuyển và lưu trữ toàn bộ vật liệu triển lãm."
+  },
+  {
+    "id": "prep-40b32b9d067a08a7",
+    "word": "Logistics",
+    "meaning": "Hậu cần (Vận chuyển, lưu trữ hàng hóa)",
+    "batch": "life-a-codex",
+    "example": "The logistics team arranged transport and storage for all the exhibition materials.",
+    "translation": "Nhóm hậu cần sắp xếp việc vận chuyển và lưu trữ toàn bộ vật liệu triển lãm."
+  },
+  {
+    "id": "prep-7cff35bbe998e13d",
+    "word": "Lush",
+    "meaning": "Tươi tốt, sum sê",
+    "batch": "life-a-codex",
+    "example": "Lush green gardens surround the majestic palace on the hill.",
+    "translation": "Những khu vườn xanh tươi bao quanh cung điện tráng lệ trên đồi."
+  },
+  {
+    "id": "prep-b60dfa827189cdb5",
+    "word": "Majestic",
+    "meaning": "Tráng lệ",
+    "batch": "life-a-codex",
+    "example": "Lush green gardens surround the majestic palace on the hill.",
+    "translation": "Những khu vườn xanh tươi bao quanh cung điện tráng lệ trên đồi."
+  },
+  {
+    "id": "topic-39269201cb0f93c0",
+    "word": "Majestic",
+    "meaning": "Uy nghi, oai vệ",
+    "batch": "life-a-codex",
+    "example": "Lush green gardens surround the majestic palace on the hill.",
+    "translation": "Những khu vườn xanh tươi bao quanh cung điện tráng lệ trên đồi."
+  },
+  {
+    "id": "prep-9e4c03522fd70836",
+    "word": "Malware",
+    "meaning": "Phần mềm độc hại",
+    "batch": "life-a-codex",
+    "example": "The technician removed the malware before restoring access to the files.",
+    "translation": "Kỹ thuật viên xóa phần mềm độc hại trước khi khôi phục quyền truy cập các tệp."
+  },
+  {
+    "id": "topic-95055fcd6a4239a6",
+    "word": "Mammals",
+    "meaning": "Động vật có vú",
+    "batch": "life-a-codex",
+    "example": "The children learned that whales are mammals rather than fish.",
+    "translation": "Những đứa trẻ biết được rằng cá voi là động vật có vú chứ không phải cá."
+  },
+  {
+    "id": "topic-b2f1f55b9a9d56c7",
+    "word": "Manuscript",
+    "meaning": "Bản thảo, thủ bản",
+    "batch": "life-a-codex",
+    "example": "The author sent the final manuscript to her editor on Monday.",
+    "translation": "Tác giả gửi bản thảo cuối cùng cho biên tập viên vào thứ Hai."
+  },
+  {
+    "id": "topic-e6fe9a6a139aea6e",
+    "word": "Media outlet",
+    "meaning": "Cơ quan, đơn vị truyền thông",
+    "batch": "life-a-codex",
+    "example": "Several media outlets provided media coverage of the town's anniversary celebration.",
+    "translation": "Vài cơ quan truyền thông đưa tin về lễ kỷ niệm ngày thành lập thị trấn."
+  },
+  {
+    "id": "topic-b3bc80218fa9bcbf",
+    "word": "Melody",
+    "meaning": "Giai điệu",
+    "batch": "life-a-codex",
+    "example": "I remember the melody, but I have forgotten some of the lyrics.",
+    "translation": "Tôi nhớ giai điệu nhưng đã quên một phần lời bài hát."
+  },
+  {
+    "id": "prep-3c413d396ce54d16",
+    "word": "Mentor",
+    "meaning": "Người hướng dẫn, người chỉ dẫn",
+    "batch": "life-a-codex",
+    "example": "A patient mentor helped her prepare for the first public presentation.",
+    "translation": "Một người hướng dẫn kiên nhẫn giúp cô ấy chuẩn bị cho bài thuyết trình trước công chúng đầu tiên."
+  },
+  {
+    "id": "prep-4391fbd33daa62d5",
+    "word": "mentor",
+    "meaning": "cố vấn",
+    "batch": "life-a-codex",
+    "example": "A patient mentor helped her prepare for the first public presentation.",
+    "translation": "Một người hướng dẫn kiên nhẫn giúp cô ấy chuẩn bị cho bài thuyết trình trước công chúng đầu tiên."
+  },
+  {
+    "id": "topic-7b5aecd823d9be5a",
+    "word": "Merge",
+    "meaning": "Hợp nhất, kết hợp",
+    "batch": "life-a-codex",
+    "example": "The organizers will merge the two small workshops into one larger session.",
+    "translation": "Ban tổ chức sẽ hợp nhất hai buổi hội thảo nhỏ thành một phiên lớn hơn."
+  },
+  {
+    "id": "prep-77b6c23cd63f722b",
+    "word": "Minimize",
+    "meaning": "Giảm thiểu",
+    "batch": "life-a-codex",
+    "example": "Booking early can minimize the risk of missing the workshop.",
+    "translation": "Đặt chỗ sớm có thể giảm thiểu nguy cơ bỏ lỡ buổi hội thảo."
+  },
+  {
+    "id": "topic-359ff21a449e44c4",
+    "word": "mislead",
+    "meaning": "làm lạc đường",
+    "batch": "life-a-codex",
+    "example": "An outdated map can mislead hikers into taking the wrong path.",
+    "translation": "Một bản đồ lỗi thời có thể làm người đi bộ đường dài đi nhầm đường."
+  },
+  {
+    "id": "topic-182843ad1bbe25ba",
+    "word": "Monument",
+    "meaning": "Đài tưởng niệm, công trình kỷ niệm",
+    "batch": "life-a-codex",
+    "example": "The memorial is a stone monument dedicated to local rescue workers.",
+    "translation": "Đài tưởng niệm là một công trình bằng đá dành cho những nhân viên cứu hộ địa phương."
+  },
+  {
+    "id": "topic-2ea26e4d78f777a0",
+    "word": "Mosquito",
+    "meaning": "Con muỗi",
+    "batch": "life-a-codex",
+    "example": "A mosquito landed on the window beside my bed.",
+    "translation": "Một con muỗi đậu trên cửa sổ cạnh giường tôi."
+  },
+  {
+    "id": "topic-744800ca3d6b864b",
+    "word": "Moth",
+    "meaning": "Con bướm đêm",
+    "batch": "life-a-codex",
+    "example": "A small moth flew around the lamp on the porch.",
+    "translation": "Một con bướm đêm nhỏ bay quanh ngọn đèn ngoài hiên."
+  },
+  {
+    "id": "prep-dde9b4c16f26d0cf",
+    "word": "Motivate",
+    "meaning": "Động viên",
+    "batch": "life-a-codex",
+    "example": "Small achievable goals can motivate students to practice every day.",
+    "translation": "Những mục tiêu nhỏ có thể đạt được có thể động viên học sinh luyện tập mỗi ngày."
+  },
+  {
+    "id": "prep-cd2a1537b6c2b2d8",
+    "word": "Negotiate",
+    "meaning": "Đàm phán, thương lượng",
+    "batch": "life-a-codex",
+    "example": "The neighbors will negotiate a convenient time for the shared repair work.",
+    "translation": "Những người hàng xóm sẽ thương lượng một thời điểm thuận tiện để sửa chữa chung."
+  },
+  {
+    "id": "prep-de1e389c5fae3a24",
+    "word": "Notify",
+    "meaning": "Thông báo",
+    "batch": "life-a-codex",
+    "example": "A notice by the entrance will notify visitors of any schedule changes.",
+    "translation": "Một thông báo cạnh lối vào sẽ báo cho du khách về mọi thay đổi lịch trình."
+  },
+  {
+    "id": "prep-e6d23a1deef8a45e",
+    "word": "Occupancy",
+    "meaning": "Sự chiếm đóng, sự sử dụng",
+    "batch": "life-a-codex",
+    "example": "The building is not ready for occupancy until the repairs are complete.",
+    "translation": "Tòa nhà chưa sẵn sàng để sử dụng cho đến khi việc sửa chữa hoàn tất."
+  },
+  {
+    "id": "topic-03805d62bcb3196a",
+    "word": "Octopus",
+    "meaning": "Con bạch tuộc",
+    "batch": "life-a-codex",
+    "example": "An octopus squeezed into a narrow gap between the rocks.",
+    "translation": "Một con bạch tuộc luồn vào khe hẹp giữa những tảng đá."
+  },
+  {
+    "id": "prep-1b089c1037b63d10",
+    "word": "Offset",
+    "meaning": "Bù lại",
+    "batch": "life-a-codex",
+    "example": "The extra ticket sales helped offset the cost of hiring a larger hall.",
+    "translation": "Doanh thu bán vé tăng thêm giúp bù lại chi phí thuê hội trường lớn hơn."
+  },
+  {
+    "id": "topic-0c6ab2529a7346a7",
+    "word": "offset",
+    "meaning": "đền bù",
+    "batch": "life-a-codex",
+    "example": "The extra ticket sales helped offset the cost of hiring a larger hall.",
+    "translation": "Doanh thu bán vé tăng thêm giúp bù lại chi phí thuê hội trường lớn hơn."
+  },
+  {
+    "id": "topic-e67c72df20a54152",
+    "word": "Oppose",
+    "meaning": "Phản đối; chống lại",
+    "batch": "life-a-codex",
+    "example": "The opposition party plans to oppose the proposal, despite growing opposition to its position.",
+    "translation": "Đảng đối lập dự định phản đối đề xuất mặc dù lập trường của đảng đang bị phản đối ngày càng nhiều."
+  },
+  {
+    "id": "prep-4711b97d86a5d81a",
+    "word": "Opt",
+    "meaning": "Chọn, lựa chọn",
+    "batch": "life-a-codex",
+    "example": "You can opt for a shorter tour if that option suits your schedule.",
+    "translation": "Bạn có thể chọn chuyến tham quan ngắn hơn nếu lựa chọn đó phù hợp với lịch trình của bạn."
+  },
+  {
+    "id": "topic-d52fd939ebf777e9",
+    "word": "Opt",
+    "meaning": "Lựa chọn",
+    "batch": "life-a-codex",
+    "example": "You can opt for a shorter tour if that option suits your schedule.",
+    "translation": "Bạn có thể chọn chuyến tham quan ngắn hơn nếu lựa chọn đó phù hợp với lịch trình của bạn."
+  },
+  {
+    "id": "topic-ea25caf8ebfcdd6e",
+    "word": "Organizer",
+    "meaning": "Người tổ chức, đơn vị tổ chức",
+    "batch": "life-a-codex",
+    "example": "The organizer thanked every organization that supported the community festival.",
+    "translation": "Người tổ chức cảm ơn mọi tổ chức đã hỗ trợ lễ hội cộng đồng."
+  },
+  {
+    "id": "prep-4b0471856a681cb0",
+    "word": "Outdated",
+    "meaning": "Lỗi thời, cũ kỹ",
+    "batch": "life-a-codex",
+    "example": "The outdated timetable still shows bus routes that no longer operate.",
+    "translation": "Thời gian biểu lỗi thời vẫn ghi những tuyến xe buýt không còn hoạt động."
+  },
+  {
+    "id": "prep-8e904bd3e29b824f",
+    "word": "outline",
+    "meaning": "dàn ý",
+    "batch": "life-a-codex",
+    "example": "Write a short outline before drafting the full presentation.",
+    "translation": "Viết một dàn ý ngắn trước khi soạn toàn bộ bài thuyết trình."
+  },
+  {
+    "id": "topic-bd9bb2adcc71a304",
+    "word": "Agreeable",
+    "meaning": "Dễ chịu; phù hợp",
+    "batch": "life-a-codex",
+    "example": "We found an agreeable place to rest beside the river.",
+    "translation": "Chúng tôi tìm được một nơi dễ chịu để nghỉ bên bờ sông."
+  },
+  {
+    "id": "topic-f04d54018dec9a1a",
+    "word": "Anaconda",
+    "meaning": "Con trăn Nam Mỹ",
+    "batch": "life-a-codex",
+    "example": "An anaconda moved slowly through the shallow river water.",
+    "translation": "Một con trăn Nam Mỹ di chuyển chậm qua vùng nước nông của dòng sông."
+  },
+  {
+    "id": "topic-9ed32bacfc71bf23",
+    "word": "Appetizer",
+    "meaning": "Món khai vị",
+    "batch": "life-a-codex",
+    "example": "The small appetizer improved my appetite before the main course arrived.",
+    "translation": "Món khai vị nhỏ khiến tôi ngon miệng hơn trước khi món chính được mang ra."
+  },
+  {
+    "id": "topic-342c6603c0dd7d31",
+    "word": "backslide",
+    "meaning": "tái phạm",
+    "batch": "life-a-codex",
+    "example": "Without regular practice, he may backslide into his old habit of arriving late.",
+    "translation": "Nếu không rèn luyện thường xuyên, anh ấy có thể tái phạm thói quen đến muộn."
+  },
+  {
+    "id": "topic-24ace4ccda005bae",
+    "word": "befall",
+    "meaning": "(cái gì) xảy đến",
+    "batch": "life-a-codex",
+    "example": "Nobody could predict the troubles that would befall the village that winter.",
+    "translation": "Không ai đoán được những khó khăn sẽ xảy đến với ngôi làng vào mùa đông ấy."
+  },
+  {
+    "id": "topic-3884c6faa67220ca",
+    "word": "beset",
+    "meaning": "ảnh hưởng/tác động xấu",
+    "batch": "life-a-codex",
+    "example": "Unexpected delays continue to beset the bridge repair project.",
+    "translation": "Những sự chậm trễ bất ngờ tiếp tục gây khó khăn cho dự án sửa cầu."
+  },
+  {
+    "id": "topic-73661415769c02ab",
+    "word": "bespeak",
+    "meaning": "thể hiện/cho thấy điều gì",
+    "batch": "life-a-codex",
+    "example": "The carefully arranged flowers bespeak her attention to every small detail.",
+    "translation": "Những bông hoa được sắp xếp cẩn thận thể hiện sự chú ý của cô ấy đến từng chi tiết nhỏ."
+  },
+  {
+    "id": "topic-05e7cd7d56ed1180",
+    "word": "browbeat",
+    "meaning": "đe dọa/hăm dọa ai để họ làm gì",
+    "batch": "life-a-codex",
+    "example": "A good manager should not browbeat employees into accepting unreasonable deadlines.",
+    "translation": "Một quản lý tốt không nên hăm dọa nhân viên để họ chấp nhận những hạn chót vô lý."
+  },
+  {
+    "id": "topic-ab42b6fd102aa2d7",
+    "word": "Captivating",
+    "meaning": "Lôi cuốn, hấp dẫn",
+    "batch": "life-a-codex",
+    "example": "The film's captivating story and beautiful cinematography held our attention throughout.",
+    "translation": "Câu chuyện lôi cuốn và nghệ thuật quay phim đẹp mắt giữ sự chú ý của chúng tôi suốt bộ phim."
+  },
+  {
+    "id": "topic-3953f00b68e13155",
+    "word": "Categorize",
+    "meaning": "Phân loại",
+    "batch": "life-a-codex",
+    "example": "The volunteers categorize each item before adding it to the collection.",
+    "translation": "Các tình nguyện viên phân loại từng món trước khi thêm vào bộ sưu tập."
+  },
+  {
+    "id": "topic-20a94f24657464b6",
+    "word": "Chameleon",
+    "meaning": "Con tắc kè hoa",
+    "batch": "life-a-codex",
+    "example": "The chameleon is a cold-blooded animal that rests on branches in the sun.",
+    "translation": "Tắc kè hoa là động vật máu lạnh thường nghỉ trên cành cây dưới nắng."
+  },
+  {
+    "id": "topic-842a79fcdbb70bc5",
+    "word": "chide",
+    "meaning": "mắng, chửi",
+    "batch": "life-a-codex",
+    "example": "The teacher did not chide him for making an honest mistake.",
+    "translation": "Giáo viên không mắng cậu ấy vì một sai sót vô ý."
+  },
+  {
+    "id": "topic-26a053a158629166",
+    "word": "Chipmunk",
+    "meaning": "Con sóc",
+    "batch": "life-a-codex",
+    "example": "A chipmunk carried a seed into a hole beside the tree.",
+    "translation": "Một con sóc chuột mang một hạt giống vào chiếc hang cạnh gốc cây."
+  },
+  {
+    "id": "topic-c01dc053dbda561c",
+    "word": "Choosy",
+    "meaning": "Kén chọn",
+    "batch": "life-a-codex",
+    "example": "My sister is choosy about shoes and takes time to choose a pair.",
+    "translation": "Chị tôi kén chọn giày và mất nhiều thời gian để chọn một đôi."
+  },
+  {
+    "id": "topic-48f9ba907f8621cf",
+    "word": "cleave",
+    "meaning": "chẻ, tách hai",
+    "batch": "life-a-codex",
+    "example": "Use a sharp axe to cleave the log into smaller pieces.",
+    "translation": "Dùng một chiếc rìu sắc để chẻ khúc gỗ thành những mảnh nhỏ hơn."
+  },
+  {
+    "id": "topic-3deb0c87e64a6994",
+    "word": "cleave",
+    "meaning": "dính chặt",
+    "batch": "life-a-codex",
+    "example": "Wet clay can cleave to your boots as you cross the field.",
+    "translation": "Đất sét ướt có thể dính chặt vào ủng khi bạn đi qua cánh đồng."
+  },
+  {
+    "id": "topic-ad929451aa3e0c38",
+    "word": "clothe",
+    "meaning": "che phủ",
+    "batch": "life-a-codex",
+    "example": "Snow will clothe the mountain slopes in white by morning.",
+    "translation": "Tuyết sẽ phủ trắng những sườn núi vào buổi sáng."
+  },
+  {
+    "id": "topic-c650a08196b078de",
+    "word": "Clownfish",
+    "meaning": "Con cá hề",
+    "batch": "life-a-codex",
+    "example": "A clownfish swam beside a bright patch of coral.",
+    "translation": "Một con cá hề bơi cạnh một mảng san hô rực rỡ."
+  },
+  {
+    "id": "topic-1b700dd5ae438ae8",
+    "word": "Cockatoo",
+    "meaning": "Con vẹt mào",
+    "batch": "life-a-codex",
+    "example": "The white cockatoo lifted its crest when the keeper entered.",
+    "translation": "Con vẹt mào trắng dựng mào khi người chăm sóc bước vào."
+  },
+  {
+    "id": "topic-d3aa25eb825e81be",
+    "word": "Concentrate on (phr v)",
+    "meaning": "Tập trung vào",
+    "batch": "life-a-codex",
+    "example": "Please concentrate on the instructions before starting the experiment.",
+    "translation": "Vui lòng tập trung vào hướng dẫn trước khi bắt đầu thí nghiệm.",
+    "targetForm": "concentrate on"
+  },
+  {
+    "id": "topic-84053b38038af865",
+    "word": "crossbreed",
+    "meaning": "cho lai giống",
+    "batch": "life-a-codex",
+    "example": "The researchers crossbreed two varieties of rice to improve drought tolerance.",
+    "translation": "Các nhà nghiên cứu cho lai hai giống lúa để cải thiện khả năng chịu hạn."
+  },
+  {
+    "id": "topic-e2ad9e9e1f8da1de",
+    "word": "Cuddly",
+    "meaning": "Dễ ôm, âu yếm",
+    "batch": "life-a-codex",
+    "example": "The child chose a cuddly toy bear from the shelf.",
+    "translation": "Đứa trẻ chọn một chú gấu đồ chơi mềm mại dễ ôm trên kệ."
+  },
+  {
+    "id": "topic-a1e3b6d745bd4585",
+    "word": "Curate",
+    "meaning": "Tuyển chọn và sắp xếp hiện vật hoặc tác phẩm",
+    "batch": "life-a-codex",
+    "example": "The curator will curate an exhibition of photographs from local families.",
+    "translation": "Giám tuyển sẽ tuyển chọn và sắp xếp một triển lãm ảnh từ các gia đình địa phương."
+  },
+  {
+    "id": "topic-14e5851e60de2aff",
+    "word": "daydream",
+    "meaning": "suy nghĩ vẩn vơ/mơ mộng viển vông",
+    "batch": "life-a-codex",
+    "example": "He tends to daydream during long bus journeys through the countryside.",
+    "translation": "Anh ấy thường mơ mộng trong những chuyến xe buýt dài qua vùng quê."
+  },
+  {
+    "id": "topic-8dacaf7143a8c841",
+    "word": "disprove",
+    "meaning": "bác bỏ",
+    "batch": "life-a-codex",
+    "example": "The new measurements helped disprove the claim that the wall was perfectly straight.",
+    "translation": "Những phép đo mới giúp bác bỏ nhận định rằng bức tường hoàn toàn thẳng."
+  },
+  {
+    "id": "topic-e63fef97c2174884",
+    "word": "Disseminate",
+    "meaning": "Phổ biến, truyền bá thông tin",
+    "batch": "life-a-codex",
+    "example": "The library will disseminate information about free evening classes.",
+    "translation": "Thư viện sẽ phổ biến thông tin về các lớp học buổi tối miễn phí."
+  },
+  {
+    "id": "topic-14abbf35dfaaa71d",
+    "word": "Docile",
+    "meaning": "Dễ bảo, dễ sai khiến",
+    "batch": "life-a-codex",
+    "example": "The docile, domesticated donkey carried baskets along the mountain path.",
+    "translation": "Con lừa được thuần hóa, dễ bảo chở những chiếc giỏ dọc con đường núi."
+  },
+  {
+    "id": "topic-6ae0293e3fae636b",
+    "word": "Domesticated",
+    "meaning": "Được thuần hóa",
+    "batch": "life-a-codex",
+    "example": "The docile, domesticated donkey carried baskets along the mountain path.",
+    "translation": "Con lừa được thuần hóa, dễ bảo chở những chiếc giỏ dọc con đường núi."
+  },
+  {
+    "id": "topic-75ea4b26a21fa567",
+    "word": "Dragonfly",
+    "meaning": "Con chuồn chuồn",
+    "batch": "life-a-codex",
+    "example": "A dragonfly hovered above the pond before settling on a leaf.",
+    "translation": "Một con chuồn chuồn bay lơ lửng trên ao trước khi đậu trên một chiếc lá."
+  },
+  {
+    "id": "topic-17608e3e4ceed8b1",
+    "word": "Dromedary",
+    "meaning": "Con lạc đà một bướu",
+    "batch": "life-a-codex",
+    "example": "The dromedary carried supplies across the sandy desert path.",
+    "translation": "Con lạc đà một bướu chở vật tư qua con đường sa mạc đầy cát."
+  },
+  {
+    "id": "topic-ddbc5917013e71dc",
+    "word": "Ferret out",
+    "meaning": "Tìm thấy",
+    "batch": "life-a-codex",
+    "example": "The reporter worked for weeks to ferret out the missing details.",
+    "translation": "Phóng viên làm việc nhiều tuần để tìm ra những chi tiết còn thiếu."
+  },
+  {
+    "id": "prep-dc51f2a00ba2d46f",
+    "word": "First Contact Resolution (FCR)",
+    "meaning": "Giải quyết ngay trong lần liên hệ đầu tiên",
+    "batch": "life-a-codex",
+    "example": "Our team improved first contact resolution (FCR) by giving support agents better troubleshooting guides.",
+    "translation": "Nhóm chúng tôi cải thiện việc giải quyết ngay trong lần liên hệ đầu tiên bằng cách cung cấp hướng dẫn xử lý sự cố tốt hơn cho nhân viên hỗ trợ."
+  },
+  {
+    "id": "prep-d84817b902a48ced",
+    "word": "Fluctuate",
+    "meaning": "Dao động",
+    "batch": "life-a-codex",
+    "example": "Vegetable prices fluctuate as the seasons and weather conditions change.",
+    "translation": "Giá rau dao động khi mùa và điều kiện thời tiết thay đổi."
+  },
+  {
+    "id": "topic-29c0502ead90a323",
+    "word": "forego",
+    "meaning": "quyết định không cólàm",
+    "batch": "life-a-codex",
+    "example": "They decided to forego an expensive holiday and save for a house instead.",
+    "translation": "Họ quyết định không đi một kỳ nghỉ đắt tiền để dành tiền mua nhà."
+  },
+  {
+    "id": "topic-e6450fd3c1195b2b",
+    "word": "foresee",
+    "meaning": "thấy trước được cái gì",
+    "batch": "life-a-codex",
+    "example": "We could not foresee how much the storm would disrupt our plans.",
+    "translation": "Chúng tôi không thể thấy trước cơn bão sẽ làm xáo trộn kế hoạch đến mức nào."
+  },
+  {
+    "id": "topic-ff0d22b06d477b8d",
+    "word": "foretell",
+    "meaning": "tiên đoán/nói trước được cái gì",
+    "batch": "life-a-codex",
+    "example": "Dark clouds alone cannot foretell exactly when the rain will start.",
+    "translation": "Chỉ những đám mây đen không thể báo trước chính xác khi nào mưa bắt đầu."
+  },
+  {
+    "id": "topic-e29f5f7bc2750b9e",
+    "word": "forsake",
+    "meaning": "rũ bỏcái gì",
+    "batch": "life-a-codex",
+    "example": "She refused to forsake her friends when they needed help.",
+    "translation": "Cô ấy từ chối bỏ rơi bạn bè khi họ cần giúp đỡ."
+  },
+  {
+    "id": "topic-1fee31990025c2d4",
+    "word": "frostbite",
+    "meaning": "làm/gây bỏng lạnh",
+    "batch": "life-a-codex",
+    "example": "Bitter winds can frostbite exposed skin during a long winter journey.",
+    "translation": "Gió rét buốt có thể gây bỏng lạnh cho phần da hở trong một hành trình mùa đông dài."
+  },
+  {
+    "id": "topic-34b524002133f297",
+    "word": "gild",
+    "meaning": "mạ vàng",
+    "batch": "life-a-codex",
+    "example": "The craftsperson will gild the wooden frame before restoring the painting.",
+    "translation": "Nghệ nhân sẽ mạ vàng khung gỗ trước khi phục chế bức tranh."
+  },
+  {
+    "id": "topic-329a7da84231e616",
+    "word": "gird",
+    "meaning": "đeo vào",
+    "batch": "life-a-codex",
+    "example": "In the play, the soldier will gird himself with a ceremonial sword.",
+    "translation": "Trong vở kịch, người lính sẽ đeo một thanh kiếm nghi lễ vào người."
+  },
+  {
+    "id": "topic-54c52d72dd043835",
+    "word": "Green Iguana",
+    "meaning": "Con cự đà xanh",
+    "batch": "life-a-codex",
+    "example": "A green iguana rested on a branch above the stream.",
+    "translation": "Một con cự đà xanh nằm nghỉ trên cành cây phía trên dòng suối."
+  },
+  {
+    "id": "topic-cdebdf6bf1a0edf3",
+    "word": "handwrite",
+    "meaning": "viết tay",
+    "batch": "life-a-codex",
+    "example": "Please handwrite a short thank-you note on the blank card.",
+    "translation": "Vui lòng viết tay một lời cảm ơn ngắn lên tấm thiệp trống."
+  },
+  {
+    "id": "topic-affff77bb2943399",
+    "word": "heave",
+    "meaning": "trục lên",
+    "batch": "life-a-codex",
+    "example": "The crew used ropes to heave the heavy box onto the deck.",
+    "translation": "Thủy thủ đoàn dùng dây thừng kéo chiếc thùng nặng lên boong."
+  },
+  {
+    "id": "topic-7ee09df86005923a",
+    "word": "hew",
+    "meaning": "chặt, đốn",
+    "batch": "life-a-codex",
+    "example": "The workers will hew down the dead tree before it falls.",
+    "translation": "Công nhân sẽ đốn cây đã chết trước khi nó đổ."
+  },
+  {
+    "id": "prep-d6586bdb805583ae",
+    "word": "High time (Phrasal noun)",
+    "meaning": "Đã đến lúc, thời điểm phù hợp",
+    "batch": "life-a-codex",
+    "example": "It is high time we replaced the broken chairs in this classroom.",
+    "translation": "Đã đến lúc chúng ta thay những chiếc ghế hỏng trong lớp học này.",
+    "targetForm": "high time"
+  },
+  {
+    "id": "topic-a50b8d1e9f8809b8",
+    "word": "House Gecko",
+    "meaning": "Con thạch sùng",
+    "batch": "life-a-codex",
+    "example": "A house gecko climbed the wall near the kitchen light.",
+    "translation": "Một con thạch sùng bò lên tường gần đèn bếp."
+  },
+  {
+    "id": "prep-25a777321202e140",
+    "word": "Idyllic",
+    "meaning": "Bình dị",
+    "batch": "life-a-codex",
+    "example": "We spent an idyllic afternoon cycling through the peaceful village.",
+    "translation": "Chúng tôi trải qua một buổi chiều bình dị khi đạp xe qua ngôi làng yên bình."
+  },
+  {
+    "id": "topic-8696bd1b7ac853b2",
+    "word": "inbreed",
+    "meaning": "lai giống cận huyết",
+    "batch": "life-a-codex",
+    "example": "Small isolated populations may inbreed when unrelated mates are unavailable.",
+    "translation": "Các quần thể nhỏ bị cô lập có thể giao phối cận huyết khi không có bạn tình không cùng họ hàng."
+  },
+  {
+    "id": "topic-55a0509be059e64b",
+    "word": "Inconsiderate",
+    "meaning": "Thiếu quan tâm đến người khác; thiếu ý tứ",
+    "batch": "life-a-codex",
+    "example": "Playing loud music at midnight is improper and inconsiderate of your neighbors.",
+    "translation": "Mở nhạc lớn lúc nửa đêm là không phù hợp và thiếu ý tứ với hàng xóm."
+  },
+  {
+    "id": "prep-1af53ebfabcf43aa",
+    "word": "Inconsiderate",
+    "meaning": "Thiếu quan tâm, thiếu chu đáo",
+    "batch": "life-a-codex",
+    "example": "Playing loud music at midnight is improper and inconsiderate of your neighbors.",
+    "translation": "Mở nhạc lớn lúc nửa đêm là không phù hợp và thiếu ý tứ với hàng xóm."
+  },
+  {
+    "id": "prep-886fab9adbb59f9f",
+    "word": "Indemnity",
+    "meaning": "Bồi thường (Bảo đảm không bị thiệt hại)",
+    "batch": "life-a-codex",
+    "example": "The contract includes an indemnity covering damage to the owner's equipment.",
+    "translation": "Hợp đồng có một điều khoản bồi thường đối với thiệt hại cho thiết bị của chủ sở hữu."
+  },
+  {
+    "id": "prep-e8d60341b477af10",
+    "word": "Influencer",
+    "meaning": "Người ảnh hưởng",
+    "batch": "life-a-codex",
+    "example": "The travel influencer shared a video about using public transport in the city.",
+    "translation": "Người có ảnh hưởng trong lĩnh vực du lịch chia sẻ một video về sử dụng phương tiện công cộng trong thành phố."
+  },
+  {
+    "id": "topic-e228b6ab95e77858",
+    "word": "inlay",
+    "meaning": "cẩn, khảm",
+    "batch": "life-a-codex",
+    "example": "The artisan will inlay small pieces of shell into the wooden box.",
+    "translation": "Nghệ nhân sẽ khảm những mảnh vỏ sò nhỏ vào chiếc hộp gỗ."
+  },
+  {
+    "id": "prep-35063ba8a8c2e486",
+    "word": "Innovate",
+    "meaning": "Đổi mới, cải tiến",
+    "batch": "life-a-codex",
+    "example": "Small businesses must innovate to meet changing customer expectations.",
+    "translation": "Các doanh nghiệp nhỏ phải đổi mới để đáp ứng kỳ vọng thay đổi của khách hàng."
+  },
+  {
+    "id": "topic-7c2e303190a7bc97",
+    "word": "inset",
+    "meaning": "dát, ghép",
+    "batch": "life-a-codex",
+    "example": "The jeweler will inset a small blue stone into the silver ring.",
+    "translation": "Thợ kim hoàn sẽ gắn một viên đá xanh nhỏ vào chiếc nhẫn bạc."
+  },
+  {
+    "id": "topic-afc7e582d257fbe3",
+    "word": "interbreed",
+    "meaning": "giao phối, lai giống",
+    "batch": "life-a-codex",
+    "example": "Closely related species can sometimes interbreed where their habitats overlap.",
+    "translation": "Các loài có quan hệ gần đôi khi có thể lai giống ở nơi môi trường sống giao nhau."
+  },
+  {
+    "id": "topic-1d7affdad22575e0",
+    "word": "interweave",
+    "meaning": "trộn lẫn, xen lẫn",
+    "batch": "life-a-codex",
+    "example": "The author will interweave family memories with events from local history.",
+    "translation": "Tác giả sẽ đan xen ký ức gia đình với những sự kiện trong lịch sử địa phương."
+  },
+  {
+    "id": "topic-1dc0a1f9433ff388",
+    "word": "interwind",
+    "meaning": "cuộn vào, quấn vào",
+    "batch": "life-a-codex",
+    "example": "The craftsperson will interwind the two thin wires to make a stronger cord.",
+    "translation": "Nghệ nhân sẽ quấn đan hai sợi dây kim loại mảnh để tạo một sợi chắc hơn."
+  },
+  {
+    "id": "prep-d6fdce0f2e944f8d",
+    "word": "invoice/ receipt",
+    "meaning": "hóa đơn/ biên lai",
+    "batch": "life-a-codex",
+    "example": "Please keep the invoice and receipt together as proof of purchase.",
+    "translation": "Vui lòng giữ hóa đơn và biên lai cùng nhau làm bằng chứng mua hàng.",
+    "targetForm": "invoice and receipt"
+  },
+  {
+    "id": "prep-516ce060093c54d6",
+    "word": "Irritate",
+    "meaning": "Kích thích",
+    "batch": "life-a-codex",
+    "example": "Strong cleaning products can irritate the skin on her hands.",
+    "translation": "Những sản phẩm tẩy rửa mạnh có thể kích thích da tay của cô ấy."
+  },
+  {
+    "id": "prep-afc6650e105df89c",
+    "word": "is inspecting a machine",
+    "meaning": "kiểm tra máy móc",
+    "batch": "life-a-codex",
+    "example": "A technician is inspecting a machine at the back of the workshop.",
+    "translation": "Một kỹ thuật viên đang kiểm tra máy móc ở phía sau xưởng."
+  },
+  {
+    "id": "prep-7f38b725290a6a3c",
+    "word": "Just-in-Time (JIT)",
+    "meaning": "Vừa đúng lúc (Hệ thống sản xuất không lưu kho)",
+    "batch": "life-a-codex",
+    "example": "The factory uses just-in-time (JIT) production to avoid storing large quantities of parts.",
+    "translation": "Nhà máy dùng hệ thống sản xuất vừa đúng lúc để tránh lưu kho số lượng linh kiện lớn."
+  },
+  {
+    "id": "topic-e744f4351811581b",
+    "word": "Ladybird",
+    "meaning": "Bọ rùa",
+    "batch": "life-a-codex",
+    "example": "A small ladybird crawled along the stem of the rose.",
+    "translation": "Một con bọ rùa nhỏ bò dọc thân cây hoa hồng."
+  },
+  {
+    "id": "topic-4c603fcbe53024ab",
+    "word": "Leech off",
+    "meaning": "Lợi dụng ai đó",
+    "batch": "life-a-codex",
+    "example": "He refuses to leech off his parents and pays his own expenses.",
+    "translation": "Anh ấy từ chối sống lợi dụng bố mẹ và tự trả các chi phí của mình."
+  },
+  {
+    "id": "prep-636c37804cb6c593",
+    "word": "Microaggression",
+    "meaning": "Xâm phạm vi tế",
+    "batch": "life-a-codex",
+    "example": "The workshop discussed how a casual remark can become a hurtful microaggression.",
+    "translation": "Buổi hội thảo thảo luận cách một nhận xét tưởng chừng bình thường có thể trở thành một sự xâm phạm vi tế gây tổn thương."
+  },
+  {
+    "id": "topic-0bdf2a730368a227",
+    "word": "miscast",
+    "meaning": "chọn vai đóng không hợp",
+    "batch": "life-a-codex",
+    "example": "The director feared she might miscast the quiet actor as the loud comedian.",
+    "translation": "Đạo diễn lo rằng mình có thể chọn sai người khi giao vai diễn viên hài ồn ào cho nam diễn viên trầm tính."
+  },
+  {
+    "id": "topic-fe1db1ccf87581aa",
+    "word": "misdeal",
+    "meaning": "chia lộn bài, chia bài sai",
+    "batch": "life-a-codex",
+    "example": "Please count carefully so you do not misdeal the cards.",
+    "translation": "Vui lòng đếm cẩn thận để không chia bài sai."
+  },
+  {
+    "id": "topic-4ee324b97088496f",
+    "word": "misdo",
+    "meaning": "phạm lỗi",
+    "batch": "life-a-codex",
+    "example": "The old tale warns that those who misdo will eventually face consequences.",
+    "translation": "Câu chuyện cổ cảnh báo rằng những người làm điều sai trái cuối cùng sẽ chịu hậu quả."
+  },
+  {
+    "id": "topic-eb1170a15d9a367d",
+    "word": "mishear",
+    "meaning": "nghe nhầm",
+    "batch": "life-a-codex",
+    "example": "I sometimes mishear names when people speak in a noisy room.",
+    "translation": "Đôi khi tôi nghe nhầm tên khi mọi người nói trong một căn phòng ồn ào."
+  },
+  {
+    "id": "topic-9290bbc73ac35479",
+    "word": "mislay",
+    "meaning": "để lạc mất",
+    "batch": "life-a-codex",
+    "example": "I tend to mislay my glasses when my desk is untidy.",
+    "translation": "Tôi thường để lạc kính khi bàn làm việc bừa bộn."
+  },
+  {
+    "id": "topic-e63de4ddaf9e1494",
+    "word": "mislearn",
+    "meaning": "học nhầm",
+    "batch": "life-a-codex",
+    "example": "Without checking the recording, students may mislearn the pronunciation of unfamiliar words.",
+    "translation": "Nếu không kiểm tra bản ghi âm, học sinh có thể học sai cách phát âm những từ lạ."
+  },
+  {
+    "id": "topic-e06f499dcfa66e67",
+    "word": "misread",
+    "meaning": "đọc sai",
+    "batch": "life-a-codex",
+    "example": "It is easy to misread the small numbers on this label.",
+    "translation": "Rất dễ đọc sai những con số nhỏ trên nhãn này."
+  },
+  {
+    "id": "topic-c896e9117a9d5877",
+    "word": "misset",
+    "meaning": "đặt sai chỗ",
+    "batch": "life-a-codex",
+    "example": "If you misset the dial, the oven may become too hot.",
+    "translation": "Nếu đặt núm điều chỉnh sai vị trí, lò có thể trở nên quá nóng."
+  },
+  {
+    "id": "topic-af35a4cefe2b7049",
+    "word": "misspeak",
+    "meaning": "nói sai",
+    "batch": "life-a-codex",
+    "example": "I sometimes misspeak when I try to answer too quickly.",
+    "translation": "Đôi khi tôi nói sai khi cố trả lời quá nhanh."
+  },
+  {
+    "id": "topic-6f65292a14bd1508",
+    "word": "misspell",
+    "meaning": "viết sai chính tả",
+    "batch": "life-a-codex",
+    "example": "People often misspell my surname when they first write it.",
+    "translation": "Mọi người thường viết sai chính tả họ của tôi khi viết lần đầu."
+  },
+  {
+    "id": "topic-b71c238806ed5da5",
+    "word": "misspend",
+    "meaning": "tiêu phí, bỏ phí",
+    "batch": "life-a-codex",
+    "example": "They promised not to misspend the funds donated for the school library.",
+    "translation": "Họ hứa không sử dụng lãng phí số tiền được quyên góp cho thư viện trường."
+  },
+  {
+    "id": "topic-ae531c85133e359d",
+    "word": "misteach",
+    "meaning": "dạy sai",
+    "batch": "life-a-codex",
+    "example": "Inaccurate diagrams can misteach children how the parts of a machine work.",
+    "translation": "Những sơ đồ không chính xác có thể dạy sai cho trẻ cách các bộ phận của máy hoạt động."
+  },
+  {
+    "id": "topic-9072126960bad8e0",
+    "word": "misunderstand",
+    "meaning": "hiểu lầm",
+    "batch": "life-a-codex",
+    "example": "You may misunderstand the request if you read only the first line.",
+    "translation": "Bạn có thể hiểu lầm yêu cầu nếu chỉ đọc dòng đầu tiên."
+  },
+  {
+    "id": "topic-b7169f0efd6011a1",
+    "word": "miswrite",
+    "meaning": "viết sai",
+    "batch": "life-a-codex",
+    "example": "It is easy to miswrite a long account number when you are tired.",
+    "translation": "Rất dễ viết sai một số tài khoản dài khi bạn mệt."
+  },
+  {
+    "id": "topic-eeb8e78c1e6287e2",
+    "word": "Move up (phr v)",
+    "meaning": "Tiến lên; thăng tiến",
+    "batch": "life-a-codex",
+    "example": "She hopes to move up to a leadership role after completing her training.",
+    "translation": "Cô ấy hy vọng thăng tiến lên vai trò lãnh đạo sau khi hoàn thành đào tạo.",
+    "targetForm": "move up"
+  },
+  {
+    "id": "topic-b5f762c4e5a5a38a",
+    "word": "Moviegoer",
+    "meaning": "Người đi xem phim",
+    "batch": "life-a-codex",
+    "example": "Each moviegoer received a program when entering the movie theater.",
+    "translation": "Mỗi người đi xem phim nhận một tờ chương trình khi bước vào rạp chiếu phim."
+  },
+  {
+    "id": "topic-f178b3d5acb7f3e6",
+    "word": "mow",
+    "meaning": "cắt cỏ",
+    "batch": "life-a-codex",
+    "example": "We will mow the grass before the guests arrive on Saturday.",
+    "translation": "Chúng tôi sẽ cắt cỏ trước khi khách đến vào thứ Bảy."
+  },
+  {
+    "id": "topic-73723c47312dd05b",
+    "word": "Newsworthy",
+    "meaning": "Đáng đưa tin",
+    "batch": "life-a-codex",
+    "example": "The news report described several newsworthy changes to the city's bus system.",
+    "translation": "Bản tin mô tả vài thay đổi đáng đưa tin của hệ thống xe buýt thành phố."
+  },
+  {
+    "id": "prep-157aa8c162450874",
+    "word": "Non-disclosure Agreement (NDA)",
+    "meaning": "Thỏa thuận bảo mật thông tin",
+    "batch": "life-a-codex",
+    "example": "The designer signed a non-disclosure agreement (NDA) before viewing the unreleased product.",
+    "translation": "Nhà thiết kế ký thỏa thuận bảo mật thông tin trước khi xem sản phẩm chưa ra mắt."
+  },
+  {
+    "id": "topic-3895f5d1661a85bf",
+    "word": "Orangutan",
+    "meaning": "Con đười ươi",
+    "batch": "life-a-codex",
+    "example": "The orangutan reached for a piece of fruit hanging from a branch.",
+    "translation": "Con đười ươi với lấy một miếng trái cây treo trên cành."
+  },
+  {
+    "id": "topic-132d7239a988a98d",
+    "word": "Ostrich",
+    "meaning": "Con đà điểu",
+    "batch": "life-a-codex",
+    "example": "The ostrich ran across the enclosure with its long legs taking wide strides.",
+    "translation": "Con đà điểu chạy qua khu chuồng với những bước dài của đôi chân cao."
+  },
+  {
+    "id": "topic-df04a27712262efa",
+    "word": "outbid",
+    "meaning": "trả hơn giá",
+    "batch": "life-a-codex",
+    "example": "Another buyer managed to outbid us for the old wooden table.",
+    "translation": "Một người mua khác đã trả giá cao hơn chúng tôi để mua chiếc bàn gỗ cũ."
+  },
+  {
+    "id": "topic-018a6407d6af959d",
+    "word": "outbreed",
+    "meaning": "giao phối xa",
+    "batch": "life-a-codex",
+    "example": "The researchers allow the animals to outbreed with individuals from a different population.",
+    "translation": "Các nhà nghiên cứu cho động vật giao phối xa với những cá thể từ một quần thể khác."
+  },
+  {
+    "id": "topic-3bdfb61101132fd5",
+    "word": "outdo",
+    "meaning": "làm giỏi hơn",
+    "batch": "life-a-codex",
+    "example": "The young chef hopes to outdo last year's winning performance.",
+    "translation": "Người đầu bếp trẻ hy vọng thể hiện xuất sắc hơn phần thi chiến thắng của năm ngoái."
+  },
+  {
+    "id": "topic-e5b19c9ad5d9b716",
+    "word": "outdraw",
+    "meaning": "rút súng ra nhanh hơn",
+    "batch": "life-a-codex",
+    "example": "In the western film, the sheriff managed to outdraw the armed robber.",
+    "translation": "Trong phim cao bồi, cảnh sát trưởng đã rút súng nhanh hơn tên cướp có vũ trang."
+  },
+  {
+    "id": "topic-0b2ce10de5dfb746",
+    "word": "outdrink",
+    "meaning": "uống quá chén",
+    "batch": "life-a-codex",
+    "example": "She did not try to outdrink her friends at the party.",
+    "translation": "Cô ấy không cố uống nhiều hơn các bạn trong buổi tiệc."
+  },
+  {
+    "id": "topic-703dc0a512907552",
+    "word": "outdrive",
+    "meaning": "lái nhanh hơn",
+    "batch": "life-a-codex",
+    "example": "On the closed racing circuit, her newer car could outdrive the older model.",
+    "translation": "Trên đường đua khép kín, chiếc xe mới của cô ấy có thể chạy nhanh hơn mẫu xe cũ."
+  },
+  {
+    "id": "topic-0de6afee7fd32687",
+    "word": "outfight",
+    "meaning": "đánh giỏi hơn",
+    "batch": "life-a-codex",
+    "example": "The smaller team could outfight its opponents through better coordination.",
+    "translation": "Đội nhỏ hơn có thể chiến đấu giỏi hơn đối thủ nhờ phối hợp tốt hơn."
+  },
+  {
+    "id": "topic-553ee893d0d66244",
+    "word": "outfly",
+    "meaning": "bay cao/xa hơn",
+    "batch": "life-a-codex",
+    "example": "The larger bird can outfly the smaller one over long distances.",
+    "translation": "Con chim lớn hơn có thể bay xa hơn con nhỏ trên những quãng đường dài."
+  },
+  {
+    "id": "topic-a4e07f8756054a32",
+    "word": "outgrow",
+    "meaning": "lớn nhanh hơn",
+    "batch": "life-a-codex",
+    "example": "The young tree will soon outgrow the smaller plants around it.",
+    "translation": "Cây non sẽ sớm lớn vượt những cây nhỏ xung quanh."
+  },
+  {
+    "id": "topic-eaa41ea67f5b4d47",
+    "word": "outleap",
+    "meaning": "nhảy cao/xa hơn",
+    "batch": "life-a-codex",
+    "example": "The stronger frog can outleap the others when crossing the stream.",
+    "translation": "Con ếch khỏe hơn có thể nhảy xa hơn những con khác khi băng qua suối."
+  }
+]

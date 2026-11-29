@@ -1,4 +1,16 @@
-# Trạng thái LexiLane — 29/11/2026
+# Trạng thái LexiLane - 29/11/2026
+
+## Kho từ PREP vừa thu thập
+
+Đã đọc 51 trang bằng Firecrawl, gồm 7 bài Part 1–7 người dùng cung cấp và các bài liên kết liên quan. Có 470 mục ở 7 bài gốc; toàn bộ phạm vi mở rộng có 1.409 cặp từ–nghĩa sau gộp trùng (1.223 từ/cụm từ), cùng 68 mẫu diễn đạt cần dịch. Xem `data/prep/README.md` và `data/prep/summary.json`.
+
+Dữ liệu chưa rà soát nằm ngoài `dist`, chưa tự nhập vào tài khoản hoặc kho học mẫu. Chưa gán mốc điểm 350/550/750/900+. Hướng chuyên học từ và việc ẩn luyện nói/viết/luyện đề đã được chốt nhưng chưa triển khai. 8 kiểm thử bộ trích xuất đã qua; cả 1.409 mục được nhập/đọc lại đúng qua interface app bằng bộ nhớ thử.
+
+Luồng đọc file đã sửa lỗi văn bản PDF/DOCX/CSV bị textarea rỗng ghi đè và lỗi dọn tài nguyên PDF.js. Đã thao tác thật với DOCX, XLSX, PDF có chữ, PDF không có chữ và PDF lỗi ở bản local. Chưa nghiệm thu lại đầy đủ trên miền triển khai. Lỗi lưu bộ từ quan sát trong QA vẫn cần chẩn đoán.
+
+Quyền truy cập website do dịch vụ trả về tại lần kiểm tra hiện tại là `public`; giữ nguyên cấu hình đó. Phần ghi nhận bản riêng tư bên dưới là lịch sử bản đầu.
+
+## Ghi nhận bản đầu
 
 Đã phát hành [bản online riêng tư](https://lexilane-english-vinh.peacefulfable3.chatgpt.site). Bản đầu đã chạy; chưa coi toàn bộ ticket là hoàn tất nghiệm thu.
 

@@ -1,0 +1,18 @@
+{
+  "pages": 51,
+  "pagesWithVocabulary": 23,
+  "observations": 1563,
+  "uniqueWordMeaningPairs": 1409,
+  "uniqueHeadwords": 1223,
+  "partObservations": {
+    "1": 49,
+    "2": 62,
+    "3": 100,
+    "4": 48,
+    "5": 100,
+    "6": 40,
+    "7": 71
+  },
+  "manualExtractionRows": 0,
+  "phrasesPendingTranslation": 68
+}

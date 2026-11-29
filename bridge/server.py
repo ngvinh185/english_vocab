@@ -32,7 +32,7 @@ def verify_identity(token):
 def tutor(action,prompt):
     from claude_agent_sdk import query,ClaudeAgentOptions,AssistantMessage,TextBlock,ResultMessage
     instructions={
-        'explain':'Giải thích từ/cấu trúc và từng nghĩa bằng tiếng Việt, kèm ví dụ tiếng Anh và bản dịch. Phân biệt mẫu động từ như try to + V và try + V-ing.',
+        'explain':'Giải thích đúng từ hoặc cụm từ người dùng hỏi theo ngữ cảnh bằng tiếng Việt. Với từ đó, nêu nghĩa, loại từ và các cấu trúc thường đi kèm khi phù hợp: giới từ, to-infinitive, V-ing, tân ngữ hoặc mệnh đề. Mỗi mẫu có nghĩa, ví dụ tiếng Anh và bản dịch riêng. Chỉ nêu mẫu thực sự phù hợp; không tự gắn giới từ hay mẫu động từ tùy ý.',
         'lesson':'Soạn bài đọc tiếng Anh nguyên bản theo ngữ cảnh công việc/đời sống, kèm bản dịch Việt, từ vựng và câu hỏi có đáp án. Không tự nhận là đề ETS.',
         'feedback':'Góp ý bài viết theo nhiệm vụ, ngữ pháp, từ vựng và mạch lạc. Nêu ví dụ sửa và lý do. Không bịa điểm thi hay nhận xét phát âm từ văn bản.'
     }
@@ -112,7 +112,7 @@ if __name__=='__main__':
     except ImportError: sys.exit('Chưa cài claude-agent-sdk. Xem bridge/README.md.')
     if '--check-sdk' in sys.argv:
         try:
-            print(tutor('explain','Phân biệt try to + V và try + V-ing. Mỗi mẫu một nghĩa tiếng Việt và một ví dụ ngắn.'),flush=True)
+            print(tutor('explain','Nêu cấu trúc thường gặp của decide, enjoy, depend và prevent. Mỗi từ một mẫu đúng, nghĩa tiếng Việt và một ví dụ ngắn.'),flush=True)
         except Exception as error:
             print('SDK check failed: '+type(error).__name__,file=sys.stderr)
             sys.exit(1)

@@ -1,0 +1,614 @@
+[
+  {
+    "reason": "missing_translation",
+    "word": "Dear , ...",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Greetings",
+    "register": "formal",
+    "table": 3,
+    "row": 3
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Hello Mr. X/Ms. X, ...",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Greetings",
+    "register": "formal",
+    "table": 3,
+    "row": 3
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Dear Sir or Madam, ...",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Greetings",
+    "register": "formal",
+    "table": 3,
+    "row": 3
+  },
+  {
+    "reason": "missing_translation",
+    "word": "To whom it may concern, …",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Greetings",
+    "register": "formal",
+    "table": 3,
+    "row": 3
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Hi , …",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Greetings",
+    "register": "less_formal",
+    "table": 3,
+    "row": 3
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I am writing in response to…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Introductions",
+    "register": "formal",
+    "table": 3,
+    "row": 4
+  },
+  {
+    "reason": "missing_translation",
+    "word": "It seems that…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Introductions",
+    "register": "formal",
+    "table": 3,
+    "row": 4
+  },
+  {
+    "reason": "missing_translation",
+    "word": "My name is X, and I am interested in…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Introductions",
+    "register": "formal",
+    "table": 3,
+    "row": 4
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I am writing because (of)…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Introductions",
+    "register": "formal",
+    "table": 3,
+    "row": 4
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I just wanted to respond to your e-mail about…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Introductions",
+    "register": "less_formal",
+    "table": 3,
+    "row": 4
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I thought I would write to let you know (that)… writing because (of)…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Introductions",
+    "register": "less_formal",
+    "table": 3,
+    "row": 4
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I would appreciate it if you could…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Polite Requests",
+    "register": "formal",
+    "table": 3,
+    "row": 5
+  },
+  {
+    "reason": "missing_translation",
+    "word": "If you don’t mind, could you…?",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Polite Requests",
+    "register": "formal",
+    "table": 3,
+    "row": 5
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Would it be possible for you to…?",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Polite Requests",
+    "register": "formal",
+    "table": 3,
+    "row": 5
+  },
+  {
+    "reason": "missing_translation",
+    "word": "If it isn’t too much trouble, would you…?",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Polite Requests",
+    "register": "formal",
+    "table": 3,
+    "row": 5
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Could you please…?",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Polite Requests",
+    "register": "less_formal",
+    "table": 3,
+    "row": 5
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I’d like it if you would…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Polite Requests",
+    "register": "less_formal",
+    "table": 3,
+    "row": 5
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Please",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Polite Requests",
+    "register": "less_formal",
+    "table": 3,
+    "row": 5
+  },
+  {
+    "reason": "missing_translation",
+    "word": "It would be terrific if you could…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Polite Requests",
+    "register": "less_formal",
+    "table": 3,
+    "row": 5
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Would you mind…?",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Polite Requests",
+    "register": "less_formal",
+    "table": 3,
+    "row": 5
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I would like to let you know that…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Information",
+    "register": "formal",
+    "table": 3,
+    "row": 6
+  },
+  {
+    "reason": "missing_translation",
+    "word": "One important thing about X is…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Information",
+    "register": "formal",
+    "table": 3,
+    "row": 6
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Please be advised that…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Information",
+    "register": "formal",
+    "table": 3,
+    "row": 6
+  },
+  {
+    "reason": "missing_translation",
+    "word": "One thing to remember…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Information",
+    "register": "formal",
+    "table": 3,
+    "row": 6
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I’d like to…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Information",
+    "register": "less_formal",
+    "table": 3,
+    "row": 6
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Just wanted you to know that…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Information",
+    "register": "less_formal",
+    "table": 3,
+    "row": 6
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I just want to let you know about…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Information",
+    "register": "less_formal",
+    "table": 3,
+    "row": 6
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Don’t forget that…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Information",
+    "register": "less_formal",
+    "table": 3,
+    "row": 6
+  },
+  {
+    "reason": "missing_translation",
+    "word": "One problem that I have encountered is…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Mentioning Problems",
+    "register": "formal",
+    "table": 3,
+    "row": 7
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Unfortunately, I have had an issue with…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Mentioning Problems",
+    "register": "formal",
+    "table": 3,
+    "row": 7
+  },
+  {
+    "reason": "missing_translation",
+    "word": "The problem is…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Mentioning Problems",
+    "register": "less_formal",
+    "table": 3,
+    "row": 7
+  },
+  {
+    "reason": "missing_translation",
+    "word": "The issue here is…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Mentioning Problems",
+    "register": "less_formal",
+    "table": 3,
+    "row": 7
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I’ve had lots of problems with…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Mentioning Problems",
+    "register": "less_formal",
+    "table": 3,
+    "row": 7
+  },
+  {
+    "reason": "missing_translation",
+    "word": "The main reason for this is…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Explanations",
+    "register": "formal",
+    "table": 3,
+    "row": 8
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Due to X…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Explanations",
+    "register": "formal",
+    "table": 3,
+    "row": 8
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Because of this,…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Explanations",
+    "register": "formal",
+    "table": 3,
+    "row": 8
+  },
+  {
+    "reason": "missing_translation",
+    "word": "The reason (why) X is…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Explanations",
+    "register": "formal",
+    "table": 3,
+    "row": 8
+  },
+  {
+    "reason": "missing_translation",
+    "word": "That's because…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Explanations",
+    "register": "less_formal",
+    "table": 3,
+    "row": 8
+  },
+  {
+    "reason": "missing_translation",
+    "word": "The reason is…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Explanations",
+    "register": "less_formal",
+    "table": 3,
+    "row": 8
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Because I'm…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Explanations",
+    "register": "less_formal",
+    "table": 3,
+    "row": 8
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I'm writing because…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Explanations",
+    "register": "less_formal",
+    "table": 3,
+    "row": 8
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I believe we should…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Instructions or Suggestions",
+    "register": "formal",
+    "table": 3,
+    "row": 9
+  },
+  {
+    "reason": "missing_translation",
+    "word": "It may be wise to…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Instructions or Suggestions",
+    "register": "formal",
+    "table": 3,
+    "row": 9
+  },
+  {
+    "reason": "missing_translation",
+    "word": "It would be a good idea to…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Instructions or Suggestions",
+    "register": "formal",
+    "table": 3,
+    "row": 9
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I suggest that…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Instructions or Suggestions",
+    "register": "formal",
+    "table": 3,
+    "row": 9
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I think we should…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Instructions or Suggestions",
+    "register": "less_formal",
+    "table": 3,
+    "row": 9
+  },
+  {
+    "reason": "missing_translation",
+    "word": "How about…?",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Instructions or Suggestions",
+    "register": "less_formal",
+    "table": 3,
+    "row": 9
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Why don’t you…?",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Instructions or Suggestions",
+    "register": "less_formal",
+    "table": 3,
+    "row": 9
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Let’s…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Providing Instructions or Suggestions",
+    "register": "less_formal",
+    "table": 3,
+    "row": 9
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I maintain that…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Opinions",
+    "register": "formal",
+    "table": 3,
+    "row": 10
+  },
+  {
+    "reason": "missing_translation",
+    "word": "From my point of view,…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Opinions",
+    "register": "formal",
+    "table": 3,
+    "row": 10
+  },
+  {
+    "reason": "missing_translation",
+    "word": "It is my belief that…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Opinions",
+    "register": "formal",
+    "table": 3,
+    "row": 10
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I hold the opinion that…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Opinions",
+    "register": "formal",
+    "table": 3,
+    "row": 10
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I think (that)…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Opinions",
+    "register": "less_formal",
+    "table": 3,
+    "row": 10
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I’m assuming (that)…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Opinions",
+    "register": "less_formal",
+    "table": 3,
+    "row": 10
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I feel (that)…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Opinions",
+    "register": "less_formal",
+    "table": 3,
+    "row": 10
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Personally, I feel (that)…",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Giving Opinions",
+    "register": "less_formal",
+    "table": 3,
+    "row": 10
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Thank you very much for your prompt attention to this matter.",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Concluding Statements",
+    "register": "formal",
+    "table": 3,
+    "row": 11
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Please let me know if you have any questions or need any further information.",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Concluding Statements",
+    "register": "formal",
+    "table": 3,
+    "row": 11
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Thank you",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Concluding Statements",
+    "register": "formal",
+    "table": 3,
+    "row": 11
+  },
+  {
+    "reason": "missing_translation",
+    "word": "I’m looking forward to hearing from you.",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Concluding Statements",
+    "register": "less_formal",
+    "table": 3,
+    "row": 11
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Let me know if you need anything else.",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Concluding Statements",
+    "register": "less_formal",
+    "table": 3,
+    "row": 11
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Thanks!",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Concluding Statements",
+    "register": "less_formal",
+    "table": 3,
+    "row": 11
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Sincerely,",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Closings",
+    "register": "formal",
+    "table": 3,
+    "row": 12
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Yours truly,",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Closings",
+    "register": "formal",
+    "table": 3,
+    "row": 12
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Talk to you soon!",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Closings",
+    "register": "less_formal",
+    "table": 3,
+    "row": 12
+  },
+  {
+    "reason": "missing_translation",
+    "word": "See you soon.",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Closings",
+    "register": "less_formal",
+    "table": 3,
+    "row": 12
+  },
+  {
+    "reason": "missing_translation",
+    "word": "Nice hearing from you.",
+    "source": "https://prepedu.com/vi/blog/tu-vung-toeic-writing",
+    "category": "Closings",
+    "register": "less_formal",
+    "table": 3,
+    "row": 12
+  }
+]

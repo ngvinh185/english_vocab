@@ -10,7 +10,7 @@ function readGuest(){try{return JSON.parse(localStorage.getItem('lexilane-guest-
 const guestStore=memoryStorage(readGuest(),data=>{try{localStorage.setItem('lexilane-guest-v1',JSON.stringify(data));}catch{toast('Trình duyệt không còn chỗ lưu. Hãy xuất bộ từ hoặc đăng nhập.','error');}});
 let workspace=createWorkspace({storage:guestStore});
 const s={route:location.hash.slice(1)||'home',user:null,profile:null,isAdmin:false,theme:localStorage.getItem('lexilane-theme')||'light',menu:false,error:'',query:'',deckId:'',masteryFilter:'all',decks:[],entries:[],due:[],mistakes:[],progress:{reviews:0,todayReviews:0,todayMinutes:0,known:0,correct:0,events:[],states:[]},plan:null,today:{minutes:20,reviewCount:0,newWords:0,days:null,warning:''},submissions:[],drafts:[],lessons:[...LESSONS],questions:[...QUESTIONS],customContent:[],sharedDecks:[],importRows:[],importRaw:null,importStatus:'',importColumns:{word:0,meaning:1},importColumnsTouched:false,sheetIndex:0,lessonId:null,lessonFilter:'all',transcript:false,translation:false,audioRate:.8,dictation:null,study:null,practiceId:null,recording:false,recordingBlob:null,recordingUrl:null,writingDraft:'',exam:null,aiResult:'',aiPrompt:'',aiAction:'explain',googleEnabled:false};
-let client,toastTimer,searchTimer,recorder,recordingStream,recordingChunks=[],questionStarted=Date.now(),lessonStarted=Date.now(),practiceStarted=Date.now(),identityEpoch=0,activeSdkRequest=null;
+let client,toastTimer,searchTimer,recorder,recordingStream,recordingChunks=[],questionStarted=Date.now(),lessonStarted=Date.now(),practiceStarted=Date.now(),identityEpoch=0,activeSdkRequest=null,importEpoch=0;
 const cleanText=value=>String(value||'').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim().replace(/\s+/g,' ');
 const shuffle=items=>{const values=[...items];for(let i=values.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[values[i],values[j]]=[values[j],values[i]];}return values;};
 function render(){document.documentElement.dataset.theme=s.theme;root.innerHTML=shell(s);}
@@ -31,7 +31,7 @@ async function refresh(renderAfter=true){
  if(renderAfter)render();
 }
 async function useIdentity(user){
- const epoch=++identityEpoch;activeSdkRequest?.abort();s.user=user;s.isAdmin=false;s.error='';stopRecording();if(s.recordingUrl)URL.revokeObjectURL(s.recordingUrl);closeModal();Object.assign(s,{decks:[],entries:[],due:[],mistakes:[],submissions:[],drafts:[],profile:null,plan:null,today:{minutes:20,reviewCount:0,newWords:0,days:null,warning:''},deckId:'',lessonId:null,practiceId:null,study:null,exam:null,sharedDecks:[],customContent:[],lessons:[...LESSONS],questions:[...QUESTIONS],importRows:[],importRaw:null,writingDraft:'',aiPrompt:'',aiAction:'explain',aiResult:'',selection:null,recordingBlob:null,recordingUrl:null,progress:{reviews:0,todayReviews:0,todayMinutes:0,known:0,correct:0,events:[],states:[],week:[],streak:0}});render();
+ const epoch=++identityEpoch;++importEpoch;activeSdkRequest?.abort();s.user=user;s.isAdmin=false;s.error='';stopRecording();if(s.recordingUrl)URL.revokeObjectURL(s.recordingUrl);closeModal();Object.assign(s,{decks:[],entries:[],due:[],mistakes:[],submissions:[],drafts:[],profile:null,plan:null,today:{minutes:20,reviewCount:0,newWords:0,days:null,warning:''},deckId:'',lessonId:null,practiceId:null,study:null,exam:null,sharedDecks:[],customContent:[],lessons:[...LESSONS],questions:[...QUESTIONS],importRows:[],importRaw:null,writingDraft:'',aiPrompt:'',aiAction:'explain',aiResult:'',selection:null,recordingBlob:null,recordingUrl:null,progress:{reviews:0,todayReviews:0,todayMinutes:0,known:0,correct:0,events:[],states:[],week:[],streak:0}});render();
  const nextWorkspace=createWorkspace({storage:user?cloudStorage(client,user.id):guestStore});workspace=nextWorkspace;
  if(user){
   const {data,error}=await client.rpc('is_current_admin');
@@ -99,8 +99,26 @@ async function rated(rating){const entry=s.study.entries[s.study.index];await wo
 async function answerWord(value){const entry=s.study.entries[s.study.index];s.study.result=await workspace.answer({id:s.study.eventId,entryId:entry.id,value,mode:s.study.mode,seconds:Math.min(600,Math.round((Date.now()-questionStarted)/1000))});await refresh();}
 function startExam(part='all',questions=null,title=null){const rows=questions||s.questions.filter(question=>part==='all'||question.part===Number(part));if(!rows.length){toast('Chưa có câu hỏi phù hợp.');return;}s.exam={id:crypto.randomUUID(),title:title||(part==='all'?'Mini test TOEIC L&R':'Luyện Part '+part),questions:shuffle(rows),answers:[],index:0,startedAt:Date.now(),endsAt:Date.now()+rows.length*60000,finished:false};if(title)s.exam.title=title;s.route='exam';location.hash='exam';render();}
 async function finishExam(force=false){if(!s.exam||s.exam.finished||s.exam.saving)return;if(!force&&!confirm('Nộp bài và xem lời giải?'))return;const exam=s.exam;exam.saving=true;try{exam.answers=exam.questions.map((question,i)=>({index:exam.answers[i]?.index??-1,value:exam.answers[i]?.value||'',prompt:question.prompt,expected:question.options[question.answerIndex],correct:exam.answers[i]?.index===question.answerIndex,explanation:question.explanation,part:question.part}));await workspace.saveSubmission({id:exam.id,kind:'exam',lesson_id:'mini-'+exam.id,content:exam.title,answers:exam.answers,seconds:Math.round((Date.now()-exam.startedAt)/1000)});exam.finished=true;await refresh();}finally{exam.saving=false;}}
-async function importPreview(useText=false){if(!s.decks.length){openDeck();return;}const deckId=document.querySelector('[name=import-deck]')?.value||s.deckId||s.decks[0].id;s.deckId=deckId;if(useText||!s.importRaw){const text=document.querySelector('#import-text')?.value||'';s.importRaw={text,format:s.importRaw?.format==='csv'||/^\s*(?:word|term|meaning)[,;\t]/i.test(text)?'csv':'text'};s.importColumnsTouched=false;}else if(s.importRaw.text!==undefined)s.importRaw.text=document.querySelector('#import-text')?.value??s.importRaw.text;s.importRows=await workspace.previewImport({deckId,...s.importRaw,columns:s.importColumnsTouched?s.importColumns:undefined});if(s.importRows[0])s.importColumns={word:s.importRows[0].wordColumn,meaning:s.importRows[0].meaningColumn};s.importStatus=`${s.importRows.length} mục trong bản xem trước. Chưa có từ nào được lưu.`;render();}
-async function readUpload(file){if(!file)return;s.importColumns={word:0,meaning:1};s.importColumnsTouched=false;s.importStatus='Đang mở file…';render();try{s.importRaw=await extractFile(file,text=>{s.importStatus=text;const node=document.querySelector('.import-status');if(node)node.textContent=text;});await importPreview();}catch(error){s.importStatus=error.message;render();throw error;}}
+async function importPreview(useText=false){
+ if(!s.decks.length){openDeck();return;}
+ const job=++importEpoch,currentWorkspace=workspace;
+ const deckId=document.querySelector('[name=import-deck]')?.value||s.deckId||s.decks[0].id;s.deckId=deckId;
+ if(useText||!s.importRaw){const text=document.querySelector('#import-text')?.value||'';s.importRaw={text,format:s.importRaw?.format==='csv'||/^\s*(?:word|term|meaning)[,;\t]/i.test(text)?'csv':'text'};s.importColumnsTouched=false;}
+ try{
+  const rows=await currentWorkspace.previewImport({deckId,...s.importRaw,columns:s.importColumnsTouched?s.importColumns:undefined});
+  if(job!==importEpoch||workspace!==currentWorkspace)return;
+  s.importRows=rows;if(rows[0])s.importColumns={word:rows[0].wordColumn,meaning:rows[0].meaningColumn};
+  s.importStatus=rows.length+' mục trong bản xem trước. Chưa có từ nào được lưu.';render();
+ }catch(error){if(job!==importEpoch)return;s.importStatus=error.message;render();throw error;}
+}
+async function readUpload(file){
+ if(!file)return;const job=++importEpoch;
+ s.importColumns={word:0,meaning:1};s.importColumnsTouched=false;s.sheetIndex=0;s.importRows=[];s.importRaw=null;s.importStatus='Đang mở file…';render();
+ let extracted;
+ try{extracted=await extractFile(file,text=>{if(job!==importEpoch)return;s.importStatus=text;const node=document.querySelector('.import-status');if(node)node.textContent=text;});}
+ catch(error){if(job!==importEpoch)return;s.importStatus=error.message;render();throw error;}
+ if(job!==importEpoch)return;s.importRaw=extracted;return importPreview();
+}
 function exportRows(){return s.entries.filter(entry=>!s.deckId||entry.deck_id===s.deckId).map(entry=>({word:entry.word,meaning:entry.meaning,pos:entry.pos,ipa:entry.ipa,example:entry.example,translation:entry.translation,patterns:JSON.stringify(entry.patterns||[]),context:entry.context,note:entry.note,tags:(entry.tags||[]).join(', '),collocations:(entry.collocations||[]).join(', ')}));}
 
 async function record(){if(s.recording){recorder.stop();return;}if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder)throw new Error('Trình duyệt này chưa hỗ trợ ghi âm. Hãy dùng Chrome/Edge qua HTTPS hoặc localhost.');recordingStream=await navigator.mediaDevices.getUserMedia({audio:true});recordingChunks=[];const epoch=identityEpoch,stream=recordingStream;const mime=MediaRecorder.isTypeSupported('audio/webm')?'audio/webm':MediaRecorder.isTypeSupported('audio/mp4')?'audio/mp4':'';recorder=new MediaRecorder(recordingStream,mime?{mimeType:mime}:{});recorder.ondataavailable=event=>{if(event.data.size)recordingChunks.push(event.data);};recorder.onstop=()=>{if(epoch!==identityEpoch){stream?.getTracks().forEach(track=>track.stop());return;}s.recordingBlob=new Blob(recordingChunks,{type:recorder.mimeType||'audio/webm'});if(s.recordingUrl)URL.revokeObjectURL(s.recordingUrl);s.recordingUrl=URL.createObjectURL(s.recordingBlob);stream.getTracks().forEach(track=>track.stop());s.recording=false;render();};recorder.start();s.recording=true;render();}
@@ -181,7 +199,7 @@ document.addEventListener('click',event=>{const node=event.target.closest('[data
  if(action==='save-seed'){openWord(seedWord(node.dataset.word)||{});return;}
  if(action==='copy-shared'){if(!client)throw new Error('Chưa kết nối được kho chia sẻ.');const deck=s.sharedDecks.find(deck=>deck.id===node.dataset.id);const {data,error}=await client.from('entries').select('*').eq('deck_id',deck.id).limit(500);if(error)throw error;await workspace.copyDeck({name:deck.name,entries:data||[]});await refresh();toast('Đã tạo bản sao với tiến độ riêng.');return;}
  if(action==='refresh-community')return refreshCommunity();
- if(action==='preview-import')return importPreview(!s.importRaw||document.querySelector('#import-text')?.value!==s.importRaw.text);
+ if(action==='preview-import'){const text=document.querySelector('#import-text')?.value||'';return importPreview(!s.importRaw||(s.importRaw.text!==undefined?text!==s.importRaw.text:Boolean(text.trim())));}
  if(action==='save-import'){const rows=s.importRows.filter(row=>row.selected&&row.word.trim()&&row.meaning.trim());if(!rows.length)throw new Error('Chọn ít nhất một mục có đủ từ và nghĩa.');node.disabled=true;const result=await workspace.importEntries(s.deckId,rows);s.importRows=[];s.importStatus=`Đã lưu ${result.length} mục mới. Các mục trùng được bỏ qua.`;await refresh();toast(s.importStatus);return;}
  if(action==='sample-csv'){download('\uFEFFword,meaning\nreservation,việc đặt chỗ\ndeadline,hạn chót\n','LexiLane-mau.csv');return;}
  if(action==='export-csv'){const rows=exportRows();const keys=Object.keys(rows[0]||{word:'',meaning:''});download('\uFEFF'+[keys.map(safeCell).join(','),...rows.map(row=>keys.map(key=>safeCell(row[key])).join(','))].join('\r\n'),'LexiLane-vocabulary.csv');return;}
@@ -240,7 +258,7 @@ document.addEventListener('submit',async event=>{
 });
 
 document.addEventListener('change',event=>{const node=event.target;const run=async()=>{
- if(node.id==='import-file')return readUpload(node.files[0]);if(node.id==='deck-filter'){s.deckId=node.value;render();}
+ if(node.id==='import-file')return readUpload(node.files[0]);if(node.name==='import-deck'){s.deckId=node.value;if(s.importRaw)return importPreview();render();return;}if(node.id==='deck-filter'){s.deckId=node.value;render();}
  if(node.id==='mastery-filter'){s.masteryFilter=node.value;render();}if(node.id==='audio-rate')s.audioRate=Number(node.value);
  if(node.dataset.importSelect!==undefined)s.importRows[Number(node.dataset.importSelect)].selected=node.checked;
  if(node.dataset.importWord!==undefined)s.importRows[Number(node.dataset.importWord)].word=node.value;

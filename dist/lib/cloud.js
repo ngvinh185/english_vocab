@@ -61,9 +61,10 @@ export async function extractFile(file,onProgress=()=>{}) {
   }
   const pdf=await import(`https://cdn.jsdelivr.net/npm/pdfjs-dist@${CONFIG.versions.pdf}/build/pdf.mjs`);
   pdf.GlobalWorkerOptions.workerSrc=`https://cdn.jsdelivr.net/npm/pdfjs-dist@${CONFIG.versions.pdf}/build/pdf.worker.mjs`;
+  const loadingTask=pdf.getDocument({data:new Uint8Array(buffer),isEvalSupported:false});
   let document;
-  try { document=await pdf.getDocument({data:new Uint8Array(buffer),isEvalSupported:false}).promise; }
-  catch(error) { throw new Error(error.name==='PasswordException'?'PDF có mật khẩu. Hãy dùng bản đã mở khóa.':'Không mở được PDF. Hãy kiểm tra file hoặc dán văn bản bên dưới.'); }
+  try { document=await loadingTask.promise; }
+  catch(error) { await loadingTask.destroy().catch(()=>{});throw new Error(error.name==='PasswordException'?'PDF có mật khẩu. Hãy dùng bản đã mở khóa.':'Không mở được PDF. Hãy kiểm tra file hoặc dán văn bản bên dưới.'); }
   try {
     if(document.numPages>100)throw new Error('Mỗi lần nhập tối đa 100 trang. Hãy chia nhỏ PDF.');
     const lines=[];
@@ -81,7 +82,7 @@ export async function extractFile(file,onProgress=()=>{}) {
     const text=lines.join('\n');
     if(!text.trim())throw new Error('PDF dạng scan không có lớp chữ. Web không dùng OCR; hãy dán hoặc nhập từ thủ công.');
     return {text,format:'text',name:file.name};
-  } finally { await document.destroy(); }
+  } finally { await loadingTask.destroy(); }
 }
 
 export async function exportExcel(rows,name) {

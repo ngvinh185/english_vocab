@@ -1,3 +1,4 @@
+import { buildQuestion } from '../dist/core/study.js';
 // Exercise the exported renderer with real workspace results; no browser claims.
 import assert from 'node:assert/strict';
 import {createWorkspace,memoryStorage} from '../dist/core/workspace.js';
@@ -13,7 +14,7 @@ let count=0;
 function render(label){const html=shell(s);assert.ok(html.includes("id='main-content'"),label);assert.ok(!html.includes('[object Object]'),label);count++;}
 for(const route of [...NAV.map(row=>row[0]),'import','settings','sdk']){s.route=route;render(route);}
 s.route='study';
-for(const [mode]of MODES)for(const flipped of [false,true]){s.study={mode,index:0,entries:s.entries,choices:s.entries.slice(0,4).map(row=>row.word),flipped,result:null,sentence:'A practice sentence.'};render(mode);}
+for(const [mode]of MODES)for(const flipped of [false,true]){s.study={mode,index:0,entries:s.entries,question:buildQuestion(s.entries[0],s.entries,mode),flipped,result:null};render(mode);}
 s.study={mode:'flashcard',index:1,entries:s.entries.slice(0,1)};render('study complete');s.study=null;
 s.route='lessons';for(const lesson of LESSONS)for(const transcript of [false,true]){s.lessonId=lesson.id;s.transcript=transcript;s.translation=true;render('lesson '+lesson.id);}s.lessonId=null;
 s.route='skills';for(const practice of PRODUCTION){s.practiceId=practice.id;render(practice.id);}s.practiceId=null;

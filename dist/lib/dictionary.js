@@ -2,7 +2,8 @@
 // Vietnamese meaning: the LexiLane catalogue first, else Vietnamese Wiktionary (vi.wiktionary.org, CC BY-SA; meanings only).
 // IPA, part of speech, English definitions and examples: the free dictionaryapi.dev. No keys; only the word is sent.
 const POS_VI={noun:'danh từ',verb:'động từ',adjective:'tính từ',adverb:'trạng từ',pronoun:'đại từ',preposition:'giới từ',
-  conjunction:'liên từ',interjection:'thán từ',determiner:'từ hạn định',n:'danh từ',v:'động từ',adj:'tính từ',adv:'trạng từ',prep:'giới từ'};
+  conjunction:'liên từ',interjection:'thán từ',determiner:'từ hạn định',n:'danh từ',v:'động từ',adj:'tính từ',adv:'trạng từ',prep:'giới từ',
+  'noun phrase':'cụm danh từ','verb phrase':'cụm động từ','phrasal verb':'cụm động từ','phrase':'cụm từ','prepositional phrase':'cụm giới từ','adverb phrase':'cụm trạng từ'};
 export const posLabel=pos=>POS_VI[String(pos||'').trim().toLowerCase().replace(/\.$/,'')]||String(pos||'').trim();
 const fold=text=>String(text||'').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/đ/g,'d').replace(/\s+/g,' ').trim();
 

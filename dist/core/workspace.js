@@ -159,8 +159,11 @@ export function createWorkspace({ storage, now = () => new Date() }) {
       await storage.remove('decks', id);
     },
     async setMastery(entryId, mastery) {
+      const level=Number(mastery);
+      if(!Number.isInteger(level)||level<0||level>4)throw new Error('Chọn mức nhớ từ 0 đến 4.');
+      if(!(await workspace.listEntries()).some(row=>row.id===entryId))throw new Error('Không tìm thấy mục từ của bạn.');
       const old = (await storage.read('review_states')).find(row=>row.entry_id===entryId);
-      return storage.put('review_states', { id:entryId, entry_id:entryId, mastery:Math.max(0,Math.min(4,Number(mastery))), interval_days:old?.interval_days||0,repetitions:old?.repetitions||0,lapses:old?.lapses||0,due_at:old?.due_at||stamp(),last_review_at:old?.last_review_at||null });
+      return storage.put('review_states', { id:entryId, entry_id:entryId, mastery:level, interval_days:level===0?0:old?.interval_days||0,repetitions:old?.repetitions||0,lapses:old?.lapses||0,due_at:level===0?stamp():old?.due_at||stamp(),last_review_at:old?.last_review_at||null });
     },
     async saveProfile(input) {
       const old = (await storage.read('profiles'))[0];

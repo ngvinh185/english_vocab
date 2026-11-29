@@ -176,3 +176,14 @@ test('lưu bản nháp rồi mở lại tiếp tục viết, chưa tính là m�
   await reopened.saveDraft({lesson_id:'w01',content:'A revised draft.'});
   assert.equal((await reopened.listDrafts()).length,1);
 });
+
+test('đánh dấu quên một từ đã ôn đưa từ đó về bài cần ôn ngay, không tạo lượt học giả', async () => {
+  const workspace=createWorkspace({storage:memoryStorage(),now:()=>new Date('2026-11-29T02:00:00Z')});
+  const deck=await workspace.createDeck({name:'Từ đã biết'});
+  const entry=await workspace.saveEntry({deck_id:deck.id,word:'deadline',meaning:'hạn chót'});
+  await workspace.review({entryId:entry.id,rating:'easy'});
+  assert.equal((await workspace.dueEntries()).length,0);
+  await workspace.setMastery(entry.id,0);
+  assert.equal((await workspace.dueEntries())[0].id,entry.id);
+  assert.equal((await workspace.progress()).reviews,1);
+});

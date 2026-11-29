@@ -17,7 +17,7 @@ npm run check
 python -m unittest discover -s bridge -p test_*.py
 ```
 
-Kiểm tra đầu chạy cú pháp JavaScript và 15 hành vi qua interface `createWorkspace`. Kiểm tra Python có 4 trường hợp phân quyền cổng SDK với danh tính giả ở ranh giới mạng, không gọi Claude thật.
+Kiểm tra đầu chạy cú pháp JavaScript, 16 hành vi qua interface `createWorkspace` và render 43 trạng thái màn hình. Kiểm tra Python có 4 trường hợp phân quyền cổng SDK với danh tính giả ở ranh giới mạng. Kiểm tra tích hợp riêng `bridge/server.py --check-sdk` đã gọi Claude Pro thật và nhận được giải thích `try to + V` / `try + V-ing`.
 
 ## Cấu trúc
 
@@ -39,7 +39,7 @@ Quản trị được cấp trong schema `private`, không lấy từ metadata n
 
 ## Tình trạng phát hành
 
-Đây là bản triển khai đầu tiên, chưa nghiệm thu toàn bộ và **chưa có bản online**. Xem `../STATUS.md` cho bằng chứng kiểm tra và các phần đang bị chặn. Không dùng URL dự kiến như một đường dẫn đã phát hành.
+Đã có [bản online riêng tư](https://lexilane-english-vinh.peacefulfable3.chatgpt.site). Đây là bản triển khai đầu tiên, còn các luồng cần nghiệm thu. Xem `STATUS.md` cho bằng chứng kiểm tra và các phần còn lại.
 
 Trước khi phát hành cần hoàn tất cấu hình Supabase Auth URL/redirect cho tên miền thật, xác minh email/reset password/Google trên môi trường chạy, kiểm tra đồng bộ hai thiết bị, ghi âm private bằng Storage API và các file tài liệu thật. Google OAuth cần thông tin kết nối của chủ website. Không tự nâng gói hay bật dịch vụ trả phí.
 
@@ -47,4 +47,4 @@ Cảnh báo Supabase còn lại: tính năng kiểm tra mật khẩu đã rò r�
 
 ## SDK riêng
 
-Xem `bridge/README.md`. Gói SDK được ghim phiên bản, nhưng cài đặt trong môi trường hiện tại trả lỗi không tìm được distribution; chưa kiểm chứng lần gọi Claude thật. Web sẽ báo lỗi kết nối, không tạo phản hồi AI giả. Đăng nhập tài khoản Claude trên máy là thao tác của chủ tài khoản; bridge không tự đổi tài khoản Google hay sao chép credential.
+Xem `bridge/README.md`. SDK 0.2.189 đã được cài trong môi trường `.venv`; lần kiểm tra tích hợp đã gọi Claude thật thành công bằng phiên Pro của CLI. Chạy dịch vụ trên cùng máy với trình duyệt bằng `.\.venv\Scripts\python.exe bridge/server.py`. Cổng vẫn xác thực tài khoản Supabase của chủ website trước mỗi yêu cầu từ web; luồng web → Supabase → SDK cần tiếp tục nghiệm thu bằng đăng nhập thật. Bridge không tự đổi tài khoản Google hay sao chép credential.

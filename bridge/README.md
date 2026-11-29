@@ -27,3 +27,11 @@ python -m unittest discover -s bridge -p test_*.py
 ```
 
 Các kiểm tra này dùng danh tính giả ở ranh giới mạng; việc xác thực Supabase, gọi Claude thật và quyền mạng cục bộ của trình duyệt phải được kiểm tra trên môi trường chạy có kết nối. Không coi kiểm tra này là bằng chứng gọi SDK thành công.
+
+Kiểm tra tích hợp thật, dùng phiên Claude Code hiện tại và không mở công cụ:
+
+```powershell
+.\.venv\Scripts\python.exe bridge/server.py --check-sdk
+```
+
+Ngày 29/11/2026 đã cài SDK 0.2.189 và chạy lệnh trên thành công bằng gói Pro. Đây là bằng chứng SDK/CLI hoạt động; chưa thay thế kiểm tra đăng nhập chủ website và gọi từ trình duyệt qua cổng bảo vệ.

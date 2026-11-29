@@ -96,7 +96,8 @@ class Handler(BaseHTTPRequestHandler):
             payload=json.loads(self.rfile.read(length))
             self.reply(200,GATEWAY.ask(self.headers['Origin'],auth[7:],payload))
         except AccessError as error: self.reply(error.status,{'error':str(error)})
-        except (ValueError,TimeoutError): self.reply(400,{'error':'Không đọc được yêu cầu. Thử lại.'})
+        except TimeoutError: self.reply(504,{'error':'Trợ lý đã hết thời gian chờ. Kiểm tra kết nối Claude Code rồi thử lại.'})
+        except ValueError: self.reply(400,{'error':'Không đọc được yêu cầu. Thử lại.'})
         except (BrokenPipeError,ConnectionResetError): pass
         except Exception: self.reply(503,{'error':'Trợ lý chưa sẵn sàng. Kiểm tra Claude Code và gói SDK trên máy.'})
 
@@ -109,6 +110,13 @@ if __name__=='__main__':
         sys.exit('Bridge chỉ dùng phiên Claude Code cá nhân. Gỡ biến môi trường API/provider trước khi chạy để tránh phát sinh phí ngoài ý muốn.')
     try: import claude_agent_sdk
     except ImportError: sys.exit('Chưa cài claude-agent-sdk. Xem bridge/README.md.')
+    if '--check-sdk' in sys.argv:
+        try:
+            print(tutor('explain','Phân biệt try to + V và try + V-ing. Mỗi mẫu một nghĩa tiếng Việt và một ví dụ ngắn.'),flush=True)
+        except Exception as error:
+            print('SDK check failed: '+type(error).__name__,file=sys.stderr)
+            sys.exit(1)
+        sys.exit(0)
     GATEWAY=Gateway(CONFIG['owner_id'],CONFIG['origins'],verify_identity,tutor)
     print('LexiLane SDK: http://127.0.0.1:8787 — chỉ chủ website, Ctrl+C để dừng.',flush=True)
     try: ThreadingHTTPServer(('127.0.0.1',PORT),Handler).serve_forever()

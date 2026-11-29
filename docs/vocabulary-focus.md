@@ -6,11 +6,11 @@ App chuyên học từ/cụm từ, có kho sẵn và bộ riêng do người dù
 
 ## Hành vi
 
-Người học tìm từ theo mục tiêu, chủ đề, Part nguồn hoặc từ khóa. Mỗi từ có nghĩa, loại từ, IPA, câu ví dụ mới và bản dịch. Mẫu đi kèm được chọn theo đúng từ/nghĩa, gồm giới từ, to + V, V-ing, tân ngữ hoặc mệnh đề khi phù hợp. Ví dụ của từng mẫu cũng có bản dịch và có thể chọn từ để lưu vào bộ riêng.
+Người học tìm từ theo mục tiêu, chủ đề, Part nguồn hoặc từ khóa. Mỗi mục có từ và nghĩa; từ loại/IPA giữ theo nguồn khi có. Mục đã biên soạn có ví dụ mới và bản dịch; theo yêu cầu nạp hết của người dùng, mục nguồn chưa có ví dụ vẫn được đưa vào học và ghi rõ phần còn trống. Mẫu đi kèm được chọn theo đúng từ/nghĩa, gồm giới từ, to + V, V-ing, tân ngữ hoặc mệnh đề khi phù hợp. Ví dụ của từng mẫu cũng có bản dịch và có thể chọn từ để lưu vào bộ riêng.
 
 Kho chung giữ URL nguồn. Bản sao trong bộ cá nhân có định danh kho để không tạo bản sao khi thêm lại; ghi chú và tiến độ cá nhân được giữ. Những mục có cùng từ và nghĩa trong bộ của người học được tái sử dụng. Tiến độ mục tiêu dựa trên các lượt ôn và mức nhớ thực tế, có thể giảm khi người học đánh dấu quên.
 
-Học theo mục tiêu ưu tiên mục đã lưu đến hạn, sau đó chọn một nhóm nhỏ từ chưa học theo ngân sách thời gian. Không tự nhập toàn bộ kho vào tài khoản. Người dùng vẫn thêm/sửa/xóa/nhập file và học sáu chế độ trong bộ riêng. Lộ trình hiển thị mục tiêu, thời gian mỗi ngày và lịch học từ; ẩn mục luyện nói, luyện viết, luyện đề khỏi bản đầu.
+Học theo mục tiêu ưu tiên mục đã lưu đến hạn, sau đó chọn một nhóm nhỏ từ chưa học theo ngân sách thời gian. Sau khi người dùng chọn mục tiêu, nạp toàn bộ bộ của mục tiêu đó vào bộ cá nhân, chia theo chủ đề và buổi học. Trước khi có mục tiêu không tự nạp. File/từ riêng được đưa vào bộ mục tiêu đang học. Người dùng vẫn thêm/sửa/xóa/nhập file và học sáu chế độ trong bộ riêng. Lộ trình hiển thị mục tiêu, thời gian mỗi ngày và lịch học từ; ẩn mục luyện nói, luyện viết, luyện đề khỏi bản đầu.
 
 ## Biên soạn dữ liệu
 

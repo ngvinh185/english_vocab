@@ -74,21 +74,25 @@ def extract_page(page):
     for table_no, table in enumerate(soup.find_all('table'), 1):
         rows = list(grid(table))
         header_no = None
-        word_col = meaning_col = ipa_col = category_col = None
+        word_col = meaning_col = ipa_col = category_col = pos_col = None
         for index, row in enumerate(rows[:1]):
             headers = [folded(c) for c in row]
-            candidates = [i for i, c in enumerate(headers) if ('tu vung' in c or 'tu/cum tu' in c or c in ('word', 'vocabulary')) and len(c) < 180]
+            candidates = [i for i, c in enumerate(headers) if ('tu vung' in c or 'tu/cum tu' in c or 'nguyen mau' in c or c in ('word', 'vocabulary','tu moi','tieng anh','cum tu','thanh ngu')) and len(c) < 180]
             if not candidates:
                 continue
             word_col = candidates[0]
-            meaning_col = next((i for i, c in enumerate(headers) if i != word_col and any(x in c for x in ('ghia', 'meaning')) and 'vi du' not in c), None)
+            meaning_col = next((i for i, c in enumerate(headers) if i != word_col and any(x in c for x in ('ghia', 'meaning','tieng viet')) and 'vi du' not in c), None)
             ipa_col = next((i for i, c in enumerate(headers) if i != word_col and ('phien am' in c or c == 'ipa')), None)
             category_col = next((i for i, c in enumerate(headers) if 'phan loai' in c), None)
+            pos_col = next((i for i,c in enumerate(headers) if any(label in c for label in ('loai tu','tu loai','part of speech')) or c=='pos'), None)
             header_no = index
             break
         if header_no is None:
-            issues.append({'table': table_no, 'reason': 'not_vocabulary_table', 'rows': len(rows)})
-            continue
+            if page['url'].split('?')[0].endswith('.pdf') and rows and len(rows[0])>=3 and re.match(r'^/[^/]+/$',rows[0][1].strip()):
+                word_col,ipa_col,meaning_col,header_no=0,1,2,-1
+            else:
+                issues.append({'table': table_no, 'reason': 'not_vocabulary_table', 'rows': len(rows)})
+                continue
         heading = table.find_previous(['h2', 'h3'])
         section = clean(heading.get_text(' ', strip=True)) if heading else ''
         if meaning_col is None and len(rows) > 1 and any('more formal' in c.casefold() for c in rows[1]):
@@ -118,6 +122,8 @@ def extract_page(page):
             if meaning_col is None and ':' in raw:
                 raw, meaning = raw.split(':', 1)
             word, ipa, pos = split_word(raw)
+            if pos_col is not None and pos_col < len(row):
+                pos=clean(row[pos_col]) or pos
             if ipa_col is not None and ipa_col < len(row):
                 ipa = row[ipa_col].strip('$ ')
             # Some combined cells put pronunciation after the Vietnamese gloss.
@@ -130,10 +136,31 @@ def extract_page(page):
             if not word or not meaning or len(word) > 180 or len(meaning) > 600:
                 issues.append({'table': table_no, 'row': row_no, 'reason': 'needs_manual_extraction', 'rawWord': row[word_col]})
                 continue
-            observations.append({'word': word, 'meaning': meaning, 'ipa': ipa, 'pos': pos,
+            observation={'word': word, 'meaning': meaning, 'ipa': ipa, 'pos': pos,
                                  'source': page['url'], 'part': part, 'section': section,
                                  'category': row[category_col] if category_col is not None and category_col < len(row) else '',
-                                 'table': table_no, 'row': row_no, 'rawWord': row[word_col]})
+                                 'table': table_no, 'row': row_no, 'rawWord': row[word_col]}
+            if 'nguyen mau' in folded(rows[header_no][word_col]):
+                past=next((i for i,c in enumerate(rows[header_no]) if 'v2' in folded(c)),None)
+                participle=next((i for i,c in enumerate(rows[header_no]) if 'v3' in folded(c)),None)
+                observation['pos']='v'
+                observation['forms']={'past':row[past] if past is not None and past<len(row) else '',
+                                      'past_participle':row[participle] if participle is not None and participle<len(row) else ''}
+            observations.append(observation)
+    for index,item in enumerate(soup.find_all('li'),1):
+        if item.find_parent('table') or item.find('li'):
+            continue
+        raw=clean(item.get_text(' ',strip=True))
+        found=re.match(r"^([A-Za-z][A-Za-z '\u2019()\-]{0,120}?)\s+(/{1,2}[^/]{2,120}/|\([^)]*[əɑɜɪʊɔʃθˈ][^)]*\))\s*(?:\((n|v|adj|adv|prep|phrase)\))?\s*[:–—-]?\s*(.+)$",raw)
+        if not found:
+            continue
+        word,ipa,pos,meaning=found.groups()
+        if not meaning or len(meaning)>600 or not any(ord(c)>127 for c in meaning):
+            continue
+        heading=item.find_previous(['h2','h3'])
+        observations.append({'word':clean(word),'meaning':clean(meaning),'ipa':ipa,'pos':pos or '',
+                             'source':page['url'],'part':part,'section':clean(heading.get_text(' ',strip=True)) if heading else '',
+                             'category':'','table':0,'row':index,'rawWord':raw})
     return observations, issues
 
 
@@ -147,7 +174,7 @@ def build_catalogue(rows):
                             'sources': [], 'parts': [], 'sections': [], 'reviewStatus': 'unreviewed',
                             'targetScore': None, 'example': '', 'translation': '', 'patterns': []}
         entry = entries[key]
-        source = {k: row[k] for k in ('source', 'section', 'table', 'row', 'rawWord', 'category') if k in row}
+        source = {k: row[k] for k in ('source', 'section', 'table', 'row', 'rawWord', 'category','forms') if k in row}
         if source not in entry['sources']:
             entry['sources'].append(source)
         if row.get('part') and row['part'] not in entry['parts']:

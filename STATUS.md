@@ -1,5 +1,19 @@
 # Trạng thái LexiLane - 29/11/2026
 
+## Kho 4.108 mục, bộ riêng theo mục tiêu và nút chuyển thẻ — 29/11/2026
+
+Đã nạp toàn bộ mục có đủ từ/nghĩa từ kho nguồn trước và đợt Firecrawl mới: 4.108 mục từ-nghĩa, 3.104 từ/cụm theo chính tả. Giữ 884 mục có ví dụ biên soạn; 3.224 mục nguồn chưa có ví dụ để trống và báo rõ. Phần PDF ELSA lỗi font được tách khỏi kho học. Không sao chép ví dụ, bài tập, hình hoặc audio từ bài nguồn.
+
+Bộ mục tiêu tích lũy hiện có: 350 = 893 mục; 550 = 2.665; 750 = 3.671; 900+ = 4.108. Mốc của mục đã biên soạn được giữ. Mục mới dùng bậc sơ bộ từ wordfreq 3.1.1 (tần suất tiếng Anh, điều chỉnh cụm từ) và chủ đề của nguồn; không phải thang điểm chính thức hoặc phân loại đã được giáo viên chứng nhận.
+
+Chọn mục tiêu trước rồi mới tạo/nạp bộ từ riêng của mục tiêu đó. Bộ chia chủ đề và buổi học theo thời gian mỗi ngày; ưu tiên từ đến hạn. File nhập được gắn vào bộ mục tiêu đang học, có chọn chủ đề cho từ chưa có chủ đề. Mỗi mục tiêu có bộ riêng; nạp lại giữ ghi chú và kết quả ôn. Tài khoản khác được RLS ngăn đọc/sửa; RPC dùng SECURITY INVOKER và auth.uid(), yêu cầu mục tiêu đã chọn.
+
+Flashcard có Thẻ trước/Thẻ tiếp theo, có thể xem tiếp mà không tăng tiến độ. Kết quả báo số thẻ đã đánh giá thực; đánh giá tự sang thẻ mới. Giữ một event ID cho mỗi thẻ trong buổi, chặn gửi kép khi đang lưu. Đã thao tác thật trên bản 884 mục: từ tài khoản trống chọn 350 mới có bộ, học theo chủ đề, chuyển/quay lại/đánh giá, chỉ 1/10 được ghi khi lướt phần còn lại, thêm từ vào đúng chủ đề và lịch. Không có lỗi console trong luồng đó.
+
+24 ca nghiệp vụ, kiểm tra toàn bộ 4.108 mục qua interface nạp bộ/nhập lại/tiến độ, 13 ca parser. SQL kiểm tra RPC, hai mục tiêu cùng tài khoản và hai tài khoản riêng đã rollback thành công. Lượt browser QA cuối cho bộ mở rộng bị automatic approval review từ chối do hết usage, không phải người dùng từ chối; không thử lách bằng bề mặt khác. Vì vậy chưa khẳng định đã QA tương tác bộ 900+ trên browser với đủ 4.108 mục.
+
+Tài khoản email chủ website đã tồn tại, đã xác nhận từ trước; nhật ký ghi user_repeated_signup. Màn email nói rõ dùng link xác nhận, không phải mã số. Chưa có phiên quản trị Supabase trên browser để kiểm tra/chỉnh SMTP hoặc bật Google OAuth; không thay mật khẩu hay tắt xác nhận email.
+
 ## Nhập file theo bốn cột — 29/11/2026
 
 Bảng xem trước dùng Từ mới / Từ loại / Phiên âm / Nghĩa của từ, bỏ STT. Nhận tiêu đề Việt/Anh; bảng không tiêu đề nhận được STT, nhãn từ loại và IPA có dấu bao. Cột không tồn tại nhận -1 và để trống. Cho sửa từng ô, đổi cách ghép cả bốn cột; trạng thái hợp lệ/trùng/chọn cập nhật ngay. Từ loại/IPA không bắt buộc; từ và nghĩa cần bổ sung trước khi lưu. CSV mẫu có đủ bốn cột.

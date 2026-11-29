@@ -36,7 +36,8 @@ export function cloudStorage(client,userId) {
       return result(await client.from(table).upsert(row,{onConflict:'id'}).select().single());
     },
     async remove(table,id) { ensure(table); result(await client.from(table).delete().eq('id',id).eq(table==='profiles'?'id':'user_id',userId)); },
-    async recordReview(event,state) { return result(await client.rpc('record_review',{p_event:event,p_state:state})); }
+    async recordReview(event,state) { return result(await client.rpc('record_review',{p_event:event,p_state:state})); },
+    async seedCourse(level,items){return result(await client.rpc('seed_course_catalogue',{p_level:level,p_items:items}));}
   };
 }
 

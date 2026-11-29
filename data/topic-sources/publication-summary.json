@@ -1,0 +1,13 @@
+{
+  "published": 4108,
+  "authored": 884,
+  "sourceOnly": 3224,
+  "held": [],
+  "levels": {
+    "350": 893,
+    "550": 1772,
+    "750": 1006,
+    "900": 437
+  },
+  "staging": "wordfreq 3.1.1; provisional frequency bands; not an ETS score mapping"
+}

@@ -1,0 +1,556 @@
+[
+  {
+    "url": "https://study4.com/posts/999/tong-hop-chu-de-tu-vung-toeic-thong-dung-ban-can-biet/",
+    "title": "Tổng hợp chủ đề từ vựng TOEIC thông dụng bạn cần biết - STUDY4",
+    "provider": "Firecrawl",
+    "scrapeId": "01a2253f-0194-72ca-87dc-cb4400bf34a3",
+    "statusCode": 200,
+    "observations": 314,
+    "quality": "unreviewed",
+    "issues": [
+      {
+        "table": 17,
+        "reason": "not_vocabulary_table",
+        "rows": 1
+      }
+    ]
+  },
+  {
+    "url": "https://vn.elsaspeak.com/tu-vung-toeic-thong-dung-theo-chu-de-thi-toeic-moi-nhat/",
+    "title": "Từ vựng TOEIC theo chủ đề: 1000+ từ thông dụng kèm file PDF",
+    "provider": "Firecrawl",
+    "scrapeId": "01a2253f-015c-71de-bd90-9db5687f5a9c",
+    "statusCode": 200,
+    "observations": 2107,
+    "quality": "unreviewed",
+    "issues": [
+      {
+        "table": 24,
+        "reason": "not_vocabulary_table",
+        "rows": 1
+      },
+      {
+        "table": 40,
+        "reason": "not_vocabulary_table",
+        "rows": 1
+      }
+    ]
+  },
+  {
+    "url": "https://prepedu.com/vi/blog/thi-tuong-lai-don-future-simple-tense",
+    "title": "Thì tương lai đơn (Future Simple Tense) trong tiếng Anh!\n",
+    "provider": "Firecrawl",
+    "scrapeId": "01a22540-2db8-72db-a1af-8dc8e095c1be",
+    "statusCode": 200,
+    "observations": 0,
+    "quality": "unreviewed",
+    "issues": [
+      {
+        "table": 1,
+        "reason": "not_vocabulary_table",
+        "rows": 5
+      },
+      {
+        "table": 2,
+        "reason": "not_vocabulary_table",
+        "rows": 4
+      },
+      {
+        "table": 3,
+        "reason": "not_vocabulary_table",
+        "rows": 3
+      },
+      {
+        "table": 4,
+        "reason": "not_vocabulary_table",
+        "rows": 4
+      },
+      {
+        "table": 5,
+        "reason": "not_vocabulary_table",
+        "rows": 4
+      },
+      {
+        "table": 6,
+        "reason": "not_vocabulary_table",
+        "rows": 4
+      },
+      {
+        "table": 7,
+        "reason": "not_vocabulary_table",
+        "rows": 2
+      }
+    ]
+  },
+  {
+    "url": "https://prepedu.com/vi/blog/bang-dong-tu-bat-quy-tac-trong-tieng-anh",
+    "title": "Bảng 360 động từ bất quy tắc tiếng Anh và mẹo nhớ lâu",
+    "provider": "Firecrawl",
+    "scrapeId": "01a22540-2dea-70ad-8aee-79f74d4b0e99",
+    "statusCode": 200,
+    "observations": 359,
+    "quality": "unreviewed",
+    "issues": [
+      {
+        "table": 1,
+        "row": 348,
+        "reason": "needs_manual_extraction",
+        "rawWord": "waylay"
+      },
+      {
+        "table": 2,
+        "reason": "not_vocabulary_table",
+        "rows": 10
+      },
+      {
+        "table": 3,
+        "reason": "not_vocabulary_table",
+        "rows": 22
+      },
+      {
+        "table": 4,
+        "reason": "not_vocabulary_table",
+        "rows": 4
+      },
+      {
+        "table": 5,
+        "reason": "not_vocabulary_table",
+        "rows": 6
+      },
+      {
+        "table": 6,
+        "reason": "not_vocabulary_table",
+        "rows": 5
+      }
+    ]
+  },
+  {
+    "url": "https://prepedu.com/vi/blog/toeic",
+    "title": "Tự học TOEIC với nguồn tài liệu, đề thi, bài mẫu và các phương pháp học hiệu quả nhất.",
+    "provider": "Firecrawl",
+    "scrapeId": "01a22540-2db6-745c-a2d4-0103c83fa566",
+    "statusCode": 200,
+    "observations": 0,
+    "quality": "unreviewed",
+    "issues": []
+  },
+  {
+    "url": "https://prepedu.com/vi/blog/toeic-vocabulary",
+    "title": "Tự học TOEIC với nguồn tài liệu, đề thi, bài mẫu và các phương pháp học hiệu quả nhất.",
+    "provider": "Firecrawl",
+    "scrapeId": "01a22540-2f96-7387-b95e-77ee2fd6e431",
+    "statusCode": 200,
+    "observations": 0,
+    "quality": "unreviewed",
+    "issues": []
+  },
+  {
+    "url": "https://vn.elsaspeak.com/tu-vung-tieng-anh-ve-co-the-nguoi/",
+    "title": "100+ từ vựng bộ phận cơ thể người tiếng Anh có phiên âm",
+    "provider": "Firecrawl",
+    "scrapeId": "01a22540-cfd9-7178-a7cb-f40c0b02eaf3",
+    "statusCode": 200,
+    "observations": 106,
+    "quality": "unreviewed",
+    "issues": [
+      {
+        "table": 10,
+        "reason": "not_vocabulary_table",
+        "rows": 1
+      },
+      {
+        "table": 11,
+        "reason": "not_vocabulary_table",
+        "rows": 1
+      }
+    ]
+  },
+  {
+    "url": "https://vn.elsaspeak.com/tu-vung-tieng-anh-ve-nghe-nghiep/",
+    "title": "100+ Từ vựng nghề nghiệp trong tiếng Anh thông dụng nhất",
+    "provider": "Firecrawl",
+    "scrapeId": "01a22540-cf15-765d-a531-ff642c61c367",
+    "statusCode": 200,
+    "observations": 233,
+    "quality": "unreviewed",
+    "issues": [
+      {
+        "table": 1,
+        "reason": "not_vocabulary_table",
+        "rows": 2
+      },
+      {
+        "table": 2,
+        "reason": "not_vocabulary_table",
+        "rows": 2
+      }
+    ]
+  },
+  {
+    "url": "https://vn.elsaspeak.com/100-tu-vung-cac-con-vat-bang-tieng-anh-thong-dung-nhat/",
+    "title": "100+ từ vựng con vật tiếng Anh đầy đủ nhất, kèm phiên âm",
+    "provider": "Firecrawl",
+    "scrapeId": "01a22540-cea9-7433-a543-7145b5028542",
+    "statusCode": 200,
+    "observations": 127,
+    "quality": "unreviewed",
+    "issues": [
+      {
+        "table": 2,
+        "reason": "not_vocabulary_table",
+        "rows": 7
+      },
+      {
+        "table": 3,
+        "reason": "not_vocabulary_table",
+        "rows": 1
+      },
+      {
+        "table": 4,
+        "reason": "not_vocabulary_table",
+        "rows": 7
+      }
+    ]
+  },
+  {
+    "url": "https://vn.elsaspeak.com/wp-content/uploads/2026/10/tu-vung-toeic-11102026-v1-elsa-speak.pdf",
+    "title": "tu-vung-toeic-11102026-v1-elsa-speak",
+    "provider": "Firecrawl",
+    "scrapeId": "01a22540-ce9b-727a-97c0-beac82d9e137",
+    "statusCode": 200,
+    "observations": 1252,
+    "quality": "needs_pdf_font_review",
+    "issues": [
+      {
+        "table": 6,
+        "reason": "not_vocabulary_table",
+        "rows": 15
+      },
+      {
+        "table": 10,
+        "reason": "not_vocabulary_table",
+        "rows": 14
+      },
+      {
+        "table": 30,
+        "reason": "not_vocabulary_table",
+        "rows": 12
+      },
+      {
+        "table": 46,
+        "reason": "not_vocabulary_table",
+        "rows": 11
+      },
+      {
+        "table": 57,
+        "reason": "not_vocabulary_table",
+        "rows": 11
+      },
+      {
+        "table": 65,
+        "reason": "not_vocabulary_table",
+        "rows": 9
+      },
+      {
+        "table": 78,
+        "reason": "not_vocabulary_table",
+        "rows": 12
+      },
+      {
+        "table": 101,
+        "reason": "not_vocabulary_table",
+        "rows": 14
+      },
+      {
+        "table": 107,
+        "reason": "not_vocabulary_table",
+        "rows": 13
+      },
+      {
+        "table": 110,
+        "reason": "not_vocabulary_table",
+        "rows": 15
+      },
+      {
+        "table": 119,
+        "reason": "not_vocabulary_table",
+        "rows": 14
+      },
+      {
+        "table": 131,
+        "reason": "not_vocabulary_table",
+        "rows": 13
+      }
+    ]
+  },
+  {
+    "url": "https://vn.elsaspeak.com/web-hoc-tu-vung-tieng-anh/",
+    "title": "Top 10+ Web học từ vựng tiếng Anh miễn phí, học nhanh nhớ lâu",
+    "provider": "Firecrawl",
+    "scrapeId": "01a22541-d9fe-727d-b400-eaa63f69050a",
+    "statusCode": 200,
+    "observations": 0,
+    "quality": "unreviewed",
+    "issues": []
+  },
+  {
+    "url": "https://vn.elsaspeak.com/hoc-tu-vung-tieng-anh-qua-hinh-anh-hieu-qua/",
+    "title": "Cách học thuộc tiếng Anh nhanh nhất: Mẹo ghi nhớ lâu và hiệu quả",
+    "provider": "Firecrawl",
+    "scrapeId": "01a22541-da74-744b-b6f4-f455ce88c737",
+    "statusCode": 200,
+    "observations": 0,
+    "quality": "unreviewed",
+    "issues": []
+  },
+  {
+    "url": "https://prepedu.com/vi/blog/tu-vung-chu-de-warranties",
+    "title": "20+ từ vựng chủ đề Warranties thông dụng trong TOEIC!",
+    "provider": "Firecrawl",
+    "scrapeId": "01a2253f-015c-70fa-9880-324db2a92534",
+    "statusCode": 200,
+    "observations": 10,
+    "quality": "unreviewed",
+    "issues": [
+      {
+        "table": 2,
+        "reason": "not_vocabulary_table",
+        "rows": 6
+      },
+      {
+        "table": 3,
+        "reason": "not_vocabulary_table",
+        "rows": 3
+      }
+    ]
+  },
+  {
+    "url": "https://vn.elsaspeak.com/blog/tu-vung/tu-vung-toeic/",
+    "title": "Từ vựng TOEIC - ELSA Speak",
+    "provider": "Firecrawl",
+    "scrapeId": "01a22541-da2b-705e-85f7-377b6716ff4a",
+    "statusCode": 200,
+    "observations": 0,
+    "quality": "unreviewed",
+    "issues": []
+  },
+  {
+    "url": "https://study4.com/topics/tu-vung/",
+    "title": "Bài viết: TỪ VỰNG - STUDY4",
+    "provider": "Firecrawl",
+    "scrapeId": "01a22541-d9fc-7639-94d1-6d62b5587ebe",
+    "statusCode": 200,
+    "observations": 0,
+    "quality": "unreviewed",
+    "issues": []
+  },
+  {
+    "url": "https://prepedu.com/vi/blog/tu-vung-chu-de-electronics",
+    "title": "20+ từ vựng chủ đề Electronics thông dụng trong đề thi TOEIC",
+    "provider": "Firecrawl",
+    "scrapeId": "01a2253f-0164-73ff-a472-a18ae4894054",
+    "statusCode": 200,
+    "observations": 10,
+    "quality": "unreviewed",
+    "issues": []
+  },
+  {
+    "url": "https://prepedu.com/vi/blog/tu-vung-chu-de-conferences",
+    "title": "20+ từ vựng chủ đề Conferences thông dụng trong đề thi TOEIC",
+    "provider": "Firecrawl",
+    "scrapeId": "01a2253f-78fd-72c0-81fc-1da0fa850338",
+    "statusCode": 200,
+    "observations": 10,
+    "quality": "unreviewed",
+    "issues": []
+  },
+  {
+    "url": "https://prepedu.com/vi/blog/bang-phien-am-tieng-anh-ipa-quoc-te",
+    "title": "Bảng IPA - Cách phát âm chi tiết chuẩn như người bản xứ",
+    "provider": "Firecrawl",
+    "scrapeId": "01a2253f-78f2-767d-8ffc-5f4b1833bd35",
+    "statusCode": 200,
+    "observations": 3,
+    "quality": "unreviewed",
+    "issues": [
+      {
+        "table": 1,
+        "reason": "not_vocabulary_table",
+        "rows": 12
+      },
+      {
+        "table": 2,
+        "reason": "not_vocabulary_table",
+        "rows": 9
+      },
+      {
+        "table": 3,
+        "reason": "not_vocabulary_table",
+        "rows": 25
+      }
+    ]
+  },
+  {
+    "url": "https://prepedu.com/vi/blog/tu-dien-toeic",
+    "title": "Top 5 bộ từ điển TOEIC giúp bạn nâng cao vốn từ vựng",
+    "provider": "Firecrawl",
+    "scrapeId": "01a2253f-78b5-75ae-bbb9-06c29ee95611",
+    "statusCode": 200,
+    "observations": 0,
+    "quality": "unreviewed",
+    "issues": []
+  },
+  {
+    "url": "https://prepedu.com/vi/blog/phuong-phap-context-based-learning",
+    "title": "Context-based Learning: Phương pháp học TOEIC theo ngữ cảnh",
+    "provider": "Firecrawl",
+    "scrapeId": "01a2253f-790e-776e-9099-bdd6251dfd67",
+    "statusCode": 200,
+    "observations": 0,
+    "quality": "unreviewed",
+    "issues": [
+      {
+        "table": 1,
+        "reason": "not_vocabulary_table",
+        "rows": 3
+      },
+      {
+        "table": 2,
+        "reason": "not_vocabulary_table",
+        "rows": 4
+      }
+    ]
+  },
+  {
+    "url": "https://prepedu.com/vi/blog/thi-hien-tai-don-simple-present",
+    "title": "Thì hiện tại đơn: Công thức, cách dùng và bài tập",
+    "provider": "Firecrawl",
+    "scrapeId": "01a22540-2db7-74d9-b11b-c428143d6c1f",
+    "statusCode": 200,
+    "observations": 0,
+    "quality": "unreviewed",
+    "issues": [
+      {
+        "table": 1,
+        "reason": "not_vocabulary_table",
+        "rows": 4
+      },
+      {
+        "table": 2,
+        "reason": "not_vocabulary_table",
+        "rows": 4
+      },
+      {
+        "table": 3,
+        "reason": "not_vocabulary_table",
+        "rows": 6
+      },
+      {
+        "table": 4,
+        "reason": "not_vocabulary_table",
+        "rows": 4
+      },
+      {
+        "table": 5,
+        "reason": "not_vocabulary_table",
+        "rows": 14
+      },
+      {
+        "table": 6,
+        "reason": "not_vocabulary_table",
+        "rows": 5
+      },
+      {
+        "table": 7,
+        "reason": "not_vocabulary_table",
+        "rows": 6
+      },
+      {
+        "table": 8,
+        "reason": "not_vocabulary_table",
+        "rows": 4
+      },
+      {
+        "table": 9,
+        "reason": "not_vocabulary_table",
+        "rows": 5
+      },
+      {
+        "table": 10,
+        "reason": "not_vocabulary_table",
+        "rows": 5
+      }
+    ]
+  },
+  {
+    "url": "https://prepedu.com/vi/blog/thi-qua-khu-don-past-simple-trong-tieng-anh",
+    "title": "Thì quá khứ đơn (Past Simple) - Khái niệm, cấu trúc và bài tập",
+    "provider": "Firecrawl",
+    "scrapeId": "01a22540-2de3-72dc-b061-6a59d662272a",
+    "statusCode": 200,
+    "observations": 2,
+    "quality": "unreviewed",
+    "issues": [
+      {
+        "table": 1,
+        "reason": "not_vocabulary_table",
+        "rows": 5
+      },
+      {
+        "table": 2,
+        "reason": "not_vocabulary_table",
+        "rows": 5
+      },
+      {
+        "table": 3,
+        "reason": "not_vocabulary_table",
+        "rows": 8
+      },
+      {
+        "table": 4,
+        "reason": "not_vocabulary_table",
+        "rows": 9
+      },
+      {
+        "table": 5,
+        "reason": "not_vocabulary_table",
+        "rows": 8
+      },
+      {
+        "table": 6,
+        "reason": "not_vocabulary_table",
+        "rows": 6
+      },
+      {
+        "table": 7,
+        "reason": "not_vocabulary_table",
+        "rows": 4
+      },
+      {
+        "table": 8,
+        "reason": "not_vocabulary_table",
+        "rows": 5
+      },
+      {
+        "table": 9,
+        "reason": "not_vocabulary_table",
+        "rows": 5
+      },
+      {
+        "table": 10,
+        "reason": "not_vocabulary_table",
+        "rows": 5
+      }
+    ]
+  },
+  {
+    "url": "https://prepedu.com/vi/blog/tu-vung-toeic-theo-chu-de",
+    "title": "1000+ từ vựng TOEIC theo chủ đề thông dụng nhất",
+    "provider": "Firecrawl",
+    "scrapeId": "01a2253d-efa6-75a3-b993-c38690282c4f",
+    "statusCode": 200,
+    "observations": 135,
+    "quality": "unreviewed",
+    "issues": []
+  }
+]

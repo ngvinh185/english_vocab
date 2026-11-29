@@ -1,0 +1,501 @@
+﻿word,pos,ipa,meaning
+Agreement,noun,/əˈɡriːmənt/,Thỏa thuận
+Term,noun,/tɜːm/,Điều khoản
+Sign,verb,/saɪn/,Ký
+Party,noun,/ˈpɑːti/,Bên (trong hợp đồng)
+Pay,verb,/peɪ/,Thanh toán
+Renew,verb,/rɪˈnjuːəl/,Gia hạn
+Offer,noun,/ˈɒfə/,Lời đề nghị
+Binding,adjective,/ˈbaɪndɪŋ/,Ràng buộc
+Legal,adjective,/ˈliːɡəl/,Hợp pháp
+Break,verb,/breɪk/,"Vi phạm, phá vỡ hợp đồng"
+Change,verb,/ʧeɪndʒ/,Thay đổi
+Terminate,verb,/ˈtɜːmɪneɪt/,Chấm dứt hợp đồng
+Payment,noun,/ˈpeɪmənt/,Thanh toán
+Dispute,noun,/dɪsˈpjuːt/,Tranh chấp
+Witness,noun,/ˈwɪtnɪs/,Người chứng kiến
+Office,noun,/ˈɒfɪs/,Văn phòng
+Desk,noun,/dɛsk/,Bàn làm việc
+Chair,noun,/ʧɛər/,Ghế
+Computer,noun,/kəmˈpjuːtə/,Máy tính
+Email,noun,/ˈiːmeɪl/,Thư điện tử
+File,noun,/faɪl/,"Hồ sơ, tài liệu"
+Meeting,noun,/ˈmiːtɪŋ/,Cuộc họp
+Phone,noun,/fəʊn/,Điện thoại
+Call,verb,/kɔːl/,Gọi
+Schedule,verb,/ˈskɛdʒuːl/,"Lên lịch, sắp xếp"
+Copy,noun,/ˈkɒpi/,Bản sao
+Report,noun,/rɪˈpɔːt/,Báo cáo
+Folder,noun,/ˈfəʊldə/,Túi đựng tài liệu
+Team,noun,/tiːm/,"Đội nhóm, nhóm"
+Task,noun,/tɑːsk/,Nhiệm vụ
+Product,noun,/ˈprɒdʌkt/,Sản phẩm
+Sell,verb,/sɛl/,Bán
+Advertise,verb,/ˈædvətaɪz/,Quảng cáo
+Price,noun,/praɪs/,Giá
+Promotion,noun,/prəˈməʊʃən/,Khuyến mãi
+Reach,verb,/riːʧ/,Tiếp cận
+Sales,noun,/seɪlz/,Doanh thu
+Launch,verb,/lɔːntʃ/,Ra mắt
+Research,noun,/rɪˈsɜːrtʃ/,Nghiên cứu
+Audience,noun,/ˈɔːdiəns/,"Khán giả, đối tượng khách hàng"
+Media,noun,/ˈmiːdiə/,Phương tiện truyền thông
+Screen,noun,/skriːn/,Màn hình
+Mouse,noun,/maʊs/,Chuột
+Software,noun,/ˈsɒftwɛə/,Phần mềm
+Hardware,noun,/ˈhɑːdweə/,Phần cứng
+File,noun,/faɪl/,Tệp
+Program,noun,/ˈprəʊɡræm/,Chương trình
+Network,noun,/ˈnɛtwɜːk/,Mạng
+Download,verb,/ˈdaʊnˌləʊd/,Tải xuống
+Upload,verb,/ˈʌpˌləʊd/,Tải lên
+Browser,noun,/ˈbraʊzə/,Trình duyệt
+Application,noun,/ˌæplɪˈkeɪʃən/,Ứng dụng
+Update,verb,/ˈʌpˌdeɪt/,Cập nhật
+Security,noun,/sɪˈkjʊərɪti/,Bảo mật
+Warranty,noun,/ˈwɔːrənti/,Bảo hành
+Guarantee,noun,/ˌɡærənˈtiː/,"Cam kết, bảo hành"
+Coverage,noun,/ˈkʌvərɪdʒ/,Phạm vi bảo hành
+Repair,verb,/rɪˈpeə(r)/,Sửa chữa
+Replace,verb,/rɪˈpleɪs/,Thay thế
+Defect,noun,/ˈdiːfɛkt/,"Lỗi, khuyết điểm"
+Claim,noun,/kleɪm/,"Đơn yêu cầu, khiếu nại"
+Period,noun,/ˈpɪərɪəd/,Thời gian
+Terms,noun,/tɜːmz/,Điều khoản
+Faulty,adjective,/ˈfɔːlti/,"Lỗi, hỏng"
+Extend,verb,/ɪksˈtɛnd/,Kéo dài
+Coverage,noun,/ˈkʌvərɪdʒ/,"Sự bảo vệ, phạm vi bảo hành"
+Valid,adjective,/ˈvælɪd/,"Hợp lệ, có giá trị"
+Condition,noun,/kənˈdɪʃən/,Tình trạng
+Exclusion,noun,/ɪkˈskluːʒən/,Điều khoản loại trừ
+Maintenance,noun,/ˈmeɪntənəns/,Bảo dưỡng
+Transfer,verb,/ˈtrænsfə(r)/,Chuyển nhượng
+Letter,noun,/ˈlɛtə/,Thư
+Reply,verb,/rɪˈplaɪ/,Trả lời
+Message,noun,/ˈmɛsɪdʒ/,"Tin nhắn, thông điệp"
+Correspond,verb,/ˌkɒrɪˈspɒnd/,"Thư tín, liên lạc"
+Post,noun,/pəʊst/,Thư gửi qua bưu điện
+Sender,noun,/ˈsɛndə/,Người gửi
+Recipient,noun,/rɪˈsɪpɪənt/,Người nhận
+Subject,noun,/ˈsʌbdʒɪkt/,Chủ đề
+Attach,verb,/əˈtætʃ/,Đính kèm
+Formal,adjective,/ˈfɔːməl/,Chính thức
+Informal,adjective,/ɪnˈfɔːməl/,"Thân mật, không chính thức"
+Send,verb,/sɛnd/,Gửi
+Delivery,noun,/dɪˈlɪvəri/,Sự giao hàng
+Postman,noun,/ˈpəʊstmən/,Người đưa thư
+Envelope,noun,/ˈɛnvəˌləʊp/,Bao thư
+Signature,noun,/ˈsɪɡnətʃər/,Chữ ký
+Forward,verb,/ˈfɔːwəd/,Chuyển tiếp
+Wage,noun,/weɪdʒ/,Tiền công
+Bonus,noun,/ˈbəʊnəs/,Thưởng
+Commission,noun,/kəˈmɪʃən/,Hoa hồng
+Raise,noun,/reɪz/,Tăng lương
+Overtime,noun,/ˈəʊvətɪm/,Làm thêm giờ
+Pension,noun,/ˈpɛnʃən/,Lương hưu
+Health,noun,/hɛlθ/,Sức khỏe
+Insurance,noun,/ɪnˈʃʊərəns/,Bảo hiểm
+Allowance,noun,/əˈlaʊəns/,Tiền trợ cấp
+Benefit,noun,/ˈbɛnɪfɪt/,Phúc lợi
+Compensation,noun,/ˌkɒmpənˈseɪʃən/,Tiền bồi thường
+Salary scale,noun,/ˈsæləri skeɪl/,Thang lương
+Deduction,noun,/dɪˈdʌkʃən/,Khấu trừ
+Tax,noun,/tæks/,Thuế
+Paid leave,noun,/peɪd liːv/,Nghỉ phép có lương
+Vacation,noun,/vəˈkeɪʃən/,Nghỉ phép
+Employee,noun,/ɪmˈplɔɪiː/,Nhân viên
+Speaker,noun,/ˈspiːkər/,"Diễn giả, người phát biểu"
+Audience,noun,/ˈɔːdiəns/,"Khán giả, người tham dự"
+Topic,noun,/ˈtɒpɪk/,Chủ đề
+Panel,noun,/ˈpænəl/,Ban hội thảo
+Discussion,noun,/dɪsˈkʌʃən/,Cuộc thảo luận
+Workshop,noun,/ˈwɜːrkʃɒp/,"Hội thảo, lớp học"
+Networking,noun,/ˈnɛtwɜːrkɪŋ/,"Kết nối, giao lưu"
+Seminar,noun,/ˈsɛmɪnɑːr/,"Hội thảo, lớp học"
+Moderator,noun,/ˈmɒdəreɪtə(r)/,Người điều hành
+Schedule,noun,/ˈskɛdjuːl/,Lịch trình
+Bill,noun,/bɪl/,Hóa đơn thanh toán
+Amount,noun,/əˈmaʊnt/,Số tiền
+Due,adjective,/duː/,Đến hạn
+Charge,noun,/tʃɑːdʒ/,"Phí, khoản chi phí"
+Receipt,noun,/rɪˈsiːt/,Hóa đơn biên nhận
+Credit,noun,/ˈkrɛdɪt/,"Tín dụng, khoản tín dụng"
+Balance,noun,/ˈbæləns/,Số dư
+Refund,noun,/ˈriːfʌnd/,Sự hoàn lại tiền
+Due date,noun,/duː deɪt/,Ngày đáo hạn
+Late fee,noun,/leɪt fiː/,Phí trễ
+Total,noun,/ˈtoʊtəl/,Tổng cộng
+Payable,adjective,/ˈpeɪəbl/,Có thể thanh toán
+Due balance,noun,/duː ˈbæləns/,Số dư phải thanh toán
+Stock,noun,/stɒk/,"Hàng hóa, hàng tồn kho"
+Goods,noun,/ɡʊdz/,Hàng hóa
+Order,noun,/ˈɔːdə(r)/,Đơn hàng
+Delivery,noun,/dɪˈlɪvəri/,Giao hàng
+Warehouse,noun,/ˈwɛəhaʊs/,Kho hàng
+Item,noun,/ˈaɪtəm/,"Mặt hàng, món hàng"
+Restock,verb,/ˌriːˈstɒk/,Cung cấp lại hàng hóa
+Buy,verb,/baɪ/,Mua
+Stockroom,noun,/ˈstɒkrʊm/,Phòng kho
+Receipt,noun,/rɪˈsiːt/,"Hóa đơn, biên lai"
+Exchange,verb,/ɪksˈtʃeɪndʒ/,Đổi lại
+Label,noun,/ˈleɪbəl/,"Nhãn, mác"
+Package,noun,/ˈpækɪdʒ/,"Gói, kiện hàng"
+Inventory,noun,/ˈɪnvənˌtɔːri/,"Hàng hóa, kiểm kê kho hàng"
+Supply,noun,/səˈplaɪ/,"Cung cấp, nguồn cung"
+Advertisement,noun,/ˌædvəˈtɪzmənt/,Quảng cáo việc làm
+Vacancy,noun,/ˈveɪkənsi/,Vị trí tuyển dụng
+Applicant,noun,/ˈæplɪkənt/,Người ứng tuyển
+Position,noun,/pəˈzɪʃən/,Vị trí
+Job opening,noun,/dʒɒb ˈəʊpənɪŋ/,Cơ hội việc làm
+Hiring,noun,/ˈhaɪərɪŋ/,Tuyển dụng
+Job listing,noun,/dʒɒb ˈlɪstɪŋ/,Danh sách việc làm
+Employer,noun,/ɪmˈplɔɪə(r)/,Nhà tuyển dụng
+Interview,noun,/ˈɪntəvjuː/,Cuộc phỏng vấn
+Full-time,adjective,/fʊl taɪm/,Toàn thời gian
+Part-time,adjective,/ˈpɑːt taɪm/,Bán thời gian
+Qualification,noun,/ˌkwɒlɪfɪˈkeɪʃən/,Trình độ chuyên môn
+Application,noun,/ˌæplɪˈkeɪʃən/,Đơn xin việc
+Job offer,noun,/dʒɒb ˈɒfə(r)/,Lời mời làm việc
+Skill,noun,/skɪl/,Kỹ năng
+Benefits,noun,/ˈbɛnɪfɪts/,Phúc lợi
+Interviewer,noun,/ˈɪntəvjuːə(r)/,Người phỏng vấn
+Deposit,noun,/dɪˈpɒzɪt/,Khoản tiền gửi
+Withdraw,verb,/wɪðˈdrɔː/,Rút tiền
+Loan,noun,/ləʊn/,Khoản vay
+Interest,noun,/ˈɪntrəst/,Lãi suất
+Credit,noun,/ˈkrɛdɪt/,Tín dụng
+Debit,noun,/ˈdɛbɪt/,Ghi nợ
+Bank statement,noun,/bæŋk ˈsteɪtmənt/,Bảng sao kê ngân hàng
+Savings account,noun,/ˈseɪvɪŋz əˈkaʊnt/,Tài khoản tiết kiệm
+Deposit slip,noun,/dɪˈpɒzɪt slɪp/,Phiếu gửi tiền
+Overdraft,noun,/ˈəʊvədræft/,Thấu chi
+Check,noun,/tʃɛk/,Séc
+Exchange rate,noun,/ɪksˈtʃeɪndʒ reɪt/,Tỷ giá hối đoái
+Transaction fee,noun,/trænˈzækʃən fiː/,Phí giao dịch
+Security,noun,/sɪˈkjʊərɪti/,"An ninh, bảo mật"
+Mortgage,noun,/ˈmɔːɡɪdʒ/,Vay thế chấp
+Expense,noun,/ɪksˈpɛns/,Chi phí
+Revenue,noun,/ˈrɛvənuː/,Doanh thu
+Profit,noun,/ˈprɒfɪt/,Lợi nhuận
+Liability,noun,/ˌlaɪəˈbɪləti/,"Nghĩa vụ, khoản nợ"
+Receipt,noun,/rɪˈsiːt/,"Biên lai, hóa đơn nhận"
+Expense report,noun,/ɪksˈpɛns rɪˈpɔːt/,Báo cáo chi phí
+Debt,noun,/dɛt/,Khoản nợ
+Ledger,noun,/ˈlɛdʒə/,Sổ cái
+Statement,noun,/ˈsteɪtmənt/,Bản báo cáo
+Depreciation,noun,/dɪˌpriːʃɪˈeɪʃən/,Khấu hao
+Menu,noun,/ˈmɛnjuː/,Thực đơn
+Order,verb,/ˈɔːdə(r)/,Gọi món
+Dish,noun,/dɪʃ/,Món ăn
+Waiter/Waitress,noun,/ˈweɪtə(r)/ /ˈweɪtrəs/,Bồi bàn
+Tip,noun,/tɪp/,Tiền boa
+Table,noun,/ˈteɪbəl/,Bàn ăn
+Appetizer,noun,/ˈæpɪtaɪzə(r)/,Món khai vị
+Main course,noun,/meɪn kɔːs/,Món chính
+Dessert,noun,/dɪˈzɜːt/,Món tráng miệng
+Drink,noun,/drɪŋk/,Đồ uống
+Wait,verb,/weɪt/,Chờ đợi
+Order in,verb,/ˈɔːdə(r) ɪn/,Đặt đồ ăn mang về
+Takeout,noun,/ˈteɪkaʊt/,Mang đi
+Cook,noun,/kʊk/,Đầu bếp
+Chef,noun,/ʃɛf/,Bếp trưởng
+Portion,noun,/ˈpɔːʃən/,Phần ăn
+Special,adjective,/ˈspɛʃəl/,Đặc biệt
+Shop,noun,/ʃɒp/,Cửa hàng
+Sale,noun,/seɪl/,"Khuyến mãi, bán hàng"
+Purchase,verb,/ˈpɜːtʃəs/,Mua sắm
+Cart,noun,/kɑːt/,Giỏ hàng
+Store,noun,/stɔːr/,Cửa hàng
+Receipt,noun,/rɪˈsiːt/,Biên lai
+Price tag,noun,/praɪs tæɡ/,Mác giá
+Exchange,verb,/ɪksˈtʃeɪndʒ/,"Đổi, trao đổi"
+Bargain,noun,/ˈbɑːɡɪn/,"Món hời, món rẻ"
+Shopping mall,noun,/ˈʃɒpɪŋ mɔːl/,Trung tâm mua sắm
+Retailer,noun,/ˈriːteɪlər/,Người bán lẻ
+Vendor,noun,/ˈvɛndər/,Người bán hàng
+Stock,noun,/stɒk/,"Hàng hóa, kho hàng"
+Agreement,n,/əˈɡriː.mənt/,"Sự thỏa thuận, hợp đồng"
+Assurance,n,/əˈʃʊr.əns/,"Sự cam kết, sự bảo đảm"
+Abide by,v,/əˈbaɪd baɪ/,"Tuân thủ, tuân theo"
+According to,prep,/əˈkɔːr.dɪŋ tuː/,"Theo, căn cứ theo"
+Annual,adj,/ˈæn.ju.əl/,Hằng năm
+Area,n,/ˈer.i.ə/,"Khu vực, lĩnh vực"
+Assess,v,/əˈses/,"Đánh giá, thẩm định"
+Cancellation,n,/ˌkæn.səlˈeɪ.ʃən/,Sự hủy bỏ
+Engage,v,/ɪnˈɡeɪdʒ/,"Thuê, tham gia, tham gia vào"
+Obligate,v,/ˈɑː.blɪ.ɡeɪt/,"Ràng buộc, buộc phải thực hiện nghĩa vụ"
+Party,n,/ˈpɑːr.ti/,Bên tham gia hợp đồng
+Provision,n,/prəˈvɪʒ.ən/,"Điều khoản, quy định"
+Resolve,v,/rɪˈzɑːlv/,"Giải quyết, xử lý"
+Specific,adj,/spəˈsɪf.ɪk/,"Cụ thể, riêng biệt"
+Advertising,n,/ˈæd.vɚ.taɪ.zɪŋ/,Hoạt động quảng cáo
+Advertiser,n,/ˈæd.vɚ.taɪ.zɚ/,Nhà quảng cáo
+Audience,n,/ˈɑː.di.əns/,"Đối tượng khán giả, người tiếp nhận nội dung"
+Branding,n,/ˈbræn.dɪŋ/,Hoạt động xây dựng thương hiệu
+Demand,n,/dɪˈmænd/,Nhu cầu
+"Discount (n, v)",,/ˈdɪs.kaʊnt/,Khoản giảm giá; giảm giá
+Expand,v,/ɪkˈspænd/,Mở rộng
+Feedback,n,/ˈfiːd.bæk/,Phản hồi
+Identify,v,/aɪˈden.t̬ə.faɪ/,"Xác định, nhận diện"
+"Launch (v, n)",,/lɔːntʃ/,Ra mắt; sự ra mắt
+Loyalty,n,/ˈlɔɪ.əl.t̬i/,Lòng trung thành
+Maintain,v,/meɪnˈteɪn/,Duy trì
+"Merchandise (n, v)",,/ˈmɝː.tʃən.daɪs/,"Hàng hóa; quảng bá, trưng bày hàng hóa"
+Potential,adj,/pəˈten.ʃəl/,Tiềm năng
+Promote,v,/prəˈmoʊt/,"Quảng bá, xúc tiến"
+Promotion,n,/prəˈmoʊ.ʃən/,"Hoạt động quảng bá, chương trình khuyến mãi"
+"Purchase (v, n)",,/ˈpɝː.tʃəs/,Mua; việc mua hàng
+Recognition,n,/ˌrek.əɡˈnɪʃ.ən/,"Sự nhận diện, công nhận"
+Recommend,v,/ˌrek.əˈmend/,"Đề xuất, giới thiệu"
+Reputation,n,/ˌrep.jəˈteɪ.ʃən/,"Danh tiếng, uy tín"
+"Research (n, v)",,/ˈriː.sɝːtʃ/,Nghiên cứu; nghiên cứu
+"Retail (n, adj)",,/ˈriː.teɪl/,Bán lẻ; thuộc bán lẻ
+Sales,n,/seɪlz/,"Doanh số, hoạt động bán hàng"
+"Target (n, v, adj)",,/ˈtɑːr.ɡɪt/,Mục tiêu; nhắm đến; mục tiêu
+Unique,adj,/juˈniːk/,"Độc đáo, riêng biệt"
+Valuable,adj,/ˈvæl.jə.bəl/,Có giá trị
+Visible,adj,/ˈvɪz.ə.bəl/,"Có thể nhìn thấy, dễ nhận thấy"
+Maintain,v,/meɪnˈteɪn/,"Bảo trì, duy trì"
+Maintenance,n,/ˈmeɪn.tən.əns/,"Sự bảo trì, bảo dưỡng"
+"Repair (v, n)",,/rɪˈper/,Sửa chữa; sự sửa chữa
+Replacement,n,/rɪˈpleɪs.mənt/,"Sự thay thế, bộ phận thay thế"
+Inspect,v,/ɪnˈspekt/,"Kiểm tra, thanh tra"
+Inspection,n,/ɪnˈspek.ʃən/,"Sự kiểm tra, đợt kiểm tra"
+Defective,adj,/dɪˈfek.tɪv/,"Bị lỗi, có khiếm khuyết"
+"Malfunction (n, v)",,/ˌmælˈfʌŋk.ʃən/,"Sự cố, trục trặc; hoạt động sai"
+Component,n,/kəmˈpoʊ.nənt/,"Bộ phận, linh kiện"
+Installation,n,/ˌɪn.stəˈleɪ.ʃən/,Sự lắp đặt
+Install,v,/ɪnˈstɔːl/,Lắp đặt
+Disassemble,v,/ˌdɪs.əˈsem.bəl/,Tháo rời
+Operation,n,/ˌɑː.pəˈreɪ.ʃən/,"Sự vận hành, hoạt động"
+Operator,n,/ˈɑː.pə.reɪ.t̬ɚ/,Người vận hành
+Manual,n,/ˈmæn.ju.əl/,Sách hướng dẫn sử dụng
+Troubleshoot,v,/ˈtrʌb.əl.ʃuːt/,Xác định và xử lý sự cố
+Breakdown,n,/ˈbreɪk.daʊn/,"Sự hỏng hóc, sự cố"
+Spare part,n,/ˈsper ˌpɑːrt/,Phụ tùng thay thế
+Tool,n,/tuːl/,Dụng cụ
+Technician,n,/tekˈnɪʃ.ən/,Kỹ thuật viên
+Durable,adj,/ˈdʊr.ə.bəl/,"Bền, có độ bền cao"
+Efficient,adj,/ɪˈfɪʃ.ənt/,Hiệu quả
+Prevention,n,/prɪˈven.ʃən/,Sự phòng ngừa
+"Routine (adj, n)",,/ruːˈtiːn/,"Định kỳ, thường lệ; công việc thường lệ"
+"Damage (n, v)",,/ˈdæm.ɪdʒ/,"Thiệt hại, hư hỏng; làm hư hại"
+Damaged,adj,/ˈdæm.ɪdʒd/,Bị hư hỏng
+Fault,n,/fɔːlt/,"Lỗi, sự cố"
+Faulty,adj,/ˈfɔːl.t̬i/,"Bị lỗi, có khuyết điểm"
+"Function (n, v)",,/ˈfʌŋk.ʃən/,Chức năng; hoạt động
+Function properly,,/ˈfʌŋk.ʃən ˈprɑː.pɚ.li/,Hoạt động bình thường
+Urgent,adj,/ˈɝː.dʒənt/,Khẩn cấp
+Immediately,adv,/ɪˈmiː.di.ət.li/,Ngay lập tức
+Analysis,n,/əˈnæl.ə.sɪs/,Sự phân tích
+Anticipate,v,/ænˈtɪs.ə.peɪt/,"Dự đoán, lường trước"
+"Approach (n, v)",,/əˈproʊtʃ/,"Phương pháp, cách tiếp cận; tiếp cận"
+Assumption,n,/əˈsʌmp.ʃən/,Giả định
+"Budget (n, v)",,/ˈbʌdʒ.ɪt/,Ngân sách; lập ngân sách
+Calculate,v,/ˈkæl.kjə.leɪt/,Tính toán
+Capacity,n,/kəˈpæs.ə.t̬i/,"Năng lực, công suất"
+Cost-effective,adj,/ˌkɑːst ɪˈfek.tɪv/,"Tiết kiệm chi phí, hiệu quả về chi phí"
+Deadline,n,/ˈded.laɪn/,Thời hạn cuối
+Define,v,/dɪˈfaɪn/,"Xác định, định nghĩa"
+"Estimate (v, n)",,/ˈes.tə.meɪt/,Ước tính; bản ước tính
+Establish,v,/ɪˈstæb.lɪʃ/,"Thiết lập, thành lập"
+Expenditure,n,/ɪkˈspen.dɪ.tʃɚ/,"Khoản chi tiêu, chi phí"
+Feasible,adj,/ˈfiː.zə.bəl/,Khả thi
+"Forecast (n, v)",,/ˈfɔːr.kæst/,Dự báo; dự báo
+Implement,v,/ˈɪm.plə.ment/,"Triển khai, thực hiện"
+Implementation,n,/ˌɪm.plə.menˈteɪ.ʃən/,"Sự triển khai, thực hiện"
+Outcome,n,/ˈaʊt.kʌm/,Kết quả
+Performance,n,/pɚˈfɔːr.məns/,"Hiệu suất, kết quả hoạt động"
+Priority,n,/praɪˈɔːr.ə.t̬i/,Ưu tiên
+Procedure,n,/prəˈsiː.dʒɚ/,"Quy trình, thủ tục"
+"Project (n, v)",,/ˈprɑː.dʒekt/; /prəˈdʒekt/,"Dự án; dự kiến, dự báo"
+Proposal,n,/prəˈpoʊ.zəl/,"Đề xuất, bản đề xuất"
+Set a goal,,/set ə ɡoʊl/,Đặt mục tiêu
+Specific,adj,/spəˈsɪf.ɪk/,Cụ thể
+Sustainable,adj,/səˈsteɪ.nə.bəl/,Bền vững
+"Target (n, v)",,/ˈtɑːr.ɡɪt/,Mục tiêu; nhắm đến
+Timeline,n,/ˈtaɪm.laɪn/,"Tiến độ, mốc thời gian"
+Track,v,/træk/,Theo dõi
+Viable,adj,/ˈvaɪ.ə.bəl/,Có tính khả thi
+Forecasting,n,/ˈfɔːr.kæs.tɪŋ/,Hoạt động dự báo
+Announce,v,/əˈnaʊns/,"Thông báo, công bố"
+Arrange,v,/əˈreɪndʒ/,"Sắp xếp, thu xếp"
+Attendance,n,/əˈten.dəns/,"Sự tham dự, số người tham dự"
+Banquet,n,/ˈbæŋ.kwɪt/,Tiệc chiêu đãi
+Ceremony,n,/ˈser.ə.moʊ.ni/,"Buổi lễ, nghi lễ"
+Confirmation,n,/ˌkɑːn.fɚˈmeɪ.ʃən/,Sự xác nhận
+Convention,n,/kənˈven.ʃən/,"Hội nghị, đại hội"
+Coordinate,v,/koʊˈɔːr.dən.eɪt/,"Điều phối, phối hợp"
+Coordinator,n,/koʊˈɔːr.dən.eɪ.t̬ɚ/,Người điều phối
+Decorate,v,/ˈdek.ə.reɪt/,Trang trí
+Decoration,n,/ˌdek.əˈreɪ.ʃən/,"Đồ trang trí, sự trang trí"
+Deliver,v,/dɪˈlɪv.ɚ/,"Trình bày, phát biểu; giao hàng"
+Exhibition,n,/ˌek.səˈbɪʃ.ən/,Triển lãm
+"Exhibit (n, v)",,/ɪɡˈzɪb.ɪt/,Vật trưng bày; trưng bày
+Facility,n,/fəˈsɪl.ə.t̬i/,"Cơ sở vật chất, tiện nghi"
+Guest,n,/ɡest/,Khách mời
+"Host (n, v)",,/hoʊst/,"Chủ nhà, người chủ trì; tổ chức, đăng cai"
+Invitation,n,/ˌɪn.vəˈteɪ.ʃən/,"Lời mời, thiệp mời"
+Invite,v,/ɪnˈvaɪt/,Mời
+Lecturer,n,/ˈlek.tʃɚ.ɚ/,"Giảng viên, người thuyết trình"
+Meeting room,n,/ˈmiː.t̬ɪŋ ruːm/,Phòng họp
+Participation,n,/pɑːrˌtɪs.əˈpeɪ.ʃən/,Sự tham gia
+Postpone,v,/poʊstˈpoʊn/,Hoãn lại
+Postponement,n,/poʊstˈpoʊn.mənt/,Sự trì hoãn
+Reception,n,/rɪˈsep.ʃən/,"Buổi tiếp đón, tiệc chiêu đãi"
+Refreshment,n,/rɪˈfreʃ.mənt/,"Đồ ăn nhẹ, thức uống phục vụ tại sự kiện"
+Reservation,n,/ˌrez.ɚˈveɪ.ʃən/,"Sự đặt chỗ, đặt phòng"
+Reserve,v,/rɪˈzɝːv/,"Đặt trước, dành riêng"
+Seminar,n,/ˈsem.ə.nɑːr/,Hội thảo chuyên đề
+Workshop,n,/ˈwɝːk.ʃɑːp/,Buổi hội thảo thực hành
+"Access (n, v)",,/ˈæk.ses/,Quyền truy cập; truy cập
+Attachment,n,/əˈtætʃ.mənt/,Tệp đính kèm
+"Backup (n, v)",,/ˈbæk.ʌp/,Bản sao lưu; sao lưu
+Browse,v,/braʊz/,"Duyệt, tìm kiếm thông tin"
+Button,n,/ˈbʌt̬.ən/,Nút bấm
+Charge,v,/tʃɑːrdʒ/,Sạc điện
+"Click (v, n)",,/klɪk/,Nhấp chuột; thao tác nhấp
+Configure,v,/kənˈfɪɡ.jɚ/,Cấu hình
+Configuration,n,/kənˌfɪɡ.jəˈreɪ.ʃən/,"Cấu hình, sự thiết lập"
+Connect,v,/kəˈnekt/,Kết nối
+Connection,n,/kəˈnek.ʃən/,"Kết nối, đường truyền"
+Data,n,/ˈdeɪ.t̬ə/,Dữ liệu
+Database,n,/ˈdeɪ.t̬ə.beɪs/,Cơ sở dữ liệu
+"Download (v, n)",,/ˌdaʊnˈloʊd/,Tải xuống; lượt tải xuống
+Error,n,/ˈer.ɚ/,Lỗi
+File,n,/faɪl/,"Tệp, tập tin"
+Install,v,/ɪnˈstɔːl/,Cài đặt
+Installation,n,/ˌɪn.stəˈleɪ.ʃən/,Sự cài đặt
+Interface,n,/ˈɪn.t̬ɚ.feɪs/,Giao diện
+"Monitor (n, v)",,/ˈmɑː.nə.t̬ɚ/,"Màn hình; theo dõi, giám sát"
+"Print (v, n)",,/prɪnt/,In; bản in
+"Process (v, n)",,/ˈprɑː.ses/,Xử lý; quy trình
+Recover,v,/rɪˈkʌv.ɚ/,Khôi phục
+"Restart (v, n)",,/ˌriːˈstɑːrt/,Khởi động lại; lần khởi động lại
+"Scan (v, n)",,/skæn/,Quét; bản quét
+Store,v,/stɔːr/,Lưu trữ
+"Update (v, n)",,/ˌʌpˈdeɪt/,Cập nhật; bản cập nhật
+"Upload (v, n)",,/ˌʌpˈloʊd/,Tải lên; việc tải lên
+User,n,/ˈjuː.zɚ/,Người dùng
+Version,n,/ˈvɝː.ʒən/,Phiên bản
+Virus,n,/ˈvaɪ.rəs/,Vi-rút máy tính
+Wireless,adj,/ˈwaɪr.ləs/,Không dây
+Affordable,adj,/əˈfɔːr.də.bəl/,"Có khả năng chi trả, giá cả phải chăng"
+Be in charge of,v,/bi ɪn ˈtʃɑːrdʒ əv/,Chịu trách nhiệm về
+Capacity,n,/kəˈpæs.ə.t̬i/,"Sức chứa, dung lượng"
+Classify,v,/ˈklæs.ə.faɪ/,Phân loại
+Deliver,v,/dɪˈlɪv.ɚ/,"Giao hàng, chuyển phát; phát biểu"
+Device,n,/dɪˈvaɪs/,Thiết bị; phương sách
+Disconnect,v,/ˌdɪs.kəˈnekt/,Ngắt kết nối
+File,n,/faɪl/,"Tệp, hồ sơ"
+Folder,n,/ˈfoʊl.dɚ/,Thư mục; bìa đựng tài liệu
+Physically,adv,/ˈfɪz.ɪ.kəl.i/,Về mặt thể chất; ở dạng vật lý
+Reduction,n,/rɪˈdʌk.ʃən/,"Sự giảm, sự cắt giảm"
+"Stock (v, n)",,/stɑːk/,"Hàng tồn kho, cổ phiếu (n); dự trữ, tích trữ (v)"
+Stay on top of,v,/steɪ ɑːn ˈtɑːp əv/,"Theo sát, nắm bắt và kiểm soát tốt tình hình"
+Acquire,v,/əˈkwaɪər/,"Có được, thu nhận, mua lại"
+Inventory,n,/ˈɪn.vən.tɔːr.i/,Hàng tồn kho; danh mục hàng hóa
+Maintain,v,/meɪnˈteɪn/,"Duy trì, bảo trì"
+Manufacturer,n,/ˌmæn.jəˈfæk.tʃər.ɚ/,Nhà sản xuất
+Material,n,/məˈtɪr.i.əl/,"Vật liệu, tài liệu"
+Organize,v,/ˈɔːr.ɡə.naɪz/,"Sắp xếp, tổ chức"
+Organization,n,/ˌɔːr.ɡən.əˈzeɪ.ʃən/,Tổ chức; sự sắp xếp
+"Purchase (v, n)",,/ˈpɝː.tʃəs/,Mua (v); việc mua hàng (n)
+Quantity,n,/ˈkwɑːn.t̬ə.t̬i/,Số lượng
+Replacement,n,/rɪˈpleɪs.mənt/,Sự thay thế; vật thay thế
+Replenish,v,/rɪˈplen.ɪʃ/,"Bổ sung, bổ sung hàng dự trữ"
+"Request (n, v)",,/rɪˈkwest/,"Yêu cầu, đề nghị"
+Requirement,n,/rɪˈkwaɪr.mənt/,"Yêu cầu, điều kiện cần"
+"Reserve (v, n)",,/rɪˈzɝːv/,"Dự trữ, dành riêng (v); khoản dự trữ (n)"
+"Supply (n, v)",,/səˈplaɪ/,"Nguồn cung, vật tư (n); cung cấp (v)"
+Supplier,n,/səˈplaɪ.ɚ/,Nhà cung cấp
+Storage,n,/ˈstɔːr.ɪdʒ/,Việc lưu trữ; kho lưu trữ
+Submit,v,/səbˈmɪt/,"Nộp, gửi"
+Shortage,n,/ˈʃɔːr.t̬ɪdʒ/,Tình trạng thiếu hụt
+Track,v,/træk/,"Theo dõi, truy vết"
+"Transfer (v, n)",,/trænsˈfɝː/,"Chuyển, chuyển giao (v); sự chuyển giao (n)"
+Warehouse,n,/ˈwer.haʊs/,Nhà kho
+Appreciation,n,/əˌpriː.ʃiˈeɪ.ʃən/,"Sự cảm kích, sự ghi nhận"
+Bring (someone) in,v,/brɪŋ ɪn/,Mời hoặc đưa ai vào; tuyển dụng ai
+Be made of,v,/bi meɪd əv/,Được làm từ
+Code,n,/koʊd/,"Bộ quy tắc, quy định; mã"
+Casually,adv,/ˈkæʒ.u.ə.li/,"Một cách thoải mái, không trang trọng"
+Expose,v,/ɪkˈspoʊz/,"Phơi bày, làm lộ"
+Functional,adj,/ˈfʌŋk.ʃən.əl/,"Có chức năng, có tính ứng dụng"
+"Glimpse (v, n)",,/ɡlɪmps/,Nhìn thoáng qua (v); cái nhìn thoáng qua (n)
+Gesture,n,/ˈdʒes.tʃɚ/,"Cử chỉ, điệu bộ"
+Guideline,n,/ˈɡaɪd.laɪn/,"Hướng dẫn, nguyên tắc"
+Head office,n,/ˌhed ˈɑː.fɪs/,Trụ sở chính
+"Implement (n, v)",,/ˈɪm.plə.mənt/ (n); /ˈɪm.plə.ment/ (v),"Công cụ (n); thực hiện, triển khai (v)"
+Outdated,adj,/ˌaʊtˈdeɪ.t̬ɪd/,"Lỗi thời, lạc hậu"
+Out of,prep,/ˈaʊt əv/,"Hết, không còn"
+"Practice (n, v)",,/ˈpræk.tɪs/,Việc thực hành (n); thực hành (v)
+Reinforce,v,/ˌriː.ɪnˈfɔːrs/,"Tăng cường, củng cố"
+Verbally,adv,/ˈvɝː.bəl.i/,Bằng lời nói
+Administrative,adj,/ədˈmɪn.ə.streɪ.t̬ɪv/,"Thuộc hành chính, quản lý"
+Administration,n,/ədˌmɪn.əˈstreɪ.ʃən/,"Công tác hành chính, sự quản lý"
+Approve,v,/əˈpruːv/,"Phê duyệt, chấp thuận"
+Approval,n,/əˈpruː.vəl/,"Sự phê duyệt, sự chấp thuận"
+Authorization,n,/ˌɑː.θɚ.əˈzeɪ.ʃən/,"Sự cho phép, sự ủy quyền"
+Authorize,v,/ˈɑː.θɚ.aɪz/,"Cho phép, ủy quyền"
+Comply,v,/kəmˈplaɪ/,Tuân thủ
+Compliance,n,/kəmˈplaɪ.əns/,Sự tuân thủ
+Confidential,adj,/ˌkɑːn.fəˈden.ʃəl/,"Bảo mật, bí mật"
+"Document (n, v)",,/ˈdɑː.kjə.mənt/ (n); /ˈdɑː.kjə.ment/ (v),"Tài liệu, văn bản (n); ghi chép, lập hồ sơ (v)"
+Documentation,n,/ˌdɑː.kjə.menˈteɪ.ʃən/,"Tài liệu, hồ sơ giấy tờ"
+File,v,/faɪl/,"Lưu hồ sơ, nộp hồ sơ"
+Form,n,/fɔːrm/,"Biểu mẫu, đơn"
+Formality,n,/fɔːrˈmæl.ə.t̬i/,Thủ tục mang tính hình thức
+Procedural,adj,/prəˈsiː.dʒɚ.əl/,"Thuộc quy trình, thủ tục"
+"Process (n, v)",,/ˈprɑː.ses/ (n); /ˈprɑː.ses/ (v),Quy trình (n); xử lý (v)
+Regulation,n,/ˌreɡ.jəˈleɪ.ʃən/,"Quy định, điều lệ"
+Regulate,v,/ˈreɡ.jə.leɪt/,"Quy định, điều chỉnh, kiểm soát"
+Revision,n,/rɪˈvɪʒ.ən/,"Sự sửa đổi, bản chỉnh sửa"
+Submission,n,/səbˈmɪʃ.ən/,"Việc nộp, hồ sơ được gửi"
+Verify,v,/ˈver.ə.faɪ/,"Xác minh, kiểm tra tính chính xác"
+Verification,n,/ˌver.ə.fəˈkeɪ.ʃən/,"Sự xác minh, kiểm chứng"
+Attachment,n,/əˈtætʃ.mənt/,"Phần đính kèm, bộ phận gắn thêm"
+Capacity,n,/kəˈpæs.ə.t̬i/,"Dung lượng, sức chứa, năng lực"
+"Process (n, v)",,/ˈprɑː.ses/,Quá trình (n); xử lý (v)
+Popularity,n,/ˌpɑː.pjəˈler.ə.t̬i/,Tính phổ biến
+"Network (n, v)",,/ˈnet.wɝːk/,"Mạng lưới (n); kết nối, tạo mạng lưới (v)"
+Facilitate,v,/fəˈsɪl.ə.teɪt/,"Tạo điều kiện, làm cho dễ dàng"
+Revolution,n,/ˌrev.əˈluː.ʃən/,Cuộc cách mạng
+Sharp,adj,/ʃɑːrp/,"Sắc bén, nhọn; thông minh, nhanh trí"
+Technical,adj,/ˈtek.nɪ.kəl/,"Thuộc kỹ thuật, chuyên môn"
+Appliance,n,/əˈplaɪ.əns/,"Thiết bị, đồ dùng điện"
+Battery,n,/ˈbæt̬.ɚ.i/,"Pin, ắc quy"
+"Charge (v, n)",,/tʃɑːrdʒ/,"Sạc (v); điện tích, lần sạc (n)"
+Component,n,/kəmˈpoʊ.nənt/,"Linh kiện, thành phần"
+Connection,n,/kəˈnek.ʃən/,"Sự kết nối, kết nối"
+Digital,adj,/ˈdɪdʒ.ə.t̬əl/,Thuộc kỹ thuật số
+"Download (v, n)",,/ˌdaʊnˈloʊd/,Tải xuống (v); lượt tải xuống (n)
+Electrical,adj,/ɪˈlek.trɪ.kəl/,Thuộc về điện
+Electronic,adj,/ɪˌlekˈtrɑː.nɪk/,Thuộc điện tử
+Equipment,n,/ɪˈkwɪp.mənt/,"Thiết bị, trang thiết bị"
+Install,v,/ɪnˈstɔːl/,"Cài đặt, lắp đặt"
+Installation,n,/ˌɪn.stəˈleɪ.ʃən/,"Sự cài đặt, lắp đặt"
+"Monitor (n, v)",,/ˈmɑː.nə.t̬ɚ/,Màn hình (n); theo dõi (v)
+Operate,v,/ˈɑː.pə.reɪt/,"Vận hành, điều khiển"
+Operating system,n,/ˈɑː.pə.reɪ.t̬ɪŋ ˌsɪs.təm/,Hệ điều hành
+"Print (v, n)",,/prɪnt/,In (v); bản in (n)
+"Repair (v, n)",,/rɪˈper/,Sửa chữa (v); sự sửa chữa (n)
+"Restart (v, n)",,/ˌriːˈstɑːrt/,Khởi động lại (v); sự khởi động lại (n)
+"Signal (n, v)",,/ˈsɪɡ.nəl/,Tín hiệu (n); phát tín hiệu (v)
+"Switch (n, v)",,/swɪtʃ/,Công tắc (n); chuyển đổi (v)
+Technology,n,/tekˈnɑː.lə.dʒi/,Công nghệ
+Troubleshoot,v,/ˈtrʌb.əl.ʃuːt/,Khắc phục sự cố
+"Update (v, n)",,/ˌʌpˈdeɪt/,Cập nhật (v); bản cập nhật (n)
+"Upgrade (v, n)",,/ˌʌpˈɡreɪd/,Nâng cấp (v); bản nâng cấp (n)
+"Upload (v, n)",,/ˌʌpˈloʊd/,Tải lên (v); dữ liệu tải lên (n)
+Beforehand,adv,/bɪˈfɔːr.hænd/,"Trước đó, từ trước"
+Courier,n,/ˈkʊr.i.ɚ/,"Nhân viên chuyển phát, người đưa thư"
+Complication,n,/ˌkɑːm.pləˈkeɪ.ʃən/,"Sự phức tạp, vấn đề phát sinh"
+Distribute,v,/dɪˈstrɪb.juːt/,"Phân phát, phân phối"
+Express,adj,/ɪkˈspres/,"Hỏa tốc, chuyển phát nhanh"
+Enroll,v,/ɪnˈroʊl/,"Đăng ký, ghi danh"
+"Fold (v, n)",,/foʊld/,Gấp (v); nếp gấp (n)
+"Fax (n, v)",,/fæks/,Bản fax (n); gửi bằng fax (v)
+Handy,adj,/ˈhæn.di/,"Tiện lợi, hữu ích"
+"Highlight (n, v)",,/ˈhaɪ.laɪt/,Điểm nổi bật (n); làm nổi bật (v)
+Identification,n,/aɪˌden.t̬ə.fəˈkeɪ.ʃən/,"Sự nhận dạng, việc xác minh danh tính"

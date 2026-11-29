@@ -1,0 +1,30 @@
+{
+  "retrievedPagesThisRound": 23,
+  "previousRetrievedPages": 51,
+  "successfulPages": 23,
+  "rootPrepBlogLinks": 27,
+  "rootPrepBlogLinksCovered": 27,
+  "newObservations": 3416,
+  "distinctPairsInRound": 3024,
+  "duplicateObservationsWithinRound": 392,
+  "pairsAlreadyInPreviousCatalogue": 316,
+  "newPairsOrGlossVariants": 2708,
+  "newHeadwords": 1876,
+  "mergedHeadwords": 3103,
+  "pdfObservationsPendingFontReview": 1252,
+  "bySource": {
+    "https://study4.com/posts/999/tong-hop-chu-de-tu-vung-toeic-thong-dung-ban-can-biet/": 314,
+    "https://vn.elsaspeak.com/tu-vung-toeic-thong-dung-theo-chu-de-thi-toeic-moi-nhat/": 2107,
+    "https://prepedu.com/vi/blog/bang-dong-tu-bat-quy-tac-trong-tieng-anh": 359,
+    "https://vn.elsaspeak.com/tu-vung-tieng-anh-ve-co-the-nguoi/": 106,
+    "https://vn.elsaspeak.com/tu-vung-tieng-anh-ve-nghe-nghiep/": 233,
+    "https://vn.elsaspeak.com/100-tu-vung-cac-con-vat-bang-tieng-anh-thong-dung-nhat/": 127,
+    "https://prepedu.com/vi/blog/tu-vung-chu-de-warranties": 10,
+    "https://prepedu.com/vi/blog/tu-vung-chu-de-electronics": 10,
+    "https://prepedu.com/vi/blog/tu-vung-chu-de-conferences": 10,
+    "https://prepedu.com/vi/blog/bang-phien-am-tieng-anh-ipa-quoc-te": 3,
+    "https://prepedu.com/vi/blog/thi-qua-khu-don-past-simple-trong-tieng-anh": 2,
+    "https://prepedu.com/vi/blog/tu-vung-toeic-theo-chu-de": 135
+  },
+  "note": "Exact normalized word/gloss duplicates are merged; different glosses remain for sense review. No source examples, exercises, images or audio are copied to lessons."
+}

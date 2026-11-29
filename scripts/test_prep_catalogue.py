@@ -63,6 +63,36 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(split_word('usually/regularly/often'), ('usually/regularly/often', '', ''))
         self.assertEqual(split_word('cable/ ˈkeɪ bəl /'), ('cable', '/ˈkeɪ bəl/', ''))
 
+    def test_separate_part_of_speech_column_is_preserved(self):
+        page={'url':'https://study4.com/posts/sample/','html':'''<h2>Office</h2>
+        <table><tr><th>Từ vựng</th><th>Phiên âm IPA</th><th>Loại từ</th><th>Nghĩa tiếng Việt</th><th>Câu ví dụ</th></tr>
+        <tr><td>resolve</td><td>/rɪˈzɑːlv/</td><td>v</td><td>giải quyết</td><td>Not collected.</td></tr></table>'''}
+        rows,_=extract_page(page)
+        self.assertEqual(rows[0]['pos'],'v')
+        self.assertEqual(rows[0]['ipa'],'/rɪˈzɑːlv/')
+        self.assertNotIn('example',rows[0])
+
+    def test_irregular_verbs_keep_forms_and_gloss(self):
+        page={'url':'https://prepedu.com/vi/blog/verbs','html':'''<table>
+        <tr><th>STT</th><th>Nguyên mẫu (V1)</th><th>Quá khứ (V2)</th><th>Quá khứ phân từ (V3)</th><th>Nghĩa</th></tr>
+        <tr><td>1</td><td>arise</td><td>arose</td><td>arisen</td><td>phát sinh</td></tr></table>'''}
+        rows,_=extract_page(page)
+        self.assertEqual(rows[0]['word'],'arise')
+        self.assertEqual(rows[0]['meaning'],'phát sinh')
+        self.assertEqual(rows[0]['forms'],{'past':'arose','past_participle':'arisen'})
+
+    def test_english_vietnamese_column_names(self):
+        rows,_=extract_page({'url':'https://vn.elsaspeak.com/sample/','html':'<table><tr><th>Tiếng Anh</th><th>Phiên âm</th><th>Tiếng Việt</th></tr><tr><td>Hair</td><td>/heər/</td><td>Tóc</td></tr></table>'})
+        self.assertEqual(rows[0]['word'],'Hair')
+        self.assertEqual(rows[0]['meaning'],'Tóc')
+
+    def test_bulleted_words_with_pronunciation_not_example_sentences(self):
+        rows,_=extract_page({'url':'https://vn.elsaspeak.com/sample/','html':'''<h3>Pets</h3><ul>
+        <li>Dog /dɑːɡ/: Con chó</li><li>Builder /ˈbɪldər/ (n) Thợ xây</li>
+        <li>Dogs like playing outside. → Chó thích chơi ở ngoài.</li></ul>'''})
+        self.assertEqual([r['word'] for r in rows],['Dog','Builder'])
+        self.assertEqual(rows[1]['pos'],'n')
+
     def test_email_templates_are_retained_without_inventing_translations(self):
         page = {'url': 'https://prepedu.com/vi/blog/test', 'html': '''
         <table><tr><td></td><td colspan="2">Từ vựng TOEIC Writing</td></tr>

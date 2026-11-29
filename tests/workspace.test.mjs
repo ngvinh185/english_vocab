@@ -2,6 +2,65 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createWorkspace, memoryStorage } from '../dist/core/workspace.js';
 
+test('chỉ sau khi chọn mục tiêu mới nạp đủ bộ riêng và không ghi đè lượt ôn khi mở lại', async () => {
+ const workspace=createWorkspace({storage:memoryStorage(),now:()=>new Date('2026-11-29T02:00:00Z')});
+ const catalogue=[{id:'a',word:'invoice',meaning:'hóa đơn',level:350,topic:'Tài chính',example:'Please pay the invoice.',translation:'Vui lòng thanh toán hóa đơn.'},
+ {id:'b',word:'chair',meaning:'ghế',level:350,topic:'Đời sống',example:'Take a chair.',translation:'Hãy lấy một chiếc ghế.'},
+ {id:'c',word:'investment',meaning:'đầu tư',level:750,topic:'Tài chính',example:'This investment is risky.',translation:'Khoản đầu tư này có rủi ro.'}];
+ assert.equal(await workspace.ensureCourseCatalogue(catalogue),null);
+ assert.equal((await workspace.listEntries()).length,0);
+ await workspace.savePlan({track:'LR',current_score:0,target_score:350,daily_minutes:20,exam_date:'2027-03-01'});
+ const course=await workspace.ensureCourseCatalogue(catalogue);
+ assert.equal(course.course_level,350);
+ let entries=await workspace.listEntries(course.id);
+ assert.deepEqual(entries.map(e=>e.word).sort(),['chair','invoice']);
+ await workspace.saveEntry({...entries[0],note:'Ghi chú riêng'});
+ await workspace.review({entryId:entries[0].id,rating:'good'});
+ await workspace.ensureCourseCatalogue(catalogue);
+ entries=await workspace.listEntries(course.id);
+ assert.equal(entries.length,2);
+ assert.equal(entries[0].note,'Ghi chú riêng');
+ assert.equal((await workspace.progress()).reviews,1);
+ await workspace.savePlan({track:'LR',current_score:0,target_score:750,daily_minutes:20,exam_date:'2027-03-01'});
+ const higher=await workspace.ensureCourseCatalogue(catalogue);
+ assert.notEqual(higher.id,course.id);
+ assert.equal((await workspace.listEntries(higher.id)).length,3);
+ assert.equal((await workspace.listEntries(course.id)).length,2);
+});
+
+test('lộ trình chia buổi theo chủ đề, nhận từ tải thêm và chỉ ghi nhận tiến độ sau khi học', async () => {
+ let clock=new Date('2026-11-29T02:00:00Z');
+ const workspace=createWorkspace({storage:memoryStorage(),now:()=>clock});
+ await workspace.savePlan({track:'LR',current_score:0,target_score:350,daily_minutes:20,exam_date:'2027-03-01'});
+ const catalogue=Array.from({length:14},(_,i)=>({id:'s'+i,word:'word '+i,meaning:'nghĩa '+i,level:350,topic:i<12?'Công việc':'Tài chính'}));
+ const deck=await workspace.ensureCourseCatalogue(catalogue);
+ await workspace.importEntries(deck.id,[{word:'refund',meaning:'hoàn tiền',topic:'Tài chính'}]);
+ let schedule=await workspace.courseSchedule(catalogue);
+ assert.deepEqual(schedule.sessions.map(row=>[row.topic,row.entries.length]),[['Công việc',10],['Công việc',2],['Tài chính',3]]);
+ assert.equal(schedule.total,15);
+ assert.equal(schedule.started,0);
+ assert.equal(schedule.sessions[0].date,'2026-11-29');
+ assert.equal(schedule.sessions[1].date,'2026-11-30');
+ await workspace.review({entryId:schedule.sessions[0].entries[0].id,rating:'good'});
+ schedule=await workspace.courseSchedule(catalogue);
+ assert.equal(schedule.sessions[0].started,1);
+ assert.equal(schedule.sessions[0].complete,false);
+ assert.equal(schedule.started,1);
+ clock=new Date('2026-11-30T03:00:00Z');
+ schedule=await workspace.courseSchedule(catalogue);
+ assert.equal(schedule.reviewEntries.length,1);
+ assert.equal(schedule.reviewEntries[0].id,schedule.sessions[0].entries[0].id);
+});
+
+test('từ mới thu thập vẫn lưu được khi ví dụ chưa được biên soạn', async () => {
+ const workspace=createWorkspace({storage:memoryStorage()});
+ const deck=await workspace.createDeck({name:'Từ nguồn'});
+ const result=await workspace.addCatalogueEntries(deck.id,[{id:'source-fact',word:'annuity',meaning:'niên kim',reviewStatus:'source',level:750,topic:'Tài chính',example:'',translation:''}]);
+ assert.equal(result.added.length,1);
+ assert.equal(result.entries[0].example,'');
+ assert.equal(result.entries[0].meaning,'niên kim');
+});
+
 test('thêm từ kho học giữ nội dung riêng và nhập lại không tạo bản sao', async () => {
   const workspace=createWorkspace({storage:memoryStorage()});
   const deck=await workspace.createDeck({name:'TOEIC 550'});

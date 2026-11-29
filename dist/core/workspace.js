@@ -1,3 +1,5 @@
+import {courseEntries,targetLevel,levelLabel} from '../catalogue.js';
+
 export function memoryStorage(seed = {}, onChange = () => {}) {
   const data = structuredClone(seed);
   return {
@@ -11,6 +13,21 @@ export function memoryStorage(seed = {}, onChange = () => {}) {
       return structuredClone(row);
     },
     async remove(table, id) { data[table] = (data[table] || []).filter(row => row.id !== id); onChange(structuredClone(data)); },
+    async seedCourse(level,items,at){
+      data.decks||=[];data.entries||=[];
+      const name='TOEIC · Mục tiêu '+levelLabel(level);
+      let deck=data.decks.find(row=>row.course_level===level)||data.decks.find(row=>row.name===name);
+      if(!deck){deck={id:crypto.randomUUID(),name,description:'Bộ từ riêng của lộ trình, học theo chủ đề.',is_shared:false,course_level:level,created_at:at};data.decks.push(deck);}
+      deck.course_level=level;
+      const existing=data.entries.filter(row=>row.deck_id===deck.id),sourceIds=new Set(existing.map(row=>row.catalogue_id)),pairs=new Set(existing.map(row=>normalize(row.word)+'|'+normalize(row.meaning)));
+      for(const item of items){
+        const key=normalize(item.word)+'|'+normalize(item.meaning);
+        if(sourceIds.has(item.catalogue_id)||pairs.has(key))continue;
+        sourceIds.add(item.catalogue_id);pairs.add(key);
+        data.entries.push({...structuredClone(item),id:crypto.randomUUID(),deck_id:deck.id,created_at:at});
+      }
+      onChange(structuredClone(data));return structuredClone(deck);
+    },
     async recordReview(event, state) {
       data.review_events ||= []; data.review_states ||= [];
       if (!data.review_events.some(row => row.id === event.id)) {
@@ -44,13 +61,63 @@ export function createWorkspace({ storage, now = () => new Date() }) {
       return storage.put('entries', {
         id: input.id || crypto.randomUUID(), deck_id: input.deck_id,
         word, meaning, catalogue_id: old?.catalogue_id || input.catalogue_id || null, pos: input.pos || '', ipa: input.ipa || '', example: input.example || '', translation: input.translation || '',
-        context: input.context || '', note: input.note || '', tags: input.tags || [], collocations: input.collocations || [],
+        context: input.context || '', note: input.note || '', topic:String(input.topic??old?.topic??'').trim(),tags: input.tags || [], collocations: input.collocations || [],
         patterns: (input.patterns || []).filter(pattern => pattern.form || pattern.meaning).map(pattern => ({ form: String(pattern.form || '').trim(), meaning: String(pattern.meaning || '').trim(), example: String(pattern.example || ''), translation: String(pattern.translation || '') })), created_at: old?.created_at || stamp()
       });
     },
     async listEntries(deckId) {
       const entries = await storage.read('entries');
       return deckId ? entries.filter(entry => entry.deck_id === deckId) : entries;
+    },
+    async ensureCourseCatalogue(catalogue,onProgress=()=>{}){
+      const goal=await workspace.getPlan();if(!goal)return null;
+      const level=targetLevel(goal.target_score),items=courseEntries(catalogue,level).map(item=>({
+        catalogue_id:item.id,word:item.word,meaning:item.meaning,pos:item.pos||'',ipa:item.ipa||'',example:item.example||'',translation:item.translation||'',
+        patterns:item.patterns||[],collocations:item.collocations||[],topic:item.topic||'',note:'',
+        tags:[...new Set([...(item.tags||[]),'TOEIC '+levelLabel(item.level),item.topic,...(item.parts||[]).map(part=>'Part '+part)].filter(Boolean))],
+        context:(item.sources||[]).map(source=>typeof source==='string'?source:source.source).filter(Boolean).join('\n')
+      }));
+      let deck;for(let start=0;start<Math.max(1,items.length);start+=500){deck=await storage.seedCourse(level,items.slice(start,start+500),stamp());onProgress(Math.min(start+500,items.length),items.length);}
+      return deck;
+    },
+    async courseSchedule(catalogue=[]){
+      const goal=await workspace.getPlan();if(!goal)return null;
+      const deck=(await workspace.listDecks()).find(row=>row.course_level===targetLevel(goal.target_score));
+      if(!deck)return null;
+      const entries=await workspace.listEntries(deck.id),states=await storage.read('review_states'),profile=await workspace.getProfile();
+      const stateById=new Map(states.map(row=>[row.entry_id,row])),sourceById=new Map();
+      for(const row of catalogue)for(const id of [row.id,...(row.aliases||[])])sourceById.set(id,row);
+      const topics=new Map();
+      for(const entry of entries){
+        const source=sourceById.get(entry.catalogue_id),topic=entry.topic||source?.topic||'Từ bạn thêm';
+        const row={...entry,topic,level:source?.level||targetLevel(goal.target_score),progress:stateById.get(entry.id)||null};
+        if(!topics.has(topic))topics.set(topic,[]);topics.get(topic).push(row);
+      }
+      const capacity=Math.max(1,Math.min(60,Math.floor(goal.daily_minutes/2)));
+      const timezone=profile?.timezone||'Asia/Ho_Chi_Minh';
+      const localDate=date=>new Intl.DateTimeFormat('en-CA',{timeZone:timezone,year:'numeric',month:'2-digit',day:'2-digit'}).format(date);
+      const start=localDate(new Date(deck.created_at)),today=localDate(now()),sessions=[];
+      const ordered=[...topics.entries()].sort(([a],[b])=>(a==='Từ bạn thêm')-(b==='Từ bạn thêm')||a.localeCompare(b,'vi'));
+      for(const [topic,rows]of ordered){
+        rows.sort((a,b)=>a.level-b.level||Number(!a.catalogue_id)-Number(!b.catalogue_id)||a.word.localeCompare(b.word,'en')||a.id.localeCompare(b.id));
+        for(let offset=0;offset<rows.length;offset+=capacity){
+          const batch=rows.slice(offset,offset+capacity),index=sessions.length;
+          const date=new Date(start+'T12:00:00Z');date.setUTCDate(date.getUTCDate()+index);
+          const started=batch.filter(row=>row.progress?.repetitions>0).length;
+          sessions.push({id:deck.id+':'+topic+':'+offset,index,topic,date:date.toISOString().slice(0,10),entries:batch,started,complete:started===batch.length});
+        }
+      }
+      const all=sessions.flatMap(row=>row.entries),reviewEntries=all.filter(row=>row.progress?.repetitions>0&&new Date(row.progress.due_at)<=now()).sort((a,b)=>a.progress.due_at.localeCompare(b.progress.due_at));
+      const reviewCount=Math.min(reviewEntries.length,goal.daily_minutes),remainingMinutes=Math.max(0,goal.daily_minutes-reviewCount);
+      const learnedToday=(await storage.read('review_events')).filter(row=>all.some(entry=>entry.id===row.entry_id)&&localDate(new Date(row.created_at))===today);
+      const reviewedToday=new Set(learnedToday.map(row=>row.entry_id));
+      const current=sessions.find(row=>!row.complete)||null;
+      const next=current?.entries.filter(row=>!row.progress?.repetitions)||[];
+      return {deck,goal,sessions,capacity,total:all.length,started:all.filter(row=>row.progress?.repetitions>0).length,known:all.filter(row=>row.progress?.mastery>=3).length,
+        topics:ordered.map(([topic,rows])=>({topic,total:rows.length,started:rows.filter(row=>row.progress?.repetitions>0).length})),
+        currentSession:current,reviewEntries,reviewCount,newEntries:next.slice(0,Math.max(0,Math.min(capacity,Math.floor(remainingMinutes/2)))),
+        today,reviewedToday:reviewedToday.size,finishesOn:sessions.at(-1)?.date||today,
+        warning:sessions.at(-1)?.date>goal.exam_date?'Với nhịp hiện tại, lịch từ mới dài hơn ngày mục tiêu. Bạn có thể tăng thời gian mỗi ngày hoặc đổi ngày hoàn thành.':''};
     },
     async previewImport({ deckId, text, format = 'text', rows: sourceRows, columns }) {
       const source = sourceRows || (format === 'csv' ? parseCsv(text) : String(text).split(/\r?\n/).filter(Boolean).map(line => line.split(/\t|\s+[—–]\s+|\s+-\s+|\s*:\s*/)));
@@ -84,7 +151,7 @@ export function createWorkspace({ storage, now = () => new Date() }) {
         const key = normalize(word) + '|' + normalize(meaning);
         const duplicate = seen.has(key); seen.add(key);
         const metadata={pos:String(row[posColumn]||'').trim(),ipa:String(row[ipaColumn]||'').trim()};let error='';
-        if(start)for(const name of ['example','translation','context','note','tags','collocations','patterns']){
+        if(start)for(const name of ['example','translation','context','note','topic','tags','collocations','patterns']){
           const column=first.indexOf(name);if(column<0)continue;const value=String(row[column]||'');
           if(name==='patterns'){try{const patterns=JSON.parse(value||'[]');if(!Array.isArray(patterns)||patterns.some(p=>!p||typeof p!=='object'||!p.form||!p.meaning))throw new Error();metadata.patterns=patterns;}catch{error='Cột patterns cần là mảng JSON có form và meaning.';}}
           else if(name==='tags'||name==='collocations')metadata[name]=value.split(',').map(item=>item.trim()).filter(Boolean);
@@ -102,17 +169,19 @@ export function createWorkspace({ storage, now = () => new Date() }) {
       for (const row of rows){const key=normalize(row.word)+'|'+normalize(row.meaning);if(seen.has(key))continue;seen.add(key);result.push(await workspace.saveEntry({ ...row,id:undefined,deck_id:deckId }));}
       return result;
     },
-    async catalogueProgress(items) {
-      const entries=await workspace.listEntries(),states=await storage.read('review_states');
+    async catalogueProgress(items,deckId=null) {
+      const entries=deckId===false?[]:await workspace.listEntries(deckId),states=await storage.read('review_states');
+      const byCatalogue=new Map(),byPair=new Map(),stateById=new Map(states.map(state=>[state.entry_id,state]));
+      for(const entry of entries){if(entry.catalogue_id){const rows=byCatalogue.get(entry.catalogue_id)||[];rows.push(entry);byCatalogue.set(entry.catalogue_id,rows);}const key=normalize(entry.word)+'|'+normalize(entry.meaning),rows=byPair.get(key)||[];rows.push(entry);byPair.set(key,rows);}
       const rows=items.map(item=>{
-        const matching=entries.filter(entry=>entry.catalogue_id===item.id||(item.aliases||[]).includes(entry.catalogue_id)||normalize(entry.word)===normalize(item.word)&&normalize(entry.meaning)===normalize(item.meaning));
-        const progress=matching.map(entry=>states.find(state=>state.entry_id===entry.id)).filter(Boolean);
+        const matches=[...(byPair.get(normalize(item.word)+'|'+normalize(item.meaning))||[]),...[item.id,...(item.aliases||[])].flatMap(id=>byCatalogue.get(id)||[])];
+        const matching=[...new Map(matches.map(entry=>[entry.id,entry])).values()],progress=matching.map(entry=>stateById.get(entry.id)).filter(Boolean);
         return {id:item.id,entryId:matching[0]?.id||null,saved:matching.length>0,started:progress.some(p=>p.repetitions>0),mastery:Math.max(0,...progress.map(p=>p.mastery||0))};
       });
       return {total:rows.length,saved:rows.filter(r=>r.saved).length,started:rows.filter(r=>r.started).length,known:rows.filter(r=>r.mastery>=3).length,rows};
     },
     async addCatalogueEntries(deckId, items) {
-      if(!Array.isArray(items)||items.length>500||items.some(item=>!item.id||!item.word||!item.meaning||!item.example||!item.translation))throw new Error('Kho học cần đủ từ, nghĩa, ví dụ và bản dịch; tối đa 500 mục mỗi lần.');
+      if(!Array.isArray(items)||items.length>500||items.some(item=>!item.id||!item.word||!item.meaning||item.reviewStatus!=='source'&&(!item.example||!item.translation)))throw new Error('Kho học cần đủ từ, nghĩa, ví dụ và bản dịch; tối đa 500 mục mỗi lần.');
       if(!(await workspace.listDecks()).some(deck=>deck.id===deckId))throw new Error('Chọn bộ từ trước khi lưu.');
       const existing=await workspace.listEntries(),added=[],available=[];
       for(const item of items){

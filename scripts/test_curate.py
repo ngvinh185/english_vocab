@@ -32,10 +32,16 @@ class CurateTests(unittest.TestCase):
         got=run([],[raw('a','Retail','Bán lẻ; thuộc bán lẻ'),raw('b','Retail','Bán lẻ (n, adj); bán lẻ hàng hóa (v)')])['entries']
         self.assertEqual(len(got),1)
 
-    def test_general_english_lists_are_held_unless_common(self):
+    def test_themed_pages_keep_their_words_with_page_topic_and_frequency_level(self):
         result=run([],[raw('a','outsleep','ngủ quá giờ',VERBS),raw('b','take','lấy',VERBS),raw('c','shit','x',VERBS)])
-        self.assertEqual([e['word'] for e in result['entries']],['take'])
-        self.assertEqual({h['id']:h['reason'] for h in result['held']},{'a':'general_english_not_toeic','c':'blocked_word'})
+        got={e['word']:(e['topic'],e['level']) for e in result['entries']}
+        self.assertEqual(got,{'outsleep':('Động từ bất quy tắc',900),'take':('Động từ bất quy tắc',350)})
+        self.assertEqual([h['reason'] for h in result['held']],['blocked_word'])
+
+    def test_word_also_on_a_toeic_page_is_not_moved_to_the_themed_topic(self):
+        got=run([],[raw('a','take','lấy',VERBS),raw('b','take','lấy',TOEIC)])['entries']
+        self.assertEqual(len(got),1)
+        self.assertNotEqual(got[0]['topic'],'Động từ bất quy tắc')
 
     def test_toeic_listed_word_is_not_ranked_rare(self):
         got=run([],[raw('a','Receipt','biên lai')])['entries']

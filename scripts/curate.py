@@ -1,18 +1,18 @@
-"""Catalogue curation: the one place that decides sense identity, TOEIC relevance, level and topic.
+"""Catalogue curation: the one place that decides sense identity, level and topic.
 
     curate(authored, raw, illustrate=..., freq=...) -> {'entries': [...], 'held': [...]}
 
 Pure: reads and writes no files. `illustrate` applies the example ledger by stable id (it runs before
-relevance and merging, because the ledger addresses entries by their original id and gloss).
+merging, because the ledger addresses entries by their original id and gloss).
 Levels are LexiLane's study order, not an ETS mapping. Authored levels always win.
 """
 import re,unicodedata
 
 LEVELS=(350,550,750,900)
 POS_TAG=r'\(\s*(?:n|v|adj|adv|prep|noun|verb)(?:\s*[,/]\s*(?:n|v|adj|adv|prep))*\.?\s*\)'
-# Source pages that are general-English lists, not TOEIC lists.
-OFF_TOPIC_SOURCES=('bang-dong-tu-bat-quy-tac','100-tu-vung-cac-con-vat','tu-vung-tieng-anh-ve-co-the-nguoi','bang-phien-am','thi-qua-khu-don')
-OFF_TOPIC_KEEP_FREQ=4.3  # common words from those pages (go, take, hand) are still worth learning
+# Themed general-English source pages: their rows get the page's own topic, not a guessed TOEIC topic.
+SOURCE_TOPICS=(('bang-dong-tu-bat-quy-tac','Động từ bất quy tắc'),('100-tu-vung-cac-con-vat','Động vật'),
+               ('tu-vung-tieng-anh-ve-co-the-nguoi','Cơ thể người'))
 BLOCKED={'shit'}
 TOPIC_RULES=[('Tuyển dụng',r'recruit|hiring|interview|applying|job advertis|nghe nghiep|tuyen dung|dao tao'),
              ('Tài chính',r'banking|accounting|investment|financial|taxes|salaries|benefits|invoice|ngan hang|ke toan|tai chinh|luong|phuc loi'),
@@ -49,11 +49,11 @@ def topic_of(row):
     text=''.join(c for c in unicodedata.normalize('NFD',text.casefold()) if not unicodedata.combining(c)).replace('đ','d')
     return next((topic for topic,pattern in TOPIC_RULES if re.search(pattern,text)),'Đời sống')
 
-def _off_topic(entry,freq):
-    if entry.get('reviewStatus')=='editorial':return None
-    if word_key(entry['word']) in BLOCKED:return 'blocked_word'
-    only_general=entry['sources'] and all(any(tag in s for tag in OFF_TOPIC_SOURCES) for s in entry['sources'])
-    return 'general_english_not_toeic' if only_general and freq(entry['word'])<OFF_TOPIC_KEEP_FREQ else None
+def source_topic(entry):
+    """Topic of the one themed page all of an unauthored entry's sources come from, else None."""
+    if entry.get('levelMethod')!='frequency-provisional':return None
+    topics={next((t for tag,t in SOURCE_TOPICS if tag in s),None) for s in entry['sources']}
+    return topics.pop() if len(topics)==1 and None not in topics else None
 
 def _add_source_rows(authored,raw,freq,held):
     entries=list(authored);by_pair={_pair_key(e['word'],e['meaning']):e for e in entries}
@@ -129,9 +129,10 @@ def curate(authored,raw,illustrate=lambda entries:entries,freq=None):
     entries=illustrate(_add_source_rows(authored,raw,freq,held))
     kept=[]
     for e in entries:
-        reason=_off_topic(e,freq)
-        if reason:held.append({'id':e['id'],'word':e['word'],'meaning':e['meaning'],'reason':reason})
-        else:kept.append(e)
+        if word_key(e['word']) in BLOCKED and e.get('reviewStatus')!='editorial':
+            held.append({'id':e['id'],'word':e['word'],'meaning':e['meaning'],'reason':'blocked_word'});continue
+        e['topic']=source_topic(e) or e['topic']
+        kept.append(e)
     order=lambda e:(e['level'],e['topic'],e['word'].casefold(),e['meaning'])
     entries=sorted(_merge_senses(sorted(kept,key=order)),key=order)  # pre-sort: the merged entry's main gloss must not depend on input order
     return {'entries':entries,'held':held}

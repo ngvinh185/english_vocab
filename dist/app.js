@@ -111,7 +111,7 @@ function flipCard(){
  card.focus({preventScroll:true});
 }
 function setupQuestion(){if(!s.study||s.study.index>=s.study.entries.length)return;const entry=s.study.entries[s.study.index];s.study.questionIds||={};s.study.eventId=s.study.questionIds[s.study.index]||=crypto.randomUUID();s.study.flipped=false;s.study.result=null;s.study.sentence='';s.study.choices=shuffle([...new Set([entry.word,...shuffle(s.entries.filter(item=>item.word!==entry.word)).slice(0,3).map(item=>item.word)])]);questionStarted=Date.now();}
-async function startStudy(mode='mixed',entries=null){const deckId=document.querySelector('[name=study-deck]')?.value||s.deckId;const limit=Number(document.querySelector('#study-limit')?.value||10);const due=entries||await workspace.dueEntries(deckId);if(!due.length){toast('Chưa có mục đến hạn. Bạn có thể chọn một từ cụ thể để luyện lại.');return;}s.study={mode,index:0,entries:entries?due:due.slice(0,limit),choices:[],flipped:false,result:null};s.route='study';location.hash='study';setupQuestion();render();}
+async function startStudy(mode='mixed',entries=null){const deckId=document.querySelector('[name=study-deck]')?.value||s.deckId;const limit=Number(document.querySelector('#study-limit')?.value||10);const picked=!entries&&s.schedule?.sessions.find(row=>row.id===document.querySelector('#study-session')?.value);if(picked){entries=picked.entries.filter(row=>!row.progress?.repetitions);if(!entries.length)entries=picked.entries;}const due=entries||await workspace.dueEntries(deckId);if(!due.length){toast('Chưa có mục đến hạn. Bạn có thể chọn một từ cụ thể để luyện lại.');return;}s.study={mode,index:0,entries:entries?due:due.slice(0,limit),choices:[],flipped:false,result:null};s.route='study';location.hash='study';setupQuestion();render();}
 async function rated(rating){
  const session=s.study,current=workspace;if(!session||session.saving)return;const index=session.index,entry=session.entries[index];if(!entry)return;
  session.saving=true;
@@ -236,7 +236,7 @@ document.addEventListener('click',event=>{if(event.target.closest('a[href]'))ret
  if(action==='google-login'){client=await getCloud();const {error}=await client.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin}});if(error)throw error;return;}
  if(action==='logout'){if(client){const {error}=await client.auth.signOut();if(error)throw error;}await useIdentity(null);return;}
  if(action==='reload-catalogue')return refreshCatalogue();
- if(action==='course-session'){return studyCourseSession(node.dataset.id);}
+ if(action==='course-session'){s.studySession=node.dataset.id;return navigate('study');}
  if(action==='session-page'){s.sessionPage=Math.max(0,Number(node.dataset.page));render();return;}
  if(action==='word-page'){s.wordPage=Math.max(0,Number(node.dataset.page));render();return;}
  if(action==='choose-course'){s.catalogueLevel=Number(node.dataset.level);s.goalDraftLevel=s.catalogueLevel;return navigate('roadmap');}
@@ -323,7 +323,7 @@ document.addEventListener('submit',async event=>{
 document.addEventListener('change',event=>{const node=event.target;const run=async()=>{
  if(node.id==='catalogue-topic'||node.id==='catalogue-part'){s[node.id==='catalogue-topic'?'catalogueTopic':'cataloguePart']=node.value;s.cataloguePage=0;render();return;}
  if(node.id==='import-file')return readUpload(node.files[0]);if(node.name==='import-deck'){s.deckId=node.value;if(s.importRaw)return importPreview();render();return;}if(node.id==='deck-filter'){s.deckId=node.value;s.wordPage=0;s.wordTopic='';render();}
- if(node.id==='word-topic-filter'){s.wordTopic=node.value;s.wordPage=0;render();return;}if(node.id==='mastery-filter'){s.masteryFilter=node.value;s.wordPage=0;render();}if(node.id==='audio-rate')s.audioRate=Number(node.value);
+ if(node.id==='study-session'){s.studySession=node.value;render();return;}if(node.id==='word-topic-filter'){s.wordTopic=node.value;s.wordPage=0;render();return;}if(node.id==='mastery-filter'){s.masteryFilter=node.value;s.wordPage=0;render();}if(node.id==='audio-rate')s.audioRate=Number(node.value);
  if(node.dataset.importSelect!==undefined){s.importRows[Number(node.dataset.importSelect)].selected=node.checked;updateImportStatus();}
  if(node.dataset.importColumn){s.importColumnsTouched=true;s.importColumns={...s.importColumns,[node.dataset.importColumn]:Number(node.value)};return importPreview();}
  if(node.id==='import-sheet'){s.sheetIndex=Number(node.value);s.importRaw.rows=s.importRaw.sheets[s.sheetIndex].rows;s.importColumnsTouched=false;return importPreview();}
@@ -361,9 +361,7 @@ async function studyCourseSession(id=null){
  const current=workspace,schedule=await current.courseSchedule(s.catalogue?.entries||[]);if(current!==workspace)return;
  if(!schedule){await refreshCatalogue();return;}
  s.schedule=schedule;s.deckId=schedule.deck.id;
- let entries;
- if(id){const session=schedule.sessions.find(row=>row.id===id);if(!session)return;entries=session.entries.filter(row=>!row.progress?.repetitions);if(!entries.length)entries=session.entries;}
- else entries=schedule.reviewEntries.length?schedule.reviewEntries.slice(0,Math.min(10,schedule.reviewCount)):schedule.newEntries;
+ const entries=schedule.reviewEntries.length?schedule.reviewEntries.slice(0,Math.min(10,schedule.reviewCount)):schedule.newEntries;
  if(!entries.length){toast(schedule.reviewEntries.length?'Hôm nay ưu tiên bài ôn.':'Bạn đã học các buổi hiện có. Hãy quay lại khi có từ đến hạn.');return navigate('roadmap');}
  closeModal();return startStudy('flashcard',entries);
 }

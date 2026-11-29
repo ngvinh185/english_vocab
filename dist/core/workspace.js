@@ -19,12 +19,14 @@ export function memoryStorage(seed = {}, onChange = () => {}) {
       let deck=data.decks.find(row=>row.course_level===level)||data.decks.find(row=>row.name===name);
       if(!deck){deck={id:crypto.randomUUID(),name,description:'Bộ từ riêng của lộ trình, học theo chủ đề.',is_shared:false,course_level:level,created_at:at};data.decks.push(deck);}
       deck.course_level=level;
-      const existing=data.entries.filter(row=>row.deck_id===deck.id),sourceIds=new Set(existing.map(row=>row.catalogue_id)),pairs=new Set(existing.map(row=>normalize(row.word)+'|'+normalize(row.meaning)));
+      const existing=data.entries.filter(row=>row.deck_id===deck.id),sourceIds=new Map(existing.map(row=>[row.catalogue_id,row])),pairs=new Set(existing.map(row=>normalize(row.word)+'|'+normalize(row.meaning)));
       for(const item of items){
         const key=normalize(item.word)+'|'+normalize(item.meaning);
+        const saved=sourceIds.get(item.catalogue_id);
+        if(saved&&!saved.example?.trim()&&!saved.translation?.trim()&&item.example?.trim()&&item.translation?.trim()&&normalize(saved.word)+'|'+normalize(saved.meaning)===key){saved.example=item.example;saved.translation=item.translation;}
         if(sourceIds.has(item.catalogue_id)||pairs.has(key))continue;
-        sourceIds.add(item.catalogue_id);pairs.add(key);
-        data.entries.push({...structuredClone(item),id:crypto.randomUUID(),deck_id:deck.id,created_at:at});
+        const added={...structuredClone(item),id:crypto.randomUUID(),deck_id:deck.id,created_at:at};sourceIds.set(item.catalogue_id,added);pairs.add(key);
+        data.entries.push(added);
       }
       onChange(structuredClone(data));return structuredClone(deck);
     },

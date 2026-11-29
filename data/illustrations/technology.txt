@@ -1,0 +1,74 @@
+# Original English examples and Vietnamese translations, authored for LexiLane.
+# topic: Công nghệ
+application;;computer|||This application runs on my office computer.|||Ứng dụng này chạy trên máy tính ở văn phòng của tôi.
+attachment;;file|||Save the email attachment as a PDF file.|||Hãy lưu tệp đính kèm trong email thành một tệp PDF.
+camera;;zoom lens;;tripod|||The photographer put the camera with its zoom lens on a tripod.|||Nhiếp ảnh gia đặt chiếc máy ảnh có ống kính thu phóng lên giá ba chân.
+click;;button|||Click the blue button to confirm your choice.|||Nhấp vào nút màu xanh để xác nhận lựa chọn của bạn.
+code|||Enter the six-digit code shown on your phone.|||Nhập mã gồm sáu chữ số hiển thị trên điện thoại của bạn.
+data;;digital|||The company keeps its sales data in a digital format.|||Công ty lưu dữ liệu bán hàng ở định dạng kỹ thuật số.
+material|||The training material is available on the company website.|||Tài liệu đào tạo có trên trang web của công ty.
+memory;;hard drive|||This computer needs more memory and a larger hard drive.|||Máy tính này cần thêm bộ nhớ và một ổ cứng lớn hơn.
+monitor;;track|||We monitor the network to track unusual activity.|||Chúng tôi giám sát mạng để theo dõi hoạt động bất thường.
+network|||The computers share files over a secure network.|||Các máy tính chia sẻ tệp qua một mạng an toàn.
+operation;;process|||The manual explains the operation of the machine and each step of the process.|||Sổ tay giải thích cách vận hành máy và từng bước của quy trình.
+organization|||The organization provides computers for local schools.|||Tổ chức này cung cấp máy tính cho các trường học địa phương.
+program;;screen|||The program displays the results on the screen.|||Chương trình hiển thị kết quả trên màn hình.
+shut down|||Save your work before you shut down the computer.|||Lưu công việc trước khi tắt máy tính.
+software;;version|||We are testing the latest version of the accounting software.|||Chúng tôi đang thử nghiệm phiên bản mới nhất của phần mềm kế toán.
+stock;;inventory;;warehouse|||The warehouse manager checks the inventory to see how much stock remains.|||Quản lý kho kiểm tra danh mục hàng hóa để biết còn bao nhiêu hàng tồn.
+store;;storage|||We store old records in secure cloud storage.|||Chúng tôi lưu hồ sơ cũ trong kho lưu trữ đám mây an toàn.
+supply;;shortage|||A shortage of chips has reduced the supply of new computers.|||Tình trạng thiếu chip đã làm giảm nguồn cung máy tính mới.
+technical;;assist|||The technical support team will assist you with the installation.|||Nhóm hỗ trợ kỹ thuật sẽ giúp bạn cài đặt.
+technology;;develop|||Engineers develop new technology to reduce energy use.|||Các kỹ sư phát triển công nghệ mới để giảm lượng năng lượng sử dụng.
+transfer|||Please transfer the files to the new computer.|||Vui lòng chuyển các tệp sang máy tính mới.
+website;;access|||Employees can access the training website from home.|||Nhân viên có thể truy cập trang web đào tạo từ nhà.
+acquire|||The company plans to acquire new equipment this year.|||Công ty dự định mua thiết bị mới trong năm nay.
+backup;;recover|||Keep a backup so you can recover your files if the disk fails.|||Giữ một bản sao lưu để có thể khôi phục các tệp nếu ổ đĩa hỏng.
+battery;;replace|||Replace the battery when the remote stops working.|||Thay pin khi điều khiển từ xa ngừng hoạt động.
+component;;defect|||A defect in one component caused the machine to stop.|||Lỗi ở một linh kiện khiến máy ngừng hoạt động.
+connect;;connection|||Connect the cable and check the internet connection.|||Cắm dây cáp và kiểm tra kết nối internet.
+database;;update|||Please update the customer's address in the database.|||Vui lòng cập nhật địa chỉ của khách hàng trong cơ sở dữ liệu.
+deliver|||The supplier will deliver the new computers on Friday.|||Nhà cung cấp sẽ giao những chiếc máy tính mới vào thứ Sáu.
+device;;wireless|||This wireless device connects to your phone without a cable.|||Thiết bị không dây này kết nối với điện thoại của bạn mà không cần cáp.
+download;;upload|||Download the form, complete it, and upload it to the website.|||Tải biểu mẫu xuống, điền đầy đủ rồi tải lên trang web.
+electrical;;electronic|||Unplug electrical appliances before repairing their electronic components.|||Rút điện các thiết bị trước khi sửa những linh kiện điện tử bên trong.
+error;;restart|||If this error appears, restart the application.|||Nếu lỗi này xuất hiện, hãy khởi động lại ứng dụng.
+hardware;;upgrade|||A hardware upgrade will make this computer faster.|||Việc nâng cấp phần cứng sẽ giúp máy tính này chạy nhanh hơn.
+install;;installation|||Install the printer driver and restart the computer after installation.|||Cài trình điều khiển máy in rồi khởi động lại máy tính sau khi cài đặt.
+interface;;user|||The simple interface helps each user find the right tools.|||Giao diện đơn giản giúp mỗi người dùng tìm được công cụ phù hợp.
+keyboard;;mouse;;laptop|||I use an external keyboard and mouse with my laptop.|||Tôi sử dụng bàn phím và chuột rời với máy tính xách tay.
+maintain;;maintenance|||Regular maintenance helps us maintain the equipment in good condition.|||Việc bảo dưỡng định kỳ giúp chúng tôi duy trì thiết bị trong tình trạng tốt.
+manufacturer;;replacement|||Ask the manufacturer for a replacement if the device is faulty.|||Hãy yêu cầu nhà sản xuất đổi thiết bị khác nếu thiết bị bị lỗi.
+new message|||A light flashes when you receive a new message.|||Một đèn báo nhấp nháy khi bạn nhận được tin nhắn mới.
+operate;;operating system|||You need training to operate this machine, which uses a custom operating system.|||Bạn cần được đào tạo để vận hành chiếc máy sử dụng hệ điều hành riêng này.
+password;;username|||Enter your username and password to sign in.|||Nhập tên người dùng và mật khẩu để đăng nhập.
+physically|||The technician must be physically present to replace the cable.|||Kỹ thuật viên phải trực tiếp có mặt để thay dây cáp.
+popularity|||The popularity of online meetings has increased.|||Mức độ phổ biến của các cuộc họp trực tuyến đã tăng lên.
+print;;quantity|||Print only the quantity of copies you need.|||Chỉ in số lượng bản sao mà bạn cần.
+reduction|||The new system led to a reduction in paper use.|||Hệ thống mới giúp giảm lượng giấy sử dụng.
+remote control;;switch on|||Use the remote control to switch on the television.|||Dùng điều khiển từ xa để bật tivi.
+repair|||The repair will take two days because a part must be ordered.|||Việc sửa chữa sẽ mất hai ngày vì phải đặt mua một bộ phận.
+revolution|||The internet brought about a revolution in communication.|||Internet đã tạo ra một cuộc cách mạng trong giao tiếp.
+scan|||Scan the document and email a copy to the manager.|||Quét tài liệu và gửi một bản sao qua email cho quản lý.
+sharp|||Be careful with the sharp edge of this metal tool.|||Hãy cẩn thận với cạnh sắc bén của dụng cụ kim loại này.
+signal|||The phone cannot receive a signal inside the tunnel.|||Điện thoại không nhận được tín hiệu bên trong đường hầm.
+stay on top of|||Daily reports help us stay on top of technical problems.|||Báo cáo hằng ngày giúp chúng tôi nắm bắt và kiểm soát tốt các vấn đề kỹ thuật.
+switch|||Press the switch to turn off the lights.|||Nhấn công tắc để tắt đèn.
+trial|||We will run a trial before using the system across the company.|||Chúng tôi sẽ tiến hành một đợt thử nghiệm trước khi dùng hệ thống trong toàn công ty.
+verify|||Please verify your email address before you sign in.|||Vui lòng xác minh địa chỉ email trước khi đăng nhập.
+video tape;;vcr|||We need a VCR to play this old video tape.|||Chúng ta cần một đầu máy video để phát cuộn băng hình cũ này.
+virus;;firewall|||A firewall controls network traffic, but antivirus software is also needed to detect a virus.|||Tường lửa kiểm soát lưu lượng mạng, nhưng vẫn cần phần mềm diệt vi-rút để phát hiện vi-rút.
+web hosting|||The annual fee includes web hosting and technical support.|||Phí hằng năm bao gồm dịch vụ thuê máy chủ và hỗ trợ kỹ thuật.
+appliance|||This kitchen appliance uses very little electricity.|||Thiết bị nhà bếp này sử dụng rất ít điện.
+attach|||Attach the receipt to your email before sending it.|||Đính kèm biên lai vào email trước khi gửi.
+browse;;browser|||Open your browser to browse the online catalogue.|||Mở trình duyệt để xem danh mục trực tuyến.
+classify;;folder|||Classify the documents by date and save them in the correct folder.|||Phân loại tài liệu theo ngày và lưu vào đúng thư mục.
+configuration;;configure|||The guide explains how to configure the router and save its configuration.|||Hướng dẫn giải thích cách cấu hình bộ định tuyến và lưu cấu hình đó.
+disconnect|||Disconnect the power cable before opening the cover.|||Ngắt kết nối dây nguồn trước khi mở nắp.
+scroll|||Scroll down to read the rest of the message.|||Cuộn xuống để đọc phần còn lại của tin nhắn.
+audiotape;;walkman|||My father used to listen to an audiotape on his Walkman.|||Bố tôi từng nghe băng bằng máy cát-xét cầm tay Walkman.
+conductive|||Copper is conductive, so it is commonly used in electrical wiring.|||Đồng có tính dẫn điện nên thường được dùng làm dây điện.
+isp ( internet service provider)|||Your ISP (Internet service provider) can help you check a slow connection.|||Nhà cung cấp dịch vụ internet của bạn có thể giúp kiểm tra kết nối chậm.
+replenish|||We need to replenish the supply of printer paper.|||Chúng ta cần bổ sung lượng giấy in dự trữ.
+troubleshoot|||The guide shows you how to troubleshoot common network problems.|||Hướng dẫn chỉ cách xác định và xử lý các sự cố mạng thường gặp.
+turntable|||He put a vinyl record on the turntable.|||Anh ấy đặt một đĩa nhựa lên máy quay đĩa hát.

@@ -322,3 +322,33 @@ test('đánh dấu quên một từ đã ôn đưa từ đó về bài cần ôn
   assert.equal((await workspace.dueEntries())[0].id,entry.id);
   assert.equal((await workspace.progress()).reviews,1);
 });
+
+
+test('bổ sung ví dụ còn trống vào bộ đã nạp, giữ ví dụ riêng và tiến độ ôn', async()=>{
+ const workspace=createWorkspace({storage:memoryStorage()});
+ await workspace.savePlan({track:'LR',current_score:0,target_score:350,daily_minutes:20,exam_date:'2027-03-01'});
+ const original=[{id:'sync-a',word:'invoice',meaning:'hóa đơn',level:350,example:'',translation:''},
+ {id:'sync-b',word:'chair',meaning:'ghế',level:350,example:'',translation:''},
+ {id:'sync-c',word:'file',meaning:'tệp',level:350,example:'',translation:''}];
+ const deck=await workspace.ensureCourseCatalogue(original);
+ const entries=await workspace.listEntries(deck.id);
+ await workspace.saveEntry({...entries[0],note:'Ghi chú của tôi'});
+ await workspace.saveEntry({...entries[1],example:'My chair is green.',translation:'Ghế của tôi màu xanh.'});
+ await workspace.saveEntry({...entries[2],example:'I keep a file here.',translation:''});
+ await workspace.review({entryId:entries[0].id,rating:'good'});
+ const updated=original.map(row=>({...row,example:row.word==='invoice'?'Please pay the invoice.':'Take a chair.',translation:'Ví dụ mới'}));
+ await workspace.ensureCourseCatalogue(updated);
+ const after=await workspace.listEntries(deck.id);
+ assert.equal(after.length,3);
+ assert.equal(after[0].id,entries[0].id);
+ assert.equal(after[0].example,'Please pay the invoice.');
+ assert.equal(after[0].translation,'Ví dụ mới');
+ assert.equal(after[0].note,'Ghi chú của tôi');
+ assert.equal(after[1].example,'My chair is green.');
+ assert.equal(after[1].translation,'Ghế của tôi màu xanh.');
+ assert.equal(after[2].example,'I keep a file here.');
+ assert.equal(after[2].translation,'');
+ assert.equal((await workspace.progress()).reviews,1);
+ await workspace.ensureCourseCatalogue(updated);
+ assert.deepEqual(await workspace.listEntries(deck.id),after);
+});

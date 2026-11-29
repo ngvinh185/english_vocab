@@ -78,8 +78,9 @@ entries.sort(key=lambda e:(e['level'],e['topic'],e['word'].casefold(),e['meaning
 data.update(entries=entries,sourceCount=73,sourceItems=len(raw),authoredContentCount=len(authored),
             sourceOnlyCount=len(entries)-len(authored),
             note='Bậc học do LexiLane sắp xếp, không phải danh sách ETS hoặc dự báo điểm. Mục mới thu thập chưa có ví dụ biên soạn; bậc tạm xếp theo tần suất tiếng Anh và chủ đề, có thể điều chỉnh.')
+data=runpy.run_path(str(root/'scripts/apply-illustrations.py'))['apply'](data)
 path.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
-report={'published':len(entries),'authored':len(authored),'sourceOnly':len(entries)-len(authored),'held':held,
+report={'published':len(entries),'authored':data['authoredContentCount'],'sourceOnly':data['sourceOnlyCount'],'held':held,
         'levels':dict(Counter(e['level'] for e in entries)),'staging':'wordfreq 3.1.1; provisional frequency bands; not an ETS score mapping'}
 (root/'data/topic-sources/publication-summary.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(json.dumps(report,ensure_ascii=False))

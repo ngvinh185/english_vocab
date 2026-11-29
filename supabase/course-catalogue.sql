@@ -31,6 +31,13 @@ begin
  from jsonb_to_recordset(p_items) as x(catalogue_id text,word text,meaning text,pos text,ipa text,example text,translation text,topic text,context text,tags jsonb,patterns jsonb,collocations jsonb)
  where x.catalogue_id is not null
  on conflict do nothing;
+ -- Only fill a complete missing pair for an unchanged source sense. Never replace personal content.
+ update public.entries e set example=x.example,translation=x.translation
+ from jsonb_to_recordset(p_items) as x(catalogue_id text,word text,meaning text,example text,translation text)
+ where e.user_id=owner_id and e.deck_id=course_deck.id and e.catalogue_id=x.catalogue_id
+ and lower(btrim(e.word))=lower(btrim(x.word)) and lower(btrim(e.meaning))=lower(btrim(x.meaning))
+ and btrim(coalesce(e.example,''))='' and btrim(coalesce(e.translation,''))=''
+ and btrim(coalesce(x.example,''))<>'' and btrim(coalesce(x.translation,''))<>'';
  return to_jsonb(course_deck);
 end $$;
 revoke all on function public.seed_course_catalogue(integer,jsonb) from public,anon;

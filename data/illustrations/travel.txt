@@ -1,0 +1,135 @@
+# topic: Du lịch
+accommodation;;lodging;;accommodation fee|||The travel agency will arrange accommodation; the accommodation fee covers three nights of lodging.|||Công ty du lịch sẽ sắp xếp chỗ ở; phí lưu trú bao gồm ba đêm nghỉ.
+advance;;deposit|||Pay a deposit in advance to secure your booking.|||Thanh toán trước một khoản đặt cọc để giữ chỗ đặt phòng.
+agency;;travel agency;;travel agent|||A travel agent at the travel agency helped us choose a tour.|||Một nhân viên tư vấn của công ty du lịch đã giúp chúng tôi chọn chuyến tham quan.
+amenity;;comfort|||Air conditioning is an essential amenity for our guests' comfort.|||Điều hòa là một tiện nghi thiết yếu để khách lưu trú cảm thấy thoải mái.
+announce;;arrival;;arrival time|||They will announce the new arrival time before our arrival at the station.|||Họ sẽ thông báo giờ đến mới trước khi chúng ta đến ga.
+availability;;vacant|||Please check availability; we need two vacant rooms for tonight.|||Vui lòng kiểm tra tình trạng phòng trống; chúng tôi cần hai phòng còn trống cho tối nay.
+baggage;;baggage claim;;checked baggage|||Collect your checked baggage at baggage claim before leaving the airport.|||Lấy hành lý ký gửi tại khu vực nhận hành lý trước khi rời sân bay.
+board a plane;;carry-on luggage|||Keep your carry-on luggage with you when you board a plane.|||Giữ hành lý xách tay bên mình khi lên máy bay.
+booking;;booking confirmation;;confirmation|||Keep your booking confirmation as proof of your booking.|||Giữ xác nhận đặt phòng làm bằng chứng cho việc đặt phòng của bạn.
+cancellation;;compensate|||The airline agreed to compensate us after the flight cancellation.|||Hãng hàng không đồng ý bồi thường cho chúng tôi sau khi chuyến bay bị hủy.
+capital;;wealth;;wealthy|||The wealthy investor used part of her wealth as capital for a new hotel.|||Nhà đầu tư giàu có dùng một phần tài sản của mình làm vốn cho một khách sạn mới.
+check in;;identification|||Show your identification when you check in at the hotel.|||Xuất trình giấy tờ tùy thân khi làm thủ tục nhận phòng khách sạn.
+concierge;;guided tour|||Ask the concierge to book a guided tour of the old town.|||Nhờ nhân viên hỗ trợ khách đặt một chuyến tham quan phố cổ có hướng dẫn viên.
+delayed;;on time|||Our train was delayed, but the connecting bus left on time.|||Tàu của chúng tôi bị chậm, nhưng chuyến xe buýt nối tiếp đã rời đi đúng giờ.
+description;;guest room|||The website's description says that every guest room has a balcony.|||Phần mô tả trên trang web cho biết mỗi phòng dành cho khách đều có ban công.
+double room;;single room;;suite|||A double room costs more than a single room, while a suite is the most expensive option.|||Phòng đôi đắt hơn phòng đơn, còn phòng suite là lựa chọn đắt nhất.
+excursion;;explore|||We joined an excursion to explore the nearby caves.|||Chúng tôi tham gia một chuyến đi ngắn để khám phá những hang động gần đó.
+front desk;;front desk clerk;;lobby|||The front desk clerk is waiting at the front desk in the lobby.|||Nhân viên lễ tân đang đợi ở quầy lễ tân trong sảnh.
+get off (phr v);;get on (phr v)|||Get on the bus here and get off at the museum.|||Lên xe buýt ở đây và xuống ở bảo tàng.
+guest;;housekeeping|||Each guest can request housekeeping before noon.|||Mỗi khách lưu trú có thể yêu cầu dịch vụ dọn phòng trước buổi trưa.
+hotel chain;;hotel reservation|||We made a hotel reservation with an international hotel chain.|||Chúng tôi đặt phòng tại một chuỗi khách sạn quốc tế.
+immigration;;passport;;visa|||Have your passport and visa ready for the immigration officer.|||Chuẩn bị sẵn hộ chiếu và thị thực để xuất trình cho nhân viên xuất nhập cảnh.
+itinerary;;itinerary change|||The itinerary change adds a day in the capital to our itinerary.|||Sự thay đổi lịch trình bổ sung một ngày ở thủ đô vào hành trình của chúng tôi.
+landmark;;tourist attraction;;tourist|||The historic bridge is a famous landmark and a popular tourist attraction.|||Cây cầu lịch sử là một địa danh nổi bật và một điểm tham quan du lịch được yêu thích.
+layover;;transit;;transfer|||During our layover, we stayed in the transit area and waited for our transfer to the next flight.|||Trong thời gian chờ giữa hai chuyến bay, chúng tôi ở khu vực quá cảnh và đợi chuyển sang chuyến bay tiếp theo.
+make a reservation;;reservation;;reserve|||Call to make a reservation, and reserve a room with a sea view.|||Gọi để đặt phòng và giữ trước một phòng nhìn ra biển.
+occupancy rate|||The hotel's occupancy rate rises during the summer holidays.|||Tỷ lệ lấp đầy phòng của khách sạn tăng vào kỳ nghỉ hè.
+one-way ticket;;ticket|||I bought a one-way ticket because I have not decided when to return.|||Tôi mua vé một chiều vì chưa quyết định khi nào sẽ về.
+overnight stay;;vacation|||Our vacation begins with an overnight stay near the airport.|||Kỳ nghỉ của chúng tôi bắt đầu bằng một đêm lưu trú gần sân bay.
+postpone;;reschedule;;preclude|||Severe weather may preclude a safe crossing, so we must postpone the trip and reschedule it.|||Thời tiết khắc nghiệt có thể khiến việc vượt biển an toàn không thực hiện được, nên chúng ta phải hoãn chuyến đi và sắp xếp lại lịch.
+punctually;;timetable|||The guide arrived punctually and checked the ferry timetable.|||Hướng dẫn viên đến đúng giờ và kiểm tra lịch chạy phà.
+quote;;rate;;room rate|||Please quote the room rate for a two-night stay.|||Vui lòng báo giá phòng cho kỳ lưu trú hai đêm.
+reception;;reception|||Please leave your room key at reception.|||Vui lòng để chìa khóa phòng ở quầy lễ tân.
+resort;;surrounding|||The resort offers beautiful views of the surrounding mountains.|||Khu nghỉ dưỡng có tầm nhìn đẹp ra những ngọn núi xung quanh.
+room service;;serve;;service|||Room service can serve breakfast in your room, but there is an extra service charge.|||Dịch vụ phục vụ tại phòng có thể mang bữa sáng đến phòng, nhưng có thêm phí dịch vụ.
+shuttle;;transportation|||The hotel shuttle provides transportation between the airport and the hotel.|||Xe đưa đón của khách sạn cung cấp dịch vụ vận chuyển giữa sân bay và khách sạn.
+sightseeing;;tour;;tourism|||Tourism supports local businesses, and our sightseeing tour includes several family-run shops.|||Du lịch hỗ trợ các doanh nghiệp địa phương, và chuyến tham quan của chúng tôi ghé qua vài cửa hàng gia đình.
+souvenir|||I bought a small souvenir to remember the trip.|||Tôi mua một món quà lưu niệm nhỏ để nhớ về chuyến đi.
+starter|||We ordered soup as a starter before the main course.|||Chúng tôi gọi súp làm món khai vị trước món chính.
+subscription;;yearly|||The travel magazine offers a yearly subscription.|||Tạp chí du lịch cung cấp gói đăng ký hằng năm.
+supervise;;supporter|||A local supporter of the project volunteered to supervise the restoration work.|||Một người địa phương ủng hộ dự án đã tình nguyện giám sát công việc trùng tu.
+travel;;travel insurance;;traveler|||Every traveler should check what their travel insurance covers before they travel.|||Mỗi khách du lịch nên kiểm tra bảo hiểm du lịch của mình chi trả những gì trước khi đi.
+valet parking|||The hotel offers valet parking for guests who arrive by car.|||Khách sạn có dịch vụ đỗ xe hộ cho khách đến bằng ô tô.
+validate;;walkway|||Validate your ticket before using the walkway to the platform.|||Xác nhận tính hợp lệ của vé trước khi đi theo lối đi bộ ra sân ga.
+# topic: Giao thông
+accident;;ambulance;;traffic accident|||An ambulance arrived at the scene of the traffic accident.|||Một xe cứu thương đến hiện trường vụ tai nạn giao thông.
+accurately;;license plate|||Please record the vehicle's license plate accurately.|||Vui lòng ghi lại biển số xe một cách chính xác.
+airport;;aviation;;terminal|||The aviation exhibition is inside the airport terminal.|||Triển lãm hàng không nằm bên trong nhà ga sân bay.
+alarm;;warning;;emergency|||The alarm gives a warning when there is an emergency.|||Chuông báo động phát cảnh báo khi có tình huống khẩn cấp.
+arrive|||Please arrive at the station at least ten minutes before departure.|||Vui lòng đến ga ít nhất mười phút trước giờ khởi hành.
+breakdown;;tow truck|||A tow truck came after our car had a breakdown.|||Một xe cứu hộ kéo xe đến sau khi ô tô của chúng tôi bị hỏng.
+bus route;;bus stop|||This bus route has a bus stop outside the hospital.|||Tuyến xe buýt này có một trạm dừng bên ngoài bệnh viện.
+business class;;economy class;;first class;;premium economy|||Premium economy usually offers more space than economy class, while business class and first class offer additional services.|||Hạng phổ thông cao cấp thường rộng rãi hơn hạng phổ thông, còn hạng thương gia và hạng nhất có thêm dịch vụ.
+carrier;;freight|||The carrier transports freight between the port and the warehouse.|||Đơn vị vận chuyển chở hàng hóa giữa cảng và nhà kho.
+change;;circumstances|||We may need to change the route if the circumstances become unsafe.|||Chúng ta có thể cần đổi tuyến đường nếu tình hình trở nên không an toàn.
+coach|||The football coach gives clear instructions to the players.|||Huấn luyện viên bóng đá hướng dẫn rõ ràng cho các cầu thủ.
+commute;;commuter|||As a daily commuter, I commute by train rather than drive.|||Là người đi làm hằng ngày, tôi đi tàu thay vì lái xe.
+construction zone;;detour;;roadwork|||Drivers must follow a detour around the construction zone because of roadwork.|||Người lái xe phải đi theo đường vòng quanh khu vực thi công vì có công trình sửa đường.
+courier;;package;;receive|||The courier will call before you receive the package.|||Nhân viên chuyển phát sẽ gọi trước khi bạn nhận kiện hàng.
+crash;;immediate|||The driver needed immediate assistance after the crash.|||Người lái xe cần được giúp đỡ ngay sau vụ va chạm.
+crew;;passenger cabin|||The crew checked the passenger cabin before takeoff.|||Phi hành đoàn kiểm tra khoang hành khách trước khi cất cánh.
+crosswalk;;pedestrian;;traffic light|||Each pedestrian should wait for the traffic light before using the crosswalk.|||Mỗi người đi bộ nên đợi tín hiệu đèn giao thông trước khi đi qua vạch sang đường.
+customs clearance;;shipment;;shipping|||Shipping may take longer if the shipment requires additional customs clearance.|||Việc vận chuyển có thể lâu hơn nếu lô hàng cần làm thêm thủ tục thông quan.
+delay;;delayed|||A signal failure caused a delay, and several trains were delayed.|||Sự cố tín hiệu gây ra chậm trễ và khiến vài chuyến tàu bị hoãn.
+depart;;departure|||The train will depart ten minutes after the scheduled departure time.|||Tàu sẽ khởi hành muộn mười phút so với giờ khởi hành dự kiến.
+dispatch;;dispatch date;;estimated delivery date|||The dispatch date is Monday, and the estimated delivery date is Wednesday.|||Ngày gửi hàng là thứ Hai và ngày giao hàng dự kiến là thứ Tư.
+display;;flight number;;flight schedule|||The display shows each flight number and the updated flight schedule.|||Màn hình hiển thị số hiệu từng chuyến bay và lịch bay đã cập nhật.
+driver;;lane;;motorist|||The motorist in front of us moved into the left lane, so our driver slowed down.|||Người lái ô tô phía trước chuyển sang làn trái, nên tài xế của chúng tôi giảm tốc.
+economize;;fare|||We can economize by sharing a taxi and splitting the fare.|||Chúng ta có thể tiết kiệm bằng cách đi chung taxi và chia tiền cước.
+embark|||Passengers will embark on the ferry at gate four.|||Hành khách sẽ lên phà ở cửa số bốn.
+emergency vehicle|||Pull over safely to let the emergency vehicle pass.|||Tấp vào lề an toàn để xe ưu tiên đi qua.
+examine;;warranty|||A mechanic will examine the fault and check whether the warranty covers the repair.|||Thợ máy sẽ kiểm tra lỗi và xem bảo hành có chi trả việc sửa chữa hay không.
+extend;;highway|||The city plans to extend the highway to the new industrial zone.|||Thành phố dự định kéo dài đường cao tốc đến khu công nghiệp mới.
+fulfill;;prospective|||The supplier must fulfill its promises to both current and prospective customers.|||Nhà cung cấp phải thực hiện những cam kết với cả khách hàng hiện tại lẫn khách hàng tiềm năng.
+handle;;perishable;;packaging|||Handle the perishable goods carefully and keep the packaging sealed.|||Xử lý hàng dễ hỏng cẩn thận và giữ kín bao bì.
+integral;;road safety|||Vehicle inspections are an integral part of road safety.|||Kiểm định phương tiện là một phần thiết yếu của an toàn giao thông đường bộ.
+inventory;;itemize|||Please itemize every product in the inventory.|||Vui lòng liệt kê chi tiết từng sản phẩm trong bản kiểm kê hàng hóa.
+jeopardy;;speeding|||Speeding puts the lives of other road users in jeopardy.|||Chạy quá tốc độ khiến tính mạng của những người tham gia giao thông khác bị đe dọa.
+justice|||The victims asked for justice after the accident.|||Các nạn nhân yêu cầu công lý sau vụ tai nạn.
+lean|||Do not lean against the train doors.|||Không dựa vào cửa tàu.
+limousine|||A limousine was waiting outside the hotel.|||Một chiếc limousine đang đợi bên ngoài khách sạn.
+load;;unload;;warehouse|||Workers load goods at the warehouse and unload them at the store.|||Công nhân xếp hàng lên xe ở nhà kho và dỡ hàng tại cửa hàng.
+minimize;;traffic congestion;;traffic jam|||Leaving before rush hour can minimize the risk of getting stuck in a traffic jam caused by traffic congestion.|||Đi trước giờ cao điểm có thể giảm nguy cơ mắc kẹt trong một vụ tắc đường do giao thông ùn tắc.
+narrow;;road|||The road becomes narrow near the village.|||Con đường trở nên hẹp ở gần ngôi làng.
+on hand;;sufficiently|||We have sufficient supplies on hand, and the vehicles are sufficiently prepared for the trip.|||Chúng tôi có sẵn đủ vật tư và các xe đã được chuẩn bị đầy đủ cho chuyến đi.
+overcrowded;;subway;;rush hour|||The subway becomes overcrowded during rush hour.|||Tàu điện ngầm trở nên quá đông vào giờ cao điểm.
+parking lot;;parking space|||There is one parking space left in the parking lot.|||Còn một chỗ đỗ xe trong bãi đỗ xe.
+promptly|||Please report any damage promptly after delivery.|||Vui lòng báo cáo ngay mọi hư hỏng sau khi giao hàng.
+public transit;;public transportation|||Better public transit encourages people to use public transportation instead of cars.|||Giao thông công cộng tốt hơn khuyến khích mọi người sử dụng phương tiện công cộng thay cho ô tô.
+railway crossing;;track|||Stop at the railway crossing before the train passes along the track.|||Dừng ở đường ngang đường sắt trước khi tàu chạy qua đường ray.
+recent;;regional|||A recent survey examined regional transport needs.|||Một cuộc khảo sát gần đây xem xét nhu cầu vận tải của khu vực.
+roundabout;;traffic sign|||Follow the traffic sign and take the second exit at the roundabout.|||Làm theo biển báo giao thông và đi theo lối ra thứ hai ở vòng xuyến.
+route;;transport|||This route is used to transport fresh food to the city.|||Tuyến đường này được dùng để vận chuyển thực phẩm tươi vào thành phố.
+seat belt;;secure|||Fasten your seat belt and make sure your bags are secure.|||Thắt dây an toàn và bảo đảm hành lý của bạn được cố định chắc chắn.
+ship;;transportation|||We will ship the equipment by sea because air transportation is too expensive.|||Chúng tôi sẽ gửi thiết bị bằng đường biển vì vận chuyển đường hàng không quá đắt.
+shuttle;;train station|||A shuttle runs between the train station and the airport.|||Một xe đưa đón chạy giữa ga tàu và sân bay.
+sidewalk;;vehicle|||Keep your vehicle off the sidewalk.|||Không để phương tiện của bạn lên vỉa hè.
+situation;;traffic|||The traffic situation improved after the new bridge opened.|||Tình hình giao thông được cải thiện sau khi cây cầu mới mở cửa.
+speed limit;;traffic violation|||Exceeding the speed limit is a traffic violation.|||Vượt quá giới hạn tốc độ là một hành vi vi phạm luật giao thông.
+substance|||Do not transport a hazardous substance without the required permit.|||Không vận chuyển chất nguy hiểm khi chưa có giấy phép cần thiết.
+transformation;;zone|||The new railway has brought a transformation to the industrial zone.|||Tuyến đường sắt mới đã mang lại sự thay đổi cho khu công nghiệp.
+# topic: Học tập
+combine;;disparate|||The course will combine ideas from several disparate fields.|||Khóa học sẽ kết hợp ý tưởng từ vài lĩnh vực rất khác nhau.
+divide;;duration|||Divide the lesson into three parts of equal duration.|||Chia bài học thành ba phần có thời lượng bằng nhau.
+equivalent;;experiment|||In this experiment, one hour of practice is equivalent to two short sessions.|||Trong thí nghiệm này, một giờ luyện tập tương đương với hai buổi ngắn.
+# topic: Giao tiếp
+ashamed;;guilty;;regret|||He felt guilty and ashamed after lying, and expressed regret for his actions.|||Anh ấy cảm thấy có lỗi và hổ thẹn sau khi nói dối, rồi bày tỏ sự hối tiếc về hành động của mình.
+assistance;;available;;request|||Help is available if you need assistance; just send a request.|||Có sự giúp đỡ nếu bạn cần hỗ trợ; chỉ cần gửi yêu cầu.
+audience;;intently|||The audience listened intently to the speaker.|||Khán giả chăm chú lắng nghe diễn giả.
+be aware of;;consequence|||You should be aware of the possible consequences of your decision.|||Bạn nên nhận thức được những hệ quả có thể có từ quyết định của mình.
+characteristic;;cheerful|||A cheerful greeting is a characteristic part of her teaching style.|||Lời chào vui vẻ là một nét đặc trưng trong phong cách giảng dạy của cô ấy.
+confused;;hesitate|||If you are confused, do not hesitate to ask a question.|||Nếu thấy bối rối, đừng ngần ngại đặt câu hỏi.
+content;;satisfied;;pleased|||She is content with a simple life and satisfied with her work; her family is pleased for her.|||Cô ấy mãn nguyện với cuộc sống giản dị và hài lòng với công việc; gia đình vui mừng cho cô ấy.
+depressed;;downturn|||He felt depressed after losing his job during the economic downturn.|||Anh ấy cảm thấy suy sụp sau khi mất việc trong giai đoạn kinh tế đi xuống.
+disappointment;;hopeful|||Despite the disappointment, we remain hopeful about the next opportunity.|||Dù thất vọng, chúng tôi vẫn đầy hy vọng về cơ hội tiếp theo.
+disturb;;polite|||It is polite to ask before entering so you do not disturb anyone.|||Hỏi trước khi vào là cách lịch sự để không làm phiền ai.
+embarrassed;;embarrassment|||She felt embarrassed when she forgot a name, but laughed off her embarrassment.|||Cô ấy ngượng khi quên một cái tên, nhưng đã cười để xua đi sự ngượng ngùng.
+emotion;;emotional;;feeling|||She spoke with emotion, and her emotional speech gave everyone a feeling of hope.|||Cô ấy nói đầy cảm xúc, và bài phát biểu xúc động của cô mang lại cho mọi người cảm giác hy vọng.
+endure;;miserable|||We had to endure a long, miserable wait in the rain.|||Chúng tôi phải chịu đựng một khoảng thời gian chờ đợi dài và khổ sở dưới mưa.
+frustrated;;frustration;;irritated|||I felt frustrated by the repeated errors, and the delay added to my frustration and left me irritated.|||Tôi bực bội vì những lỗi lặp lại, và sự chậm trễ càng làm tôi thất vọng, khó chịu hơn.
+furious;;upset|||She was upset about the lost parcel and furious when nobody could explain what happened.|||Cô ấy buồn bực vì bưu kiện bị mất và tức giận khi không ai giải thích được chuyện đã xảy ra.
+grateful;;gratitude|||We are grateful for your help and would like to express our gratitude.|||Chúng tôi biết ơn sự giúp đỡ của bạn và muốn bày tỏ lòng cảm kích.
+jealous|||He was jealous of his friend's success.|||Anh ấy ghen tị với thành công của bạn mình.
+keen;;look forward to|||We are keen to meet the team and look forward to working together.|||Chúng tôi rất muốn gặp nhóm và mong được làm việc cùng nhau.
+lonely;;mood|||A friendly call can improve your mood when you feel lonely.|||Một cuộc gọi thân tình có thể cải thiện tâm trạng khi bạn thấy cô đơn.
+moderator;;onward|||From this point onward, the moderator will take questions from the audience.|||Từ thời điểm này trở đi, người điều hành sẽ nhận câu hỏi từ khán giả.
+nervous;;worried;;stressed|||I feel nervous before interviews, worried about difficult questions, and stressed by the preparation.|||Tôi thấy hồi hộp trước các cuộc phỏng vấn, lo về những câu hỏi khó và căng thẳng vì việc chuẩn bị.
+optimistic|||The team is optimistic about finishing the project on time.|||Nhóm lạc quan về việc hoàn thành dự án đúng hạn.
+pleasant;;terrific|||We had a pleasant evening and a terrific meal.|||Chúng tôi có một buổi tối dễ chịu và một bữa ăn tuyệt vời.
+pointless|||It is pointless to argue without listening to each other.|||Tranh cãi mà không lắng nghe nhau là vô nghĩa.
+proud|||Her parents are proud of the progress she has made.|||Bố mẹ cô ấy tự hào về những tiến bộ cô đã đạt được.
+recommend;;regardless|||I recommend reading the instructions first, regardless of your experience.|||Tôi khuyên bạn đọc hướng dẫn trước, bất kể bạn có kinh nghiệm đến đâu.
+scared;;shocked;;terrible|||They were shocked by the terrible news and scared about what might happen next.|||Họ bàng hoàng trước tin khủng khiếp và sợ những gì có thể xảy ra tiếp theo.
+surprised;;trust|||I was surprised by his honesty, which helped rebuild my trust.|||Tôi ngạc nhiên trước sự trung thực của anh ấy, điều đó giúp khôi phục niềm tin của tôi.

@@ -34,3 +34,18 @@ const first=s.catalogue.entries[0];
 if(first){s.catalogueQuery=first.word;s.cataloguePage=0;render('catalogue search');assert.ok(catalogueMatches(first,{query:first.word}));}
 s.route='roadmap';s.plan={track:'LR',target_score:750,exam_date:'2027-03-01',daily_minutes:20};render('vocabulary roadmap');
 console.log('Catalogue targets, search and vocabulary roadmap rendered successfully.');
+
+// Video lookup is available on the card back for complete phrases, including personal imports.
+s.route='study';
+s.study={mode:'flashcard',index:0,entries:[{id:'video-phrase',word:"look forward to",meaning:'mong đợi',example:'I look forward to meeting you.',translation:'Tôi mong được gặp bạn.'}],flipped:true};
+let videoCard=shell(s);
+assert.ok(videoCard.includes('https://youglish.com/pronounce/look%20forward%20to/english'));
+assert.ok(videoCard.includes('Tìm ví dụ video'));
+assert.ok(videoCard.includes("target='_blank' rel='noopener noreferrer'"));
+s.study.entries[0].word="how's it going? <test>";
+videoCard=shell(s);
+assert.ok(videoCard.includes('how%27s%20it%20going%3F%20%3Ctest%3E/english'));
+assert.ok(!videoCard.includes('how\'s it going? <test>'));
+s.study.entries[0].word='get on (phr v)';
+assert.ok(shell(s).includes('https://youglish.com/pronounce/get%20on/english'));
+console.log('Flashcards offer safely encoded external video searches for words and phrases.');

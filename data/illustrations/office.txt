@@ -1,0 +1,104 @@
+# Original examples; one illustrative sense is shown for entries with several meanings.
+# topic: Công việc
+abide by;;regulation|||All employees must abide by the company's safety regulations.|||Tất cả nhân viên phải tuân thủ các quy định an toàn của công ty.
+accomplishment;;recognition|||The award gives recognition to her outstanding accomplishment.|||Giải thưởng ghi nhận thành tích xuất sắc của cô ấy.
+accurate;;assessment;;assess|||We need accurate figures to assess the costs and complete the assessment.|||Chúng ta cần số liệu chính xác để đánh giá chi phí và hoàn thành bản đánh giá.
+adapt;;approach|||We must adapt our approach to meet the customer's needs.|||Chúng ta phải điều chỉnh cách tiếp cận để đáp ứng nhu cầu của khách hàng.
+adjacent;;meeting room|||The meeting room is adjacent to the main office.|||Phòng họp nằm ngay bên cạnh văn phòng chính.
+administration;;administrative|||She works in administration and handles daily administrative tasks.|||Cô ấy làm công tác hành chính và xử lý các nhiệm vụ hành chính hằng ngày.
+admire;;attitude|||I admire her positive attitude toward difficult tasks.|||Tôi ngưỡng mộ thái độ tích cực của cô ấy đối với những nhiệm vụ khó.
+agenda;;discussion;;subject;;topic|||The subject of our next discussion is the budget; it is the first topic on the agenda.|||Chủ đề thảo luận tiếp theo là ngân sách; đó là vấn đề đầu tiên trong chương trình họp.
+allow;;alternative|||The manager will allow us to try an alternative method.|||Quản lý sẽ cho phép chúng tôi thử một phương pháp khác.
+annual;;banquet|||The company holds an annual banquet for its staff.|||Công ty tổ chức một bữa tiệc chiêu đãi hằng năm cho nhân viên.
+anxious;;apprehensive|||She felt anxious before the presentation and apprehensive about the questions.|||Cô ấy lo lắng trước bài thuyết trình và e ngại về những câu hỏi.
+appointment|||I have a dental appointment at three this afternoon.|||Tôi có lịch hẹn khám nha khoa lúc ba giờ chiều nay.
+appreciation|||The director sent a letter of appreciation to the volunteers.|||Giám đốc gửi thư cảm ơn đến các tình nguyện viên.
+approval;;approve|||Only the director can approve this purchase; written approval is required.|||Chỉ giám đốc mới có thể phê duyệt việc mua sắm này; cần có sự chấp thuận bằng văn bản.
+arrange;;arrangement|||Please arrange the chairs and check the seating arrangement.|||Vui lòng sắp xếp ghế và kiểm tra cách bố trí chỗ ngồi.
+attend;;attendance|||Please confirm whether you will attend so we can estimate attendance.|||Vui lòng xác nhận bạn có tham dự hay không để chúng tôi ước tính số người tham dự.
+authority;;authorize;;authorization|||She has the authority to authorize purchases, but you still need written authorization.|||Cô ấy có thẩm quyền cho phép mua sắm, nhưng bạn vẫn cần giấy chấp thuận.
+balance;;outstanding|||Check your account balance before paying the outstanding invoices.|||Kiểm tra số dư tài khoản trước khi thanh toán các hóa đơn còn nợ.
+be in charge of;;coordinator;;coordinate|||The coordinator will be in charge of the event and coordinate the volunteers.|||Người điều phối sẽ phụ trách sự kiện và điều phối các tình nguyện viên.
+be made of|||The desk appears to be made of solid wood.|||Chiếc bàn có vẻ được làm từ gỗ nguyên khối.
+bear|||The company will bear the cost of repairing the damage.|||Công ty sẽ chịu chi phí sửa chữa thiệt hại.
+beforehand;;schedule|||Check the schedule beforehand so you arrive on time.|||Kiểm tra lịch trình trước để bạn đến đúng giờ.
+behavior;;guideline|||The guideline explains what behavior is acceptable in the workplace.|||Hướng dẫn giải thích cách ứng xử nào được chấp nhận ở nơi làm việc.
+board;;boardroom|||The board will meet in the boardroom at ten.|||Ban quản trị sẽ họp trong phòng họp ban giám đốc lúc mười giờ.
+borrow;;tool|||May I borrow a tool to tighten this screw?|||Tôi có thể mượn một dụng cụ để siết con vít này không?
+break|||Either party may have to pay damages if they break the contract.|||Một trong hai bên có thể phải bồi thường nếu vi phạm hợp đồng.
+bring (someone) in;;call in|||We should bring someone in to inspect the wiring and call in an electrician if necessary.|||Chúng ta nên mời một người đến kiểm tra hệ thống dây điện và gọi thợ điện nếu cần.
+bring together;;collaboration|||The project will bring together three departments and encourage collaboration.|||Dự án sẽ tập hợp ba phòng ban và khuyến khích sự hợp tác.
+call;;phone|||Please call me on my office phone after lunch.|||Vui lòng gọi cho tôi qua điện thoại văn phòng sau bữa trưa.
+casually;;informal|||Staff may dress casually for the informal meeting.|||Nhân viên có thể mặc thoải mái trong buổi họp thân mật.
+ceremony;;guest|||Each guest will receive a name tag before the ceremony.|||Mỗi khách mời sẽ nhận một thẻ tên trước buổi lễ.
+chair;;desk|||Move the chair closer to your desk.|||Kéo ghế lại gần bàn làm việc của bạn hơn.
+come up with;;complication|||Can you come up with a solution to this unexpected complication?|||Bạn có thể nghĩ ra giải pháp cho vấn đề phát sinh bất ngờ này không?
+complete;;task|||Please complete the task before the end of the day.|||Vui lòng hoàn thành nhiệm vụ trước khi hết ngày.
+comply;;procedure;;procedural|||Employees must comply with the procedure and report any procedural errors.|||Nhân viên phải tuân thủ quy trình và báo cáo mọi sai sót về thủ tục.
+compromise|||After a long discussion, both teams reached a compromise.|||Sau một cuộc thảo luận dài, hai nhóm đã đạt được một thỏa hiệp.
+conference;;convention;;host|||Our city will host a medical conference and a large business convention this year.|||Thành phố chúng tôi sẽ tổ chức một hội nghị y khoa và một đại hội kinh doanh lớn trong năm nay.
+confidence;;practice|||Regular practice will give you more confidence when speaking.|||Luyện tập thường xuyên sẽ giúp bạn tự tin hơn khi nói.
+confidential;;document;;documentation|||Keep each confidential document with the other project documentation.|||Giữ từng tài liệu mật cùng với những hồ sơ khác của dự án.
+copy;;distribute|||Please make a copy of the report and distribute it to the team.|||Vui lòng sao một bản báo cáo và phát cho nhóm.
+correspond;;correspondence|||We correspond by email and keep all our correspondence in one folder.|||Chúng tôi trao đổi qua email và lưu toàn bộ thư từ vào một thư mục.
+crucial;;security|||Security is crucial when handling customer information.|||Bảo mật là điều cốt yếu khi xử lý thông tin khách hàng.
+deal with;;urgent|||The supervisor will deal with the urgent request first.|||Người giám sát sẽ xử lý yêu cầu khẩn cấp trước.
+decade;;retire|||After a decade in this role, he plans to retire.|||Sau một thập kỷ đảm nhận vai trò này, ông ấy dự định nghỉ hưu.
+decorate;;decoration|||We will decorate the hall and put a small decoration on each table.|||Chúng tôi sẽ trang trí hội trường và đặt một món đồ trang trí nhỏ trên mỗi bàn.
+delighted;;invitation|||We were delighted to receive an invitation to the opening.|||Chúng tôi rất vui khi nhận được lời mời đến buổi khai trương.
+deliver;;keynote;;keynote speaker|||The keynote speaker will deliver the keynote address after lunch.|||Diễn giả chính sẽ trình bày bài phát biểu chính sau bữa trưa.
+demanding;;supervisor|||Our supervisor is demanding but gives clear instructions.|||Người giám sát của chúng tôi yêu cầu cao nhưng hướng dẫn rõ ràng.
+department;;head office|||The finance department is based at the head office.|||Phòng tài chính đặt tại trụ sở chính.
+draw;;layout|||Please draw a simple layout of the new office.|||Vui lòng vẽ một sơ đồ bố trí đơn giản của văn phòng mới.
+efficient;;equipment|||The new equipment makes the packing process more efficient.|||Thiết bị mới giúp quy trình đóng gói hiệu quả hơn.
+email;;forward|||Please forward the email to everyone on the project team.|||Vui lòng chuyển tiếp email cho tất cả thành viên nhóm dự án.
+enclose;;enclosure;;envelope|||Enclose the signed form in the envelope and list it as an enclosure in your letter.|||Bỏ mẫu đơn đã ký vào phong bì và liệt kê nó là tài liệu gửi kèm trong thư.
+engage;;participation|||We want to engage more staff in the project and encourage their participation.|||Chúng tôi muốn thu hút thêm nhân viên tham gia dự án và khuyến khích sự tham gia của họ.
+enroll;;registration;;seminar|||You can enroll in the seminar after completing the online registration.|||Bạn có thể ghi danh vào hội thảo sau khi hoàn tất đăng ký trực tuyến.
+excite|||The chance to work abroad will excite many young employees.|||Cơ hội làm việc ở nước ngoài sẽ khiến nhiều nhân viên trẻ hào hứng.
+exhibit;;exhibition|||The exhibition will exhibit work by local designers.|||Triển lãm sẽ trưng bày tác phẩm của các nhà thiết kế địa phương.
+expert;;expose|||An independent expert helped expose the accounting errors.|||Một chuyên gia độc lập đã giúp làm rõ những sai sót kế toán.
+express;;mail;;post;;postage|||Send the documents by express post and check the postage; this mail must arrive tomorrow.|||Gửi tài liệu bằng thư chuyển phát nhanh và kiểm tra cước bưu chính; thư này phải đến nơi vào ngày mai.
+facilitate;;facility|||A modern conference facility can facilitate large meetings.|||Một cơ sở hội nghị hiện đại có thể giúp việc tổ chức các cuộc họp lớn thuận tiện hơn.
+fax|||Please fax the signed page to the number on the form.|||Vui lòng gửi trang đã ký bằng fax đến số ghi trên mẫu đơn.
+file;;folder|||File each signed contract in the project file and keep it in the blue folder.|||Lưu từng hợp đồng đã ký vào hồ sơ của dự án và giữ nó trong bìa đựng tài liệu màu xanh.
+fold;;form|||Fold the completed form before placing it in the envelope.|||Gấp mẫu đơn đã điền trước khi cho vào phong bì.
+formal;;formality;;sign|||Signing the agreement is a necessary formality before a formal partnership begins.|||Ký thỏa thuận là một thủ tục cần thiết trước khi quan hệ hợp tác chính thức bắt đầu.
+functional;;handy|||The bag is functional, with a handy pocket for your phone.|||Chiếc túi có tính ứng dụng cao với một ngăn tiện lợi để đựng điện thoại.
+gesture;;verbally|||She used a gesture to support what she was explaining verbally.|||Cô ấy dùng một cử chỉ để bổ trợ cho điều đang giải thích bằng lời.
+glimpse|||I caught a glimpse of the new design during the meeting.|||Tôi thoáng nhìn thấy thiết kế mới trong cuộc họp.
+highlight|||Please highlight the changes in the revised document.|||Vui lòng đánh dấu nổi bật những thay đổi trong tài liệu đã sửa.
+hold|||Hold the box firmly with both hands.|||Giữ chắc chiếc hộp bằng cả hai tay.
+identification;;verification|||Bring identification so we can complete identity verification.|||Mang theo giấy tờ tùy thân để chúng tôi hoàn tất việc xác minh danh tính.
+implement;;initiate|||The team will initiate the project in June and implement the first changes in July.|||Nhóm sẽ khởi động dự án vào tháng Sáu và triển khai những thay đổi đầu tiên vào tháng Bảy.
+inbox;;outbox|||The message is still in my outbox; it has not reached your inbox yet.|||Tin nhắn vẫn còn trong hộp thư đi của tôi; nó chưa đến hộp thư đến của bạn.
+inquire;;inquiry|||I called to inquire about the vacancy, and they answered my inquiry promptly.|||Tôi gọi để hỏi về vị trí tuyển dụng và họ trả lời câu hỏi của tôi ngay.
+lecturer;;workshop|||The lecturer will lead a practical workshop after the talk.|||Giảng viên sẽ hướng dẫn một buổi thực hành sau bài nói chuyện.
+letter;;recipient;;sender|||Write the recipient's address on the front of the letter and the sender's address on the back.|||Viết địa chỉ người nhận ở mặt trước của thư và địa chỉ người gửi ở mặt sau.
+locate;;location|||Use the map to locate the exact location of the meeting.|||Dùng bản đồ để xác định chính xác địa điểm cuộc họp.
+mailing;;postman|||The postman collected the envelopes for our monthly mailing.|||Người đưa thư đã thu gom những phong bì cho đợt gửi thư hằng tháng của chúng tôi.
+management;;office|||Management has approved a larger office for the growing team.|||Ban quản lý đã phê duyệt một văn phòng lớn hơn cho nhóm đang phát triển.
+meeting;;meeting minutes|||Please send the meeting minutes to everyone who attended the meeting.|||Vui lòng gửi biên bản họp cho tất cả những người đã tham dự cuộc họp.
+memo;;message;;notification|||A notification appeared when the new memo arrived, but I have not read the message yet.|||Một thông báo xuất hiện khi bản ghi nhớ mới đến, nhưng tôi chưa đọc tin nhắn đó.
+mention|||Please mention the delivery date in your reply.|||Vui lòng đề cập ngày giao hàng trong câu trả lời.
+name tag;;networking|||Wear your name tag during the networking session.|||Đeo thẻ tên trong phiên giao lưu kết nối.
+objective|||Our main objective is to reduce customer waiting times.|||Mục tiêu chính của chúng tôi là giảm thời gian chờ của khách hàng.
+obligate|||These terms obligate the supplier to replace damaged goods.|||Những điều khoản này buộc nhà cung cấp phải thay hàng hóa bị hỏng.
+obtain;;proof|||You must obtain proof of payment before collecting the goods.|||Bạn phải lấy được bằng chứng thanh toán trước khi nhận hàng.
+organize;;session;;q&a session|||We will organize a Q&A session after the main session.|||Chúng tôi sẽ tổ chức một phiên hỏi đáp sau phiên họp chính.
+out of;;stationery|||We are out of paper, so please order more stationery.|||Chúng ta đã hết giấy, nên vui lòng đặt thêm văn phòng phẩm.
+outdated;;revise;;revision|||Revise the outdated instructions and send me the latest revision.|||Sửa lại những hướng dẫn lỗi thời và gửi cho tôi bản chỉnh sửa mới nhất.
+panel;;speaker|||Each speaker on the panel will have ten minutes to present an idea.|||Mỗi diễn giả trong nhóm thảo luận sẽ có mười phút để trình bày một ý tưởng.
+petition|||Residents signed a petition asking for safer roads.|||Người dân ký một đơn kiến nghị yêu cầu đường sá an toàn hơn.
+postpone;;reservation|||We must postpone the event and change the hotel reservation.|||Chúng ta phải hoãn sự kiện và thay đổi đặt phòng khách sạn.
+present;;presentation|||She will present the sales figures during her presentation.|||Cô ấy sẽ trình bày số liệu bán hàng trong bài thuyết trình.
+process|||The new process reduces the time needed to approve expenses.|||Quy trình mới rút ngắn thời gian cần để phê duyệt chi phí.
+prohibit;;regulate|||The rules prohibit smoking indoors and regulate the use of shared spaces.|||Nội quy cấm hút thuốc trong nhà và quy định việc sử dụng các không gian chung.
+recur;;reinforce|||We need to reinforce the checks so these errors do not recur.|||Chúng ta cần tăng cường kiểm tra để những lỗi này không tái diễn.
+refreshment|||Light refreshments will be served during the break.|||Đồ ăn nhẹ và thức uống sẽ được phục vụ trong giờ nghỉ.
+reply;;send;;submission;;submit|||Submit your application online and send a reply when your submission is confirmed.|||Nộp hồ sơ trực tuyến và gửi thư trả lời khi việc nộp hồ sơ được xác nhận.
+revolutionize|||Remote access could revolutionize the way our team works.|||Khả năng truy cập từ xa có thể cách mạng hóa cách làm việc của nhóm chúng tôi.
+routine|||Checking the calendar is part of my morning routine.|||Kiểm tra lịch là một phần trong thói quen buổi sáng của tôi.
+select;;selection|||Please select a room from the available selection.|||Vui lòng chọn một phòng trong số các lựa chọn hiện có.
+take part in;;team|||Every member of the team can take part in the discussion.|||Mọi thành viên trong nhóm đều có thể tham gia thảo luận.
+transmission;;transmit|||The system can transmit data securely and records the time of each transmission.|||Hệ thống có thể truyền dữ liệu an toàn và ghi lại thời điểm của mỗi lần truyền.

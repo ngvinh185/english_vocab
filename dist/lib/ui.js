@@ -5,6 +5,11 @@ export const icon=(name,cls='')=>`<svg class="icon ${cls}" viewBox="0 0 24 24" f
 export const button=(label,action,cls='primary',extra='')=>`<button class="btn ${cls}" data-action="${action}" ${extra}>${label}</button>`;
 export const empty=(title,text,action='')=>`<div class="empty"><div class="empty-icon">${icon('book')}</div><h3>${e(title)}</h3><p>${e(text)}</p>${action}</div>`;
 export const label=(text,input)=>`<label class="field"><span>${e(text)}</span>${input}</label>`;
+export function videoExamples(word){
+  const text=String(word||'').trim().replace(/\s*\((?:phr\s*v|phrasal\s*verb|n|v|adj|adv|prep|noun|verb)\.?\)\s*$/i,'');if(!text)return '';
+  const query=encodeURIComponent(text).replace(/'/g,'%27');
+  return `<section class='video-examples'><a class='btn outline' href='https://youglish.com/pronounce/${query}/english' target='_blank' rel='noopener noreferrer'>${icon('play')}Tìm ví dụ video ${icon('arrow')}</a><p class='muted small'>Mở YouGlish để tìm video có phụ đề chứa từ / cụm này. Kết quả do YouGlish cung cấp, có thể chưa có video phù hợp.</p></section>`;
+}
 export function speak(text,rate=0.88) {
   if(!('speechSynthesis'in window))throw new Error('Trình duyệt này chưa hỗ trợ đọc.');
   speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(text);utterance.lang='en-US';utterance.rate=rate;

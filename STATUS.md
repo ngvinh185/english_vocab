@@ -1,5 +1,9 @@
 # Trạng thái LexiLane - 29/11/2026
 
+## Làm mới giao diện theo hướng dẫn ui-ux-pro-max — 29/11/2026
+
+Áp dụng hướng dẫn (đọc file md/CSV, không cài hay chạy script của skill): bảng màu "Language Learning App" (chàm #4F46E5, nền #F5F6FC, xanh tiến độ), chữ phụ đạt tương phản ≥ 4,5:1 (#5F5C78), không còn chữ dưới 11px, chữ thân 15px (16px trên điện thoại), thẻ bo 18px có bóng mềm, nút và thẻ có phản hồi khi rê/bấm (chỉ transform, 120–180ms; tắt khi bật giảm chuyển động). Màu tím cũ viết cứng trong CSS và hình SVG được đổi về sắc chàm. Kiểm tra 10 trang ở 1024px và 8 trang ở 375px: không tràn ngang, không nút bị cắt chữ. Chưa xem lại kỹ chế độ tối.
+
 ## Trợ lý tra từ, nhập file năm cột, cột câu ví dụ — 29/11/2026
 
 Nút "Tra từ" ở góc phải mở trợ lý tra từ: gõ từ/cụm tiếng Anh (hoặc câu hỏi tiếng Việt có chứa từ đó) để nhận phiên âm, từ loại, nghĩa tiếng Việt + câu ví dụ + bản dịch từ kho LexiLane và định nghĩa/ví dụ Anh–Anh từ dictionaryapi.dev (miễn phí, chỉ gửi từ được tra). Từ chưa có trong kho thì nghĩa tiếng Việt lấy từ Wiktionary tiếng Việt (vi.wiktionary.org, dữ liệu FVDP, CC BY-SA; chỉ lấy nghĩa, phiên âm và ví dụ vẫn từ dictionaryapi.dev); CSP đã cho phép vi.wiktionary.org. Gõ nghĩa tiếng Việt (có hoặc không dấu) để tra ngược trong kho. Không dùng Oxford/Cambridge vì cần key trả phí. Logic nằm ở `dist/lib/dictionary.js`, dùng chung cho nút "Tra từ điển Anh–Anh" cũ.

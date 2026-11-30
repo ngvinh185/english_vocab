@@ -30,6 +30,8 @@ export function cloudStorage(client,userId) {
   // One refresh reads the same tables many times; share each read until something writes to that table.
   // Kept for 30 s at most so changes made on another device still show up.
   const cache=new Map(),forget=(...names)=>names.forEach(name=>cache.delete(name));
+  // Realtime echoes our own writes back; ignore events this soon after a write from this tab.
+  let wroteAt=0;const wrote=(...names)=>{wroteAt=Date.now();forget(...names);};
   return {
     async read(table) {
       ensure(table);
@@ -40,11 +42,25 @@ export function cloudStorage(client,userId) {
     async put(table,input) {
       ensure(table);
       const row={...input,...(table==='profiles'?{id:userId}:{user_id:userId})};
-      forget(table);try{return result(await client.from(table).upsert(row,{onConflict:'id'}).select().single());}finally{forget(table);}
+      forget(table);try{return result(await client.from(table).upsert(row,{onConflict:'id'}).select().single());}finally{wrote(table);}
     },
-    async remove(table,id) { ensure(table); forget(table); try{result(await client.from(table).delete().eq('id',id).eq(table==='profiles'?'id':'user_id',userId));}finally{forget(table);} },
-    async recordReview(event,state) { try{return result(await client.rpc('record_review',{p_event:event,p_state:state}));}finally{forget('review_events','review_states');} },
-    async seedCourse(level,items){try{return result(await client.rpc('seed_course_catalogue',{p_level:level,p_items:items}));}finally{forget('decks','entries');}}
+    async remove(table,id) { ensure(table); forget(table); try{result(await client.from(table).delete().eq('id',id).eq(table==='profiles'?'id':'user_id',userId));}finally{wrote(table);} },
+    async recordReview(event,state) { try{return result(await client.rpc('record_review',{p_event:event,p_state:state}));}finally{wrote('review_events','review_states');} },
+    // Live updates from other devices. Supabase cannot filter DELETE events by user, so deletes
+    // show up on the next tab focus instead, which also catches anything missed while the socket was down.
+    watch(onChange) {
+      let timer;
+      const later=()=>{cache.clear();clearTimeout(timer);timer=setTimeout(onChange,400);};
+      const changed=()=>{if(Date.now()-wroteAt>2000)later();};
+      const wake=()=>{if(document.visibilityState==='visible')later();};
+      const channel=client.channel('lexilane-'+userId);
+      for(const table of ['decks','entries','review_states','plans','submissions','drafts','profiles'])
+        channel.on('postgres_changes',{event:'*',schema:'public',table,filter:(table==='profiles'?'id':'user_id')+'=eq.'+userId},changed);
+      channel.subscribe();
+      globalThis.document?.addEventListener('visibilitychange',wake);
+      return ()=>{clearTimeout(timer);globalThis.document?.removeEventListener('visibilitychange',wake);client.removeChannel(channel);};
+    },
+    async seedCourse(level,items){try{return result(await client.rpc('seed_course_catalogue',{p_level:level,p_items:items}));}finally{wrote('decks','entries');}}
   };
 }
 

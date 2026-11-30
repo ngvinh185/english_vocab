@@ -14,7 +14,7 @@ const guestState=await loadGuest().catch(error=>{root.innerHTML=`<div class='boo
 const guestStore=memoryStorage(guestState,saveGuest);
 let workspace=createWorkspace({storage:guestStore});
 const s={catalogue:null,catalogueProgress:null,catalogueError:'',catalogueLevel:550,catalogueQuery:'',catalogueTopic:'',cataloguePart:'',cataloguePage:0,route:location.hash.slice(1)||'home',user:null,profile:null,isAdmin:false,theme:localStorage.getItem('lexilane-theme')||'light',menu:false,error:'',query:'',deckId:'',masteryFilter:'all',decks:[],entries:[],due:[],mistakes:[],progress:{reviews:0,todayReviews:0,todayMinutes:0,known:0,correct:0,events:[],states:[]},plan:null,today:{minutes:20,reviewCount:0,newWords:0,days:null,warning:''},submissions:[],drafts:[],lessons:[...LESSONS],questions:[...QUESTIONS],customContent:[],sharedDecks:[],importRows:[],importRaw:null,importStatus:'',importColumns:{word:0,meaning:1},importColumnsTouched:false,sheetIndex:0,lessonId:null,lessonFilter:'all',transcript:false,translation:false,audioRate:.8,dictation:null,study:null,practiceId:null,recording:false,recordingBlob:null,recordingUrl:null,writingDraft:'',exam:null,aiResult:'',aiPrompt:'',aiAction:'explain',googleEnabled:false};
-let client,toastTimer,searchTimer,recorder,recordingStream,recordingChunks=[],questionStarted=Date.now(),lessonStarted=Date.now(),practiceStarted=Date.now(),identityEpoch=0,activeSdkRequest=null,importEpoch=0;
+let client,toastTimer,searchTimer,recorder,recordingStream,recordingChunks=[],questionStarted=Date.now(),lessonStarted=Date.now(),practiceStarted=Date.now(),identityEpoch=0,activeSdkRequest=null,importEpoch=0,stopLive=null;
 const cleanText=value=>String(value||'').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim().replace(/\s+/g,' ');
 function render(){if(['skills','exam'].includes(s.route))s.route='catalogue';document.documentElement.dataset.theme=s.theme;root.innerHTML=shell(s);}
 function toast(message,type='success'){const node=document.querySelector('#toast');if(!node)return;node.textContent=message;node.className='toast show '+type;clearTimeout(toastTimer);toastTimer=setTimeout(()=>node.classList.remove('show'),5500);}
@@ -35,9 +35,13 @@ async function refresh(renderAfter=true){
  if(s.deckId&&!decks.some(deck=>deck.id===s.deckId))s.deckId='';
  if(renderAfter)render();
 }
+// Don't re-render under someone typing or using a dialog; the new data shows on the next render.
+function liveRefresh(){const busy=document.activeElement?.matches('input,textarea,select')||document.querySelector('#modal')?.open;refresh(!busy).catch(()=>{});}
 async function useIdentity(user){
  const epoch=++identityEpoch;++importEpoch;activeSdkRequest?.abort();s.user=user;s.authPage=null;s.isAdmin=false;s.error='';stopRecording();if(s.recordingUrl)URL.revokeObjectURL(s.recordingUrl);closeModal();Object.assign(s,{catalogueProgress:null,catalogueLevel:550,schedule:null,wordPage:0,wordTopic:'',sessionPage:null,decks:[],entries:[],due:[],mistakes:[],submissions:[],drafts:[],profile:null,plan:null,today:{minutes:20,reviewCount:0,newWords:0,days:null,warning:''},deckId:'',lessonId:null,practiceId:null,study:null,exam:null,sharedDecks:[],customContent:[],lessons:[...LESSONS],questions:[...QUESTIONS],importRows:[],importRaw:null,writingDraft:'',aiPrompt:'',aiAction:'explain',aiResult:'',selection:null,recordingBlob:null,recordingUrl:null,progress:{reviews:0,todayReviews:0,todayMinutes:0,known:0,correct:0,events:[],states:[],week:[],streak:0}});render();
- const nextWorkspace=createWorkspace({storage:user?cloudStorage(client,user.id):guestStore});workspace=nextWorkspace;
+ stopLive?.();stopLive=null;const storage=user?cloudStorage(client,user.id):guestStore;
+ const nextWorkspace=createWorkspace({storage});workspace=nextWorkspace;
+ if(user)stopLive=storage.watch(liveRefresh);
  if(user){
   const {data,error}=await client.rpc('is_current_admin');
   if(epoch!==identityEpoch)return;s.isAdmin=!error&&data===true;

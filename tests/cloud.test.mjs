@@ -66,3 +66,28 @@ test('a failed read is not remembered', async () => {
   await assert.rejects(storage.read('entries'), /offline/);
   assert.deepEqual((await storage.read('entries')).map(r => r.word), ['invoice']);
 });
+
+test('live changes from elsewhere clear the cache and refresh, but our own echoes do not', async () => {
+  const client = fakeClient(seed()), handlers = [];
+  client.channel = () => { const ch = { on: (type, filter, fn) => { handlers.push({ filter, fn }); return ch; }, subscribe: () => ch }; return ch; };
+  client.removeChannel = () => { client.removed = true; };
+  const storage = cloudStorage(client, 'u1');
+  let calls = 0;
+  const stop = storage.watch(() => calls++);
+  assert.equal(handlers.find(h => h.filter.table === 'entries').filter.filter, 'user_id=eq.u1');
+  assert.equal(handlers.find(h => h.filter.table === 'profiles').filter.filter, 'id=eq.u1');
+  await storage.put('entries', { id: 'b', word: 'receipt' });
+  handlers[0].fn();
+  await new Promise(r => setTimeout(r, 450));
+  assert.equal(calls, 0);
+  await storage.read('entries');
+  client.reads.length = 0;
+  const realNow = Date.now; Date.now = () => realNow() + 5000;
+  try { handlers[0].fn(); } finally { Date.now = realNow; }
+  await new Promise(r => setTimeout(r, 450));
+  assert.equal(calls, 1);
+  await storage.read('entries');
+  assert.deepEqual(client.reads, ['entries']);
+  stop();
+  assert.equal(client.removed, true);
+});

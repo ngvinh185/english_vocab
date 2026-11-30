@@ -44,6 +44,18 @@ test('typing question names the part of speech in Vietnamese to tell synonyms ap
   assert.equal(buildQuestion({ ...attach, pos: '' }, [attach], 'typing').pos, '');
 });
 
+test('cloze blanks only whole words, not parts of other words', () => {
+  const q = buildQuestion({ word: 'Rent', pos: 'n', meaning: 'Tiền thuê', example: 'My parent pays the rent.' }, [], 'cloze');
+  assert.equal(q.prompt, 'My parent pays the _____.');
+  assert.equal(q.blanks, 1);
+});
+
+test('cloze says how many blanks share the same word', () => {
+  const q = buildQuestion({ word: 'Manager', pos: 'n', meaning: 'Quản lý', example: 'The manager asked the project manager for an update.' }, [], 'cloze');
+  assert.equal(q.prompt, 'The _____ asked the project _____ for an update.');
+  assert.equal(q.blanks, 2);
+});
+
 test('cloze question falls back to the meaning when the example lacks the word', () => {
   const q = buildQuestion({ ...attach, example: 'Send it today.' }, [attach], 'cloze');
   assert.equal(q.prompt, 'Đính kèm');

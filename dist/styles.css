@@ -96,3 +96,5 @@
 @media (max-width:520px){.auth-brand small{display:none}.auth-brand{font-size:18px}.auth-hero h1{font-size:23px}.auth-card h2{font-size:20px}}
 .auth-short{display:none}
 @media (max-width:520px){.auth-long{display:none}.auth-short{display:inline}}
+/* The app's generic main{} caps width and adds margins; the sign-in page splits the full screen in two equal halves. */
+.auth-page .auth-main{max-width:none;width:100%;margin:0;padding:0}

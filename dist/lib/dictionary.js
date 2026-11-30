@@ -42,16 +42,22 @@ export function parseViWiktionary(wikitext){
 
 const byMeaning=(text,entries)=>{const q=fold(text);return q.length<2?[]:entries.filter(entry=>fold(entry.meaning).includes(q)).slice(0,8).map(({word,meaning,pos})=>({word,meaning,pos}));};
 const getJson=async(fetcher,url)=>{const response=await fetcher(url,{signal:AbortSignal.timeout(10000)});return response.ok?response.json():null;};
+// One cache per fetcher: repeat lookups skip the network; failed requests are dropped so they retry.
+// shortcut: grows for the whole page session, add a size cap if lookups ever reach the thousands.
+const caches=new WeakMap();
+const cachedJson=(fetcher,url)=>{let cache=caches.get(fetcher);if(!cache)caches.set(fetcher,cache=new Map());if(!cache.has(url))cache.set(url,getJson(fetcher,url).catch(error=>{cache.delete(url);throw error;}));return cache.get(url);};
 
-export async function lookupWord(text,entries=[],fetcher=fetch){
+export async function lookupWord(text,entries=[],fetcher=fetch,onPartial=()=>{}){
   const {word,vi}=extractQuery(text);
   if(vi)return {query:vi,matches:byMeaning(vi,entries)};
   if(!word||word.length>60)return {query:word,error:'Hãy gõ một từ hoặc cụm từ tiếng Anh.'};
   const key=fold(word);
   const vietnamese=entries.filter(entry=>fold(entry.word)===key).map(({meaning,pos,ipa,example,translation,topic,level})=>({meaning,pos,ipa,example,translation,topic,level}));
+  // The catalogue already has the meaning: show it now, add IPA and English definitions when the API answers.
+  if(vietnamese.length)onPartial({query:word,word,ipa:vietnamese.find(v=>v.ipa)?.ipa||'',pos:[...new Set(vietnamese.map(v=>posLabel(v.pos)).filter(Boolean))],vietnamese,wiktionary:[],definitions:[],offline:false,matches:[],pending:true});
   const [api,wiki]=await Promise.allSettled([
-    getJson(fetcher,'https://api.dictionaryapi.dev/api/v2/entries/en/'+encodeURIComponent(word)),
-    vietnamese.length?null:getJson(fetcher,'https://vi.wiktionary.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&redirects=1&origin=*&page='+encodeURIComponent(word.toLowerCase()))
+    cachedJson(fetcher,'https://api.dictionaryapi.dev/api/v2/entries/en/'+encodeURIComponent(word.toLowerCase())),
+    vietnamese.length?null:cachedJson(fetcher,'https://vi.wiktionary.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&redirects=1&origin=*&page='+encodeURIComponent(word.toLowerCase()))
   ]);
   const offline=api.status==='rejected';
   const first=Array.isArray(api.value)?api.value:[];

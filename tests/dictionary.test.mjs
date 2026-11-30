@@ -69,3 +69,31 @@ test('từ chưa có trong kho: nghĩa từ Wiktionary, phiên âm và ví dụ 
   const known=await lookupWord('deadline',entries,async url=>{assert.ok(!url.includes('wiktionary'));return {ok:true,json:async()=>api};});
   assert.deepEqual(known.wiktionary,[]);
 });
+
+test('a catalogue word is shown before the dictionary answers', async () => {
+  let release;const slow=()=>new Promise(resolve=>{release=()=>resolve({ok:true,json:async()=>api});});
+  const partials=[];
+  const done=lookupWord('deadline',entries,slow,result=>partials.push(result));
+  await new Promise(resolve=>setTimeout(resolve,0));
+  assert.equal(partials.length,1);
+  assert.equal(partials[0].vietnamese[0].meaning,'hạn chót');
+  assert.equal(partials[0].pending,true);
+  release();
+  const full=await done;
+  assert.equal(full.definitions[0].definition,'A time limit.');
+  assert.ok(!full.pending);
+});
+
+test('looking up the same word again does not call the dictionary again', async () => {
+  let calls=0;const counting=async()=>{calls++;return {ok:true,json:async()=>api};};
+  await lookupWord('deadline',entries,counting);
+  const again=await lookupWord('Deadline',entries,counting);
+  assert.equal(calls,1);
+  assert.equal(again.definitions[0].definition,'A time limit.');
+});
+
+test('a failed request is retried on the next lookup', async () => {
+  let calls=0;const flaky=async()=>{calls++;if(calls===1)throw new Error('offline');return {ok:true,json:async()=>api};};
+  assert.equal((await lookupWord('deadline',entries,flaky)).offline,true);
+  assert.equal((await lookupWord('deadline',entries,flaky)).offline,false);
+});

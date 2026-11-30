@@ -25,19 +25,26 @@ const tables = new Set(['decks','entries','review_states','review_events','plans
 export function cloudStorage(client,userId) {
   const ensure=table=>{if(!tables.has(table))throw new Error('Dữ liệu không được hỗ trợ.');};
   const result=({data,error})=>{if(error)throw new Error(error.code==='23505'?'Mục này đã có. Hãy kiểm tra dữ liệu trùng.':error.message);return data;};
+  const fetchAll=async table=>{const rows=[];
+    for(let start=0;;start+=500){const page=result(await client.from(table).select('*').eq(table==='profiles'?'id':'user_id',userId).order('id').range(start,start+499))||[];rows.push(...page);if(page.length<500)return rows;}};
+  // One refresh reads the same tables many times; share each read until something writes to that table.
+  // Kept for 30 s at most so changes made on another device still show up.
+  const cache=new Map(),forget=(...names)=>names.forEach(name=>cache.delete(name));
   return {
     async read(table) {
-      ensure(table);const rows=[];
-      for(let start=0;;start+=500){const page=result(await client.from(table).select('*').eq(table==='profiles'?'id':'user_id',userId).order('id').range(start,start+499))||[];rows.push(...page);if(page.length<500)return rows;}
+      ensure(table);
+      const hit=cache.get(table);
+      if(!hit||Date.now()-hit.at>30000)cache.set(table,{at:Date.now(),rows:fetchAll(table).catch(error=>{forget(table);throw error;})});
+      return (await cache.get(table).rows).map(row=>({...row}));
     },
     async put(table,input) {
       ensure(table);
       const row={...input,...(table==='profiles'?{id:userId}:{user_id:userId})};
-      return result(await client.from(table).upsert(row,{onConflict:'id'}).select().single());
+      forget(table);try{return result(await client.from(table).upsert(row,{onConflict:'id'}).select().single());}finally{forget(table);}
     },
-    async remove(table,id) { ensure(table); result(await client.from(table).delete().eq('id',id).eq(table==='profiles'?'id':'user_id',userId)); },
-    async recordReview(event,state) { return result(await client.rpc('record_review',{p_event:event,p_state:state})); },
-    async seedCourse(level,items){return result(await client.rpc('seed_course_catalogue',{p_level:level,p_items:items}));}
+    async remove(table,id) { ensure(table); forget(table); try{result(await client.from(table).delete().eq('id',id).eq(table==='profiles'?'id':'user_id',userId));}finally{forget(table);} },
+    async recordReview(event,state) { try{return result(await client.rpc('record_review',{p_event:event,p_state:state}));}finally{forget('review_events','review_states');} },
+    async seedCourse(level,items){try{return result(await client.rpc('seed_course_catalogue',{p_level:level,p_items:items}));}finally{forget('decks','entries');}}
   };
 }
 

@@ -377,7 +377,8 @@ async function studyCourseSession(id=null){
 }
 function focusChat(){const log=document.querySelector('#chat-log');if(log)log.scrollTop=log.scrollHeight;document.querySelector('#chat-input')?.focus();}
 async function chatAsk(q){const chat=s.chat;chat.messages=[...chat.messages,{role:'user',text:q},{role:'bot',text:'Đang tra…'}].slice(-20);chat.busy=true;render();focusChat();
- const result=await lookupWord(q,s.catalogue?.entries||[]);chat.messages[chat.messages.length-1]={role:'bot',result};chat.busy=false;render();focusChat();}
+ let current=chat.messages.at(-1);const show=result=>{const i=chat.messages.indexOf(current);if(i<0)return;current={role:'bot',result};chat.messages[i]=current;render();focusChat();};
+ const result=await lookupWord(q,s.catalogue?.entries||[],fetch,show);chat.busy=false;show(result);}
 async function studyCatalogue(){return studyCourseSession();}
 async function bootstrap(){await refresh();connect();await refreshCatalogue();}
 render();bootstrap().catch(fail);

@@ -7,7 +7,7 @@ import { VOCABULARY,PATTERNS,LESSONS,QUESTIONS,PRODUCTION } from './content.js';
 import { CONFIG } from './config.js';
 import { loadGuest,saveGuest } from './lib/guest-store.js';
 import { lookupWord } from './lib/dictionary.js';
-import { buildQuestion,shuffle } from './core/study.js';
+import { buildQuestion,checkAnswer,shuffle } from './core/study.js';
 
 const root=document.querySelector('#app');
 const guestState=await loadGuest().catch(error=>{root.innerHTML=`<div class='boot'><p>Chưa mở được dữ liệu dùng thử. Dữ liệu đã lưu chưa bị xóa. Hãy đóng các tab LexiLane cũ rồi thử tải lại.</p><a href=''>Tải lại trang</a></div>`;throw error;});
@@ -118,10 +118,17 @@ async function rated(rating){
  session.saving=true;
  try{await current.review({id:session.eventId,entryId:entry.id,rating,mode:session.mode,answer:session.sentence||'',seconds:Math.min(600,Math.round((Date.now()-questionStarted)/1000))});
  session.reviewed||={};session.reviewed[index]=true;
- if(s.study!==session||workspace!==current)return;session.index=index+1;setupQuestion();await refresh();
+ if(s.study!==session||workspace!==current)return;session.index=index+1;setupQuestion();render();refresh(false).catch(error=>toast(error.message,'error'));
  }finally{session.saving=false;}
 }
-async function answerWord(value){const entry=s.study.entries[s.study.index];s.study.result=await workspace.answer({id:s.study.eventId,entryId:entry.id,value,mode:s.study.mode,seconds:Math.min(600,Math.round((Date.now()-questionStarted)/1000))});await refresh();}
+async function answerWord(value){
+ const session=s.study,entry=session.entries[session.index];if(session.result)return;
+ if(!String(value||'').trim())throw new Error('Nhập câu trả lời trước khi kiểm tra.');
+ // Grade on the device so feedback is instant; saving to the cloud and reloading progress run in the background.
+ const result=checkAnswer(value,entry);session.result=result;render();
+ workspace.review({id:session.eventId,entryId:entry.id,mode:session.mode,rating:result.correct?'good':'again',answer:value,correct:result.correct,seconds:Math.min(600,Math.round((Date.now()-questionStarted)/1000))})
+  .then(()=>refresh(false)).catch(error=>toast('Chưa lưu được lượt ôn: '+error.message,'error'));
+}
 function startExam(part='all',questions=null,title=null){const rows=questions||s.questions.filter(question=>part==='all'||question.part===Number(part));if(!rows.length){toast('Chưa có câu hỏi phù hợp.');return;}s.exam={id:crypto.randomUUID(),title:title||(part==='all'?'Mini test TOEIC L&R':'Luyện Part '+part),questions:shuffle(rows),answers:[],index:0,startedAt:Date.now(),endsAt:Date.now()+rows.length*60000,finished:false};if(title)s.exam.title=title;s.route='exam';location.hash='exam';render();}
 async function finishExam(force=false){if(!s.exam||s.exam.finished||s.exam.saving)return;if(!force&&!confirm('Nộp bài và xem lời giải?'))return;const exam=s.exam;exam.saving=true;try{exam.answers=exam.questions.map((question,i)=>({index:exam.answers[i]?.index??-1,value:exam.answers[i]?.value||'',prompt:question.prompt,expected:question.options[question.answerIndex],correct:exam.answers[i]?.index===question.answerIndex,explanation:question.explanation,part:question.part}));await workspace.saveSubmission({id:exam.id,kind:'exam',lesson_id:'mini-'+exam.id,content:exam.title,answers:exam.answers,seconds:Math.round((Date.now()-exam.startedAt)/1000)});exam.finished=true;await refresh();}finally{exam.saving=false;}}
 async function importPreview(useText=false){
@@ -272,7 +279,7 @@ document.addEventListener('click',event=>{if(event.target.closest('a[href]'))ret
  if(action==='flash-prev'||action==='flash-next'){if(!s.study||s.study.saving)return;s.study.index=Math.max(0,Math.min(s.study.entries.length,s.study.index+(action==='flash-prev'?-1:1)));setupQuestion();render();return;}
  if(action==='study-skipped'){const session=s.study,entries=session.entries.filter((_,i)=>!session.reviewed?.[i]);return startStudy('flashcard',entries);}
  if(action==='next-study'){s.study.reviewed||={};s.study.reviewed[s.study.index]=true;s.study.index++;setupQuestion();render();return;}
- if(action==='reset-study'){s.study=null;render();return;}if(action==='end-study'){s.study=null;window.speechSynthesis?.cancel();await refresh();toast('Đã thoát buổi học. Các lượt đã ôn vẫn được giữ.');return;}
+ if(action==='reset-study'){s.study=null;render();return;}if(action==='end-study'){s.study=null;window.speechSynthesis?.cancel();render();toast('Đã thoát buổi học. Các lượt đã ôn vẫn được giữ.');refresh().catch(error=>toast(error.message,'error'));return;}
  if(action==='lesson-filter'){s.lessonFilter=node.dataset.value;render();return;}if(action==='open-lesson'){s.lessonId=node.dataset.id;s.transcript=s.lessons.find(item=>item.id===s.lessonId)?.skill!=='listening';s.translation=false;s.dictation=null;lessonStarted=Date.now();return navigate('lessons');}
  if(action==='back-lessons'){s.lessonId=null;window.speechSynthesis?.cancel();render();return;}
  if(action==='play-lesson')return speak(s.lessons.find(item=>item.id===s.lessonId).text,s.audioRate);if(action==='stop-audio'){window.speechSynthesis?.cancel();return;}

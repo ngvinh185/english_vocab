@@ -450,3 +450,23 @@ test('nhập đủ năm trường, nhận cột Câu ví dụ có hoặc không 
   const noExample=await workspace.previewImport({rows:[['1','consume','tiêu thụ','sử dụng hết']]});
   assert.equal(noExample[0].example,'');
 });
+
+test('reopening a goal only sends vocabulary that is missing or changed', async () => {
+ const storage=memoryStorage(),sent=[];const seedCourse=storage.seedCourse;
+ storage.seedCourse=(level,items,at)=>{sent.push(items.map(item=>item.catalogue_id));return seedCourse(level,items,at);};
+ const workspace=createWorkspace({storage,now:()=>new Date('2026-11-29T02:00:00Z')});
+ const catalogue=[{id:'a',word:'invoice',meaning:'hóa đơn',level:350,topic:'Tài chính',example:'Please pay the invoice.',translation:'Vui lòng thanh toán hóa đơn.'},
+ {id:'b',word:'chair',meaning:'ghế',level:350,topic:'Đời sống',example:'Take a chair.',translation:'Hãy lấy một chiếc ghế.'}];
+ await workspace.savePlan({track:'LR',current_score:0,target_score:350,daily_minutes:20,exam_date:'2027-03-01'});
+ const course=await workspace.ensureCourseCatalogue(catalogue);
+ assert.deepEqual(sent.flat().sort(),['a','b']);
+ sent.length=0;
+ assert.equal((await workspace.ensureCourseCatalogue(catalogue)).id,course.id);
+ assert.deepEqual(sent.flat(),[]);
+ const [invoice]=(await workspace.listEntries(course.id)).filter(entry=>entry.word==='invoice');
+ await workspace.saveEntry({...invoice,meaning:'hóa đơn riêng của tôi'});
+ await workspace.ensureCourseCatalogue(catalogue);
+ assert.deepEqual(sent.flat(),[],'a personal edit is not a reason to resend');
+ await workspace.ensureCourseCatalogue([...catalogue.slice(0,1),{...catalogue[1],example:'Take a seat on the chair.'},{id:'c',word:'desk',meaning:'bàn',level:350,topic:'Đời sống',example:'Sit at the desk.',translation:'Ngồi vào bàn.'}]);
+ assert.deepEqual(sent.flat().sort(),['b','c']);
+});

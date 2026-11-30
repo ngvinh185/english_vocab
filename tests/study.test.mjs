@@ -1,6 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildQuestion } from '../dist/core/study.js';
+import { buildQuestion, checkAnswer } from '../dist/core/study.js';
+
+test('answer is checked on the device, ignoring case, spacing and a final full stop', () => {
+  assert.deepEqual(checkAnswer('  wEALTH. ', { word: 'Wealth', meaning: 'Sự giàu có' }), { correct: true, expected: 'Wealth', explanation: 'Sự giàu có' });
+  assert.equal(checkAnswer('look  forward to', { word: 'look forward to' }).correct, true);
+  assert.equal(checkAnswer('welth', { word: 'Wealth' }).correct, false);
+});
 
 const attach = { word: 'Attach', pos: 'v', meaning: 'Đính kèm', example: 'Please attach the file to the email.' };
 

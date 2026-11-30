@@ -1,4 +1,5 @@
 import {courseEntries,targetLevel,levelLabel} from '../catalogue.js';
+import { checkAnswer } from './study.js';
 
 export function memoryStorage(seed = {}, onChange = () => {}) {
   const data = structuredClone(seed);
@@ -95,7 +96,14 @@ export function createWorkspace({ storage, now = () => new Date() }) {
         tags:[...new Set([...(item.tags||[]),'TOEIC '+levelLabel(item.level),item.topic,...(item.parts||[]).map(part=>'Part '+part)].filter(Boolean))],
         context:(item.sources||[]).map(source=>typeof source==='string'?source:source.source).filter(Boolean).join('\n')
       }));
-      let deck;for(let start=0;start<Math.max(1,items.length);start+=500){deck=await storage.seedCourse(level,items.slice(start,start+500),stamp());onProgress(Math.min(start+500,items.length),items.length);}
+      // Only send words that are missing or whose published text changed; resending unchanged words is a no-op that costs seconds.
+      let deck=(await workspace.listDecks()).find(row=>row.course_level===level),pending=items;
+      if(deck){
+        const saved=new Map((await workspace.listEntries(deck.id)).map(entry=>[entry.catalogue_id,entry]));
+        pending=items.filter(item=>{const entry=saved.get(item.catalogue_id);return !entry||entry.example!==item.example||entry.translation!==item.translation||item.source_correction&&(entry.word!==item.word||entry.meaning!==item.meaning);});
+        if(!pending.length)return deck;
+      }
+      for(let start=0;start<Math.max(1,pending.length);start+=500){deck=await storage.seedCourse(level,pending.slice(start,start+500),stamp());onProgress(Math.min(start+500,pending.length),pending.length);}
       return deck;
     },
     async courseSchedule(catalogue=[]){
@@ -253,10 +261,9 @@ export function createWorkspace({ storage, now = () => new Date() }) {
       const entry = (await workspace.listEntries()).find(item => item.id === entryId);
       if (!entry) throw new Error('Không tìm thấy mục từ.');
       if (!String(value || '').trim()) throw new Error('Nhập câu trả lời trước khi kiểm tra.');
-      const clean = text => normalize(text).replace(/[.!?]+$/,'');
-      const correct = clean(value) === clean(entry.word);
-      await workspace.review({ id,entryId, mode, rating: correct ? 'good' : 'again', answer: value, correct, seconds });
-      return { correct, expected: entry.word, explanation: entry.meaning };
+      const result = checkAnswer(value, entry);
+      await workspace.review({ id,entryId, mode, rating: result.correct ? 'good' : 'again', answer: value, correct: result.correct, seconds });
+      return result;
     },
     async mistakes() {
       const entries = await workspace.listEntries();

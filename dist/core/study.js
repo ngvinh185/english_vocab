@@ -3,6 +3,9 @@ import { posLabel } from '../lib/dictionary.js';
 // One study question: what to show and which answers to offer, for a given entry and mode.
 export const shuffle = items => { const values = [...items]; for (let i = values.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [values[i], values[j]] = [values[j], values[i]]; } return values; };
 
+const clean = text => String(text || '').normalize('NFC').trim().toLocaleLowerCase().replace(/\s+/g, ' ').replace(/[.!?]+$/, '');
+export const checkAnswer = (value, entry) => ({ correct: clean(value) === clean(entry.word), expected: entry.word, explanation: entry.meaning });
+
 export function buildQuestion(entry, pool, mode) {
   const example = entry.example || '';
   const escaped = entry.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

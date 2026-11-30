@@ -16,6 +16,7 @@ for(const route of [...NAV.map(row=>row[0]),'import','settings','sdk']){s.route=
 s.route='study';
 for(const [mode]of MODES)for(const flipped of [false,true]){s.study={mode,index:0,entries:s.entries,question:buildQuestion(s.entries[0],s.entries,mode),flipped,result:null};render(mode);}
 s.study={mode:'flashcard',index:1,entries:s.entries.slice(0,1)};render('study complete');s.study=null;
+for(const mode of ['login','signup','reset']){s.authPage={mode,email:'hoc@vien.vn'};render('auth '+mode);if(!shell(s).includes("id='auth-form'"))throw new Error('auth page lost its form');}s.authPage=null;
 s.route='lessons';for(const lesson of LESSONS)for(const transcript of [false,true]){s.lessonId=lesson.id;s.transcript=transcript;s.translation=true;render('lesson '+lesson.id);}s.lessonId=null;
 s.route='skills';for(const practice of PRODUCTION){s.practiceId=practice.id;render(practice.id);}s.practiceId=null;
 s.route='exam';s.exam={title:'Bài kiểm tra',questions:QUESTIONS,answers:[],index:0,startedAt:Date.now(),endsAt:Date.now()+60000,finished:false};render('exam active');

@@ -4,6 +4,7 @@ import { VOCABULARY,PATTERNS,LESSONS,QUESTIONS,PRODUCTION,NOTICE } from './conte
 import { READ_MORE } from './lessons-extra.js';
 import { posLabel } from './lib/dictionary.js';
 import { orderWords } from './core/schedule.js';
+import { authPageView } from './auth-view.js';
 
 export const NAV=[['home','home','Tổng quan'],['catalogue','book','Chọn bộ TOEIC'],['roadmap','route','Lộ trình của tôi'],['vocabulary','book','Bộ từ của tôi'],['study','cards','Học & ôn tập'],['lessons','sound','Từ trong ngữ cảnh'],['mistakes','flag','Sổ lỗi'],['progress','chart','Tiến độ'],['community','users','Bộ từ chia sẻ']];
 export const modeAt=session=>session.mode==='mixed'?MODES[session.index%MODES.length][0]:session.mode;
@@ -15,6 +16,7 @@ const heading=(title,description,actions='')=>`<div class='page-heading'><div><h
 const masteryNames=['Chưa học','Đang làm quen','Nhớ một phần','Đã nhớ','Rất vững'];
 
 export function shell(s) {
+  if(s.authPage)return authPageView(s);
   const current=NAV.find(item=>item[0]===s.route);
   return `<div class='app-shell ${s.menu?'menu-open':''}'>
    <aside class='sidebar'><a class='brand' href='#home'><span class='brand-mark'>${icon('book')}</span><span>LexiLane<span class='brand-caption'>Một chút mỗi ngày</span></span></a>

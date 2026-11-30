@@ -3,6 +3,7 @@ import { e,icon,button,empty,label,dateLabel,videoExamples } from './lib/ui.js';
 import { VOCABULARY,PATTERNS,LESSONS,QUESTIONS,PRODUCTION,NOTICE } from './content.js';
 import { READ_MORE } from './lessons-extra.js';
 import { posLabel } from './lib/dictionary.js';
+import { orderWords } from './core/schedule.js';
 
 export const NAV=[['home','home','Tổng quan'],['catalogue','book','Chọn bộ TOEIC'],['roadmap','route','Lộ trình của tôi'],['vocabulary','book','Bộ từ của tôi'],['study','cards','Học & ôn tập'],['lessons','sound','Từ trong ngữ cảnh'],['mistakes','flag','Sổ lỗi'],['progress','chart','Tiến độ'],['community','users','Bộ từ chia sẻ']];
 export const modeAt=session=>session.mode==='mixed'?MODES[session.index%MODES.length][0]:session.mode;
@@ -62,7 +63,7 @@ function deckCard(s,deck,index) {
 function vocabularyView(s) {
  const deck=s.decks.find(deck=>deck.id===s.deckId);
  let entries=s.entries.filter(entry=>!s.deckId||entry.deck_id===s.deckId);
- const sourceById=new Map((s.catalogue?.entries||[]).map(row=>[row.id,row]));entries=entries.map(entry=>({...entry,topic:entry.topic||sourceById.get(entry.catalogue_id)?.topic||'Từ bạn thêm'}));
+ const sourceById=new Map((s.catalogue?.entries||[]).map(row=>[row.id,row]));entries=orderWords(entries.map(entry=>({...entry,topic:entry.topic||sourceById.get(entry.catalogue_id)?.topic||'Từ bạn thêm',level:sourceById.get(entry.catalogue_id)?.level||0})));
  const topics=[...new Set(entries.map(entry=>entry.topic))].sort((a,b)=>a.localeCompare(b,'vi'));if(s.wordTopic)entries=entries.filter(entry=>entry.topic===s.wordTopic);
  const query=s.query.toLocaleLowerCase(); if(query)entries=entries.filter(entry=>[entry.word,entry.meaning,...(entry.tags||[])].join(' ').toLocaleLowerCase().includes(query));
  if(s.masteryFilter!=='all')entries=entries.filter(entry=>(s.progress.states.find(state=>state.entry_id===entry.id)?.mastery||0)===Number(s.masteryFilter));

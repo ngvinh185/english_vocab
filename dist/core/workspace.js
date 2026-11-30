@@ -1,5 +1,6 @@
 import {courseEntries,targetLevel,levelLabel} from '../catalogue.js';
 import { checkAnswer } from './study.js';
+import { planSessions } from './schedule.js';
 
 export function memoryStorage(seed = {}, onChange = () => {}) {
   const data = structuredClone(seed);
@@ -113,26 +114,13 @@ export function createWorkspace({ storage, now = () => new Date() }) {
       const entries=await workspace.listEntries(deck.id),states=await storage.read('review_states'),profile=await workspace.getProfile();
       const stateById=new Map(states.map(row=>[row.entry_id,row])),sourceById=new Map();
       for(const row of catalogue)for(const id of [row.id,...(row.aliases||[])])sourceById.set(id,row);
-      const topics=new Map();
-      for(const entry of entries){
-        const source=sourceById.get(entry.catalogue_id),topic=entry.topic||source?.topic||'Từ bạn thêm';
-        const row={...entry,topic,level:source?.level||targetLevel(goal.target_score),progress:stateById.get(entry.id)||null};
-        if(!topics.has(topic))topics.set(topic,[]);topics.get(topic).push(row);
-      }
+      const rows=entries.map(entry=>{const source=sourceById.get(entry.catalogue_id);
+        return {...entry,topic:entry.topic||source?.topic||'Từ bạn thêm',level:source?.level||targetLevel(goal.target_score),progress:stateById.get(entry.id)||null};});
       const capacity=Math.max(1,Math.min(60,Math.floor(goal.daily_minutes/2)));
       const timezone=profile?.timezone||'Asia/Ho_Chi_Minh';
       const localDate=date=>new Intl.DateTimeFormat('en-CA',{timeZone:timezone,year:'numeric',month:'2-digit',day:'2-digit'}).format(date);
-      const start=localDate(new Date(deck.created_at)),today=localDate(now()),sessions=[];
-      const ordered=[...topics.entries()].sort(([a],[b])=>(a==='Từ bạn thêm')-(b==='Từ bạn thêm')||a.localeCompare(b,'vi'));
-      for(const [topic,rows]of ordered){
-        rows.sort((a,b)=>a.level-b.level||Number(!a.catalogue_id)-Number(!b.catalogue_id)||a.word.localeCompare(b.word,'en')||a.id.localeCompare(b.id));
-        for(let offset=0;offset<rows.length;offset+=capacity){
-          const batch=rows.slice(offset,offset+capacity),index=sessions.length;
-          const date=new Date(start+'T12:00:00Z');date.setUTCDate(date.getUTCDate()+index);
-          const started=batch.filter(row=>row.progress?.repetitions>0).length;
-          sessions.push({id:deck.id+':'+topic+':'+offset,index,topic,date:date.toISOString().slice(0,10),entries:batch,started,complete:started===batch.length});
-        }
-      }
+      const start=localDate(new Date(deck.created_at)),today=localDate(now());
+      const {sessions,topics}=planSessions(rows,{capacity,start,deckId:deck.id});
       const all=sessions.flatMap(row=>row.entries),reviewEntries=all.filter(row=>row.progress?.repetitions>0&&new Date(row.progress.due_at)<=now()).sort((a,b)=>a.progress.due_at.localeCompare(b.progress.due_at));
       const reviewCount=Math.min(reviewEntries.length,goal.daily_minutes),remainingMinutes=Math.max(0,goal.daily_minutes-reviewCount);
       const learnedToday=(await storage.read('review_events')).filter(row=>all.some(entry=>entry.id===row.entry_id)&&localDate(new Date(row.created_at))===today);
@@ -140,7 +128,7 @@ export function createWorkspace({ storage, now = () => new Date() }) {
       const current=sessions.find(row=>!row.complete)||null;
       const next=current?.entries.filter(row=>!row.progress?.repetitions)||[];
       return {deck,goal,sessions,capacity,total:all.length,started:all.filter(row=>row.progress?.repetitions>0).length,known:all.filter(row=>row.progress?.mastery>=3).length,
-        topics:ordered.map(([topic,rows])=>({topic,total:rows.length,started:rows.filter(row=>row.progress?.repetitions>0).length})),
+        topics,
         currentSession:current,reviewEntries,reviewCount,newEntries:next.slice(0,Math.max(0,Math.min(capacity,Math.floor(remainingMinutes/2)))),
         today,reviewedToday:reviewedToday.size,finishesOn:sessions.at(-1)?.date||today,
         warning:sessions.at(-1)?.date>goal.exam_date?'Với nhịp hiện tại, lịch từ mới dài hơn ngày mục tiêu. Bạn có thể tăng thời gian mỗi ngày hoặc đổi ngày hoàn thành.':''};

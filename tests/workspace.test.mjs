@@ -470,3 +470,4 @@ test('reopening a goal only sends vocabulary that is missing or changed', async 
  await workspace.ensureCourseCatalogue([...catalogue.slice(0,1),{...catalogue[1],example:'Take a seat on the chair.'},{id:'c',word:'desk',meaning:'bàn',level:350,topic:'Đời sống',example:'Sit at the desk.',translation:'Ngồi vào bàn.'}]);
  assert.deepEqual(sent.flat().sort(),['b','c']);
 });
+
